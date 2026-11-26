@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter25",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_25.1a",
@@ -287,7 +287,6 @@
         "\\sigma_{z}",
         "a_{i}",
         "c_{i}",
-        "n",
         "p_{m}"
       ],
       "symbols_defined": []
@@ -563,7 +562,7 @@
       "position": 25,
       "source_position": 36,
       "depth": 1,
-      "context_text": "primarily polygenic, even if B is fixed. For weak exponential selection (Equation 25.9c), the resulting initial frequencies above which the major gene exceeds the polygenic response are approximately $$ p_{0}>\\begin{cases}2/b&\\text{recessive}\\\\e^{-b/4}&\\text{additive}\\\\e^{-b/2}&\\text{dominant}\\end{cases}\\qquad \\text{where }b=\\left(1-\\frac{s}{\\beta\\alpha}\\right)\\frac{\\alpha^{2}}{\\sigma_{A}^{2}} $$ (25.9d) where, before, $ \\beta $ is the strength of directional selection on the trait.",
+      "context_text": "primarily polygenic, even if B is fixed. For weak exponential selection (Equation 25.9c), the resulting initial frequencies above which the major gene exceeds the polygenic response are approximately $$ p_{0}>\\begin{cases}2/b&recessive\\\\e^{-b/4}&additive\\\\e^{-b/2}&dominant\\end{cases}\\qquad where\\quad b=\\left(1-\\frac{s}{\\beta\\alpha}\\right)\\frac{\\alpha^{2}}{\\sigma_{A}^{2}} $$ (25.9d) where, before, $ \\beta $ is the strength of directional selection on the trait.",
       "symbols_used": [
         "\\alpha",
         "\\alpha^{2}",
@@ -576,7 +575,6 @@
         "e",
         "e^{-b/2}",
         "e^{-b/4}",
-        "h",
         "i",
         "m",
         "n",
@@ -585,8 +583,7 @@
         "r",
         "s",
         "t",
-        "v",
-        "w"
+        "v"
       ],
       "symbols_defined": []
     },
@@ -750,10 +747,7 @@
       "context_text": "Following the loss of lethal homozygotes in the surviving offspring, $ \\hat{p} $ decreases to $$ \\widetilde{p}=\\frac{(1/2)\\mathrm{freq}(Bb)}{\\mathrm{freq}(Bb)+\\mathrm{freq}(bb)}=\\frac{\\widehat{p}(1-\\widehat{p})}{2\\widehat{p}(1-\\widehat{p})+(1-\\widehat{p})^{2}}=\\frac{\\widehat{p}}{1+\\widehat{p}} $$ (25.12b)",
       "symbols_used": [
         "B",
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{q}",
-        "\\mathrm{r}",
+        "\\mathrm{freq}",
         "\\widehat{p}",
         "\\widetilde{p}",
         "b"
@@ -799,6 +793,7 @@
         "B",
         "T^{*}",
         "U",
+        "\\operatorname{freq}^{\\prime\\prime}",
         "a",
         "b",
         "e",
@@ -846,10 +841,7 @@
       "context_text": "Likewise, the equilibrium frequency, $ \\tilde{p} $, following the removal of lethals (BB homozygotes) is $$ \\widetilde{p}=\\frac{(1/2)\\mathrm{freq}(Bb)}{1-\\mathrm{freq}(BB)}=\\frac{\\widehat{p}\\left(1-\\widehat{p}\\right)}{1-\\widehat{p}^{2}}=\\frac{\\widehat{p}}{1+\\widehat{p}} $$ (25.15b)",
       "symbols_used": [
         "B",
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{q}",
-        "\\mathrm{r}",
+        "\\mathrm{freq}",
         "\\widehat{p}",
         "\\widehat{p}^{2}",
         "\\widetilde{p}",
@@ -2214,6 +2206,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_25.17b",
@@ -2232,6 +2228,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_25.17b",
@@ -2250,6 +2250,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_25.17b",
@@ -2268,6 +2272,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_25.17b",

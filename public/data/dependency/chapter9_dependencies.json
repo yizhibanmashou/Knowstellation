@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter9",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_9.1a",
@@ -256,7 +256,9 @@
         "t_{i}",
         "t_{j}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "V_{i,j}"
+      ]
     },
     {
       "id": "formula_9.6a",
@@ -473,11 +475,11 @@
       "symbols_used": [
         "F",
         "\\chi_{n-1}^{2}",
+        "\\operatorname{med}",
         "\\widehat{\\lambda}",
         "d",
         "e",
-        "m",
-        "n"
+        "m"
       ],
       "symbols_defined": [
         "\\widehat{\\lambda}"
@@ -519,6 +521,7 @@
         "\\mathbf{1}^{T}",
         "\\mathbf{p}",
         "\\mathcal{F}",
+        "\\mathcal{F}^{-1}",
         "\\widehat{p}_{0}"
       ],
       "symbols_defined": [
@@ -553,16 +556,13 @@
       "subsection": "Accounting for Population Structure: Coop's Bayenv and Frichot's LFMM",
       "position": 25,
       "source_position": 34,
-      "depth": 4,
+      "depth": 0,
       "context_text": "$ n $ sampled populations is multivariate normal (approximating drift by Brownian motion; Appendix 1), with some ancestral frequency ( $ p_0 $) and correlation structure given by $ \\Omega $, so that $$ \\Theta\\sim\\mathrm{M V N}_{n}\\left[p_{0}\\mathbf{1},p_{0}(1-p_{0})\\boldsymbol{\\Omega}\\right] $$ (9.13b) where $\\Omega$ is the empirical estimate of the covariance matrix of the underlying $\\theta$ (and hence of the allele frequencies), based on a set of presumed neutral markers (for details see Coop et",
       "symbols_used": [
         "\\Theta",
         "\\boldsymbol{\\Omega}",
         "\\mathbf{1}",
-        "\\mathrm{M}",
-        "\\mathrm{N}",
-        "\\mathrm{V}",
-        "n",
+        "\\mathrm{MVN}_{n}",
         "p_{0}"
       ],
       "symbols_defined": []
@@ -608,9 +608,7 @@
         "\\boldsymbol{\\beta}",
         "\\mathbf{1}_{n}",
         "\\mathbf{X}",
-        "\\mathrm{M}",
-        "\\mathrm{N}",
-        "\\mathrm{V}",
+        "\\mathrm{MVN}_{n}",
         "p_{0}"
       ],
       "symbols_defined": []
@@ -627,7 +625,6 @@
       "depth": 6,
       "context_text": "sting the base-model quadratic product (Equation 9.13c) to account for environmental variables, which shifts the vector of means from $ p_01 $ to $ p_01 + \\mathbf{X}\\beta $ (Equation 9.13d), yielding $$ \\frac{(\\mathbf{p}-\\widehat{p}_{0}\\mathbf{1}-\\mathbf{X}\\widehat{\\beta})^{T}\\boldsymbol{\\Omega}^{-1}(\\mathbf{p}-\\widehat{p}_{0}\\mathbf{1}-\\mathbf{X}\\widehat{\\beta})}{\\widehat{p}_{0}(1-\\widehat{p}_{0})} $$ (9.13e)",
       "symbols_used": [
-        "T",
         "\\boldsymbol{\\Omega}^{-1}",
         "\\mathbf{1}",
         "\\mathbf{X}",
@@ -719,7 +716,6 @@
       "depth": 0,
       "context_text": "a segregating site, $i$, where $1 \\leq k_i \\leq n - 1$. Building on Equation 2.36c, the probability of observing $k_i$ given the sample size $n$ and the vector $\\Theta$ of model parameters is simply $$ \\Pr(k_{i}\\mid n,\\boldsymbol{\\Theta})=\\binom{n}{k_{i}}\\int_{1/(2N)}^{1-1/(2N)}x^{k_{i}}(1-x)^{n-k_{i}}\\phi_{i}(x\\mid\\boldsymbol{\\Theta})dx $$ (9.16a) where $ \\phi_i(x | \\boldsymbol{\\Theta}) $ is the frequency spectrum for site $ i $ under the model (specified by the distribution parameter vector, $ \\boldsymbol{\\Theta} $) of interest. Equation 9.16",
       "symbols_used": [
-        "N",
         "\\boldsymbol{\\Theta}",
         "\\phi_{i}",
         "d",
@@ -749,7 +745,9 @@
         "h",
         "s"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "f_{s,i}"
+      ]
     },
     {
       "id": "formula_9.16c",
@@ -767,7 +765,6 @@
         "\\boldsymbol{\\Theta}",
         "\\mathbf{k}",
         "k_{i}",
-        "m",
         "n"
       ],
       "symbols_defined": [
@@ -939,13 +936,14 @@
       "context_text": "e sample, or it was not associated with the favorable mutation, so that $i$ copies in the initial $\\ell+1$ lineages results in $i$ copies in the sample. Putting these together gives the likelihood as $$ \\begin{aligned}p_{S,i}=P_{e}(n)p_{i}+\\sum_{\\ell=0}^{n-1}P_{e}(\\ell)\\left[\\Pr\\left(i+1+\\ell-n\\mid\\ell+1\\right)\\frac{i+1+\\ell-n}{\\ell+1}\\right.\\\\ \\left.+\\Pr\\left(i\\mid\\ell+1\\right)\\frac{\\ell+1-i}{\\ell+1}\\right]\\end{aligned} $$ (9.18c)",
       "symbols_used": [
         "P_{e}",
-        "S",
         "i",
         "n",
         "p_{S,i}",
         "p_{i}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "p_{S,i}"
+      ]
     },
     {
       "id": "formula_9.19a",
@@ -985,7 +983,6 @@
         "e",
         "h",
         "p_{r}",
-        "r",
         "w",
         "x"
       ],
@@ -1082,7 +1079,6 @@
         "a_{n}^{2}",
         "b_{n}",
         "d",
-        "n",
         "y"
       ],
       "symbols_defined": []
@@ -1183,8 +1179,7 @@
       "symbols_used": [
         "\\zeta_{i}",
         "c_{i}",
-        "g",
-        "n"
+        "g"
       ],
       "symbols_defined": [
         "g"
@@ -1833,27 +1828,10 @@
       "position": 81,
       "source_position": 107,
       "depth": 1,
-      "context_text": "sentially Fu's W test (Equation 9.32), but using $ \\widehat{\\theta}_{S} $ (and hence conditioning on S) rather than $ \\widehat{\\theta}_{H} $. Their haplotype diversity, or H, test, uses the statistic $$ H=1-\\sum_{i=1}^{k}p_{i}^{2} $$ (9.34a), with $ p_i $ the frequency of the ith haplotype; namely, the haplotype heterozygosity, which is compared to its expected neutral equilibrium value given S. A comparison with Equation 9.30b shows that the H test is essentially the Ewens-Watterson te",
+      "context_text": "sentially Fu's W test (Equation 9.32), but using $ \\widehat{\\theta}_{S} $ (and hence conditioning on S) rather than $ \\widehat{\\theta}_{H} $. Their haplotype diversity, or H, test, uses the statistic $$ H=1-\\sum_{i=1}^{k}p_{i}^{2}\\quad with\\quad p_{i}=frequency of the ith haplotype $$ (9.34a) namely, the haplotype heterozygosity, which is compared to its expected neutral equilibrium value given S. A comparison with Equation 9.30b shows that the H test is essentially the Ewens-Watterson te",
       "symbols_used": [
         "H",
-        "a",
-        "c",
-        "e",
-        "f",
-        "h",
-        "i",
-        "k",
-        "l",
-        "n",
-        "o",
-        "p_{i}",
-        "p_{i}^{2}",
-        "q",
-        "r",
-        "t",
-        "u",
-        "w",
-        "y"
+        "p_{i}^{2}"
       ],
       "symbols_defined": [
         "H"
@@ -1922,7 +1900,6 @@
       "context_text": "homozygosity (HH), the probability that two randomly chosen haplotypes are identical. This is given by the complement of the Depaulis-Veuille H (haplotype heterozygosity) statistic (Equation 9.34a), $$ H_{1}=1-H=\\sum_{i=1}^{k}p_{i}^{2} $$ (9.35a) where $ p_i $ is the frequency of the $ i $th haplotype in the sample. To adjust for sampling, some variants of this statistic replace $ p_i^2 $ with $ [p_i + (1/k)]^2 $, where $ k $ is the number of",
       "symbols_used": [
         "H_{1}",
-        "k",
         "p_{i}^{2}"
       ],
       "symbols_defined": [
@@ -2024,8 +2001,6 @@
       "context_text": "$ \\ell + 1, \\cdots, S $ on the right $ (R) $. Define $$ \\omega=C_{S,\\ell}\\frac{\\sum_{i,j\\in L}r_{i j}^{2}+\\sum_{i,j\\in R}r_{i j}^{2}}{\\sum_{i\\in L,j\\in R}r_{i j}^{2}},\\qquad C_{S,\\ell}=\\frac{\\ell(S-\\ell)}{\\binom{\\ell}{2}+\\binom{S-\\ell}{2}} $$ (9.37) where the combinatorial term, $ C_{S,\\ell} $, is a function of the number of sites contrasted over the three comparisons (within $ L $, within $ R $, and between $ L $ and $ R $). Under the distinct",
       "symbols_used": [
         "C_{S,\\ell}",
-        "L",
-        "R",
         "S",
         "\\omega",
         "r_{ij}^{2}"
@@ -2048,7 +2023,6 @@
       "symbols_used": [
         "T",
         "\\tau",
-        "n",
         "p"
       ],
       "symbols_defined": []
@@ -2066,16 +2040,12 @@
       "context_text": "distribution (the maximum likelihood estimator or MLE; LW Appendix 4) is less, and usually substantially so, than the mean. In particular, the MLE (in units of $ 2N_e $ generations) for $ T $ becomes $$ \\mathrm{MLE}(T)=-\\ln(1-p)-\\frac{2}{n} $$ (9.38b)",
       "symbols_used": [
         "T",
-        "\\mathrm{E}",
-        "\\mathrm{L}",
-        "\\mathrm{M}",
+        "\\mathrm{MLE}",
         "n",
         "p"
       ],
       "symbols_defined": [
-        "\\mathrm{E}",
-        "\\mathrm{L}",
-        "\\mathrm{M}"
+        "\\mathrm{MLE}"
       ]
     },
     {
@@ -2165,18 +2135,11 @@
       "subsection": "Long-haplotype Tests Using Within-population Data: rEHH, LDD, iHS, $ nS_{L} $, SDS, and DIND",
       "position": 96,
       "source_position": 125,
-      "depth": 1,
-      "context_text": "a particular allele (SNP variant), defined as the ratio of the EHH value for that allele divided by the average EHH value for all other core alleles at the focal locus. For allele i, this is given by $$ rEHH_{i}=\\frac{EHH_{i}}{\\mathrm{ave}_{j\\neq i}(EHH_{j})} $$ (9.40) where $ ave(EHH_j) $ denotes the average EHH values for all SNPs at the allelic-defining site. For the biallelic case (an allele defined by a single SNP, as opposed to a collection of tightly linked",
+      "depth": 0,
+      "context_text": "a particular allele (SNP variant), defined as the ratio of the EHH value for that allele divided by the average EHH value for all other core alleles at the focal locus. For allele i, this is given by $$ rEHH_{i}=\\frac{EHH_{i}}{\\mathrm{ave}(EHH_{j})for j\\neq i} $$ (9.40) where $ ave(EHH_j) $ denotes the average EHH values for all SNPs at the allelic-defining site. For the biallelic case (an allele defined by a single SNP, as opposed to a collection of tightly linked",
       "symbols_used": [
         "H_{i}",
         "H_{j}",
-        "\\mathrm{a}",
-        "\\mathrm{e}",
-        "\\mathrm{v}",
-        "f",
-        "i",
-        "j",
-        "o",
         "r"
       ],
       "symbols_defined": []
@@ -2210,17 +2173,15 @@
       "subsection": "Long-haplotype Tests Using Within-population Data: rEHH, LDD, iHS, $ nS_{L} $, SDS, and DIND",
       "position": 98,
       "source_position": 127,
-      "depth": 1,
+      "depth": 0,
       "context_text": "al allele has the larger $ iHS $ score. One can either keep the sign or use the absolute $ iHS $ score, $ |iHS| $. Voight et al. standardized the (signed) $ iHS_{us} $ score by defining the statistic $$ iHS=\\frac{\\ln\\left(\\frac{iHS_{A}}{iHS_{D}}\\right)-E_{p}\\left[\\ln\\left(\\frac{iHS_{A}}{iHS_{D}}\\right)\\right]}{\\mathrm{SD}_{p}\\left[\\ln\\left(\\frac{iHS_{A}}{iHS_{D}}\\right)\\right]} $$ (9.41b)",
       "symbols_used": [
         "E_{p}",
         "H",
         "S_{A}",
         "S_{D}",
-        "\\mathrm{D}",
-        "\\mathrm{S}",
-        "i",
-        "p"
+        "\\mathrm{SD}_{p}",
+        "i"
       ],
       "symbols_defined": []
     },
@@ -2236,7 +2197,6 @@
       "depth": 0,
       "context_text": "an estimate of the mean branch length in the coalescent tree for that allele, and the estimates for the ancestral and deviate allele at a target site are contrasted. Specially, the test statistic is $$ SDS=\\ln\\left(\\frac{\\widehat{t}_{A}}{\\widehat{t}_{D}}\\right) $$ (9.42) where $ \\hat{t} $ are the estimated coalescent times from the singleton distance. As with several of the above test, the contrast the two alleles at a site controls for local variation in recombinati",
       "symbols_used": [
-        "D",
         "S",
         "\\widehat{t}_{A}",
         "\\widehat{t}_{D}"
@@ -2306,7 +2266,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.1a::\\widehat{\\delta}_{t}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-two-sample-points-the-waples-adjusted-test::\\hat{\\delta}_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2336,7 +2296,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2353,7 +2313,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2370,7 +2330,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2392,7 +2352,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2409,7 +2369,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.1a::\\widehat{\\delta}_{t}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-two-sample-points-the-waples-adjusted-test::\\hat{\\delta}_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2435,7 +2395,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.3::\\mathbf{V}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-two-sample-points-the-waples-adjusted-test::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2505,7 +2465,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2531,7 +2491,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2548,7 +2508,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.3::\\mathbf{V}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-two-sample-points-the-waples-adjusted-test::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2565,7 +2525,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.5b::\\mathbf{y}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-a-times-series-the-fisher-ford-test::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2604,7 +2564,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.5b::\\mathbf{y}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-a-times-series-the-fisher-ford-test::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2626,7 +2586,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.6b::\\delta_{\\mathbf{y}}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-a-times-series-the-fisher-ford-test::\\delta_{y}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2643,7 +2603,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.3::\\mathbf{V}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-two-sample-points-the-waples-adjusted-test::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2691,7 +2651,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2708,7 +2668,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2725,7 +2685,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2742,7 +2702,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.3::\\mathbf{V}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-two-sample-points-the-waples-adjusted-test::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2759,7 +2719,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.5b::\\mathbf{y}",
           "canonical_sense_id": "chapter9::allele-frequency-change-over-a-times-series-the-fisher-ford-test::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2862,23 +2822,6 @@
           "meaning": "the empirical estimate of the covariance matrix of the underlying $\\theta$ (and hence of the allele frequencies), based on a set of presumed neutral markers (for details see Coop et",
           "source_excerpt": "the empirical estimate of the covariance matrix of the underlying $\\theta$ (and hence of the allele frequencies), based on a set of presumed neutral markers (for details see Coop et",
           "source_chunk_id": "chapter9_023"
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_9.5c",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter9",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_9.5c::V_{ii}",
-          "canonical_sense_id": "chapter9::allele-frequency-change-over-a-times-series-the-fisher-ford-test::V_ii",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         }
       ]
     },
@@ -2899,7 +2842,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2921,7 +2864,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2938,46 +2881,8 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.7b::\\mathbf{X}",
           "canonical_sense_id": "chapter9::schaffer-s-linear-trend-test::X",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "variable_definition",
-          "target_id": null,
-          "via_symbol": "\\mathrm{N}",
-          "relation": "text_definition",
-          "reason": "\\mathrm{N} is explained in nearby text",
-          "confidence": 0.55,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "text_definition",
-          "canonical_symbol": "N",
-          "symbol_role": "symbol",
-          "sense_id": null,
-          "canonical_sense_id": null,
-          "edge_weight": 0.65,
-          "review_note": "nearby_text:direct_definition",
-          "definition": "$ n $-dimensional vectors of ones",
-          "meaning": "$ n $-dimensional vectors of ones",
-          "source_excerpt": "$ n $-dimensional vectors of ones",
-          "source_chunk_id": "chapter9_024"
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_9.5c",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter9",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_9.5c::V_{ii}",
-          "canonical_sense_id": "chapter9::allele-frequency-change-over-a-times-series-the-fisher-ford-test::V_ii",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         }
       ]
     },
@@ -2998,7 +2903,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3015,7 +2920,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3032,7 +2937,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.7b::\\mathbf{X}",
           "canonical_sense_id": "chapter9::schaffer-s-linear-trend-test::X",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3086,7 +2991,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_9.17a::L_{A}",
           "canonical_sense_id": "chapter9::tests-of-sweeps-using-genomic-positional-information-clrt-gof::L_A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3108,7 +3013,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_9.17b::L_{A}",
           "canonical_sense_id": "chapter9::tests-of-sweeps-using-genomic-positional-information-clrt-gof::L_A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3130,7 +3035,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_9.17b::L_{A}",
           "canonical_sense_id": "chapter9::tests-of-sweeps-using-genomic-positional-information-clrt-gof::L_A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3152,7 +3057,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3178,7 +3083,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_9.18a::P_{e}",
           "canonical_sense_id": "chapter9::tests-of-sweeps-using-genomic-positional-information-sweepfinder::P_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3230,7 +3135,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3272,7 +3177,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.22a::\\zeta_{i}",
           "canonical_sense_id": "chapter9::summary-statistics-based-on-infinite-sites-models::\\zeta_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3289,7 +3194,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.13a::p",
           "canonical_sense_id": "chapter9::accounting-for-population-structure-coop-s-bayenv-and-frichot-s-lfmm::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3311,7 +3216,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.22a::\\zeta_{i}",
           "canonical_sense_id": "chapter9::summary-statistics-based-on-infinite-sites-models::\\zeta_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3333,7 +3238,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3359,7 +3264,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.23c::\\widehat{\\theta}_{g}",
           "canonical_sense_id": "chapter9::summary-statistics-based-on-infinite-sites-models::\\hat{\\theta}_g",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3381,7 +3286,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.21a::\\widehat{\\theta}_{S}",
           "canonical_sense_id": "chapter9::summary-statistics-based-on-infinite-sites-models::\\hat{\\theta}_S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3439,7 +3344,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3456,7 +3361,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3499,7 +3404,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3516,7 +3421,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.27b::H",
           "canonical_sense_id": "chapter9::fay-and-wu-s-h-test::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3538,7 +3443,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3555,7 +3460,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3572,7 +3477,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.22a::\\zeta_{i}",
           "canonical_sense_id": "chapter9::summary-statistics-based-on-infinite-sites-models::\\zeta_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3661,7 +3566,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3678,7 +3583,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.30b::h",
           "canonical_sense_id": "chapter9::support-via-a-preponderance-of-evidence::h",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3700,7 +3605,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3717,7 +3622,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.30b::h",
           "canonical_sense_id": "chapter9::support-via-a-preponderance-of-evidence::h",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3747,7 +3652,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.33a::S^{\\prime}",
           "canonical_sense_id": "chapter9::other-infinite-alleles-tests-conditioning-on-hat-theta::S^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3758,19 +3663,19 @@
         {
           "type": "formula",
           "target_id": "formula_9.30b",
-          "via_symbol": "h",
-          "relation": "defines_symbol",
-          "reason": "h defined by nearest upstream formula in chapter9; nearby text also cites the formula.",
+          "via_symbol": "Equation 9.30b",
+          "relation": "explicit_reference",
+          "reason": "Context explicitly references Equation 9.30b",
           "confidence": 0.98,
           "cross_chapter": false,
           "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "h",
-          "symbol_role": "variable",
-          "sense_id": "formula_9.30b::h",
-          "canonical_sense_id": "chapter9::support-via-a-preponderance-of-evidence::h",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+          "edge_evidence": "explicit_reference",
+          "canonical_symbol": "9.30b",
+          "symbol_role": "reference",
+          "sense_id": null,
+          "canonical_sense_id": null,
+          "edge_weight": 1,
+          "review_note": "Explicit source citation from nearby text."
         },
         {
           "type": "formula",
@@ -3786,7 +3691,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3808,7 +3713,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3825,7 +3730,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.34a::H",
           "canonical_sense_id": "chapter9::other-infinite-alleles-tests-conditioning-on-s::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3847,7 +3752,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3864,7 +3769,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.30b::h",
           "canonical_sense_id": "chapter9::support-via-a-preponderance-of-evidence::h",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3886,7 +3791,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3929,7 +3834,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_9.35a::H_{1}",
           "canonical_sense_id": "chapter9::garud-et-al-s-h-12-and-h-2-tests::H_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3981,7 +3886,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.36a::r_{ij}^{2}",
           "canonical_sense_id": "chapter9::pairwise-disequilibrium-tests-kelly-s-z-ns-and-kim-and-nielsen-s-omega-max::r_ij^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4003,7 +3908,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_9.36a::r_{ij}^{2}",
           "canonical_sense_id": "chapter9::pairwise-disequilibrium-tests-kelly-s-z-ns-and-kim-and-nielsen-s-omega-max::r_ij^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4025,7 +3930,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.13a::p",
           "canonical_sense_id": "chapter9::accounting-for-population-structure-coop-s-bayenv-and-frichot-s-lfmm::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4047,7 +3952,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.13a::p",
           "canonical_sense_id": "chapter9::accounting-for-population-structure-coop-s-bayenv-and-frichot-s-lfmm::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4069,7 +3974,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4112,7 +4017,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4129,7 +4034,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4146,7 +4051,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_9.13a::p",
           "canonical_sense_id": "chapter9::accounting-for-population-structure-coop-s-bayenv-and-frichot-s-lfmm::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4161,25 +4066,7 @@
     },
     {
       "dependent_id": "formula_9.40",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_9.14",
-          "via_symbol": "\\mathrm{v}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{v} defined by nearest upstream formula in chapter9",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "v",
-          "symbol_role": "symbol",
-          "sense_id": "formula_9.14::v_{ij}",
-          "canonical_sense_id": "chapter9::tests-based-on-str-variation-across-populations::v_ij",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_9.41a",
@@ -4187,59 +4074,7 @@
     },
     {
       "dependent_id": "formula_9.41b",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_9.29b",
-          "via_symbol": "\\mathrm{D}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{D} defined by nearest upstream formula in chapter9",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "D",
-          "symbol_role": "symbol",
-          "sense_id": "formula_9.29b::D_{i}^{2}",
-          "canonical_sense_id": "chapter9::support-via-a-preponderance-of-evidence::D_i^2",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_9.33a",
-          "via_symbol": "\\mathrm{S}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{S} defined by nearest upstream formula in chapter9",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "S",
-          "symbol_role": "symbol",
-          "sense_id": "formula_9.33a::S^{\\prime}",
-          "canonical_sense_id": "chapter9::other-infinite-alleles-tests-conditioning-on-hat-theta::S^\\prime",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_9.13a",
-          "via_symbol": "p",
-          "relation": "defines_symbol",
-          "reason": "p defined by nearest upstream formula in chapter9",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "p",
-          "symbol_role": "variable",
-          "sense_id": "formula_9.13a::p",
-          "canonical_sense_id": "chapter9::accounting-for-population-structure-coop-s-bayenv-and-frichot-s-lfmm::p",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_9.42",
@@ -4375,6 +4210,12 @@
     "canonical:V_ii": [
       "formula_9.5c::V_{ii}"
     ],
+    "V_{i,j}": [
+      "formula_9.5d::V_{i,j}"
+    ],
+    "canonical:V_i,j": [
+      "formula_9.5d::V_{i,j}"
+    ],
     "\\hat{y}_{0}": [
       "formula_9.6a::\\hat{y}_{0}"
     ],
@@ -4423,8 +4264,13 @@
     ],
     "canonical:L": [
       "formula_9.15a::L",
-      "formula_9.16c::L",
-      "formula_9.38b::\\mathrm{L}"
+      "formula_9.16c::L"
+    ],
+    "f_{s,i}": [
+      "formula_9.16b::f_{s,i}"
+    ],
+    "canonical:f_s,i": [
+      "formula_9.16b::f_{s,i}"
     ],
     "\\Lambda_{CLR}": [
       "formula_9.16d::\\Lambda_{CLR}"
@@ -4453,6 +4299,12 @@
     "canonical:P_e": [
       "formula_9.18a::P_{e}",
       "formula_9.31b::P_{e}"
+    ],
+    "p_{S,i}": [
+      "formula_9.18c::p_{S,i}"
+    ],
+    "canonical:p_S,i": [
+      "formula_9.18c::p_{S,i}"
     ],
     "D^{*}": [
       "formula_9.20a::D^{*}"
@@ -4674,20 +4526,11 @@
     "canonical:\\omega": [
       "formula_9.37::\\omega"
     ],
-    "\\mathrm{E}": [
-      "formula_9.38b::\\mathrm{E}"
+    "\\mathrm{MLE}": [
+      "formula_9.38b::\\mathrm{MLE}"
     ],
-    "canonical:E": [
-      "formula_9.38b::\\mathrm{E}"
-    ],
-    "\\mathrm{L}": [
-      "formula_9.38b::\\mathrm{L}"
-    ],
-    "\\mathrm{M}": [
-      "formula_9.38b::\\mathrm{M}"
-    ],
-    "canonical:M": [
-      "formula_9.38b::\\mathrm{M}"
+    "canonical:MLE": [
+      "formula_9.38b::\\mathrm{MLE}"
     ],
     "x": [
       "formula_9.39a::x"
@@ -4767,6 +4610,23 @@
       ],
       "member_formula_ids": [
         "formula_9.1a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter9::allele-frequency-change-over-a-times-series-the-fisher-ford-test::V_i,j",
+      "canonical_symbol": "V_i,j",
+      "symbol": "V_{i,j}",
+      "chapter_id": "chapter9",
+      "subsection": "Allele-frequency Change Over a Times Series: The Fisher-Ford Test",
+      "representative_sense_id": "formula_9.5d::V_{i,j}",
+      "representative_formula_id": "formula_9.5d",
+      "member_sense_ids": [
+        "formula_9.5d::V_{i,j}"
+      ],
+      "member_formula_ids": [
+        "formula_9.5d"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4857,49 +4717,15 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter9::contrasting-allele-frequency-vs-intra-allelic-variation-estimates-of-haplotype-a::E",
-      "canonical_symbol": "E",
-      "symbol": "\\mathrm{E}",
+      "canonical_sense_id": "chapter9::contrasting-allele-frequency-vs-intra-allelic-variation-estimates-of-haplotype-a::MLE",
+      "canonical_symbol": "MLE",
+      "symbol": "\\mathrm{MLE}",
       "chapter_id": "chapter9",
       "subsection": "Contrasting Allele-frequency vs. Intra-allelic Variation Estimates of Haplotype Age",
-      "representative_sense_id": "formula_9.38b::\\mathrm{E}",
+      "representative_sense_id": "formula_9.38b::\\mathrm{MLE}",
       "representative_formula_id": "formula_9.38b",
       "member_sense_ids": [
-        "formula_9.38b::\\mathrm{E}"
-      ],
-      "member_formula_ids": [
-        "formula_9.38b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter9::contrasting-allele-frequency-vs-intra-allelic-variation-estimates-of-haplotype-a::L",
-      "canonical_symbol": "L",
-      "symbol": "\\mathrm{L}",
-      "chapter_id": "chapter9",
-      "subsection": "Contrasting Allele-frequency vs. Intra-allelic Variation Estimates of Haplotype Age",
-      "representative_sense_id": "formula_9.38b::\\mathrm{L}",
-      "representative_formula_id": "formula_9.38b",
-      "member_sense_ids": [
-        "formula_9.38b::\\mathrm{L}"
-      ],
-      "member_formula_ids": [
-        "formula_9.38b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter9::contrasting-allele-frequency-vs-intra-allelic-variation-estimates-of-haplotype-a::M",
-      "canonical_symbol": "M",
-      "symbol": "\\mathrm{M}",
-      "chapter_id": "chapter9",
-      "subsection": "Contrasting Allele-frequency vs. Intra-allelic Variation Estimates of Haplotype Age",
-      "representative_sense_id": "formula_9.38b::\\mathrm{M}",
-      "representative_formula_id": "formula_9.38b",
-      "member_sense_ids": [
-        "formula_9.38b::\\mathrm{M}"
+        "formula_9.38b::\\mathrm{MLE}"
       ],
       "member_formula_ids": [
         "formula_9.38b"
@@ -5662,6 +5488,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter9::tests-of-sweeps-using-genomic-positional-information-clrt-gof::f_s,i",
+      "canonical_symbol": "f_s,i",
+      "symbol": "f_{s,i}",
+      "chapter_id": "chapter9",
+      "subsection": "Tests of Sweeps Using Genomic Positional Information: CLRT-GOF",
+      "representative_sense_id": "formula_9.16b::f_{s,i}",
+      "representative_formula_id": "formula_9.16b",
+      "member_sense_ids": [
+        "formula_9.16b::f_{s,i}"
+      ],
+      "member_formula_ids": [
+        "formula_9.16b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter9::tests-of-sweeps-using-genomic-positional-information-sweepfinder::P_e",
       "canonical_symbol": "P_e",
       "symbol": "P_{e}",
@@ -5674,6 +5517,23 @@
       ],
       "member_formula_ids": [
         "formula_9.18a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter9::tests-of-sweeps-using-genomic-positional-information-sweepfinder::p_S,i",
+      "canonical_symbol": "p_S,i",
+      "symbol": "p_{S,i}",
+      "chapter_id": "chapter9",
+      "subsection": "Tests of Sweeps Using Genomic Positional Information: “SweepFinder”",
+      "representative_sense_id": "formula_9.18c::p_{S,i}",
+      "representative_formula_id": "formula_9.18c",
+      "member_sense_ids": [
+        "formula_9.18c::p_{S,i}"
+      ],
+      "member_formula_ids": [
+        "formula_9.18c"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -5798,646 +5658,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_9.2c",
-      "symbol": "\\widehat{\\delta_{t}}",
-      "family_key": "\\delta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.1a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\delta}_{t}",
-          "family_key": "\\delta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.6c",
-      "symbol": "\\delta_{\\mathbf{y}}^{T}",
-      "family_key": "\\delta_y",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.6b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\delta_{\\mathbf{y}}",
-          "family_key": "\\delta_y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.17d",
-      "symbol": "L_{0}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.15a",
-          "chapter_id": "chapter9",
-          "via_symbol": "L",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.16c",
-          "chapter_id": "chapter9",
-          "via_symbol": "L",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.17a",
-          "chapter_id": "chapter9",
-          "via_symbol": "L_{A}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.17b",
-          "chapter_id": "chapter9",
-          "via_symbol": "L_{A}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.21b",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.21c",
-      "symbol": "\\widehat{\\theta}_{i}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.22a",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.23b",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.24a",
-      "symbol": "\\widehat{\\theta}_{\\Pi}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.23c",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{g}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.26d",
-      "symbol": "\\widehat{\\theta}_{\\Pi}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.23c",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{g}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.27b",
-      "symbol": "\\widehat{\\theta}_{H}",
-      "family_key": "\\theta",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.23c",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{g}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.27c",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.23c",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{g}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.27a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_H",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.28b",
-      "symbol": "\\widehat{\\theta}_{L}",
-      "family_key": "\\theta",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.23c",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{g}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.27a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_H",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.28c",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.23c",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{g}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.27a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_H",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.28a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{L}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.32",
-      "symbol": "\\widehat{\\theta}_{S}",
-      "family_key": "\\theta",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.23c",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{g}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.27a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_H",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.28a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{L}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.33a",
-      "symbol": "\\widehat{\\theta}_{\\Pi}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.21a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.22b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{i}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.23c",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{g}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.27a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_H",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.28a",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\widehat{\\theta}_{L}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.40",
-      "symbol": "H_{i}",
-      "family_key": "H",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.27b",
-          "chapter_id": "chapter9",
-          "via_symbol": "H",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.34a",
-          "chapter_id": "chapter9",
-          "via_symbol": "H",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.35a",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{1}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.35b",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{12}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.35c",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{2}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.41a",
-      "symbol": "H",
-      "family_key": "H",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.35a",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{1}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.35b",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{12}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.35c",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{2}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.41b",
-      "symbol": "E_{p}",
-      "family_key": "E",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.38b",
-          "chapter_id": "chapter9",
-          "via_symbol": "\\mathrm{E}",
-          "family_key": "E",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.41b",
-      "symbol": "H",
-      "family_key": "H",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.35a",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{1}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.35b",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{12}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_9.35c",
-          "chapter_id": "chapter9",
-          "via_symbol": "H_{2}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_9.44",
-      "symbol": "\\widetilde{F}",
-      "family_key": "F",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_9.33b",
-          "chapter_id": "chapter9",
-          "via_symbol": "F_{S}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

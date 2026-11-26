@@ -1,7 +1,7 @@
 {
   "chapter_id": "appendix6",
   "version": 1,
-  "generated_at": "2026-06-20T05:36:13.131Z",
+  "generated_at": "2026-11-26T02:47:16.279Z",
   "source": {
     "formula_dependency_graph": "data/frontend/dependency/appendix6_dependencies.json",
     "symbol_sense_prompts": "data/frontend/symbol_sense/prompts/appendix6.jsonl",
@@ -11,11 +11,11 @@
   "summary": {
     "chapter_id": "appendix6",
     "formulas_processed": 16,
-    "unique_concepts": 161,
+    "unique_concepts": 162,
     "concept_views": 9,
-    "prerequisite_edges": 9,
-    "introduced_edges": 16,
-    "formula_edges_used": 9
+    "prerequisite_edges": 8,
+    "introduced_edges": 26,
+    "formula_edges_used": 8
   },
   "chapter_storyline": [],
   "views": [
@@ -23,9 +23,9 @@
       "chapter_id": "appendix6",
       "concept_id": "canonical_data_vector",
       "name": "Data Vector",
-      "definition": "A structured mathematical quantity represented as a vector or matrix.",
-      "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-      "concept_type": "math_concept",
+      "definition": "The vector of first-order partial derivatives of a multivariate function with respect to each coordinate.",
+      "definition_zh": "多元标量函数对向量各分量一阶偏导数构成的梯度向量。",
+      "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_A6.1",
       "defined_symbol": "\\mathbf{x}",
       "supporting_formula_label": "Formula A6.1",
@@ -33,7 +33,7 @@
       "formula_position": 0,
       "formula_section": "Appendix: Introduction",
       "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-      "confidence": 0.95,
+      "confidence": 0.92,
       "prerequisite_concepts": [],
       "introduced_concepts": [
         {
@@ -46,18 +46,20 @@
           "confidence": 0.76,
           "concept_type": "domain_concept",
           "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-          "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+          "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
           "canonical_concept_name": "Lambda Parameter",
           "canonical_concept_id": "canonical_lambda_parameter",
           "view_id": "concept_appendix6_formula_a6_16_used_lambda",
           "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-          "review_status": "edited",
+          "review_status": "flagged",
           "review_flags": [
             "weak_evidence",
-            "auto_canonical_merge"
+            "generic_defined_concept_name",
+            "name_equals_symbol"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -103,80 +105,6 @@
       ],
       "successor_concepts": [
         {
-          "concept_id": "canonical_covariance_matrix",
-          "view_id": "canonical_covariance_matrix",
-          "name": "Covariance Matrix",
-          "canonical_concept_id": "canonical_covariance_matrix",
-          "canonical_concept_name": "Covariance Matrix",
-          "defined_by_formula_id": "formula_A6.2",
-          "from_formula_id": "formula_A6.2",
-          "formula_label": "Formula A6.2",
-          "symbol": "\\mathbf{V}",
-          "via_symbol": "\\mathbf{V}",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "math_concept",
-          "definition": "A structured mathematical quantity represented as a vector or matrix.",
-          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-          "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "review_status": "edited",
-          "review_flags": [
-            "auto_canonical_merge"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "concept_appendix6_formula_a6_2_defined_varphi",
-          "view_id": "concept_appendix6_formula_a6_2_defined_varphi",
-          "name": "Probability Density",
-          "canonical_concept_id": "canonical_probability_density",
-          "canonical_concept_name": "Probability Density",
-          "defined_by_formula_id": "formula_A6.2",
-          "from_formula_id": "formula_A6.2",
-          "formula_label": "Formula A6.2",
-          "symbol": "\\varphi",
-          "via_symbol": "\\varphi",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "math_concept",
-          "definition": "A probability density for a normally distributed vector, parameterized by a mean vector and covariance matrix.",
-          "definition_zh": "连续变量中积分后得到概率的函数。",
-          "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "review_status": "edited",
-          "review_flags": [],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "canonical_matrix_or_vector_quantity",
-          "view_id": "canonical_matrix_or_vector_quantity",
-          "name": "Matrix or Vector Quantity",
-          "canonical_concept_id": "canonical_matrix_or_vector_quantity",
-          "canonical_concept_name": "Matrix or Vector Quantity",
-          "defined_by_formula_id": "formula_A6.12",
-          "from_formula_id": "formula_A6.12",
-          "formula_label": "Formula A6.12",
-          "symbol": "\\mathbf{H}_{\\mathbf{X}}[f]",
-          "via_symbol": "\\mathbf{H}_{\\mathbf{X}}[f]",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "math_concept",
-          "definition": "A structured mathematical quantity represented as a vector or matrix.",
-          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-          "source_sentence": "A point $ x_{e} $ where this occurs is called a stationary or equilibrium point, and corresponds to either a local maximum, minimum, saddle point, or inflection point.",
-          "review_status": "flagged",
-          "review_flags": [
-            "auto_canonical_merge",
-            "generic_defined_concept_name"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
           "concept_id": "concept_appendix6_formula_a6_14_defined_g",
           "view_id": "concept_appendix6_formula_a6_14_defined_g",
           "name": "Lagrangian Objective",
@@ -192,12 +120,139 @@
           "relation": "successor_for",
           "concept_type": "math_concept",
           "definition": "An augmented objective function used to optimize a function subject to a constraint.",
-          "definition_zh": "Lagrangian Objective 是一种数学结构，用来把多个量整理成便于比较、缩放或计算的形式。",
+          "definition_zh": "Solution 表示一个由局部模型条件共同决定的目标数量。",
           "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "canonical_covariance_matrix",
+          "view_id": "canonical_covariance_matrix",
+          "name": "Covariance Matrix",
+          "canonical_concept_id": "canonical_covariance_matrix",
+          "canonical_concept_name": "Covariance Matrix",
+          "defined_by_formula_id": "formula_A6.2",
+          "from_formula_id": "formula_A6.2",
+          "formula_label": "Formula A6.2",
+          "symbol": "\\mathbf{V}",
+          "via_symbol": "\\mathbf{V}",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "successor_for",
+          "concept_type": "math_concept",
+          "definition": "A structured mathematical quantity represented as a vector or matrix.",
+          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_2_defined_varphi",
+          "view_id": "concept_appendix6_formula_a6_2_defined_varphi",
+          "name": "Probability Density",
+          "canonical_concept_id": "canonical_probability_density",
+          "canonical_concept_name": "Probability Density",
+          "defined_by_formula_id": "formula_A6.2",
+          "from_formula_id": "formula_A6.2",
+          "formula_label": "Formula A6.2",
+          "symbol": "\\varphi",
+          "via_symbol": "\\varphi",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "successor_for",
+          "concept_type": "math_concept",
+          "definition": "A probability density for a normally distributed vector, parameterized by a mean vector and covariance matrix.",
+          "definition_zh": "连续变量中积分后得到概率的函数。",
+          "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
+          "review_status": "edited",
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "view_id": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "name": "Mutation Rate",
+          "canonical_concept_id": "canonical_mutation_rate",
+          "canonical_concept_name": "Mutation Rate",
+          "defined_by_formula_id": "formula_A6.11",
+          "from_formula_id": "formula_A6.11",
+          "formula_label": "Formula A6.11",
+          "symbol": "\\hat{\\mathbf{u}}",
+          "via_symbol": "\\hat{\\mathbf{u}}",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "successor_for",
+          "concept_type": "quantity_concept",
+          "definition": "A parameter measuring the probability of mutation per generation.",
+          "definition_zh": "衡量每一代发生突变概率的参数。",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_12_defined_mathbf_h_mathbf_x_f",
+          "view_id": "concept_appendix6_formula_a6_12_defined_mathbf_h_mathbf_x_f",
+          "name": "Hessian Curvature Matrix",
+          "canonical_concept_id": "canonical_hessian_curvature_matrix",
+          "canonical_concept_name": "Hessian Curvature Matrix",
+          "defined_by_formula_id": "formula_A6.12",
+          "from_formula_id": "formula_A6.12",
+          "formula_label": "Formula A6.12",
+          "symbol": "\\mathbf{H}_{\\mathbf{X}}[f]",
+          "via_symbol": "\\mathbf{H}_{\\mathbf{X}}[f]",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "successor_for",
+          "concept_type": "quantity_concept",
+          "definition": "The symmetric matrix of second-order partial derivatives describing local curvature of a scalar function.",
+          "definition_zh": "由多元函数全部二阶偏导数组成的对称海森矩阵，用于刻画局部曲率。",
+          "source_sentence": "A point $ x_{e} $ where this occurs is called a stationary or equilibrium point, and corresponds to either a local maximum, minimum, saddle point, or inflection point.",
+          "review_status": "edited",
+          "review_flags": [
+            "llm_validated"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_13_defined_mathbf_h_ij",
+          "view_id": "concept_appendix6_formula_a6_13_defined_mathbf_h_ij",
+          "name": "Hessian Second Partial Entry",
+          "canonical_concept_id": "canonical_hessian_second_partial_entry",
+          "canonical_concept_name": "Hessian Second Partial Entry",
+          "defined_by_formula_id": "formula_A6.13",
+          "from_formula_id": "formula_A6.13",
+          "formula_label": "Formula A6.13",
+          "symbol": "\\mathbf{H}_{ij}",
+          "via_symbol": "\\mathbf{H}_{ij}",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "successor_for",
+          "concept_type": "quantity_concept",
+          "definition": "Second-order mixed partial derivative with respect to variables x_i and x_j forming the (i, j) entry of the Hessian.",
+          "definition_zh": "目标函数对坐标变量 x_i 与 x_j 的二阶混合偏导数，构成海森矩阵第 (i, j) 个元素。",
+          "source_sentence": "Note that this is the outer product of $ \\nabla_{\\mathbf{x}} [f] $ with itself.",
+          "review_status": "edited",
+          "review_flags": [
+            "llm_validated"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_15_defined_lambda",
@@ -211,21 +266,23 @@
           "symbol": "\\lambda",
           "via_symbol": "\\lambda",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "successor_for",
           "concept_type": "math_concept",
           "definition": "A parameter introduced to optimize a function while enforcing a constraint.",
-          "definition_zh": "Lagrange Multiplier 是一种数学结构，用来把多个量整理成便于比较、缩放或计算的形式。",
+          "definition_zh": "Lambda 表示一个由局部模型条件共同决定的目标数量。",
           "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
       "review_status": "edited",
       "review_flags": [
+        "llm_validated",
         "auto_canonical_merge"
       ],
       "evidence": [
@@ -268,11 +325,11 @@
           "symbol": "\\mathbf{x}",
           "via_symbol": "\\mathbf{x}",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "defines_symbol",
-          "concept_type": "math_concept",
-          "definition": "A structured mathematical quantity represented as a vector or matrix.",
-          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "concept_type": "quantity_concept",
+          "definition": "The vector of first-order partial derivatives of a multivariate function with respect to each coordinate.",
+          "definition_zh": "多元标量函数对向量各分量一阶偏导数构成的梯度向量。",
           "canonical_concept_name": "Data Vector",
           "canonical_concept_id": "canonical_data_vector",
           "view_id": "canonical_data_vector",
@@ -288,25 +345,29 @@
               "confidence": 0.76,
               "concept_type": "domain_concept",
               "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+              "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
               "canonical_concept_name": "Lambda Parameter",
               "canonical_concept_id": "canonical_lambda_parameter",
               "view_id": "concept_appendix6_formula_a6_16_used_lambda",
               "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "review_status": "edited",
+              "review_status": "flagged",
               "review_flags": [
                 "weak_evidence",
-                "auto_canonical_merge"
+                "generic_defined_concept_name",
+                "name_equals_symbol"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
           "review_status": "edited",
           "review_flags": [
+            "llm_validated",
             "auto_canonical_merge"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -330,7 +391,31 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_2_used_boldsymbol_mu",
+          "name": "Parameter Vector",
+          "symbol": "\\boldsymbol{\\mu}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.2",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "quantity_concept",
+          "definition": "A collection of model parameters treated as one vector.",
+          "definition_zh": "把多个模型参数作为一个向量整体表示。",
+          "canonical_concept_name": "Parameter Vector",
+          "canonical_concept_id": "canonical_parameter_vector",
+          "view_id": "concept_appendix6_formula_a6_2_used_boldsymbol_mu",
+          "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_2_used_varphi",
@@ -350,7 +435,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -364,13 +450,21 @@
             "via_symbol": "\\mathbf{x}"
           },
           "clickable": true,
-          "confidence": 0.95
+          "confidence": 0.92
         },
         {
           "from": "concept_appendix6_formula_a6_2_used_mathbf_v_1",
           "to": "canonical_covariance_matrix",
           "relation": "introduced_for",
           "symbol": "\\mathbf{V}^{-1}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_2_used_boldsymbol_mu",
+          "to": "canonical_covariance_matrix",
+          "relation": "introduced_for",
+          "symbol": "\\boldsymbol{\\mu}",
           "clickable": false,
           "confidence": 0.82
         },
@@ -387,6 +481,14 @@
           "to": "canonical_covariance_matrix",
           "relation": "introduced_for",
           "symbol": "\\mathbf{V}^{-1}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_3_used_boldsymbol_mu",
+          "to": "canonical_covariance_matrix",
+          "relation": "introduced_for",
+          "symbol": "\\boldsymbol{\\mu}",
           "clickable": false,
           "confidence": 0.82
         },
@@ -476,11 +578,11 @@
           "symbol": "\\mathbf{x}",
           "via_symbol": "\\mathbf{x}",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "defines_symbol",
-          "concept_type": "math_concept",
-          "definition": "A structured mathematical quantity represented as a vector or matrix.",
-          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "concept_type": "quantity_concept",
+          "definition": "The vector of first-order partial derivatives of a multivariate function with respect to each coordinate.",
+          "definition_zh": "多元标量函数对向量各分量一阶偏导数构成的梯度向量。",
           "canonical_concept_name": "Data Vector",
           "canonical_concept_id": "canonical_data_vector",
           "view_id": "canonical_data_vector",
@@ -496,25 +598,29 @@
               "confidence": 0.76,
               "concept_type": "domain_concept",
               "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+              "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
               "canonical_concept_name": "Lambda Parameter",
               "canonical_concept_id": "canonical_lambda_parameter",
               "view_id": "concept_appendix6_formula_a6_16_used_lambda",
               "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "review_status": "edited",
+              "review_status": "flagged",
               "review_flags": [
                 "weak_evidence",
-                "auto_canonical_merge"
+                "generic_defined_concept_name",
+                "name_equals_symbol"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
           "review_status": "edited",
           "review_flags": [
+            "llm_validated",
             "auto_canonical_merge"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -538,7 +644,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_2_used_mathbf_v_1",
@@ -560,7 +667,31 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_2_used_boldsymbol_mu",
+          "name": "Parameter Vector",
+          "symbol": "\\boldsymbol{\\mu}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.2",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "quantity_concept",
+          "definition": "A collection of model parameters treated as one vector.",
+          "definition_zh": "把多个模型参数作为一个向量整体表示。",
+          "canonical_concept_name": "Parameter Vector",
+          "canonical_concept_id": "canonical_parameter_vector",
+          "view_id": "concept_appendix6_formula_a6_2_used_boldsymbol_mu",
+          "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -574,7 +705,7 @@
             "via_symbol": "\\mathbf{x}"
           },
           "clickable": true,
-          "confidence": 0.95
+          "confidence": 0.92
         },
         {
           "from": "canonical_covariance_matrix",
@@ -591,38 +722,20 @@
           "symbol": "\\mathbf{V}^{-1}",
           "clickable": false,
           "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_2_used_boldsymbol_mu",
+          "to": "concept_appendix6_formula_a6_2_defined_varphi",
+          "relation": "introduced_for",
+          "symbol": "\\boldsymbol{\\mu}",
+          "clickable": false,
+          "confidence": 0.82
         }
       ],
       "canonical_concept_id": "canonical_probability_density",
       "canonical_concept_name": "Probability Density",
       "view_id": "concept_appendix6_formula_a6_2_defined_varphi",
-      "successor_concepts": [
-        {
-          "concept_id": "concept_appendix6_formula_a6_4_coverage",
-          "view_id": "concept_appendix6_formula_a6_4_coverage",
-          "name": "Matrix Relation",
-          "canonical_concept_id": "canonical_matrix_relation",
-          "canonical_concept_name": "Matrix Relation",
-          "defined_by_formula_id": "formula_A6.4",
-          "from_formula_id": "formula_A6.4",
-          "formula_label": "Formula A6.4",
-          "symbol": "\\mathcal{R}_{a6_4}",
-          "via_symbol": "\\mathcal{R}_{a6_4}",
-          "clickable": true,
-          "confidence": 0.92,
-          "relation": "successor_for",
-          "concept_type": "math_relation",
-          "definition": "Matrix Relation keeps Formula A6.4 connected to the DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula A6.4 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "Now consider the log of the density,",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
+      "successor_concepts": [],
       "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
       "review_status": "edited",
       "review_flags": [],
@@ -632,418 +745,6 @@
           "block_index": 1,
           "block_type": "derivation",
           "sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS"
-        }
-      ]
-    },
-    {
-      "chapter_id": "appendix6",
-      "concept_id": "concept_appendix6_formula_a6_4_coverage",
-      "view_id": "concept_appendix6_formula_a6_4_coverage",
-      "name": "Matrix Relation",
-      "definition": "Matrix Relation keeps Formula A6.4 connected to the DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-      "definition_zh": "Formula A6.4 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-      "concept_type": "math_relation",
-      "defined_by_formula_id": "formula_A6.4",
-      "defined_symbol": "\\mathcal{R}_{a6_4}",
-      "supporting_formula_label": "Formula A6.4",
-      "supporting_formula_latex": "\\ell=\\ln\\left[p(\\mathbf{y},\\mathbf{u})\\right]\\propto",
-      "formula_position": 3,
-      "formula_section": "Appendix: Introduction",
-      "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-      "confidence": 0.82,
-      "canonical_concept_id": "canonical_appendix6_matrix_relation",
-      "canonical_concept_name": "Matrix Relation",
-      "prerequisite_concepts": [
-        {
-          "concept_id": "concept_appendix6_formula_a6_2_defined_varphi",
-          "view_id": "concept_appendix6_formula_a6_2_defined_varphi",
-          "name": "Probability Density",
-          "canonical_concept_id": "canonical_probability_density",
-          "canonical_concept_name": "Probability Density",
-          "defined_by_formula_id": "formula_A6.2",
-          "from_formula_id": "formula_A6.2",
-          "formula_label": "Formula A6.2",
-          "symbol": "\\varphi",
-          "via_symbol": "\\varphi",
-          "clickable": true,
-          "confidence": 0.92,
-          "relation": "context_prerequisite",
-          "concept_type": "math_concept",
-          "definition": "A probability density for a normally distributed vector, parameterized by a mean vector and covariance matrix.",
-          "definition_zh": "连续变量中积分后得到概率的函数。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "canonical_data_vector",
-              "name": "Data Vector",
-              "defined_by_formula_id": "formula_A6.1",
-              "from_formula_id": "formula_A6.1",
-              "formula_label": "Formula A6.1",
-              "symbol": "\\mathbf{x}",
-              "via_symbol": "\\mathbf{x}",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "defines_symbol",
-              "concept_type": "math_concept",
-              "definition": "A structured mathematical quantity represented as a vector or matrix.",
-              "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-              "canonical_concept_name": "Data Vector",
-              "canonical_concept_id": "canonical_data_vector",
-              "view_id": "canonical_data_vector",
-              "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "canonical_covariance_matrix",
-              "name": "Covariance Matrix",
-              "symbol": "\\mathbf{V}",
-              "defined_by_formula_id": "formula_A6.2",
-              "formula_label": "Formula A6.2",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "math_concept",
-              "definition": "A structured mathematical quantity represented as a vector or matrix.",
-              "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-              "canonical_concept_name": "Covariance Matrix",
-              "canonical_concept_id": "canonical_covariance_matrix",
-              "view_id": "canonical_covariance_matrix",
-              "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_appendix6_formula_a6_2_used_mathbf_v_1",
-              "name": "Inverse Covariance Matrix",
-              "symbol": "\\mathbf{V}^{-1}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula A6.2",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "math_concept",
-              "definition": "A structured mathematical quantity represented as a vector or matrix.",
-              "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-              "canonical_concept_name": "Inverse Covariance Matrix",
-              "canonical_concept_id": "canonical_inverse_covariance_matrix",
-              "view_id": "concept_appendix6_formula_a6_2_used_mathbf_v_1",
-              "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "review_status": "edited",
-          "review_flags": []
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "concept_appendix6_formula_a6_2_defined_varphi",
-          "to": "concept_appendix6_formula_a6_4_coverage",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_A6.2",
-            "to": "formula_A6.4",
-            "via_symbol": "\\varphi"
-          },
-          "clickable": true,
-          "confidence": 0.92
-        }
-      ],
-      "successor_concepts": [
-        {
-          "concept_id": "canonical_appendix6_distribution_relation",
-          "view_id": "canonical_appendix6_distribution_relation",
-          "name": "Distribution Relation",
-          "canonical_concept_id": "canonical_distribution_relation",
-          "canonical_concept_name": "Distribution Relation",
-          "defined_by_formula_id": "formula_A6.5",
-          "from_formula_id": "formula_A6.5",
-          "formula_label": "Formula A6.5",
-          "symbol": "\\mathcal{R}_{a6_5}",
-          "via_symbol": "\\mathcal{R}_{a6_5}",
-          "clickable": true,
-          "confidence": 0.82,
-          "relation": "successor_for",
-          "concept_type": "quantity_relation",
-          "definition": "Distribution Relation keeps Formula A6.5 connected to the DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula A6.5 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "Now consider the log of the density,",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
-      "source_sentence": "Now consider the log of the density,",
-      "review_status": "edited",
-      "review_flags": [
-        "coverage_backfill"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_A6.4:coverage",
-          "formula_id": "formula_A6.4",
-          "symbol": "\\mathcal{R}_{a6_4}",
-          "role": "defined",
-          "sentence": "Now consider the log of the density,"
-        }
-      ]
-    },
-    {
-      "chapter_id": "appendix6",
-      "concept_id": "canonical_appendix6_distribution_relation",
-      "view_id": "canonical_appendix6_distribution_relation",
-      "name": "Distribution Relation",
-      "definition": "Distribution Relation keeps Formula A6.5 connected to the DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-      "definition_zh": "Formula A6.5 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-      "concept_type": "quantity_relation",
-      "defined_by_formula_id": "formula_A6.5",
-      "defined_symbol": "\\mathcal{R}_{a6_5}",
-      "supporting_formula_label": "Formula A6.5",
-      "supporting_formula_latex": "\\left(-\\frac{1}{2}\\right)\\left[\\ln(|\\mathbf{R}|)+\\ln(|\\mathbf{G}|)+(\\mathbf{y}-\\mathbf{X}\\boldsymbol{\\beta}-\\mathbf{Z}\\mathbf{u})^{T}\\mathbf{R}^{-1}(\\mathbf{y}-\\mathbf{X}\\boldsymbol{\\beta}-\\mathbf{Z}\\mathbf{u})+\\mathbf{u}^{T}\\mathbf{G}^{-1}\\mathbf{u}\\right]",
-      "formula_position": 4,
-      "formula_section": "Appendix: Introduction",
-      "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-      "confidence": 0.82,
-      "canonical_concept_id": "canonical_appendix6_distribution_relation",
-      "canonical_concept_name": "Distribution Relation",
-      "prerequisite_concepts": [
-        {
-          "concept_id": "concept_appendix6_formula_a6_4_coverage",
-          "view_id": "concept_appendix6_formula_a6_4_coverage",
-          "name": "Matrix Relation",
-          "canonical_concept_id": "canonical_matrix_relation",
-          "canonical_concept_name": "Matrix Relation",
-          "defined_by_formula_id": "formula_A6.4",
-          "from_formula_id": "formula_A6.4",
-          "formula_label": "Formula A6.4",
-          "symbol": "\\mathcal{R}_{a6_4}",
-          "via_symbol": "\\mathcal{R}_{a6_4}",
-          "clickable": true,
-          "confidence": 0.82,
-          "relation": "context_prerequisite",
-          "concept_type": "math_relation",
-          "definition": "Matrix Relation keeps Formula A6.4 connected to the DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula A6.4 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_appendix6_formula_a6_2_defined_varphi",
-              "view_id": "concept_appendix6_formula_a6_2_defined_varphi",
-              "name": "Probability Density",
-              "canonical_concept_id": "canonical_probability_density",
-              "canonical_concept_name": "Probability Density",
-              "defined_by_formula_id": "formula_A6.2",
-              "from_formula_id": "formula_A6.2",
-              "formula_label": "Formula A6.2",
-              "symbol": "\\varphi",
-              "via_symbol": "\\varphi",
-              "clickable": true,
-              "confidence": 0.92,
-              "relation": "context_prerequisite",
-              "concept_type": "math_concept",
-              "definition": "A probability density for a normally distributed vector, parameterized by a mean vector and covariance matrix.",
-              "definition_zh": "连续变量中积分后得到概率的函数。",
-              "source_sentence": "Using this result along with Equation A6.1d returns Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [],
-          "source_sentence": "Now consider the log of the density,",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ]
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "concept_appendix6_formula_a6_4_coverage",
-          "to": "canonical_appendix6_distribution_relation",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_A6.4",
-            "to": "formula_A6.5",
-            "via_symbol": "\\mathcal{R}_{a6_4}"
-          },
-          "clickable": true,
-          "confidence": 0.82
-        }
-      ],
-      "formula_references": [
-        {
-          "formula_id": "formula_A6.5",
-          "formula_label": "Formula A6.5",
-          "formula_latex": "\\left(-\\frac{1}{2}\\right)\\left[\\ln(|\\mathbf{R}|)+\\ln(|\\mathbf{G}|)+(\\mathbf{y}-\\mathbf{X}\\boldsymbol{\\beta}-\\mathbf{Z}\\mathbf{u})^{T}\\mathbf{R}^{-1}(\\mathbf{y}-\\mathbf{X}\\boldsymbol{\\beta}-\\mathbf{Z}\\mathbf{u})+\\mathbf{u}^{T}\\mathbf{G}^{-1}\\mathbf{u}\\right]",
-          "formula_position": 4,
-          "formula_section": "Appendix: Introduction",
-          "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "symbol": "\\mathcal{R}_{a6_5}",
-          "concept_id": "concept_appendix6_formula_a6_5_coverage",
-          "view_id": "concept_appendix6_formula_a6_5_coverage",
-          "source_sentence": "Now consider the log of the density,",
-          "review_status": "edited"
-        },
-        {
-          "formula_id": "formula_A6.6",
-          "formula_label": "Formula A6.6",
-          "formula_latex": "\\begin{array}{r}-2\\mathbf{y}^{T}\\mathbf{R}^{-1}\\mathbf{X}\\boldsymbol{\\beta}-2\\mathbf{y}^{T}\\mathbf{R}^{-1}\\mathbf{Z}\\mathbf{u}+\\boldsymbol{\\beta}^{T}\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{X}\\boldsymbol{\\beta}+2\\boldsymbol{\\beta}^{T}\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{Z}\\mathbf{u}+\\mathbf{u}^{T}\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{Z}\\mathbf{u}+\\mathbf{u}^{T}\\mathbf{G}^{-1}\\mathbf{u}\\\\ (\\mathrm{A6.4d})\\end{array}",
-          "formula_position": 5,
-          "formula_section": "Appendix: Introduction",
-          "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "symbol": "\\mathcal{R}_{a6_6}",
-          "concept_id": "concept_appendix6_formula_a6_6_coverage",
-          "view_id": "concept_appendix6_formula_a6_6_coverage",
-          "source_sentence": "We can expand the larger quadratic product to yield the last two terms of A6.4c as",
-          "review_status": "edited"
-        },
-        {
-          "formula_id": "formula_A6.7",
-          "formula_label": "Formula A6.7",
-          "formula_latex": "\\left(\\begin{array}{c}\\frac{\\partial\\ell}{\\partial\\boldsymbol{\\beta}}\\\\ \\frac{\\partial\\ell}{\\partial\\mathbf{u}}\\end{array}\\right)=\\left(\\begin{array}{c}\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{y}-\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{X}\\boldsymbol{\\beta}-\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{Z}\\mathbf{u}\\\\ \\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{y}-\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{X}\\boldsymbol{\\beta}-\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{Z}\\mathbf{u}+\\mathbf{G}^{-1}\\mathbf{u}\\end{array}\\right)",
-          "formula_position": 6,
-          "formula_section": "Appendix: Introduction",
-          "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "symbol": "\\mathcal{R}_{a6_7}",
-          "concept_id": "concept_appendix6_formula_a6_7_coverage",
-          "view_id": "concept_appendix6_formula_a6_7_coverage",
-          "source_sentence": "Using Equations A6.1c through A6.1e to take the derivatives of $ \\ell $ with respect to $ \\beta $ and u yields",
-          "review_status": "edited"
-        },
-        {
-          "formula_id": "formula_A6.8",
-          "formula_label": "Formula A6.8",
-          "formula_latex": "\\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{y}\\\\\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{y}\\end{pmatrix}=\\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{X}\\widehat{\\boldsymbol{\\beta}}+\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{Z}\\widehat{\\mathbf{u}}\\\\\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{X}\\widehat{\\boldsymbol{\\beta}}+\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{Z}\\widehat{\\mathbf{u}}+\\mathbf{G}^{-1}\\widehat{\\mathbf{u}}\\end{pmatrix}",
-          "formula_position": 7,
-          "formula_section": "Appendix: Introduction",
-          "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "symbol": "\\mathcal{R}_{a6_8}",
-          "concept_id": "concept_appendix6_formula_a6_8_coverage",
-          "view_id": "concept_appendix6_formula_a6_8_coverage",
-          "source_sentence": "Denoting the value for $ \\beta $ and u that return a zero vector for Equation A6.4e as $ \\widehat{\\beta} $ and $ \\widehat{u} $ yields the following set of matrix equations which immediately yields Henderson’s mixed-model equations,",
-          "review_status": "edited"
-        },
-        {
-          "formula_id": "formula_A6.9",
-          "formula_label": "Formula A6.9",
-          "formula_latex": "\\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{y}\\\\\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{y}\\end{pmatrix}=\\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{X}&\\mathbf{X}^{T}\\mathbf{R}^{-1}\\mathbf{Z}\\\\\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{X}&\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{Z}+\\mathbf{G}^{-1}\\end{pmatrix}\\begin{pmatrix}\\widehat{\\boldsymbol{\\beta}}\\\\\\widehat{\\mathbf{u}}\\end{pmatrix}",
-          "formula_position": 8,
-          "formula_section": "Appendix: Introduction",
-          "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "symbol": "\\mathcal{R}_{a6_9}",
-          "concept_id": "concept_appendix6_formula_a6_9_coverage",
-          "view_id": "concept_appendix6_formula_a6_9_coverage",
-          "source_sentence": "Denoting the value for $ \\beta $ and u that return a zero vector for Equation A6.4e as $ \\widehat{\\beta} $ and $ \\widehat{u} $ yields the following set of matrix equations which immediately yields Henderson’s mixed-model equations,",
-          "review_status": "edited"
-        },
-        {
-          "formula_id": "formula_A6.11",
-          "formula_label": "Formula A6.11",
-          "formula_latex": "\\hat{\\mathbf{u}}=\\left(\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{Z}+\\mathbf{G}^{-1}\\right)^{-1}\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\left(\\mathbf{y}-\\mathbf{X}\\hat{\\boldsymbol{\\beta}}\\right)",
-          "formula_position": 10,
-          "formula_section": "Appendix: Introduction",
-          "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-          "symbol": "\\mathcal{R}_{a6_11}",
-          "concept_id": "concept_appendix6_formula_a6_11_coverage",
-          "view_id": "concept_appendix6_formula_a6_11_coverage",
-          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
-          "review_status": "edited"
-        }
-      ],
-      "successor_concepts": [
-        {
-          "concept_id": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
-          "view_id": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
-          "name": "Estimated Beta Parameter",
-          "canonical_concept_id": "canonical_estimated_beta_parameter",
-          "canonical_concept_name": "Estimated Beta Parameter",
-          "defined_by_formula_id": "formula_A6.10",
-          "from_formula_id": "formula_A6.10",
-          "formula_label": "Formula A6.10",
-          "symbol": "\\widehat{\\boldsymbol{\\beta}}",
-          "via_symbol": "\\widehat{\\boldsymbol{\\beta}}",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "quantity_concept",
-          "definition": "A vector of estimated fixed-effect coefficients used in mixed-model equations.",
-          "definition_zh": "用于同时估计多个参数的向量统计量。",
-          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
-          "review_status": "flagged",
-          "review_flags": [
-            "generic_defined_concept_name"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
-      "source_sentence": "Now consider the log of the density,",
-      "review_status": "edited",
-      "review_flags": [
-        "coverage_backfill"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_A6.5:coverage",
-          "formula_id": "formula_A6.5",
-          "symbol": "\\mathcal{R}_{a6_5}",
-          "role": "defined",
-          "sentence": "Now consider the log of the density,"
-        },
-        {
-          "chunk_id": "formula_A6.6:coverage",
-          "formula_id": "formula_A6.6",
-          "symbol": "\\mathcal{R}_{a6_6}",
-          "role": "defined",
-          "sentence": "We can expand the larger quadratic product to yield the last two terms of A6.4c as"
-        },
-        {
-          "chunk_id": "formula_A6.7:coverage",
-          "formula_id": "formula_A6.7",
-          "symbol": "\\mathcal{R}_{a6_7}",
-          "role": "defined",
-          "sentence": "Using Equations A6.1c through A6.1e to take the derivatives of $ \\ell $ with respect to $ \\beta $ and u yields"
-        },
-        {
-          "chunk_id": "formula_A6.8:coverage",
-          "formula_id": "formula_A6.8",
-          "symbol": "\\mathcal{R}_{a6_8}",
-          "role": "defined",
-          "sentence": "Denoting the value for $ \\beta $ and u that return a zero vector for Equation A6.4e as $ \\widehat{\\beta} $ and $ \\widehat{u} $ yields the following set of matrix equations which immediately yields Henderson’s mixed-model equations,"
-        },
-        {
-          "chunk_id": "formula_A6.9:coverage",
-          "formula_id": "formula_A6.9",
-          "symbol": "\\mathcal{R}_{a6_9}",
-          "role": "defined",
-          "sentence": "Denoting the value for $ \\beta $ and u that return a zero vector for Equation A6.4e as $ \\widehat{\\beta} $ and $ \\widehat{u} $ yields the following set of matrix equations which immediately yields Henderson’s mixed-model equations,"
-        },
-        {
-          "chunk_id": "formula_A6.11:coverage",
-          "formula_id": "formula_A6.11",
-          "symbol": "\\mathcal{R}_{a6_11}",
-          "role": "defined",
-          "sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u."
         }
       ]
     },
@@ -1061,60 +762,8 @@
       "formula_position": 9,
       "formula_section": "Appendix: Introduction",
       "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-      "confidence": 0.95,
-      "prerequisite_concepts": [
-        {
-          "concept_id": "canonical_appendix6_distribution_relation",
-          "view_id": "canonical_appendix6_distribution_relation",
-          "name": "Distribution Relation",
-          "canonical_concept_id": "canonical_distribution_relation",
-          "canonical_concept_name": "Distribution Relation",
-          "defined_by_formula_id": "formula_A6.5",
-          "from_formula_id": "formula_A6.9",
-          "formula_label": "Formula A6.5",
-          "symbol": "\\mathcal{R}_{a6_5}",
-          "via_symbol": "\\mathcal{R}_{a6_9}",
-          "clickable": true,
-          "confidence": 0.82,
-          "relation": "context_prerequisite",
-          "concept_type": "quantity_relation",
-          "definition": "Distribution Relation keeps Formula A6.5 connected to the DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula A6.5 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_appendix6_formula_a6_4_coverage",
-              "view_id": "concept_appendix6_formula_a6_4_coverage",
-              "name": "Matrix Relation",
-              "canonical_concept_id": "canonical_matrix_relation",
-              "canonical_concept_name": "Matrix Relation",
-              "defined_by_formula_id": "formula_A6.4",
-              "from_formula_id": "formula_A6.4",
-              "formula_label": "Formula A6.4",
-              "symbol": "\\mathcal{R}_{a6_4}",
-              "via_symbol": "\\mathcal{R}_{a6_4}",
-              "clickable": true,
-              "confidence": 0.82,
-              "relation": "context_prerequisite",
-              "concept_type": "math_relation",
-              "definition": "Matrix Relation keeps Formula A6.4 connected to the DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-              "definition_zh": "Formula A6.4 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-              "source_sentence": "Now consider the log of the density,",
-              "review_status": "edited",
-              "review_flags": [
-                "coverage_backfill"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [],
-          "source_sentence": "Denoting the value for $ \\beta $ and u that return a zero vector for Equation A6.4e as $ \\widehat{\\beta} $ and $ \\widehat{u} $ yields the following set of matrix equations which immediately yields Henderson’s mixed-model equations,",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ]
-        }
-      ],
+      "confidence": 0.92,
+      "prerequisite_concepts": [],
       "introduced_concepts": [
         {
           "concept_id": "concept_appendix6_formula_a6_10_used_mathbf_r_1",
@@ -1136,7 +785,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_10_used_mathbf_u",
@@ -1158,7 +808,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_10_used_mathbf_y",
@@ -1180,7 +831,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_10_used_boldsymbol_beta",
@@ -1202,7 +854,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_10_used_mathbf_g",
@@ -1224,7 +877,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_10_used_mathbf_z_t",
@@ -1246,22 +900,32 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_10_used_widehat_boldsymbol_beta",
+          "name": "Estimator Vector",
+          "symbol": "\\widehat{\\boldsymbol{\\beta}}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.10",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "quantity_concept",
+          "definition": "A vector-valued statistic used to estimate several parameters.",
+          "definition_zh": "用于同时估计多个参数的向量统计量。",
+          "canonical_concept_name": "Estimator Vector",
+          "canonical_concept_id": "canonical_estimator_vector",
+          "view_id": "concept_appendix6_formula_a6_10_used_widehat_boldsymbol_beta",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
-        {
-          "from": "canonical_appendix6_distribution_relation",
-          "to": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_A6.9",
-            "to": "formula_A6.10",
-            "via_symbol": "\\mathcal{R}_{a6_9}"
-          },
-          "clickable": true,
-          "confidence": 0.82
-        },
         {
           "from": "concept_appendix6_formula_a6_10_used_mathbf_r_1",
           "to": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
@@ -1309,12 +973,45 @@
           "symbol": "\\mathbf{Z}^{T}",
           "clickable": false,
           "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_10_used_widehat_boldsymbol_beta",
+          "to": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
+          "relation": "introduced_for",
+          "symbol": "\\widehat{\\boldsymbol{\\beta}}",
+          "clickable": false,
+          "confidence": 0.82
         }
       ],
       "canonical_concept_id": "canonical_appendix6_estimated_beta_parameter",
       "canonical_concept_name": "Estimated Beta Parameter",
       "view_id": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
-      "successor_concepts": [],
+      "successor_concepts": [
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "view_id": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "name": "Mutation Rate",
+          "canonical_concept_id": "canonical_mutation_rate",
+          "canonical_concept_name": "Mutation Rate",
+          "defined_by_formula_id": "formula_A6.11",
+          "from_formula_id": "formula_A6.11",
+          "formula_label": "Formula A6.11",
+          "symbol": "\\hat{\\mathbf{u}}",
+          "via_symbol": "\\hat{\\mathbf{u}}",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "successor_for",
+          "concept_type": "quantity_concept",
+          "definition": "A parameter measuring the probability of mutation per generation.",
+          "definition_zh": "衡量每一代发生突变概率的参数。",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        }
+      ],
       "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
       "review_status": "flagged",
       "review_flags": [
@@ -1331,11 +1028,461 @@
     },
     {
       "chapter_id": "appendix6",
-      "concept_id": "canonical_matrix_or_vector_quantity",
-      "name": "Matrix or Vector Quantity",
-      "definition": "A structured mathematical quantity represented as a vector or matrix.",
-      "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-      "concept_type": "math_concept",
+      "concept_id": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+      "name": "Mutation Rate",
+      "definition": "A parameter measuring the probability of mutation per generation.",
+      "definition_zh": "衡量每一代发生突变概率的参数。",
+      "concept_type": "quantity_concept",
+      "defined_by_formula_id": "formula_A6.11",
+      "defined_symbol": "\\hat{\\mathbf{u}}",
+      "supporting_formula_label": "Formula A6.11",
+      "supporting_formula_latex": "\\hat{\\mathbf{u}}=\\left(\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\mathbf{Z}+\\mathbf{G}^{-1}\\right)^{-1}\\mathbf{Z}^{T}\\mathbf{R}^{-1}\\left(\\mathbf{y}-\\mathbf{X}\\hat{\\boldsymbol{\\beta}}\\right)",
+      "formula_position": 10,
+      "formula_section": "Appendix: Introduction",
+      "formula_subsection": "DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
+      "confidence": 0.87,
+      "prerequisite_concepts": [
+        {
+          "concept_id": "canonical_data_vector",
+          "view_id": "canonical_data_vector",
+          "name": "Data Vector",
+          "canonical_concept_id": "canonical_data_vector",
+          "canonical_concept_name": "Data Vector",
+          "defined_by_formula_id": "formula_A6.1",
+          "from_formula_id": "formula_A6.1",
+          "formula_label": "Formula A6.1",
+          "symbol": "\\mathbf{x}",
+          "via_symbol": "\\mathbf{x}",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "concept_prerequisite",
+          "concept_type": "quantity_concept",
+          "definition": "The vector of first-order partial derivatives of a multivariate function with respect to each coordinate.",
+          "definition_zh": "多元标量函数对向量各分量一阶偏导数构成的梯度向量。",
+          "prerequisite_concepts": [],
+          "introduced_concepts": [
+            {
+              "concept_id": "concept_appendix6_formula_a6_16_used_lambda",
+              "name": "Lambda Parameter",
+              "symbol": "\\lambda",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula A6.16",
+              "clickable": false,
+              "confidence": 0.76,
+              "concept_type": "domain_concept",
+              "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
+              "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
+              "canonical_concept_name": "Lambda Parameter",
+              "canonical_concept_id": "canonical_lambda_parameter",
+              "view_id": "concept_appendix6_formula_a6_16_used_lambda",
+              "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
+              "review_status": "flagged",
+              "review_flags": [
+                "weak_evidence",
+                "generic_defined_concept_name",
+                "name_equals_symbol"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            }
+          ],
+          "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
+          "review_status": "edited",
+          "review_flags": [
+            "llm_validated",
+            "auto_canonical_merge"
+          ],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
+          "view_id": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
+          "name": "Estimated Beta Parameter",
+          "canonical_concept_id": "canonical_estimated_beta_parameter",
+          "canonical_concept_name": "Estimated Beta Parameter",
+          "defined_by_formula_id": "formula_A6.10",
+          "from_formula_id": "formula_A6.10",
+          "formula_label": "Formula A6.10",
+          "symbol": "\\widehat{\\boldsymbol{\\beta}}",
+          "via_symbol": "\\widehat{\\boldsymbol{\\beta}}",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "symbol_concept_prerequisite",
+          "concept_type": "quantity_concept",
+          "definition": "A vector of estimated fixed-effect coefficients used in mixed-model equations.",
+          "definition_zh": "用于同时估计多个参数的向量统计量。",
+          "prerequisite_concepts": [],
+          "introduced_concepts": [
+            {
+              "concept_id": "concept_appendix6_formula_a6_10_used_mathbf_r_1",
+              "name": "Inverse Relationship Matrix",
+              "symbol": "\\mathbf{R}^{-1}",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula A6.10",
+              "clickable": false,
+              "confidence": 0.82,
+              "concept_type": "math_concept",
+              "definition": "A structured mathematical quantity represented as a vector or matrix.",
+              "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+              "canonical_concept_name": "Inverse Relationship Matrix",
+              "canonical_concept_id": "canonical_inverse_relationship_matrix",
+              "view_id": "concept_appendix6_formula_a6_10_used_mathbf_r_1",
+              "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+              "review_status": "edited",
+              "review_flags": [
+                "auto_canonical_merge"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            },
+            {
+              "concept_id": "concept_appendix6_formula_a6_10_used_mathbf_u",
+              "name": "Mutation Rate",
+              "symbol": "\\mathbf{u}",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula A6.10",
+              "clickable": false,
+              "confidence": 0.82,
+              "concept_type": "math_concept",
+              "definition": "A structured mathematical quantity represented as a vector or matrix.",
+              "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+              "view_id": "concept_appendix6_formula_a6_10_used_mathbf_u",
+              "canonical_concept_id": "canonical_mutation_rate",
+              "canonical_concept_name": "Mutation Rate",
+              "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+              "review_status": "edited",
+              "review_flags": [
+                "auto_canonical_merge"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            },
+            {
+              "concept_id": "concept_appendix6_formula_a6_10_used_mathbf_y",
+              "name": "Response Vector",
+              "symbol": "\\mathbf{y}",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula A6.10",
+              "clickable": false,
+              "confidence": 0.82,
+              "concept_type": "math_concept",
+              "definition": "A structured mathematical quantity represented as a vector or matrix.",
+              "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+              "canonical_concept_name": "Response Vector",
+              "canonical_concept_id": "canonical_response_vector",
+              "view_id": "concept_appendix6_formula_a6_10_used_mathbf_y",
+              "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+              "review_status": "edited",
+              "review_flags": [
+                "auto_canonical_merge"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            },
+            {
+              "concept_id": "concept_appendix6_formula_a6_10_used_boldsymbol_beta",
+              "name": "Parameter Vector",
+              "symbol": "\\boldsymbol{\\beta}",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula A6.10",
+              "clickable": false,
+              "confidence": 0.82,
+              "concept_type": "quantity_concept",
+              "definition": "A collection of model parameters treated as one vector.",
+              "definition_zh": "把多个模型参数作为一个向量整体表示。",
+              "canonical_concept_name": "Parameter Vector",
+              "canonical_concept_id": "canonical_parameter_vector",
+              "view_id": "concept_appendix6_formula_a6_10_used_boldsymbol_beta",
+              "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+              "review_status": "edited",
+              "review_flags": [
+                "auto_canonical_merge"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            }
+          ],
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "flagged",
+          "review_flags": [
+            "generic_defined_concept_name"
+          ],
+          "successor_concepts": []
+        }
+      ],
+      "introduced_concepts": [
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_used_mathbf_r",
+          "name": "Relationship Matrix",
+          "symbol": "\\mathbf{R}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.11",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "math_concept",
+          "definition": "A structured mathematical quantity represented as a vector or matrix.",
+          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "canonical_concept_name": "Relationship Matrix",
+          "canonical_concept_id": "canonical_relationship_matrix",
+          "view_id": "concept_appendix6_formula_a6_11_used_mathbf_r",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_used_mathbf_r_1",
+          "name": "Inverse Relationship Matrix",
+          "symbol": "\\mathbf{R}^{-1}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.11",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "math_concept",
+          "definition": "A structured mathematical quantity represented as a vector or matrix.",
+          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "canonical_concept_name": "Inverse Relationship Matrix",
+          "canonical_concept_id": "canonical_inverse_relationship_matrix",
+          "view_id": "concept_appendix6_formula_a6_11_used_mathbf_r_1",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_used_mathbf_y",
+          "name": "Response Vector",
+          "symbol": "\\mathbf{y}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.11",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "math_concept",
+          "definition": "A structured mathematical quantity represented as a vector or matrix.",
+          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "canonical_concept_name": "Response Vector",
+          "canonical_concept_id": "canonical_response_vector",
+          "view_id": "concept_appendix6_formula_a6_11_used_mathbf_y",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_used_boldsymbol_beta",
+          "name": "Parameter Vector",
+          "symbol": "\\boldsymbol{\\beta}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.11",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "quantity_concept",
+          "definition": "A collection of model parameters treated as one vector.",
+          "definition_zh": "把多个模型参数作为一个向量整体表示。",
+          "canonical_concept_name": "Parameter Vector",
+          "canonical_concept_id": "canonical_parameter_vector",
+          "view_id": "concept_appendix6_formula_a6_11_used_boldsymbol_beta",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_used_mathbf_g",
+          "name": "Genetic Covariance Matrix",
+          "symbol": "\\mathbf{G}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.11",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "math_concept",
+          "definition": "A structured mathematical quantity represented as a vector or matrix.",
+          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "view_id": "concept_appendix6_formula_a6_11_used_mathbf_g",
+          "canonical_concept_id": "canonical_genetic_covariance_matrix",
+          "canonical_concept_name": "Genetic Covariance Matrix",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_used_mathbf_x",
+          "name": "Data Vector",
+          "symbol": "\\mathbf{X}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.11",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "math_concept",
+          "definition": "A structured mathematical quantity represented as a vector or matrix.",
+          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "canonical_concept_name": "Data Vector",
+          "canonical_concept_id": "canonical_data_vector",
+          "view_id": "concept_appendix6_formula_a6_11_used_mathbf_x",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_appendix6_formula_a6_11_used_mathbf_z",
+          "name": "Trait Vector",
+          "symbol": "\\mathbf{Z}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula A6.11",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "math_concept",
+          "definition": "A structured mathematical quantity represented as a vector or matrix.",
+          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "view_id": "concept_appendix6_formula_a6_11_used_mathbf_z",
+          "canonical_concept_id": "canonical_trait_vector",
+          "canonical_concept_name": "Trait Vector",
+          "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+          "review_status": "edited",
+          "review_flags": [
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        }
+      ],
+      "edges": [
+        {
+          "from": "canonical_data_vector",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "concept_prerequisite",
+          "derived_from_formula_edge": {
+            "from": "formula_A6.1",
+            "to": "formula_A6.11",
+            "via_symbol": "\\mathbf{x}"
+          },
+          "clickable": true,
+          "confidence": 0.92
+        },
+        {
+          "from": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "symbol_concept_prerequisite",
+          "derived_from_formula_edge": {
+            "from": "formula_A6.10",
+            "to": "formula_A6.11",
+            "via_symbol": "\\widehat{\\boldsymbol{\\beta}}"
+          },
+          "clickable": true,
+          "confidence": 0.92
+        },
+        {
+          "from": "concept_appendix6_formula_a6_11_used_mathbf_r",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "introduced_for",
+          "symbol": "\\mathbf{R}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_11_used_mathbf_r_1",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "introduced_for",
+          "symbol": "\\mathbf{R}^{-1}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_11_used_mathbf_y",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "introduced_for",
+          "symbol": "\\mathbf{y}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_11_used_boldsymbol_beta",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "introduced_for",
+          "symbol": "\\boldsymbol{\\beta}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_11_used_mathbf_g",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "introduced_for",
+          "symbol": "\\mathbf{G}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_11_used_mathbf_x",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "introduced_for",
+          "symbol": "\\mathbf{X}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_appendix6_formula_a6_11_used_mathbf_z",
+          "to": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+          "relation": "introduced_for",
+          "symbol": "\\mathbf{Z}",
+          "clickable": false,
+          "confidence": 0.82
+        }
+      ],
+      "canonical_concept_id": "canonical_mutation_rate",
+      "canonical_concept_name": "Mutation Rate",
+      "view_id": "concept_appendix6_formula_a6_11_defined_hat_mathbf_u",
+      "successor_concepts": [],
+      "source_sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u.",
+      "review_status": "edited",
+      "review_flags": [],
+      "evidence": [
+        {
+          "chunk_id": "formula_A6.11",
+          "block_index": 10,
+          "block_type": "derivation",
+          "sentence": "Using the second equation (row two) of Equation A6.4g returns which can be rearranged to yields as an alternative expression to Equation 19.3b for the BLUP of u."
+        }
+      ]
+    },
+    {
+      "chapter_id": "appendix6",
+      "concept_id": "concept_appendix6_formula_a6_12_defined_mathbf_h_mathbf_x_f",
+      "name": "Hessian Curvature Matrix",
+      "definition": "The symmetric matrix of second-order partial derivatives describing local curvature of a scalar function.",
+      "definition_zh": "由多元函数全部二阶偏导数组成的对称海森矩阵，用于刻画局部曲率。",
+      "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_A6.12",
       "defined_symbol": "\\mathbf{H}_{\\mathbf{X}}[f]",
       "supporting_formula_label": "Formula A6.12",
@@ -1343,7 +1490,7 @@
       "formula_position": 11,
       "formula_section": "Appendix: Introduction",
       "formula_subsection": "THE HESSIAN MATRIX, LOCAL MAXIMA/MINIMA, AND MULTIDIMENSIONAL TAYLOR SERIES",
-      "confidence": 0.95,
+      "confidence": 0.92,
       "prerequisite_concepts": [
         {
           "concept_id": "canonical_data_vector",
@@ -1354,11 +1501,11 @@
           "symbol": "\\mathbf{x}",
           "via_symbol": "\\mathbf{x}",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "defines_symbol",
-          "concept_type": "math_concept",
-          "definition": "A structured mathematical quantity represented as a vector or matrix.",
-          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "concept_type": "quantity_concept",
+          "definition": "The vector of first-order partial derivatives of a multivariate function with respect to each coordinate.",
+          "definition_zh": "多元标量函数对向量各分量一阶偏导数构成的梯度向量。",
           "canonical_concept_name": "Data Vector",
           "canonical_concept_id": "canonical_data_vector",
           "view_id": "canonical_data_vector",
@@ -1374,25 +1521,29 @@
               "confidence": 0.76,
               "concept_type": "domain_concept",
               "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+              "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
               "canonical_concept_name": "Lambda Parameter",
               "canonical_concept_id": "canonical_lambda_parameter",
               "view_id": "concept_appendix6_formula_a6_16_used_lambda",
               "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "review_status": "edited",
+              "review_status": "flagged",
               "review_flags": [
                 "weak_evidence",
-                "auto_canonical_merge"
+                "generic_defined_concept_name",
+                "name_equals_symbol"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
           "review_status": "edited",
           "review_flags": [
+            "llm_validated",
             "auto_canonical_merge"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -1416,8 +1567,121 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
+        }
+      ],
+      "edges": [
+        {
+          "from": "canonical_data_vector",
+          "to": "concept_appendix6_formula_a6_12_defined_mathbf_h_mathbf_x_f",
+          "relation": "defines_symbol",
+          "derived_from_formula_edge": {
+            "from": "formula_A6.1",
+            "to": "formula_A6.12",
+            "via_symbol": "\\mathbf{x}"
+          },
+          "clickable": true,
+          "confidence": 0.92
         },
+        {
+          "from": "concept_appendix6_formula_a6_12_used_mathbf_x_t",
+          "to": "concept_appendix6_formula_a6_12_defined_mathbf_h_mathbf_x_f",
+          "relation": "introduced_for",
+          "symbol": "\\mathbf{x}^{T}",
+          "clickable": false,
+          "confidence": 0.89
+        }
+      ],
+      "canonical_concept_id": "canonical_appendix6_hessian_curvature_matrix",
+      "canonical_concept_name": "Hessian Curvature Matrix",
+      "view_id": "concept_appendix6_formula_a6_12_defined_mathbf_h_mathbf_x_f",
+      "successor_concepts": [],
+      "source_sentence": "A point $ x_{e} $ where this occurs is called a stationary or equilibrium point, and corresponds to either a local maximum, minimum, saddle point, or inflection point.",
+      "review_status": "edited",
+      "review_flags": [
+        "llm_validated"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "formula_A6.12",
+          "block_index": 11,
+          "block_type": "derivation",
+          "sentence": "A point $ x_{e} $ where this occurs is called a stationary or equilibrium point, and corresponds to either a local maximum, minimum, saddle point, or inflection point."
+        }
+      ]
+    },
+    {
+      "chapter_id": "appendix6",
+      "concept_id": "concept_appendix6_formula_a6_13_defined_mathbf_h_ij",
+      "name": "Hessian Second Partial Entry",
+      "definition": "Second-order mixed partial derivative with respect to variables x_i and x_j forming the (i, j) entry of the Hessian.",
+      "definition_zh": "目标函数对坐标变量 x_i 与 x_j 的二阶混合偏导数，构成海森矩阵第 (i, j) 个元素。",
+      "concept_type": "quantity_concept",
+      "defined_by_formula_id": "formula_A6.13",
+      "defined_symbol": "\\mathbf{H}_{ij}",
+      "supporting_formula_label": "Formula A6.13",
+      "supporting_formula_latex": "\\mathbf{H}_{ij}=\\frac{\\partial\\left(f(\\mathbf{x})/\\partial x_{i}\\right)}{\\partial x_{j}}=\\frac{\\partial^{2}f(\\mathbf{x})}{\\partial x_{i}\\partial x_{j}}",
+      "formula_position": 12,
+      "formula_section": "Appendix: Introduction",
+      "formula_subsection": "THE HESSIAN MATRIX, LOCAL MAXIMA/MINIMA, AND MULTIDIMENSIONAL TAYLOR SERIES",
+      "confidence": 0.92,
+      "prerequisite_concepts": [
+        {
+          "concept_id": "canonical_data_vector",
+          "name": "Data Vector",
+          "defined_by_formula_id": "formula_A6.1",
+          "from_formula_id": "formula_A6.1",
+          "formula_label": "Formula A6.1",
+          "symbol": "\\mathbf{x}",
+          "via_symbol": "\\mathbf{x}",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "defines_symbol",
+          "concept_type": "quantity_concept",
+          "definition": "The vector of first-order partial derivatives of a multivariate function with respect to each coordinate.",
+          "definition_zh": "多元标量函数对向量各分量一阶偏导数构成的梯度向量。",
+          "canonical_concept_name": "Data Vector",
+          "canonical_concept_id": "canonical_data_vector",
+          "view_id": "canonical_data_vector",
+          "prerequisite_concepts": [],
+          "introduced_concepts": [
+            {
+              "concept_id": "concept_appendix6_formula_a6_16_used_lambda",
+              "name": "Lambda Parameter",
+              "symbol": "\\lambda",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula A6.16",
+              "clickable": false,
+              "confidence": 0.76,
+              "concept_type": "domain_concept",
+              "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
+              "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
+              "canonical_concept_name": "Lambda Parameter",
+              "canonical_concept_id": "canonical_lambda_parameter",
+              "view_id": "concept_appendix6_formula_a6_16_used_lambda",
+              "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
+              "review_status": "flagged",
+              "review_flags": [
+                "weak_evidence",
+                "generic_defined_concept_name",
+                "name_equals_symbol"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            }
+          ],
+          "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
+          "review_status": "edited",
+          "review_flags": [
+            "llm_validated",
+            "auto_canonical_merge"
+          ],
+          "successor_concepts": []
+        }
+      ],
+      "introduced_concepts": [
         {
           "concept_id": "concept_appendix6_formula_a6_13_used_x_i",
           "name": "State Probability",
@@ -1436,108 +1700,42 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
         {
           "from": "canonical_data_vector",
-          "to": "canonical_matrix_or_vector_quantity",
+          "to": "concept_appendix6_formula_a6_13_defined_mathbf_h_ij",
           "relation": "defines_symbol",
           "derived_from_formula_edge": {
             "from": "formula_A6.1",
-            "to": "formula_A6.12",
+            "to": "formula_A6.13",
             "via_symbol": "\\mathbf{x}"
           },
           "clickable": true,
-          "confidence": 0.95
-        },
-        {
-          "from": "concept_appendix6_formula_a6_12_used_mathbf_x_t",
-          "to": "canonical_matrix_or_vector_quantity",
-          "relation": "introduced_for",
-          "symbol": "\\mathbf{x}^{T}",
-          "clickable": false,
-          "confidence": 0.89
+          "confidence": 0.92
         },
         {
           "from": "concept_appendix6_formula_a6_13_used_x_i",
-          "to": "canonical_matrix_or_vector_quantity",
+          "to": "concept_appendix6_formula_a6_13_defined_mathbf_h_ij",
           "relation": "introduced_for",
           "symbol": "x_{i}",
           "clickable": false,
           "confidence": 0.82
         }
       ],
-      "canonical_concept_id": "canonical_matrix_or_vector_quantity",
-      "canonical_concept_name": "Matrix or Vector Quantity",
-      "view_id": "canonical_matrix_or_vector_quantity",
-      "formula_references": [
-        {
-          "formula_id": "formula_A6.12",
-          "formula_label": "Formula A6.12",
-          "formula_latex": "\\mathbf{H}_{\\mathbf{X}}[f]=\\nabla_{\\mathbf{X}}\\left[\\left(\\nabla_{\\mathbf{X}}[f]\\right)^{T}\\right]=\\frac{\\partial^{2}f}{\\partial\\mathbf{x}\\partial\\mathbf{x}^{T}}=\\left(\\begin{array}{c c c}\\frac{\\partial^{2}f}{\\partial x_{1}^{2}}&\\cdots&\\frac{\\partial^{2}f}{\\partial x_{1}\\partial x_{n}}\\\\ \\vdots&\\ddots&\\vdots\\\\ \\frac{\\partial^{2}f}{\\partial x_{1}\\partial x_{n}}&\\cdots&\\frac{\\partial^{2}f}{\\partial x_{n}^{2}}\\end{array}\\right)",
-          "formula_position": 11,
-          "formula_section": "Appendix: Introduction",
-          "formula_subsection": "THE HESSIAN MATRIX, LOCAL MAXIMA/MINIMA, AND MULTIDIMENSIONAL TAYLOR SERIES",
-          "symbol": "\\mathbf{H}_{\\mathbf{X}}[f]",
-          "concept_id": "concept_appendix6_formula_a6_12_defined_mathbf_h_mathbf_x_f",
-          "view_id": "concept_appendix6_formula_a6_12_defined_mathbf_h_mathbf_x_f",
-          "source_sentence": "A point $ x_{e} $ where this occurs is called a stationary or equilibrium point, and corresponds to either a local maximum, minimum, saddle point, or inflection point.",
-          "review_status": "flagged"
-        },
-        {
-          "formula_id": "formula_A6.13",
-          "formula_label": "Formula A6.13",
-          "formula_latex": "\\mathbf{H}_{ij}=\\frac{\\partial\\left(f(\\mathbf{x})/\\partial x_{i}\\right)}{\\partial x_{j}}=\\frac{\\partial^{2}f(\\mathbf{x})}{\\partial x_{i}\\partial x_{j}}",
-          "formula_position": 12,
-          "formula_section": "Appendix: Introduction",
-          "formula_subsection": "THE HESSIAN MATRIX, LOCAL MAXIMA/MINIMA, AND MULTIDIMENSIONAL TAYLOR SERIES",
-          "symbol": "\\mathbf{H}_{ij}",
-          "concept_id": "concept_appendix6_formula_a6_13_defined_mathbf_h_ij",
-          "view_id": "concept_appendix6_formula_a6_13_defined_mathbf_h_ij",
-          "source_sentence": "Note that this is the outer product of $ \\nabla_{\\mathbf{x}} [f] $ with itself.",
-          "review_status": "flagged"
-        }
-      ],
-      "successor_concepts": [
-        {
-          "concept_id": "concept_appendix6_formula_a6_15_defined_lambda",
-          "view_id": "concept_appendix6_formula_a6_15_defined_lambda",
-          "name": "Lagrange Multiplier",
-          "canonical_concept_id": "canonical_lagrange_multiplier",
-          "canonical_concept_name": "Lagrange Multiplier",
-          "defined_by_formula_id": "formula_A6.15",
-          "from_formula_id": "formula_A6.15",
-          "formula_label": "Formula A6.15",
-          "symbol": "\\lambda",
-          "via_symbol": "\\lambda",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "math_concept",
-          "definition": "A parameter introduced to optimize a function while enforcing a constraint.",
-          "definition_zh": "Lagrange Multiplier 是一种数学结构，用来把多个量整理成便于比较、缩放或计算的形式。",
-          "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-          "review_status": "edited",
-          "review_flags": [],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
-      "source_sentence": "A point $ x_{e} $ where this occurs is called a stationary or equilibrium point, and corresponds to either a local maximum, minimum, saddle point, or inflection point.",
-      "review_status": "flagged",
+      "canonical_concept_id": "canonical_appendix6_hessian_second_partial_entry",
+      "canonical_concept_name": "Hessian Second Partial Entry",
+      "view_id": "concept_appendix6_formula_a6_13_defined_mathbf_h_ij",
+      "successor_concepts": [],
+      "source_sentence": "Note that this is the outer product of $ \\nabla_{\\mathbf{x}} [f] $ with itself.",
+      "review_status": "edited",
       "review_flags": [
-        "auto_canonical_merge",
-        "generic_defined_concept_name"
+        "llm_validated"
       ],
       "evidence": [
-        {
-          "chunk_id": "formula_A6.12",
-          "block_index": 11,
-          "block_type": "derivation",
-          "sentence": "A point $ x_{e} $ where this occurs is called a stationary or equilibrium point, and corresponds to either a local maximum, minimum, saddle point, or inflection point."
-        },
         {
           "chunk_id": "formula_A6.13",
           "block_index": 12,
@@ -1551,7 +1749,7 @@
       "concept_id": "concept_appendix6_formula_a6_14_defined_g",
       "name": "Lagrangian Objective",
       "definition": "An augmented objective function used to optimize a function subject to a constraint.",
-      "definition_zh": "Lagrangian Objective 是一种数学结构，用来把多个量整理成便于比较、缩放或计算的形式。",
+      "definition_zh": "Solution 表示一个由局部模型条件共同决定的目标数量。",
       "concept_type": "math_concept",
       "defined_by_formula_id": "formula_A6.14",
       "defined_symbol": "g",
@@ -1571,11 +1769,11 @@
           "symbol": "\\mathbf{x}",
           "via_symbol": "\\mathbf{x}",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "defines_symbol",
-          "concept_type": "math_concept",
-          "definition": "A structured mathematical quantity represented as a vector or matrix.",
-          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "concept_type": "quantity_concept",
+          "definition": "The vector of first-order partial derivatives of a multivariate function with respect to each coordinate.",
+          "definition_zh": "多元标量函数对向量各分量一阶偏导数构成的梯度向量。",
           "canonical_concept_name": "Data Vector",
           "canonical_concept_id": "canonical_data_vector",
           "view_id": "canonical_data_vector",
@@ -1591,25 +1789,29 @@
               "confidence": 0.76,
               "concept_type": "domain_concept",
               "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+              "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
               "canonical_concept_name": "Lambda Parameter",
               "canonical_concept_id": "canonical_lambda_parameter",
               "view_id": "concept_appendix6_formula_a6_16_used_lambda",
               "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "review_status": "edited",
+              "review_status": "flagged",
               "review_flags": [
                 "weak_evidence",
-                "auto_canonical_merge"
+                "generic_defined_concept_name",
+                "name_equals_symbol"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
           "review_status": "edited",
           "review_flags": [
+            "llm_validated",
             "auto_canonical_merge"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -1623,18 +1825,20 @@
           "confidence": 0.76,
           "concept_type": "domain_concept",
           "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-          "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+          "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
           "canonical_concept_name": "Lambda Parameter",
           "canonical_concept_id": "canonical_lambda_parameter",
           "view_id": "concept_appendix6_formula_a6_14_used_lambda",
           "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-          "review_status": "edited",
+          "review_status": "flagged",
           "review_flags": [
             "weak_evidence",
-            "auto_canonical_merge"
+            "generic_defined_concept_name",
+            "name_equals_symbol"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -1648,7 +1852,7 @@
             "via_symbol": "\\mathbf{x}"
           },
           "clickable": true,
-          "confidence": 0.95
+          "confidence": 0.92
         },
         {
           "from": "concept_appendix6_formula_a6_14_used_lambda",
@@ -1680,7 +1884,7 @@
       "concept_id": "concept_appendix6_formula_a6_15_defined_lambda",
       "name": "Lagrange Multiplier",
       "definition": "A parameter introduced to optimize a function while enforcing a constraint.",
-      "definition_zh": "Lagrange Multiplier 是一种数学结构，用来把多个量整理成便于比较、缩放或计算的形式。",
+      "definition_zh": "Lambda 表示一个由局部模型条件共同决定的目标数量。",
       "concept_type": "math_concept",
       "defined_by_formula_id": "formula_A6.15",
       "defined_symbol": "\\lambda",
@@ -1689,7 +1893,7 @@
       "formula_position": 14,
       "formula_section": "Appendix: Introduction",
       "formula_subsection": "OPTIMIZATION UNDER CONSTRAINTS",
-      "confidence": 0.95,
+      "confidence": 0.92,
       "prerequisite_concepts": [
         {
           "concept_id": "canonical_data_vector",
@@ -1700,11 +1904,11 @@
           "symbol": "\\mathbf{x}",
           "via_symbol": "\\mathbf{x}",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "defines_symbol",
-          "concept_type": "math_concept",
-          "definition": "A structured mathematical quantity represented as a vector or matrix.",
-          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
+          "concept_type": "quantity_concept",
+          "definition": "The vector of first-order partial derivatives of a multivariate function with respect to each coordinate.",
+          "definition_zh": "多元标量函数对向量各分量一阶偏导数构成的梯度向量。",
           "canonical_concept_name": "Data Vector",
           "canonical_concept_id": "canonical_data_vector",
           "view_id": "canonical_data_vector",
@@ -1720,120 +1924,29 @@
               "confidence": 0.76,
               "concept_type": "domain_concept",
               "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+              "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
               "canonical_concept_name": "Lambda Parameter",
               "canonical_concept_id": "canonical_lambda_parameter",
               "view_id": "concept_appendix6_formula_a6_16_used_lambda",
               "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-              "review_status": "edited",
+              "review_status": "flagged",
               "review_flags": [
                 "weak_evidence",
-                "auto_canonical_merge"
+                "generic_defined_concept_name",
+                "name_equals_symbol"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
           "review_status": "edited",
           "review_flags": [
+            "llm_validated",
             "auto_canonical_merge"
-          ]
-        },
-        {
-          "concept_id": "canonical_matrix_or_vector_quantity",
-          "view_id": "canonical_matrix_or_vector_quantity",
-          "name": "Matrix or Vector Quantity",
-          "canonical_concept_id": "canonical_matrix_or_vector_quantity",
-          "canonical_concept_name": "Matrix or Vector Quantity",
-          "defined_by_formula_id": "formula_A6.12",
-          "from_formula_id": "formula_A6.13",
-          "formula_label": "Formula A6.12",
-          "symbol": "\\mathbf{H}_{\\mathbf{X}}[f]",
-          "via_symbol": "\\mathbf{H}_{ij}",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "concept_prerequisite",
-          "concept_type": "math_concept",
-          "definition": "A structured mathematical quantity represented as a vector or matrix.",
-          "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "canonical_data_vector",
-              "name": "Data Vector",
-              "defined_by_formula_id": "formula_A6.1",
-              "from_formula_id": "formula_A6.1",
-              "formula_label": "Formula A6.1",
-              "symbol": "\\mathbf{x}",
-              "via_symbol": "\\mathbf{x}",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "defines_symbol",
-              "concept_type": "math_concept",
-              "definition": "A structured mathematical quantity represented as a vector or matrix.",
-              "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-              "canonical_concept_name": "Data Vector",
-              "canonical_concept_id": "canonical_data_vector",
-              "view_id": "canonical_data_vector",
-              "source_sentence": "In matrix notation, the gradient operator is denoted by Appendix: Introduction DERIVATIVES OF VECTORS AND VECTOR-VALUED FUNCTIONS",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
           ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_appendix6_formula_a6_12_used_mathbf_x_t",
-              "name": "Data Vector",
-              "symbol": "\\mathbf{x}^{T}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula A6.12",
-              "clickable": false,
-              "confidence": 0.89,
-              "concept_type": "math_concept",
-              "definition": "A structured mathematical quantity represented as a vector or matrix.",
-              "definition_zh": "以向量或矩阵形式表示的结构化数学量。",
-              "canonical_concept_name": "Data Vector",
-              "canonical_concept_id": "canonical_data_vector",
-              "view_id": "concept_appendix6_formula_a6_12_used_mathbf_x_t",
-              "source_sentence": "A point $ x_{e} $ where this occurs is called a stationary or equilibrium point, and corresponds to either a local maximum, minimum, saddle point, or inflection point.",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_appendix6_formula_a6_13_used_x_i",
-              "name": "State Probability",
-              "symbol": "x_{i}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula A6.13",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "quantity_concept",
-              "definition": "The probability assigned to one state or category in a stochastic model.",
-              "definition_zh": "State Probability 表示事件、状态或连续变量取值的可能性，用来读出模型给出的概率权重。",
-              "canonical_concept_name": "State Probability",
-              "canonical_concept_id": "canonical_state_probability",
-              "view_id": "concept_appendix6_formula_a6_13_used_x_i",
-              "source_sentence": "Note that this is the outer product of $ \\nabla_{\\mathbf{x}} [f] $ with itself.",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "source_sentence": "Note that this is the outer product of $ \\nabla_{\\mathbf{x}} [f] $ with itself.",
-          "review_status": "flagged",
-          "review_flags": [
-            "auto_canonical_merge",
-            "generic_defined_concept_name"
-          ]
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -1858,7 +1971,8 @@
             "generic_defined_concept_name"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_appendix6_formula_a6_15_used_lambda",
@@ -1870,18 +1984,20 @@
           "confidence": 0.76,
           "concept_type": "domain_concept",
           "definition": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-          "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+          "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
           "canonical_concept_name": "Lambda Parameter",
           "canonical_concept_id": "canonical_lambda_parameter",
           "view_id": "concept_appendix6_formula_a6_15_used_lambda",
           "source_sentence": "Occasionally, we wish to find the maximum or minimum of a function subject to a constraint.",
-          "review_status": "edited",
+          "review_status": "flagged",
           "review_flags": [
             "weak_evidence",
-            "auto_canonical_merge"
+            "generic_defined_concept_name",
+            "name_equals_symbol"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -1895,19 +2011,7 @@
             "via_symbol": "\\mathbf{x}"
           },
           "clickable": true,
-          "confidence": 0.95
-        },
-        {
-          "from": "canonical_matrix_or_vector_quantity",
-          "to": "concept_appendix6_formula_a6_15_defined_lambda",
-          "relation": "concept_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_A6.13",
-            "to": "formula_A6.15",
-            "via_symbol": "\\mathbf{H}_{ij}"
-          },
-          "clickable": true,
-          "confidence": 0.95
+          "confidence": 0.92
         },
         {
           "from": "concept_appendix6_formula_a6_15_used_mathbf_0",
@@ -1942,5 +2046,229 @@
         }
       ]
     }
-  ]
+  ],
+  "generation_audit": {
+    "chapter_id": "appendix6",
+    "input_view_count": 11,
+    "output_view_count": 9,
+    "filtered_count": 0,
+    "internalized_count": 5,
+    "cleaning_hit_count": 13,
+    "filtered_by_reason": {},
+    "internalized_by_reason": {
+      "provenance_coverage_backfill": 5,
+      "already_internal": 2
+    },
+    "cleaning_hits_by_reason": {
+      "generic_defined_concept_name": 13
+    },
+    "examples_by_reason": {
+      "provenance_coverage_backfill": [
+        {
+          "stage": "view",
+          "concept_id": "concept_appendix6_formula_a6_4_coverage",
+          "name": "Matrix Relation",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "canonical_appendix6_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "concept_appendix6_formula_a6_4_coverage",
+          "name": "Matrix Relation",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        },
+        {
+          "stage": "prerequisite",
+          "concept_id": "canonical_appendix6_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "canonical_appendix6_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        }
+      ],
+      "already_internal": [
+        {
+          "stage": "view",
+          "concept_id": "concept_appendix6_formula_a6_4_coverage",
+          "name": "Matrix Relation",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "canonical_appendix6_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        }
+      ],
+      "generic_defined_concept_name": [
+        {
+          "stage": "view",
+          "concept_id": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
+          "name": "Estimated Beta Parameter",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "introduced",
+          "concept_id": "concept_appendix6_formula_a6_16_used_lambda",
+          "name": "Lambda Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix6_formula_a6_16_used_lambda",
+          "name": "Lambda Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix6_formula_a6_16_used_lambda",
+          "name": "Lambda Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite",
+          "concept_id": "concept_appendix6_formula_a6_10_defined_widehat_boldsymbol_beta",
+          "name": "Estimated Beta Parameter",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix6_formula_a6_16_used_lambda",
+          "name": "Lambda Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix6_formula_a6_16_used_lambda",
+          "name": "Lambda Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix6_formula_a6_16_used_lambda",
+          "name": "Lambda Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        }
+      ]
+    },
+    "validation_probe": {
+      "right_rejected": true,
+      "wright_fisher_preserved": true
+    }
+  }
 }

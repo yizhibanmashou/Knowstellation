@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter27",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_27.1a",
@@ -83,7 +83,6 @@
       "context_text": "$ E[x_1] $, we need to consider the length, $ E[x_p,1] $, of the expected projection (Appendix 5) in the direction of the optimum. For large n, Orr (1998b) found that this projection is approximately $$ E[x_{p,1}]\\simeq\\frac{E[x_{1}]}{\\sqrt{n}} $$ (27.2b)",
       "symbols_used": [
         "n",
-        "p",
         "x_{1}",
         "x_{p,1}"
       ],
@@ -168,11 +167,12 @@
       "symbols_used": [
         "\\lambda",
         "i",
-        "k",
         "n",
         "x_{[k]}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "x_{[k]}"
+      ]
     },
     {
       "id": "formula_27.4c",
@@ -183,7 +183,7 @@
       "subsection": "Fisher-Kimura-Orr Adaptive Walks",
       "position": 8,
       "source_position": 8,
-      "depth": 0,
+      "depth": 2,
       "context_text": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields $$ E[x_{[k]}]-E[x_{[k+1]}]=E[\\Delta_{[k]}]\\simeq\\frac{1}{\\lambda}\\left[\\sum_{i=1}^{k}\\frac{1}{i}-\\sum_{i=1}^{k-1}\\frac{1}{i}\\right]=\\frac{1}{\\lambda k}=\\frac{0.349}{k} $$ (27.4c) for $ \\lambda \\simeq 2.9 $. For example, rearranging yields $ E[x_{[2]}] = E[x_{[1]}] - 0.349 = 1.33 $, and so on. This form of spacing will reappear in our discussion of walks modeled by extreme-val",
       "symbols_used": [
         "\\Delta_{[k]}",
@@ -193,7 +193,9 @@
         "x_{[k+1]}",
         "x_{[k]}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "x_{[k]}"
+      ]
     },
     {
       "id": "formula_27.5",
@@ -318,7 +320,6 @@
       "context_text": "a new allele relative to the current one. Gillespie (1984b) showed that under strong selection and weak mutation (SSWM), the probability of allele j being the next one to be fixed during the walk is $$ \\pi_{j}=\\frac{s_{j}}{\\sum_{\\ell=1}^{k}s_{\\ell}} $$ (27.8a) where there are $ k $ alleles that are more fit than the current one (the set of potential alleles is typically taken as the set of all possible mutations that are one step away from the current alle",
       "symbols_used": [
         "\\pi_{j}",
-        "k",
         "s_{\\ell}",
         "s_{j}"
       ],
@@ -338,8 +339,7 @@
       "depth": 0,
       "context_text": "83) also showed that the mean number of substitutions during a walk is small, with the mean number of steps until the most favorable allele is fixed, given the walk starts with the kth fittest, being $$ \\frac{1}{2}\\left(1+\\sum_{j=1}^{k-1}\\frac{1}{j}\\right) $$ (27.8b)",
       "symbols_used": [
-        "j",
-        "k"
+        "j"
       ],
       "symbols_defined": []
     },
@@ -386,7 +386,9 @@
         "o",
         "r"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\pi_{j,i}"
+      ]
     },
     {
       "id": "formula_27.9c",
@@ -397,7 +399,7 @@
       "subsection": "Structure of Adaptive Walks Under the SSWM Model",
       "position": 17,
       "source_position": 18,
-      "depth": 0,
+      "depth": 1,
       "context_text": "Using this expression, if the current sequence is the ith-fittest local allele, the mean fitness rank of the next fixed allele is $$ \\begin{align*}\\sum_{j=1}^{i-1}j\\cdot\\pi_{j,i}=\\sum_{j=1}^{i-1}j\\left(\\frac{1}{i-1}\\sum_{k=j}^{i-1}\\frac{1}{k}\\right)=\\frac{i+2}{4}\\end{align*} $$ (27.9c)",
       "symbols_used": [
         "\\pi_{j,i}",
@@ -435,10 +437,7 @@
       "depth": 0,
       "context_text": "2008) showed that when $ s_0 \\ll 1 $ (the population is near an optimum), the distribution of fitness effects of all beneficial mutations is in the Weibull domain and is a beta (Equation A2.38), with $$ \\begin{align*}\\frac{s}{s_0}\\sim\\mathrm{Beta}(1,m/2)\\quad\\mathrm{for}\\quad0<s<s_0\\end{align*} $$ (27.10a) where m is a measure of pleiotropy (m is the rank of the product of the mutational covariance matrix, M, and the stabilizing selection matrix, S). Figure 27.6A plots this distribution and shows that",
       "symbols_used": [
-        "\\mathrm{B}",
-        "\\mathrm{a}",
-        "\\mathrm{e}",
-        "\\mathrm{t}",
+        "\\mathrm{Beta}",
         "m",
         "s_0"
       ],
@@ -539,7 +538,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_27.2a::x_{1}",
           "canonical_sense_id": "chapter27::fisher-kimura-orr-adaptive-walks::x_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -561,7 +560,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_27.2a::x_{1}",
           "canonical_sense_id": "chapter27::fisher-kimura-orr-adaptive-walks::x_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -583,7 +582,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -689,14 +688,32 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
     },
     {
       "dependent_id": "formula_27.4c",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_27.4b",
+          "via_symbol": "x_{[k]}",
+          "relation": "defines_symbol",
+          "reason": "x_{[k]} defined by nearest upstream formula in chapter27; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "x_[k]",
+          "symbol_role": "symbol",
+          "sense_id": "formula_27.4b::x_{[k]}",
+          "canonical_sense_id": "chapter27::fisher-kimura-orr-adaptive-walks::x_[k]",
+          "edge_weight": 1,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_27.5",
@@ -761,7 +778,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -772,7 +789,25 @@
     },
     {
       "dependent_id": "formula_27.9c",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_27.9b",
+          "via_symbol": "\\pi_{j,i}",
+          "relation": "defines_symbol",
+          "reason": "\\pi_{j,i} defined by nearest upstream formula in chapter27; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\pi_j,i",
+          "symbol_role": "symbol",
+          "sense_id": "formula_27.9b::\\pi_{j,i}",
+          "canonical_sense_id": "chapter27::structure-of-adaptive-walks-under-the-sswm-model::\\pi_j,i",
+          "edge_weight": 1,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_27.9d",
@@ -791,7 +826,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -838,6 +873,14 @@
     "canonical:\\psi": [
       "formula_27.3::\\psi"
     ],
+    "x_{[k]}": [
+      "formula_27.4b::x_{[k]}",
+      "formula_27.4c::x_{[k]}"
+    ],
+    "canonical:x_[k]": [
+      "formula_27.4b::x_{[k]}",
+      "formula_27.4c::x_{[k]}"
+    ],
     "\\gamma": [
       "formula_27.6a::\\gamma",
       "formula_27.6b::\\gamma"
@@ -857,6 +900,12 @@
     ],
     "canonical:s_j": [
       "formula_27.9a::s_j"
+    ],
+    "\\pi_{j,i}": [
+      "formula_27.9b::\\pi_{j,i}"
+    ],
+    "canonical:\\pi_j,i": [
+      "formula_27.9b::\\pi_{j,i}"
     ],
     "s_{b}": [
       "formula_27.10b::s_{b}",
@@ -975,6 +1024,25 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter27::fisher-kimura-orr-adaptive-walks::x_[k]",
+      "canonical_symbol": "x_[k]",
+      "symbol": "x_{[k]}",
+      "chapter_id": "chapter27",
+      "subsection": "Fisher-Kimura-Orr Adaptive Walks",
+      "representative_sense_id": "formula_27.4b::x_{[k]}",
+      "representative_formula_id": "formula_27.4b",
+      "member_sense_ids": [
+        "formula_27.4b::x_{[k]}",
+        "formula_27.4c::x_{[k]}"
+      ],
+      "member_formula_ids": [
+        "formula_27.4b",
+        "formula_27.4c"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
+    },
+    {
       "canonical_sense_id": "chapter27::structure-of-adaptive-walks-under-the-sswm-model::\\pi_j",
       "canonical_symbol": "\\pi_j",
       "symbol": "\\pi_{j}",
@@ -987,6 +1055,23 @@
       ],
       "member_formula_ids": [
         "formula_27.8a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter27::structure-of-adaptive-walks-under-the-sswm-model::\\pi_j,i",
+      "canonical_symbol": "\\pi_j,i",
+      "symbol": "\\pi_{j,i}",
+      "chapter_id": "chapter27",
+      "subsection": "Structure of Adaptive Walks Under the SSWM Model",
+      "representative_sense_id": "formula_27.9b::\\pi_{j,i}",
+      "representative_formula_id": "formula_27.9b",
+      "member_sense_ids": [
+        "formula_27.9b::\\pi_{j,i}"
+      ],
+      "member_formula_ids": [
+        "formula_27.9b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82

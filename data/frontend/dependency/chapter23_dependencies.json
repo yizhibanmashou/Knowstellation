@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter23",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_23.1a",
@@ -17,7 +17,6 @@
       "symbols_used": [
         "B",
         "d_{i}",
-        "n",
         "p_{i}"
       ],
       "symbols_defined": [
@@ -366,10 +365,7 @@
       "depth": 1,
       "context_text": "ariance can be decomposed into genetic and environmental components, $ \\sigma_w^2 = \\sigma_G^2_w + \\sigma_E^2_w $ (Equation 21.8b), where $ \\sigma_G^2_w = \\sigma_G^2 - \\sigma_G(\\text{sibs}) $. Hence, $$ \\begin{aligned}\\sigma^{2}(\\overline{z})&=\\sigma_{b}^{2}+\\sigma_{w}^{2}/n\\\\&=\\sigma_{G}(\\mathbf{s i b s})+\\sigma_{E_{c}}^{2}+[\\sigma_{G_{w}}^{2}+\\sigma_{E_{s}}^{2}]/n\\\\&=\\sigma_{G}(\\mathbf{s i b s})+\\sigma_{e}^{2}\\\\ \\end{aligned} $$ (23.8b) Because a goal of this chapter is comparing the impact of inbreeding on $ \\sigma_G $(sibs), we combine the common-family variance ( $ \\sigma_E^2 $; which can be considerable if the sibs share a commo",
       "symbols_used": [
-        "\\mathbf{b}",
-        "\\mathbf{i}",
         "\\mathbf{sibs}",
-        "\\mathbf{s}",
         "\\overline{z}",
         "\\sigma^{2}(\\overline{z})",
         "\\sigma_{E_{c}}^{2}",
@@ -425,8 +421,7 @@
         "\\sigma_{A^{k}}^{2}",
         "\\sigma_{A}^{2}",
         "\\sigma_{G}",
-        "f",
-        "k"
+        "f"
       ],
       "symbols_defined": [
         "\\sigma_{G}"
@@ -494,9 +489,7 @@
       "symbols_used": [
         "H",
         "S",
-        "\\mathbf{f}",
         "\\mathbf{of}",
-        "\\mathbf{o}",
         "\\mathcal{R}",
         "\\sigma_{A}^{2}",
         "\\sigma_{G}",
@@ -519,9 +512,7 @@
       "symbols_used": [
         "F",
         "S",
-        "\\mathbf{f}",
         "\\mathbf{of}",
-        "\\mathbf{o}",
         "\\mathcal{R}",
         "\\sigma_{A}^{2}",
         "\\sigma_{G}",
@@ -638,7 +629,6 @@
         "\\sigma_{A}^{2}",
         "a_{i}",
         "d_{i}",
-        "n",
         "p_{i}",
         "q_{i}",
         "x",
@@ -659,8 +649,7 @@
       "context_text": "depends on $ \\sigma_A^2 $ and $ \\sigma_{ADI} $. As shown in Example 23.2 (which can be skipped by the casual reader), the required values of $ \\Delta_i $ can be obtained by some simple bookkeeping as $$ \\Delta_{3}=f_{i}+\\left(1-f_{i}\\right)\\left(\\frac{1-2^{-\\left(j-i\\right)}}{2}\\right)=1-\\frac{1}{2}\\left(\\frac{1}{2^{i}}+\\frac{1}{2^{j}}\\right) $$ (23.13a) $$ \\Delta_{8}=(1-f_{i})2^{-(j-i)}=2^{-j} $$ (23.13b)",
       "symbols_used": [
         "\\Delta_{3}",
-        "f_{i}",
-        "j"
+        "f_{i}"
       ],
       "symbols_defined": [
         "\\Delta_{3}"
@@ -679,9 +668,7 @@
       "context_text": "be obtained by some simple bookkeeping as $$ \\Delta_{3}=f_{i}+\\left(1-f_{i}\\right)\\left(\\frac{1-2^{-\\left(j-i\\right)}}{2}\\right)=1-\\frac{1}{2}\\left(\\frac{1}{2^{i}}+\\frac{1}{2^{j}}\\right) $$ (23.13a) $$ \\Delta_{8}=(1-f_{i})2^{-(j-i)}=2^{-j} $$ (23.13b)",
       "symbols_used": [
         "\\Delta_{8}",
-        "f_{i}",
-        "i",
-        "j"
+        "f_{i}"
       ],
       "symbols_defined": [
         "\\Delta_{8}"
@@ -701,8 +688,7 @@
       "symbols_used": [
         "\\Delta_{3}",
         "\\Delta_{8}",
-        "\\Theta_{xy}",
-        "i"
+        "\\Theta_{xy}"
       ],
       "symbols_defined": [
         "\\Theta_{xy}"
@@ -725,8 +711,6 @@
         "\\sigma_{A}^{2}(1-\\frac{1}{2^{i+1}})",
         "\\sigma_{G}",
         "\\theta_{x,y}",
-        "i",
-        "j",
         "x",
         "y"
       ],
@@ -753,9 +737,7 @@
         "\\sigma_{A}^{2}",
         "\\sigma_{DI}^{2}",
         "\\sigma_{D}^{2}",
-        "\\sigma_{G}^{2}(S_{i,j})",
-        "i",
-        "j"
+        "\\sigma_{G}^{2}(S_{i,j})"
       ],
       "symbols_defined": [
         "\\sigma_{G}^{2}"
@@ -779,9 +761,7 @@
         "\\sigma_{ADI}",
         "\\sigma_{A}^{2}(1-2^{-(i+1)})",
         "\\sigma_{G}^{2}(S_{i,j})",
-        "\\sigma_{e}^{2}(S_{i,j})",
-        "i",
-        "j"
+        "\\sigma_{e}^{2}(S_{i,j})"
       ],
       "symbols_defined": [
         "R_{S_{i,j}}"
@@ -881,9 +861,7 @@
         "\\bar{\\imath}",
         "\\sigma_{A}^{2}(1-2^{-(i+1)})",
         "\\sigma_{D}^{2}",
-        "\\sigma_{e}^{2}(S_{i,j})",
-        "i",
-        "j"
+        "\\sigma_{e}^{2}(S_{i,j})"
       ],
       "symbols_defined": [
         "R_{S_{i,j}}"
@@ -948,7 +926,6 @@
         "S_{k}",
         "\\sigma_{ADI}",
         "\\sigma_{A}^{2}",
-        "k",
         "y"
       ],
       "symbols_defined": []
@@ -1087,8 +1064,7 @@
         "S_{t}",
         "T",
         "\\sigma_{A}^{2}",
-        "\\sigma_{e}^{2}",
-        "t"
+        "\\sigma_{e}^{2}"
       ],
       "symbols_defined": [
         "R"
@@ -1211,8 +1187,7 @@
         "\\sigma_{A}^{2}",
         "\\sigma_{D}^{2}",
         "\\sigma_{e}^{2}",
-        "n",
-        "t"
+        "n"
       ],
       "symbols_defined": [
         "R"
@@ -1235,7 +1210,6 @@
         "\\sigma_{A}^{2}(t)",
         "\\sigma_{A}^{2}(t+1)",
         "\\sigma_{e}^{2}",
-        "p",
         "t",
         "x_{[1-p]}"
       ],
@@ -1261,7 +1235,6 @@
         "\\sigma_{G}",
         "\\sigma_{e}^{2}",
         "k",
-        "p",
         "t",
         "x_{[1-p]}"
       ],
@@ -1340,7 +1313,6 @@
         "f_{T}",
         "f_{\\tau}",
         "f_{t}",
-        "k",
         "t"
       ],
       "symbols_defined": [
@@ -1395,7 +1367,6 @@
         "\\tau",
         "f_{\\tau}",
         "f_{t}",
-        "k",
         "t"
       ],
       "symbols_defined": [
@@ -1420,7 +1391,6 @@
         "\\sigma_{G}",
         "\\tau",
         "f_{t}",
-        "k",
         "t"
       ],
       "symbols_defined": [
@@ -1784,11 +1754,9 @@
       "depth": 2,
       "context_text": "Recalling Equation 23.34, for a pure-line cross, we have $$ \\sigma_{G}(T,t,t)-\\sigma_{G}(T,t,t-1)= $$ $$ 2^{-t}\\sigma_{A}^{2}+2^{-T}\\sigma_{D}^{2}+\\sum_{\\ell=2}\\left[\\left(2-\\frac{1}{2^{t}}\\right)^{\\ell}-\\left(2-\\frac{1}{2^{t}}\\right)^{\\ell-1}\\right]\\sigma_{A^{\\ell}}^{2} $$ (23.42c) where the sum is over the degree of A-epistasis. Ignoring epistasis, the cumulative response to k generations of selection at generation T > k is $$ R(T\\mid k)=\\sum_{t=1}^{k}\\bar{\\imath}_{t}\\frac{2^{",
       "symbols_used": [
-        "T",
         "\\sigma_{A^{\\ell}}^{2}",
         "\\sigma_{A}^{2}",
-        "\\sigma_{D}^{2}",
-        "t"
+        "\\sigma_{D}^{2}"
       ],
       "symbols_defined": []
     },
@@ -1810,8 +1778,7 @@
         "\\sigma_{A}^{2}",
         "\\sigma_{D}^{2}",
         "\\sigma_{E_{w}}^{2}",
-        "k",
-        "t"
+        "k"
       ],
       "symbols_defined": [
         "R"
@@ -1832,8 +1799,7 @@
         "\\sigma_{A}^{2}",
         "\\sigma_{D}^{2}",
         "\\sigma_{E_{w}}^{2}",
-        "\\sigma_{z}^{2}",
-        "t"
+        "\\sigma_{z}^{2}"
       ],
       "symbols_defined": []
     },
@@ -2002,8 +1968,7 @@
         "\\sigma_{A^{k}}^{2}",
         "\\sigma_{A}^{2}",
         "\\sigma_{D}^{2}",
-        "\\sigma_{\\ell|c}^{2}(T)",
-        "k"
+        "\\sigma_{\\ell|c}^{2}(T)"
       ],
       "symbols_defined": [
         "\\sigma_{\\ell|c}^{2}"
@@ -2045,7 +2010,6 @@
         "\\sigma_{G}",
         "\\sigma_{\\ell|c}^{2}(T)",
         "\\sigma_{c}^{2}(T)",
-        "i",
         "n_{3}",
         "y_{T}"
       ],
@@ -2345,9 +2309,7 @@
       "depth": 0,
       "context_text": "-generation response is given by $$ R_{BR}=\\bar{\\imath}\\frac{\\sigma_{G(BR)}(t+1,t)}{\\sqrt{\\sigma_{G}^{2}+\\sigma_{e}^{2}}} $$ (23.56a) where the genetic covariance for selection before reproduction is $$ \\sigma_{G(B R)}(t+1,t)=2(1-\\eta)\\sigma_{G_{O}}(P,O)+\\eta\\sigma_{G_{S}}(P,O) $$ (23.56b) where $ \\sigma_{G_0}(P, O) $ is the parent-offspring covariance under outcrossing and $ \\sigma_{GS}(P, O) $ is the parent-offspring covariance under selfing. Because the population is assumed to be a",
       "symbols_used": [
-        "B",
         "O",
-        "R",
         "\\eta",
         "\\sigma_{G(BR)}",
         "\\sigma_{G_{O}}",
@@ -2355,8 +2317,6 @@
         "t"
       ],
       "symbols_defined": [
-        "B",
-        "R",
         "\\sigma_{G(BR)}"
       ]
     },
@@ -2372,9 +2332,7 @@
       "depth": 2,
       "context_text": "er reproduction (AR), an outcrossed individual has only one parent under selection (the pollen parent not being under selection), and the covariance in the numerator of Equation 23.56a is replaced by $$ \\sigma_{G(A R)}(t+1,t)=(1-\\eta)\\sigma_{G_{O}}(P,O)+\\eta\\sigma_{G_{S}}(P,O) $$ (23.56c)",
       "symbols_used": [
-        "A",
         "O",
-        "R",
         "\\eta",
         "\\sigma_{G(AR)}",
         "\\sigma_{G_{O}}",
@@ -2382,8 +2340,6 @@
         "t"
       ],
       "symbols_defined": [
-        "A",
-        "R",
         "\\sigma_{G(AR)}"
       ]
     },
@@ -2530,7 +2486,6 @@
       "symbols_used": [
         "\\pi_{i}",
         "f_{i}",
-        "i",
         "t"
       ],
       "symbols_defined": [
@@ -2546,7 +2501,7 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 108,
       "source_position": 131,
-      "depth": 1,
+      "depth": 2,
       "context_text": "Denote the allele frequency-weighted sum of average effects by A (the average breeding value) and the weighted sum of homozygous dominance deviations by B, so that $$ A=2\\sum_{k}\\sum_{j}\\alpha_{kj}p_{kj},\\quad B=\\sum_{k}\\sum_{j}\\delta_{kjj}p_{kj} $$ (23.62) where $ \\alpha_{kj} $ is the average effect for allele j from locus k, $ p_{kj} $ is the allele frequency, and $ \\delta_{kjj} $ represents the dominance deviations for homozygotes (where $ \\alpha_{kj",
       "symbols_used": [
         "A",
@@ -2568,7 +2523,7 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 109,
       "source_position": 132,
-      "depth": 1,
+      "depth": 2,
       "context_text": "ation in Hardy-Weinberg equilibrium with the same allele frequencies, $ p_{kj} $). If $ A(t) $ and $ B(t) $ denote the average values of A and B at generation t, then the mean population phenotype is $$ z(t)=\\mu+A(t)+f(t)B(t) $$ (23.63a)",
       "symbols_used": [
         "A",
@@ -2615,7 +2570,7 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 111,
       "source_position": 134,
-      "depth": 2,
+      "depth": 0,
       "context_text": "Kelly assumed that within each cohort, the parent-offspring regressions are linear, which means that the value, $ A' $, of A following selection in cohort i is $$ A_{i}^{\\prime}(t)=A_{i}(t)+\\frac{\\sigma_{A z,i}(t)}{\\sigma_{z,i}^{2}(t)}S_{i}(t) $$ (23.64a) where $ \\sigma_{Az,i} $ is the covariance between A and z (the breeding value and phenotype, respectively) prior to selection at an inbreeding level of $ f_i $. Because the mean additive value of sel",
       "symbols_used": [
         "A_{i}",
@@ -2623,8 +2578,7 @@
         "S_{i}",
         "\\sigma_{Az,i}",
         "\\sigma_{z,i}^{2}(t)",
-        "t",
-        "z"
+        "t"
       ],
       "symbols_defined": [
         "A_{i}^{\\prime}"
@@ -2639,7 +2593,7 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 112,
       "source_position": 135,
-      "depth": 3,
+      "depth": 1,
       "context_text": "phenotype, respectively) prior to selection at an inbreeding level of $ f_i $. Because the mean additive value of selfed offspring (now in cohort $ i+1 $) equals that of their parent (from cohort i), $$ A_{i+1}(t+1)=A_{i}^{\\prime}(t)=A_{i}(t)+\\frac{\\sigma_{A z,i}(t)}{\\sigma_{z,i}^{2}(t)}S_{i}(t) $$ (23.64b)",
       "symbols_used": [
         "A_{i+1}",
@@ -2648,8 +2602,7 @@
         "S_{i}",
         "\\sigma_{Az,i}",
         "\\sigma_{z,i}^{2}(t)",
-        "t",
-        "z"
+        "t"
       ],
       "symbols_defined": []
     },
@@ -2662,7 +2615,7 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 113,
       "source_position": 136,
-      "depth": 3,
+      "depth": 1,
       "context_text": "Likewise, the mean additive value of outcrossed offspring equals the average additive values of their parents, $$ A_{0}(t+1)=\\sum_{i}\\pi_{i}(t)A_{i}^{\\prime}(t)=A(t)+\\sum_{i}\\pi_{i}(t)\\frac{\\sigma_{A z,i}(t)}{\\sigma_{z,i}^{2}(t)}S_{i}(t) $$ (23.64c)",
       "symbols_used": [
         "A_{0}",
@@ -2671,8 +2624,7 @@
         "\\pi_{i}",
         "\\sigma_{Az,i}",
         "\\sigma_{z,i}^{2}(t)",
-        "t",
-        "z"
+        "t"
       ],
       "symbols_defined": [
         "A_{0}"
@@ -2694,14 +2646,10 @@
         "\\sigma_{Az,i}",
         "\\sigma_{A}^{2}",
         "f_{i}",
-        "t",
-        "z"
+        "t"
       ],
       "symbols_defined": [
-        "A",
-        "\\sigma_{Az,i}",
-        "i",
-        "z"
+        "\\sigma_{Az,i}"
       ]
     },
     {
@@ -2713,7 +2661,7 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 115,
       "source_position": 138,
-      "depth": 4,
+      "depth": 2,
       "context_text": "Similar expressions exist for $ B_i(t) $, with $ B $ replacing $ A $ in Equations 23.64a–23.64c (under linkage equilibrium), and with the cohort-i covariance between $ B $ and $ z $ given by $$ \\sigma_{Bz,i}(t)=\\sigma_{ADI}(1+f_{i})/2+f_{i}\\sigma_{DI}^{2} $$ (23.65b)",
       "symbols_used": [
         "\\sigma_{ADI}",
@@ -2723,8 +2671,7 @@
         "t"
       ],
       "symbols_defined": [
-        "\\sigma_{Bz,i}",
-        "i"
+        "\\sigma_{Bz,i}"
       ]
     },
     {
@@ -2736,21 +2683,17 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 116,
       "source_position": 139,
-      "depth": 3,
+      "depth": 1,
       "context_text": "Finally, again under linkage equilibrium, the phenotypic variance in cohort i is given by $$ \\sigma_{z,i}^{2}(t)=\\sigma_{G}^{2}(i,i)+\\sigma_{e,i}^{2} $$ (23.65c) where $ \\sigma_G^2(i,i) $, the genetic variance after $ i $ generations of selfing, is shown by Equation 23.23. Iteration of these equations calculates the evolution of the $ A_i(t) $ and $ B_i(t) $",
       "symbols_used": [
         "\\sigma_{G}^{2}",
         "\\sigma_{e,i}^{2}",
         "\\sigma_{z,i}^{2}(t)",
-        "e",
         "i",
-        "t",
-        "z"
+        "t"
       ],
       "symbols_defined": [
-        "\\sigma_{z,i}^{2}",
-        "i",
-        "z"
+        "\\sigma_{z,i}^{2}"
       ]
     },
     {
@@ -2792,7 +2735,6 @@
         "\\sigma^2_{A,i}",
         "\\sigma^2_{z,i}",
         "\\sigma_{Az^*,i}",
-        "i",
         "t"
       ],
       "symbols_defined": []
@@ -2853,10 +2795,9 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 121,
       "source_position": 144,
-      "depth": 1,
+      "depth": 0,
       "context_text": "2)}\\sigma_{ADI} $$ (23.67b) $$ \\sigma_{B,i+1}^{2}(t+1)=\\sigma_{B,i}^{2}(t)-\\kappa_{i}(t)\\frac{\\left[\\sigma_{B z^{*},i}(t)\\right]^{2}}{\\sigma_{z,i}^{2}(t)}+2^{-(i+2)}\\sigma_{D I}^{2} $$ (23.67c) where $$ \\sigma_{A z^{*},i}(t)=\\sigma_{A,i}^{2}(t)+\\left(1-2^{-i}\\right)\\sigma_{A B,i}(t) $$ (23.67d) $$ \\sigma_{B z^{*},i}(t)=\\sigma_{A B,i}(t)+(1-2^{-i})\\sigma_{B,i}^{2}(t) $$ (23.67e)",
       "symbols_used": [
-        "B",
         "\\sigma_{A,i}^{2}(t)",
         "\\sigma_{AB,i}",
         "\\sigma_{Az^{*},i}",
@@ -2877,7 +2818,6 @@
       "depth": 0,
       "context_text": "eft[\\sigma_{B z^{*},i}(t)\\right]^{2}}{\\sigma_{z,i}^{2}(t)}+2^{-(i+2)}\\sigma_{D I}^{2} $$ (23.67c) where $$ \\sigma_{A z^{*},i}(t)=\\sigma_{A,i}^{2}(t)+\\left(1-2^{-i}\\right)\\sigma_{A B,i}(t) $$ (23.67d) $$ \\sigma_{B z^{*},i}(t)=\\sigma_{A B,i}(t)+(1-2^{-i})\\sigma_{B,i}^{2}(t) $$ (23.67e)",
       "symbols_used": [
-        "A",
         "\\sigma_{AB,i}",
         "\\sigma_{B,i}^{2}(t)",
         "\\sigma_{Bz^{*},i}",
@@ -2902,13 +2842,10 @@
         "\\sigma_{A^{\\prime}}^{2}",
         "\\sigma_{A}^{2}",
         "f^{\\prime}",
-        "o",
         "t"
       ],
       "symbols_defined": [
-        "A",
-        "\\sigma_{A,o}^{2}",
-        "o"
+        "\\sigma_{A,o}^{2}"
       ]
     },
     {
@@ -2920,19 +2857,17 @@
       "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
       "position": 124,
       "source_position": 147,
-      "depth": 3,
+      "depth": 0,
       "context_text": "$ denote the average value of inbreeding among selected parents, then $$ \\sigma_{A,o}^{2}(t+1)=\\frac{1}{2}\\sigma_{A^{\\prime}}^{2}(t)+\\frac{1}{2}\\left[1-f^{\\prime}(t)\\right]\\sigma_{A}^{2} $$ (23.68a) $$ \\sigma_{AB,o}(t+1)=\\frac{1}{2}\\sigma_{AB^{\\prime}}(t)+\\frac{1}{4}[1-f^{\\prime}(t)]\\sigma_{ADI} $$ (23.68b) $$ \\sigma_{B,o}^{2}(t+1)=\\frac{1}{2}\\sigma_{B^{\\prime}}^{2}(t)+\\frac{1}{4}[1-f^{\\prime}(t)]\\sigma_{D I}^{2} $$ (25.08c)",
       "symbols_used": [
         "\\sigma_{AB,o}",
         "\\sigma_{AB^{\\prime}}",
         "\\sigma_{ADI}",
         "f^{\\prime}",
-        "o",
         "t"
       ],
       "symbols_defined": [
-        "\\sigma_{AB,o}",
-        "o"
+        "\\sigma_{AB,o}"
       ]
     },
     {
@@ -5190,23 +5125,6 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_23.56b",
-          "via_symbol": "R",
-          "relation": "defines_symbol",
-          "reason": "R defined by nearest upstream formula in chapter23; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "R",
-          "symbol_role": "variable",
-          "sense_id": "formula_23.56b::R",
-          "canonical_sense_id": "chapter23::an-approximate-treatment-using-covariances::R",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
     },
@@ -5357,7 +5275,7 @@
       "prerequisites": [
         {
           "type": "formula",
-          "target_id": "formula_23.56b",
+          "target_id": "formula_23.1b",
           "via_symbol": "B",
           "relation": "defines_symbol",
           "reason": "B defined by nearest upstream formula in chapter23",
@@ -5367,8 +5285,8 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "B",
           "symbol_role": "variable",
-          "sense_id": "formula_23.56b::B",
-          "canonical_sense_id": "chapter23::an-approximate-treatment-using-covariances::B",
+          "sense_id": "formula_23.1b::B",
+          "canonical_sense_id": "chapter23::accounting-for-inbreeding-depression::B",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
         },
@@ -5400,7 +5318,7 @@
       "prerequisites": [
         {
           "type": "formula",
-          "target_id": "formula_23.56b",
+          "target_id": "formula_23.1b",
           "via_symbol": "B",
           "relation": "defines_symbol",
           "reason": "B defined by nearest upstream formula in chapter23",
@@ -5410,8 +5328,8 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "B",
           "symbol_role": "variable",
-          "sense_id": "formula_23.56b::B",
-          "canonical_sense_id": "chapter23::an-approximate-treatment-using-covariances::B",
+          "sense_id": "formula_23.1b::B",
+          "canonical_sense_id": "chapter23::accounting-for-inbreeding-depression::B",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
         }
@@ -5462,23 +5380,6 @@
           "meaning": "the covariance between A and z (the breeding value and phenotype, respectively) prior to selection at an inbreeding level of $ f_i $",
           "source_excerpt": "the covariance between A and z (the breeding value and phenotype, respectively) prior to selection at an inbreeding level of $ f_i $",
           "source_chunk_id": "chapter23_028"
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_23.63a",
-          "via_symbol": "z",
-          "relation": "defines_symbol",
-          "reason": "z defined by nearest upstream formula in chapter23",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "z",
-          "symbol_role": "variable",
-          "sense_id": "formula_23.63a::z",
-          "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::z",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -5501,23 +5402,6 @@
           "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::A_i^\\prime",
           "edge_weight": 1.0,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_23.63a",
-          "via_symbol": "z",
-          "relation": "defines_symbol",
-          "reason": "z defined by nearest upstream formula in chapter23",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "z",
-          "symbol_role": "variable",
-          "sense_id": "formula_23.63a::z",
-          "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::z",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -5540,23 +5424,6 @@
           "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::A_i^\\prime",
           "edge_weight": 1.0,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_23.63a",
-          "via_symbol": "z",
-          "relation": "defines_symbol",
-          "reason": "z defined by nearest upstream formula in chapter23",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "z",
-          "symbol_role": "variable",
-          "sense_id": "formula_23.63a::z",
-          "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::z",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -5640,23 +5507,6 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_23.65a",
-          "via_symbol": "z",
-          "relation": "defines_symbol",
-          "reason": "z defined by nearest upstream formula in chapter23; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "z",
-          "symbol_role": "variable",
-          "sense_id": "formula_23.65a::z",
-          "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::z",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -5767,25 +5617,7 @@
     },
     {
       "dependent_id": "formula_23.67d",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_23.56b",
-          "via_symbol": "B",
-          "relation": "defines_symbol",
-          "reason": "B defined by nearest upstream formula in chapter23",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "B",
-          "symbol_role": "variable",
-          "sense_id": "formula_23.56b::B",
-          "canonical_sense_id": "chapter23::an-approximate-treatment-using-covariances::B",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_23.67e",
@@ -5815,25 +5647,7 @@
     },
     {
       "dependent_id": "formula_23.68b",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_23.68a",
-          "via_symbol": "o",
-          "relation": "defines_symbol",
-          "reason": "o defined by nearest upstream formula in chapter23; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "o",
-          "symbol_role": "variable",
-          "sense_id": "formula_23.68a::o",
-          "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::o",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_23.69a",
@@ -5873,13 +5687,11 @@
   "symbol_index": {
     "B": [
       "formula_23.1a::B",
-      "formula_23.1b::B",
-      "formula_23.56b::B"
+      "formula_23.1b::B"
     ],
     "canonical:B": [
       "formula_23.1a::B",
-      "formula_23.1b::B",
-      "formula_23.56b::B"
+      "formula_23.1b::B"
     ],
     "\\Delta_{\\mu}": [
       "formula_23.1c::\\Delta_{\\mu}",
@@ -5900,9 +5712,7 @@
       "formula_23.25::R",
       "formula_23.29::R",
       "formula_23.39::R",
-      "formula_23.42d::R",
-      "formula_23.56b::R",
-      "formula_23.56c::R"
+      "formula_23.42d::R"
     ],
     "canonical:R": [
       "formula_23.1d::R",
@@ -5915,9 +5725,7 @@
       "formula_23.25::R",
       "formula_23.29::R",
       "formula_23.39::R",
-      "formula_23.42d::R",
-      "formula_23.56b::R",
-      "formula_23.56c::R"
+      "formula_23.42d::R"
     ],
     "y_{i}": [
       "formula_23.2c::y_{i}"
@@ -6167,20 +5975,6 @@
       "formula_23.57a::\\sigma_{G(BR)}",
       "formula_23.58::\\sigma_{G(BR)}"
     ],
-    "A": [
-      "formula_23.56c::A",
-      "formula_23.62::A",
-      "formula_23.63b::A",
-      "formula_23.65a::A",
-      "formula_23.68a::A"
-    ],
-    "canonical:A": [
-      "formula_23.56c::A",
-      "formula_23.62::A",
-      "formula_23.63b::A",
-      "formula_23.65a::A",
-      "formula_23.68a::A"
-    ],
     "\\sigma_{G(AR)}": [
       "formula_23.56c::\\sigma_{G(AR)}",
       "formula_23.57b::\\sigma_{G(AR)}"
@@ -6207,15 +6001,19 @@
     "canonical:f": [
       "formula_23.61::f"
     ],
+    "A": [
+      "formula_23.62::A",
+      "formula_23.63b::A"
+    ],
+    "canonical:A": [
+      "formula_23.62::A",
+      "formula_23.63b::A"
+    ],
     "z": [
-      "formula_23.63a::z",
-      "formula_23.65a::z",
-      "formula_23.65c::z"
+      "formula_23.63a::z"
     ],
     "canonical:z": [
-      "formula_23.63a::z",
-      "formula_23.65a::z",
-      "formula_23.65c::z"
+      "formula_23.63a::z"
     ],
     "A_{i}^{\\prime}": [
       "formula_23.64a::A_{i}^{\\prime}"
@@ -6234,16 +6032,6 @@
     ],
     "canonical:\\sigma_Az,i": [
       "formula_23.65a::\\sigma_{Az,i}"
-    ],
-    "i": [
-      "formula_23.65a::i",
-      "formula_23.65b::i",
-      "formula_23.65c::i"
-    ],
-    "canonical:i": [
-      "formula_23.65a::i",
-      "formula_23.65b::i",
-      "formula_23.65c::i"
     ],
     "\\sigma_{Bz,i}": [
       "formula_23.65b::\\sigma_{Bz,i}"
@@ -6268,14 +6056,6 @@
     ],
     "canonical:\\sigma_A,o^2": [
       "formula_23.68a::\\sigma_{A,o}^{2}"
-    ],
-    "o": [
-      "formula_23.68a::o",
-      "formula_23.68b::o"
-    ],
-    "canonical:o": [
-      "formula_23.68a::o",
-      "formula_23.68b::o"
     ],
     "\\sigma_{AB,o}": [
       "formula_23.68b::\\sigma_{AB,o}"
@@ -6462,15 +6242,11 @@
       "representative_formula_id": "formula_23.62",
       "member_sense_ids": [
         "formula_23.62::A",
-        "formula_23.63b::A",
-        "formula_23.65a::A",
-        "formula_23.68a::A"
+        "formula_23.63b::A"
       ],
       "member_formula_ids": [
         "formula_23.62",
-        "formula_23.63b",
-        "formula_23.65a",
-        "formula_23.68a"
+        "formula_23.63b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
@@ -6646,46 +6422,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::i",
-      "canonical_symbol": "i",
-      "symbol": "i",
-      "chapter_id": "chapter23",
-      "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
-      "representative_sense_id": "formula_23.65a::i",
-      "representative_formula_id": "formula_23.65a",
-      "member_sense_ids": [
-        "formula_23.65a::i",
-        "formula_23.65b::i",
-        "formula_23.65c::i"
-      ],
-      "member_formula_ids": [
-        "formula_23.65a",
-        "formula_23.65b",
-        "formula_23.65c"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::o",
-      "canonical_symbol": "o",
-      "symbol": "o",
-      "chapter_id": "chapter23",
-      "subsection": "A More Careful Treatment: Kelly's Structured Linear Model",
-      "representative_sense_id": "formula_23.68a::o",
-      "representative_formula_id": "formula_23.68a",
-      "member_sense_ids": [
-        "formula_23.68a::o",
-        "formula_23.68b::o"
-      ],
-      "member_formula_ids": [
-        "formula_23.68a",
-        "formula_23.68b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
       "canonical_sense_id": "chapter23::a-more-careful-treatment-kelly-s-structured-linear-model::z",
       "canonical_symbol": "z",
       "symbol": "z",
@@ -6694,17 +6430,13 @@
       "representative_sense_id": "formula_23.63a::z",
       "representative_formula_id": "formula_23.63a",
       "member_sense_ids": [
-        "formula_23.63a::z",
-        "formula_23.65a::z",
-        "formula_23.65c::z"
+        "formula_23.63a::z"
       ],
       "member_formula_ids": [
-        "formula_23.63a",
-        "formula_23.65a",
-        "formula_23.65c"
+        "formula_23.63a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter23::accounting-for-inbreeding-depression::B",
@@ -6758,59 +6490,6 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter23::an-approximate-treatment-using-covariances::A",
-      "canonical_symbol": "A",
-      "symbol": "A",
-      "chapter_id": "chapter23",
-      "subsection": "An Approximate Treatment Using Covariances",
-      "representative_sense_id": "formula_23.56c::A",
-      "representative_formula_id": "formula_23.56c",
-      "member_sense_ids": [
-        "formula_23.56c::A"
-      ],
-      "member_formula_ids": [
-        "formula_23.56c"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter23::an-approximate-treatment-using-covariances::B",
-      "canonical_symbol": "B",
-      "symbol": "B",
-      "chapter_id": "chapter23",
-      "subsection": "An Approximate Treatment Using Covariances",
-      "representative_sense_id": "formula_23.56b::B",
-      "representative_formula_id": "formula_23.56b",
-      "member_sense_ids": [
-        "formula_23.56b::B"
-      ],
-      "member_formula_ids": [
-        "formula_23.56b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter23::an-approximate-treatment-using-covariances::R",
-      "canonical_symbol": "R",
-      "symbol": "R",
-      "chapter_id": "chapter23",
-      "subsection": "An Approximate Treatment Using Covariances",
-      "representative_sense_id": "formula_23.56b::R",
-      "representative_formula_id": "formula_23.56b",
-      "member_sense_ids": [
-        "formula_23.56b::R",
-        "formula_23.56c::R"
-      ],
-      "member_formula_ids": [
-        "formula_23.56b",
-        "formula_23.56c"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
     },
     {
       "canonical_sense_id": "chapter23::an-approximate-treatment-using-covariances::R_BR",
@@ -7619,6 +7298,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.6a",
@@ -7637,6 +7320,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.6a",
@@ -7655,6 +7342,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.6a",
@@ -7673,6 +7364,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.6a",
@@ -7707,6 +7402,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -7749,6 +7448,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -7799,6 +7502,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -7857,6 +7564,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.15",
@@ -7875,6 +7586,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -7933,6 +7648,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.8c",
@@ -7951,6 +7670,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8009,6 +7732,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.8c",
@@ -8027,6 +7754,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8085,6 +7816,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.8c",
@@ -8103,6 +7838,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.8c",
@@ -8121,6 +7860,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8179,6 +7922,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8237,6 +7984,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.8c",
@@ -8255,6 +8006,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.8c",
@@ -8273,6 +8028,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8331,6 +8090,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8389,6 +8152,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8447,6 +8214,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8513,6 +8284,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8587,6 +8362,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8669,6 +8448,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8751,6 +8534,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8841,6 +8628,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -8947,6 +8738,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -9069,6 +8864,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -9199,6 +8998,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -9337,6 +9140,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -9491,6 +9298,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -9661,6 +9472,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -9839,6 +9654,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.31b",
@@ -9873,6 +9692,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -10075,6 +9898,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -10285,6 +10112,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.31b",
@@ -10319,6 +10150,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.31b",
@@ -10353,6 +10188,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -10571,6 +10410,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -10789,6 +10632,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -11007,6 +10854,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -11225,6 +11076,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -11443,6 +11298,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -11661,6 +11520,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -11879,6 +11742,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.31b",
@@ -11913,6 +11780,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.31b",
@@ -11947,6 +11818,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -12165,6 +12040,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.46a",
@@ -12183,6 +12062,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -12401,6 +12284,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.31b",
@@ -12435,6 +12322,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.31b",
@@ -12469,6 +12360,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.46a",
@@ -12495,6 +12390,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.46a",
@@ -12521,6 +12420,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.31b",
@@ -12555,6 +12458,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.46a",
@@ -12581,6 +12488,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.46a",
@@ -12607,6 +12518,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.46a",
@@ -12633,6 +12548,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.46a",
@@ -12659,6 +12578,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -12877,6 +12800,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -13095,6 +13022,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -13313,6 +13244,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.60a",
@@ -13331,6 +13266,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.60a",
@@ -13349,6 +13288,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.1a",
@@ -13365,14 +13308,6 @@
           "family_key": "B",
           "match_type": "family_candidate",
           "confidence": 0.45
-        },
-        {
-          "target_id": "formula_23.56b",
-          "chapter_id": "chapter23",
-          "via_symbol": "B",
-          "family_key": "B",
-          "match_type": "family_candidate",
-          "confidence": 0.45
         }
       ]
     },
@@ -13383,6 +13318,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.60a",
@@ -13401,6 +13340,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.60a",
@@ -13419,6 +13362,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -13637,6 +13584,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -13855,6 +13806,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.65a",
@@ -13881,6 +13836,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -14099,6 +14058,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -14317,6 +14280,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.65a",
@@ -14351,6 +14318,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.65a",
@@ -14385,6 +14356,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -14603,6 +14578,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -14821,6 +14800,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.65a",
@@ -14855,6 +14838,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -15073,6 +15060,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.65a",
@@ -15107,6 +15098,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -15325,6 +15320,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -15543,6 +15542,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",
@@ -15761,6 +15764,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_23.11c",

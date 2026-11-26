@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -61,6 +61,12 @@ async function main() {
   }
 
   await mkdir(outputDir, { recursive: true });
+  const manifestChapterIds = new Set(
+    [...cohortMap.values()].flatMap((members) => members.map(chapterFromResult).filter(Boolean)),
+  );
+  for (const chapterId of manifestChapterIds) {
+    await rm(path.join(outputDir, `${chapterId}_llm_results.jsonl`), { force: true });
+  }
   const files = [];
   for (const [chapterId, results] of [...byChapter.entries()].sort(([a], [b]) => sortChapterId(a, b))) {
     const outputPath = path.join(outputDir, `${chapterId}_llm_results.jsonl`);

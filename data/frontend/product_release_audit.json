@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-06-20T09:49:29.450Z",
+  "generated_at": "2026-11-26T02:47:45.933Z",
   "release_gate": {
     "passed": true,
     "blockers": [],
@@ -8,58 +8,39 @@
   },
   "public_data": {
     "dir": "public/data",
-    "json_files": 81,
+    "json_files": 115,
     "required_files": 9
   },
   "concept_graph": {
     "chapters": 35,
     "formulas_processed": 2601,
-    "concept_views": 1232,
-    "concept_search_entries": 1232,
-    "concept_search_occurrences": 1232,
-    "prerequisite_edges": 2443,
-    "introduced_edges": 3616,
-    "unique_public_concept_names": 576,
+    "concept_views": 1049,
+    "concept_search_entries": 1049,
+    "concept_search_occurrences": 1049,
+    "concept_views_per_formula": 0.4033064206074587,
+    "prerequisite_edges": 2142,
+    "introduced_edges": 3350,
+    "unique_public_concept_names": 547,
     "zero_view_chapters": [],
     "top_concepts": [
       {
         "name": "Variance Quantity",
-        "count": 26
-      },
-      {
-        "name": "Distribution Relation",
-        "count": 22
-      },
-      {
-        "name": "Ratio Relation",
-        "count": 21
+        "count": 25
       },
       {
         "name": "Additive Genetic Value",
-        "count": 20
+        "count": 23
       },
       {
         "name": "Class Selection Coefficient",
         "count": 19
       },
       {
-        "name": "Probability Operator",
-        "count": 16
+        "name": "Selection Response",
+        "count": 17
       },
       {
         "name": "Allele Frequency",
-        "count": 15
-      },
-      {
-        "name": "Expected Value Relation",
-        "count": 15
-      },
-      {
-        "name": "Matrix or Vector Quantity",
-        "count": 15
-      },
-      {
-        "name": "Probability Density",
         "count": 15
       },
       {
@@ -67,7 +48,7 @@
         "count": 14
       },
       {
-        "name": "Mathematical Relation",
+        "name": "Probability Density",
         "count": 14
       },
       {
@@ -75,11 +56,19 @@
         "count": 14
       },
       {
-        "name": "Summation Identity",
-        "count": 14
+        "name": "Probability Operator",
+        "count": 13
+      },
+      {
+        "name": "Additive Genetic Variance",
+        "count": 12
       },
       {
         "name": "Additive Matrix Exponentiation",
+        "count": 12
+      },
+      {
+        "name": "Population Size",
         "count": 12
       },
       {
@@ -87,20 +76,32 @@
         "count": 12
       },
       {
-        "name": "Selection Response",
-        "count": 12
+        "name": "Correlation",
+        "count": 11
       },
       {
-        "name": "Variance Relation",
-        "count": 12
+        "name": "Matrix or Vector Quantity",
+        "count": 11
+      },
+      {
+        "name": "Parameter Vector",
+        "count": 10
+      },
+      {
+        "name": "Trait Variance",
+        "count": 10
+      },
+      {
+        "name": "Absolute Fitness",
+        "count": 9
+      },
+      {
+        "name": "Class Trait Value",
+        "count": 9
       },
       {
         "name": "Expectation Operator",
-        "count": 11
-      },
-      {
-        "name": "Population Size",
-        "count": 11
+        "count": 9
       }
     ]
   },

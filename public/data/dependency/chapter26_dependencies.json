@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter26",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_26.1",
@@ -55,7 +55,6 @@
       "context_text": "ndence from population size is not the case for an allele under selection. For additive selection (with fitnesses of 0 : s : 2s) $$ u(p_{0})\\simeq\\frac{1-e^{-4N_{e}sp_{0}}}{1-e^{-4N_{e}s}} $$ (26.2a) $$ \\simeq p_{0}+2N_{e}sp_{0}(1-p_{0})\\quad when\\quad2N_{e}|s|\\leq1 $$ (26.2b)",
       "symbols_used": [
         "N_{e}",
-        "e",
         "h",
         "n",
         "p_{0}",
@@ -309,7 +308,6 @@
         "\\bar{\\imath}",
         "\\bar{\\imath}^{2}",
         "\\kappa",
-        "e",
         "h_{0}^{2}",
         "h_{0}^{4}"
       ],
@@ -330,8 +328,7 @@
         "G",
         "Q_{*\\tau}",
         "\\rho",
-        "\\tau",
-        "i"
+        "\\tau"
       ],
       "symbols_defined": [
         "Q_{*\\tau}"
@@ -484,13 +481,12 @@
       "position": 22,
       "source_position": 34,
       "depth": 0,
-      "context_text": "The variance (and indeed all higher moments) of the total response at the selection limit are easily computed, as, regardless of the value of $ k $, $ \\Delta_{i}(\\infty) $ takes on only two values, $$ \\begin{aligned}\\Delta_{i}(\\infty)&=2a-m_{i}(p_{0})\\quad \\text{with probability }u_{i}(p_{0})\\\\&=0-m_{i}(p_{0})\\quad \\text{with probability }1-u_{i}(p_{0})\\end{aligned} $$ (26.12)",
+      "context_text": "The variance (and indeed all higher moments) of the total response at the selection limit are easily computed, as, regardless of the value of $ k $, $ \\Delta_{i}(\\infty) $ takes on only two values, $$ \\begin{aligned}\\Delta_{i}(\\infty)&=2a-m_{i}(p_{0})\\quad with probability u_{i}(p_{0})\\\\&=\\quad0-m_{i}(p_{0})\\quad with probability1-u_{i}(p_{0})\\end{aligned} $$ (26.12)",
       "symbols_used": [
         "\\Delta_{i}",
         "a",
         "b",
         "h",
-        "i",
         "l",
         "m_{i}",
         "o",
@@ -762,7 +758,6 @@
       "depth": 0,
       "context_text": "rong, under free recombination all favored alleles will be fixed, and the total response becomes $ L_f = 2na(1 - p) $. Noting that $ a = \\sigma_A^* / \\sqrt{2np(1 - p)} $, this can also be restated as $$ L_{f}=2na(1-p)=\\sigma_{A*}\\sqrt{\\frac{2n(1-p)}{p}} $$ (26.19)",
       "symbols_used": [
-        "A",
         "L_{f}",
         "\\sigma_{A*}",
         "a",
@@ -785,9 +780,7 @@
       "depth": 0,
       "context_text": "expressed in terms of standard deviations (here $ \\sigma_{A*} $) above the mean, so that if $ x_{2N} $ is the standardized largest order statistic in a sample of 2N chromosomes, the limit is given by $$ L_{0}=(x_{2N}\\sqrt{2})\\sigma_{A*} $$ (26.20a)",
       "symbols_used": [
-        "A",
         "L_{0}",
-        "N",
         "\\sigma_{A*}",
         "x_{2N}"
       ],
@@ -843,7 +836,6 @@
       "depth": 2,
       "context_text": "hes a value independent of $n$ and $p$, namely, the infinitesimal limit, $L_f = 2N_e\\bar{\\imath}h^* \\sigma_{A^*}$. Thus, with strong selection and a large number of loci, Equation 26.20a implies that $$ L_{f}/L_{0}\\simeq\\frac{2N_{e}\\bar{\\imath}h^{*}\\sigma_{A*}}{\\left(x_{2N}\\sqrt{2}\\right)\\sigma_{A*}}=\\left(\\frac{\\sqrt{2}}{x_{2N}}\\right)N_{e}\\bar{\\imath}h^{*}\\qquad\\mathrm{w h e n}N_{e}\\bar{\\imath}h^{*}>5 $$ (26.20d)",
       "symbols_used": [
-        "A",
         "L_{0}",
         "L_{f}",
         "N_{e}",
@@ -1110,7 +1102,6 @@
       "depth": 5,
       "context_text": "Setting $ \\sigma_{A}^{2}(0)=0 $ gives the additive variance contributed entirely from mutation as $$ \\sigma_{A,m}^{2}(t)\\simeq2N_{e}\\sigma_{m}^{2}\\left[1-\\exp(-t/2N_{e})\\right] $$ (26.28a)",
       "symbols_used": [
-        "A",
         "N_{e}",
         "\\sigma_{A,m}^{2}(t)",
         "\\sigma_{m}^{2}(1-\\exp(-t/2N_{e}))",
@@ -1130,7 +1121,6 @@
       "depth": 5,
       "context_text": "Hence, the rate of response at generation t from mutational input is $$ r_{m}(t)=\\overline{\\imath}\\frac{\\sigma_{A,m}^{2}(t)}{\\sigma_{z}}\\simeq2N_{e}\\overline{\\imath}\\frac{\\sigma_{m}^{2}}{\\sigma_{z}}\\left[1-\\exp(-t/2N_{e})\\right] $$ (26.28b) where we have made the usual assumption that the phenotypic variance, $ \\sigma_z^2 $, does not significantly change over time and that any disequilibrium is ignored. For $ t \\gg 2N_e $, the per-gener",
       "symbols_used": [
-        "A",
         "N_{e}",
         "\\overline{\\imath}",
         "\\sigma_{A,m}^{2}(t)",
@@ -1253,7 +1243,6 @@
         "\\Psi",
         "\\sigma_{A}^{2}(0)",
         "\\sigma_{m}^{2}",
-        "e",
         "h",
         "r",
         "t^{*}",
@@ -1410,8 +1399,7 @@
         "\\alpha^{2}",
         "\\mu_{i}",
         "\\sigma_{m}^{2}",
-        "k",
-        "n"
+        "k"
       ],
       "symbols_defined": [
         "\\sigma_{m}^{2}"
@@ -1609,6 +1597,7 @@
       "symbols_used": [
         "I",
         "\\lambda",
+        "\\mathrm{among-family}",
         "\\mathrm{a}",
         "\\mathrm{f}",
         "\\mathrm{g}",
@@ -1619,6 +1608,7 @@
         "\\mathrm{n}",
         "\\mathrm{o}",
         "\\mathrm{t}",
+        "\\mathrm{within-family}",
         "\\mathrm{w}",
         "\\mathrm{y}",
         "\\overline{z}_{f}",
@@ -1659,7 +1649,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1689,7 +1679,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1719,7 +1709,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6a::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1741,7 +1731,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1784,7 +1774,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_26.6c::N_{e,\\tau}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e,\\tau",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1810,7 +1800,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.7a::t_{FS}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::t_FS",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1832,7 +1822,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1880,7 +1870,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1906,7 +1896,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_26.10a::\\Delta_{i}",
           "canonical_sense_id": "chapter26::basic-theory::\\Delta_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1932,7 +1922,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_26.11a::\\Delta_{i}",
           "canonical_sense_id": "chapter26::basic-theory::\\Delta_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1954,7 +1944,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_26.11b::\\Delta_{i}",
           "canonical_sense_id": "chapter26::basic-theory::\\Delta_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1980,7 +1970,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_26.12::\\Delta_{i}",
           "canonical_sense_id": "chapter26::basic-theory::\\Delta_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2006,7 +1996,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2028,7 +2018,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2050,7 +2040,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2067,7 +2057,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2089,7 +2079,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2106,7 +2096,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2128,7 +2118,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2150,7 +2140,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2167,7 +2157,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2189,7 +2179,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2206,7 +2196,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_26.14a::\\Delta_{i}",
           "canonical_sense_id": "chapter26::robertson-s-theory-of-selection-limits::\\Delta_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2228,7 +2218,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2250,7 +2240,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2267,7 +2257,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2289,7 +2279,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2341,7 +2331,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.20a::L_{0}",
           "canonical_sense_id": "chapter26::the-effects-of-linkage-on-the-selection-limit::L_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2358,7 +2348,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.19::L_{f}",
           "canonical_sense_id": "chapter26::the-effects-of-linkage-on-the-selection-limit::L_f",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2384,7 +2374,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.20a::L_{0}",
           "canonical_sense_id": "chapter26::the-effects-of-linkage-on-the-selection-limit::L_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2401,7 +2391,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.19::L_{f}",
           "canonical_sense_id": "chapter26::the-effects-of-linkage-on-the-selection-limit::L_f",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2418,7 +2408,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2440,7 +2430,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_26.17::t_{0.5}",
           "canonical_sense_id": "chapter26::robertson-s-theory-of-selection-limits::t_0.5",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2462,7 +2452,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.20a::L_{0}",
           "canonical_sense_id": "chapter26::the-effects-of-linkage-on-the-selection-limit::L_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2479,7 +2469,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2501,7 +2491,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.20a::L_{0}",
           "canonical_sense_id": "chapter26::the-effects-of-linkage-on-the-selection-limit::L_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2518,7 +2508,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.6b::N_{e}",
           "canonical_sense_id": "chapter26::the-expected-reduction-in-n-e-from-directional-selection::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2540,7 +2530,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2566,7 +2556,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2618,7 +2608,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_26.25a::u_{N_{0}}",
           "canonical_sense_id": "chapter26::founder-effects-and-population-bottlenecks::u_{N_0}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2734,7 +2724,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2756,7 +2746,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2778,7 +2768,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2800,7 +2790,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2822,7 +2812,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2839,7 +2829,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2856,7 +2846,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.29::r_{m}",
           "canonical_sense_id": "chapter26::results-for-the-infinitesimal-model::r_m",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2878,7 +2868,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2895,7 +2885,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.30a::R_{m}",
           "canonical_sense_id": "chapter26::results-for-the-infinitesimal-model::R_m",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2912,7 +2902,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2934,7 +2924,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2951,7 +2941,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2973,7 +2963,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2995,7 +2985,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3043,7 +3033,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3069,7 +3059,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3095,7 +3085,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_26.34a::\\sigma_{m}^{2}",
           "canonical_sense_id": "chapter26::expected-asymptotic-response-under-more-general-conditions::\\sigma_m^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3117,7 +3107,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_26.34b::\\sigma_{m}^{2}",
           "canonical_sense_id": "chapter26::expected-asymptotic-response-under-more-general-conditions::\\sigma_m^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3139,7 +3129,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3156,7 +3146,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3173,7 +3163,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.33a::r_{m}",
           "canonical_sense_id": "chapter26::expected-asymptotic-response-under-more-general-conditions::r_m",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3195,7 +3185,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3212,7 +3202,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_26.34c::\\sigma_{m}^{2}",
           "canonical_sense_id": "chapter26::expected-asymptotic-response-under-more-general-conditions::\\sigma_m^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3229,7 +3219,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3246,7 +3236,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3263,7 +3253,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.33a::r_{m}",
           "canonical_sense_id": "chapter26::expected-asymptotic-response-under-more-general-conditions::r_m",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3285,7 +3275,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3302,7 +3292,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.33a::r_{m}",
           "canonical_sense_id": "chapter26::expected-asymptotic-response-under-more-general-conditions::r_m",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3324,7 +3314,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3341,7 +3331,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.33a::r_{m}",
           "canonical_sense_id": "chapter26::expected-asymptotic-response-under-more-general-conditions::r_m",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3367,7 +3357,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_26.22::N_{e}",
           "canonical_sense_id": "chapter26::optimal-selection-intensities-for-maximizing-long-term-response::N_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4092,420 +4082,5 @@
       "confidence": 0.9
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_26.20a",
-      "symbol": "N",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.20c",
-      "symbol": "N",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.21a",
-      "symbol": "L_{\\ell}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.19",
-          "chapter_id": "chapter26",
-          "via_symbol": "L_{f}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.20a",
-          "chapter_id": "chapter26",
-          "via_symbol": "L_{0}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.21b",
-      "symbol": "L_{\\ell}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.19",
-          "chapter_id": "chapter26",
-          "via_symbol": "L_{f}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.20a",
-          "chapter_id": "chapter26",
-          "via_symbol": "L_{0}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.23",
-      "symbol": "N",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.22",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.24a",
-      "symbol": "N_{0}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.22",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.24b",
-      "symbol": "N_{01}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.22",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.25a",
-      "symbol": "N_{0}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.22",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.25b",
-      "symbol": "N_{0}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.22",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.26a",
-      "symbol": "N_{FS}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.22",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_26.26b",
-      "symbol": "N_{f}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.22",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

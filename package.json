@@ -2,7 +2,25 @@
   "name": "knowstellation",
   "version": "0.1.0",
   "private": true,
+  "description": "Navigable knowledge constellations for textbooks and academic papers — research project at BIMSA School of Mathematics and Artificial Intelligence.",
+  "license": "MIT",
+  "homepage": "https://knowstellation.13260051624.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yizhibanmashou/Knowstellation.git"
+  },
+  "keywords": [
+    "knowledge-graph",
+    "mathematical-formulas",
+    "population-genetics",
+    "scientific-visualization",
+    "react",
+    "threejs"
+  ],
   "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "sync:data": "node scripts/sync-frontend-data.mjs",
     "concept:graph": "node scripts/generate-concept-graph.mjs && node scripts/build-concept-search-index.mjs",
@@ -23,13 +41,17 @@
     "concept:review:apply": "node scripts/apply-concept-review-patch.mjs",
     "concept:review:dev": "node tools/concept-review/server.mjs",
     "release:audit": "node scripts/audit-product-release.mjs",
-    "release:check": "npm run concept:graph && npm run sync:data && npm run release:audit && npm run test:node && npm run build && npm run test:e2e && npm run test:python",
+    "security:audit": "node scripts/audit-production-dependencies.mjs",
+    "lint": "eslint src vite.config.ts api scripts/audit-production-dependencies.mjs scripts/run-concept-llm-batches.mjs test e2e --max-warnings=0",
+    "release:check": "npm run concept:graph && npm run sync:data && npm run audit:graph && npm run concept:graph:audit && npm run release:audit && npm run security:audit && npm run lint && npm run test:node && npm run build && npm run test:e2e && npm run test:python",
     "llm:cache": "node scripts/generate-llm-cache.mjs",
     "images:storylines": "node scripts/optimize-storyline-images.mjs",
     "symbol-sense": "node scripts/symbol_sense/cli.mjs",
     "audit:graph": "python scripts/audit_dependency_graph.py",
-    "test:node": "node --test test\\*.test.ts",
+    "pretest:node": "node scripts/ensure-concept-review.mjs",
+    "test:node": "tsx --test test/*.test.ts",
     "test:python": "node scripts/run-python-tests.mjs",
+    "test:e2e:install": "playwright install chromium",
     "test:e2e": "playwright test",
     "dev": "vite --host 127.0.0.1",
     "build": "npm run images:storylines && tsc -b && vite build",
@@ -42,11 +64,12 @@
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.28.0",
+    "react-router-dom": "7.18.1",
     "three": "^0.171.0",
     "zustand": "^5.0.2"
   },
   "devDependencies": {
+    "@eslint/js": "10.0.1",
     "@playwright/test": "^1.60.0",
     "@types/katex": "^0.16.7",
     "@types/node": "^22.10.2",
@@ -55,10 +78,16 @@
     "@types/three": "^0.184.1",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
-    "postcss": "^8.4.49",
-    "sharp": "^0.33.5",
+    "eslint": "10.8.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.3",
+    "globals": "^17.3.0",
+    "postcss": "8.5.23",
+    "sharp": "0.35.3",
     "tailwindcss": "^3.4.17",
+    "tsx": "^4.23.0",
     "typescript": "^5.7.2",
+    "typescript-eslint": "8.65.0",
     "vite": "^6.0.3"
   }
 }

@@ -23,6 +23,8 @@ test('build-concept-search-index keeps one searchable entry per view with canoni
         conceptView('concept_one', 'formula_1', 'Formula 1', 'N_{1}', 'Population Size'),
         conceptView('concept_two', 'formula_2', 'Formula 2', 'N_{2}', 'Population Size'),
         conceptView('concept_three', 'formula_3', 'Formula 3', 'H', 'Heterozygosity'),
+        conceptView('concept_wright_fisher', 'formula_4', 'Formula 4', 'P_{ij}', 'Wright-Fisher Transition Probability'),
+        conceptView('concept_right_parser_token', 'formula_5', 'Formula 5', 'right', 'right'),
       ],
     }),
     'utf8',
@@ -55,6 +57,8 @@ test('build-concept-search-index keeps one searchable entry per view with canoni
     assert.ok(populationItems.every((item: { viewOccurrenceCount?: number }) => item.viewOccurrenceCount === 1));
     assert.deepEqual(populationItems[0].relatedFormulaLabels, ['Formula 1', 'Formula 2']);
     assert.equal(index.items.filter((item: { title: string }) => item.title === 'Population Size').length, 2);
+    assert.equal(index.items.some((item: { title: string }) => item.title === 'Wright-Fisher Transition Probability'), true);
+    assert.equal(index.items.some((item: { title: string }) => item.title === 'right'), false);
 
     const navEntries = index.chapters[0].concept_navigation.filter((entry: { canonical_concept_id?: string }) => entry.canonical_concept_id === 'canonical_population_size');
     assert.equal(navEntries.length, 2);

@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter17",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_17.1a",
@@ -36,7 +36,6 @@
       "depth": 0,
       "context_text": "tation (to avoid confusion, in this chapter we will use roman E for expectation and italic E for environmental values), the population environmental variance is the average of the $ \\sigma_{i}^{2} $, $$ \\sigma_{E}^{2}=\\mathrm{E}[\\sigma_{i}^{2}] $$ (17.1b)",
       "symbols_used": [
-        "\\mathrm{E}",
         "\\sigma_{E}^{2}",
         "\\sigma_{i}^{2}"
       ],
@@ -269,7 +268,6 @@
       "context_text": "ease $ A_v $ can eventually result in this constraint being violated, which generates a negative variance. Under the additive model, the mean population value for the environmental variance is simply $$ \\sigma_{E}^{2}=\\mathrm{E}\\left(\\sigma_{e}^{2}+A_{v}\\right)=\\sigma_{e}^{2}+\\mu_{A_{v}} $$ (17.4c)",
       "symbols_used": [
         "A_{v}",
-        "\\mathrm{E}",
         "\\mu_{A_{v}}",
         "\\sigma_{E}^{2}",
         "\\sigma_{e}^{2}"
@@ -549,7 +547,6 @@
         "A_{m}",
         "A_{v}",
         "W",
-        "\\mathrm{E}",
         "e",
         "s"
       ],
@@ -616,7 +613,6 @@
         "\\bar{\\imath}",
         "\\sigma_{z}^{2}",
         "h_{v}^{2}",
-        "p",
         "x_{[1-p]}"
       ],
       "symbols_defined": [
@@ -1509,6 +1505,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_17.1b",
@@ -1559,6 +1559,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_17.1b",
@@ -1617,6 +1621,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_17.1b",

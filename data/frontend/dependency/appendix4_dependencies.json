@@ -1,7 +1,7 @@
 {
   "chapter_id": "appendix4",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_A4.1",
@@ -77,7 +77,6 @@
       "symbols_used": [
         "Z_{i}",
         "Z_{w}",
-        "k",
         "w_{i}",
         "w_{i}^{2}"
       ],
@@ -98,8 +97,7 @@
       "context_text": "The probability of not making any Type-I errors (false positives) over n independent tests, each at level $ \\alpha $, is $ (1 - \\alpha)^n $. Hence, the probability, $ \\pi $, of having at least one false positive over the entire collection is simply one minus this or",
       "symbols_used": [
         "\\alpha",
-        "\\pi",
-        "n"
+        "\\pi"
       ],
       "symbols_defined": [
         "\\pi"
@@ -118,8 +116,7 @@
       "context_text": "If we solve for the $ \\alpha $ value required for each test,",
       "symbols_used": [
         "\\alpha",
-        "\\pi",
-        "n"
+        "\\pi"
       ],
       "symbols_defined": [
         "\\alpha"
@@ -226,16 +223,13 @@
       "context_text": "Li and Ji (2005) noted that Cheverud's method often returns an overly large value of $ n_e $ (and therefore, less power), especially when used with a large number of moderately correlated tests. While Cheverud's approach considered the two extreme cases (n vs. 1 independent test), Li and Ji noted that a set of c identical tests will result in an eigenvalue of c > 1, while tests that are only partially correlated with others will generate eigenvalues values < 1. Hence, they partitioned an eigenvalue into two parts, its integer value and the remainder, where the integer part implies identical tests (and hence is counted as contributing one independent test), while the remainder represents partial correlations. Hence, if an eigensequence is 4.1, 3.5, 1, 0.5, 0.1,..., then the first three eigenvalues correspond to independent tests, and with the total of their non-integer residuals (0.1 + 0.5 + 0.5 + 0.1 = 1.2) adding one additional test, giving (for this part of the sequence) an effective number of four independent tests. Formally, the Li-Ji method is coded as where the indicator function $ I(x \\geq 1) $ returns a value of one when $ x \\geq 1 $, and otherwise returns a value of zero. Hence, the first sum in Equation A4.5b is the number of eigenvalues of C that are $ \\geq 1 $. The floor[x] function in the second term corresponds to the largest integer $ \\leq x $, so the second sum is all of the remainder terms (the effects of partial correlations among tests). Additional corrections for dealing with correlated tests have been proposed (e.g., Owen 2005; Efron 2007; Leek and Storey 2007, 2008; Li et al. 2012).",
       "symbols_used": [
         "I",
-        "N",
         "\\lambda_{i}",
-        "\\mathrm{f}",
-        "\\mathrm{l}",
-        "\\mathrm{o}",
-        "\\mathrm{r}",
-        "e",
+        "\\mathrm{floor}",
         "n_{e,Li-Ji}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "n_{e,Li-Ji}"
+      ]
     },
     {
       "id": "formula_A4.12",
@@ -251,16 +245,7 @@
       "symbols_used": [
         "\\alpha",
         "\\alpha^{j}",
-        "\\mathsf{a}",
-        "\\mathsf{e}",
-        "\\mathsf{f}",
-        "\\mathsf{i}",
-        "\\mathsf{l}",
-        "\\mathsf{o}",
-        "\\mathsf{p}",
-        "\\mathsf{s}",
-        "\\mathsf{t}",
-        "\\mathsf{v}",
+        "\\mathsf{falsepositives}",
         "j",
         "n"
       ],
@@ -279,16 +264,7 @@
       "context_text": "For n large and $ \\alpha $ small, this is closely approximated by the Poisson distribution, with Poisson parameter $ n\\alpha $ (the expected number of false positives), yielding",
       "symbols_used": [
         "\\alpha",
-        "\\mathsf{a}",
-        "\\mathsf{e}",
-        "\\mathsf{f}",
-        "\\mathsf{i}",
-        "\\mathsf{l}",
-        "\\mathsf{o}",
-        "\\mathsf{p}",
-        "\\mathsf{s}",
-        "\\mathsf{t}",
-        "\\mathsf{v}",
+        "\\mathsf{falsepositives}",
         "e^{-n\\alpha}",
         "j",
         "n"
@@ -539,7 +515,6 @@
       "context_text": "Allison et al. (2002) suggested fitting the actual shape by using the data to obtain ML estimates of a and b, as well as our desired parameter, the fraction of true nulls, $ \\pi_{0} $. The resulting likelihood function for a single p value becomes with the resulting total likelihood over the n sampled p values (from independent tests) calculated by",
       "symbols_used": [
         "\\mathbf{p}",
-        "n",
         "p_{i}"
       ],
       "symbols_defined": [
@@ -559,11 +534,7 @@
       "context_text": "Another way to see the distinction between the false-positive rate and the false-discovery rate is to consider them as probability statements for a single test involving hypothesis i. For the FDR, we condition on the test as being significant, whereas for the false-positive rate, we condition on the hypothesis being null",
       "symbols_used": [
         "\\delta",
-        "\\mathrm{D}",
-        "\\mathrm{F}",
-        "\\mathrm{P}",
-        "\\mathrm{R}",
-        "\\mathrm{r}",
+        "\\mathrm{FDR}",
         "a",
         "c",
         "d",
@@ -579,7 +550,9 @@
         "u",
         "y"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mathrm{FDR}"
+      ]
     },
     {
       "id": "formula_A4.24",
@@ -594,10 +567,7 @@
       "context_text": "Another way to see the distinction between the false-positive rate and the false-discovery rate is to consider them as probability statements for a single test involving hypothesis i. For the FDR, we condition on the test as being significant, whereas for the false-positive rate, we condition on the hypothesis being null",
       "symbols_used": [
         "\\alpha",
-        "\\mathrm{F}",
-        "\\mathrm{P}",
-        "\\mathrm{R}",
-        "\\mathrm{r}",
+        "\\mathrm{FPR}",
         "a",
         "c",
         "d",
@@ -613,7 +583,9 @@
         "u",
         "y"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mathrm{FPR}"
+      ]
     },
     {
       "id": "formula_A4.25",
@@ -981,21 +953,14 @@
       "depth": 0,
       "context_text": "Under a mixture-model setting (e.g., Equation A4.10), the false-discovery rate for a given a significance threshold ($ \\tau $) is simply the fraction of all true positives that are declared significant divided by the fraction of all tests that are declared significant (i.e., those tests for which $ p \\leq \\tau $). This can be estimated directly from the parameters of the mixture distribution, where cdf denotes the cumulative distribution function, with where $ \\phi_{U} $ is the uniform distribution under the null and $ \\phi_{A} $ is the distribution of p values under the alternative (for example, a fitted beta).",
       "symbols_used": [
-        "A",
-        "U",
-        "\\mathrm{D}",
-        "\\mathrm{F}",
-        "\\mathrm{R}",
-        "\\mathrm{c}",
-        "\\mathrm{d}",
-        "\\mathrm{f}",
+        "\\mathrm{FDR}",
+        "\\mathrm{cdf}_{A}",
+        "\\mathrm{cdf}_{U}",
         "\\pi_{0}",
         "\\tau"
       ],
       "symbols_defined": [
-        "\\mathrm{D}",
-        "\\mathrm{F}",
-        "\\mathrm{R}"
+        "\\mathrm{FDR}"
       ]
     },
     {
@@ -1085,9 +1050,7 @@
       "symbols_used": [
         "T_{i}",
         "\\overline{z}_{i,c}",
-        "\\overline{z}_{i,t}",
-        "c",
-        "t"
+        "\\overline{z}_{i,t}"
       ],
       "symbols_defined": [
         "T_{i}"
@@ -1102,12 +1065,11 @@
       "subsection": "Standardizing Effect Sizes",
       "position": 44,
       "source_position": 44,
-      "depth": 4,
+      "depth": 1,
       "context_text": "Several slightly different standardizations exist in the literature for this case; they are of the form where $ s_{i,p} $ is the pooled standard error for study i. Different standardizations arise from slightly different estimates of this pooled standard error. Cohen's d statistic uses Equation A4.26b with",
       "symbols_used": [
         "D_{i}",
         "T_{i}",
-        "p",
         "s_{i,p}"
       ],
       "symbols_defined": [
@@ -1123,20 +1085,18 @@
       "subsection": "Standardizing Effect Sizes",
       "position": 45,
       "source_position": 45,
-      "depth": 4,
+      "depth": 0,
       "context_text": "Several slightly different standardizations exist in the literature for this case; they are of the form where $ s_{i,p} $ is the pooled standard error for study i. Different standardizations arise from slightly different estimates of this pooled standard error. Cohen's d statistic uses Equation A4.26b with",
       "symbols_used": [
-        "c",
-        "i",
         "n_{i,c}",
         "n_{i,t}",
-        "p",
         "s_{i,c}^{2}",
         "s_{i,p}^{2}",
-        "s_{i,t}^{2}",
-        "t"
+        "s_{i,t}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "s_{i,p}^{2}"
+      ]
     },
     {
       "id": "formula_A4.47",
@@ -1147,21 +1107,18 @@
       "subsection": "Standardizing Effect Sizes",
       "position": 46,
       "source_position": 46,
-      "depth": 4,
+      "depth": 1,
       "context_text": "Another common standardization in the literature is Hedge's g, which uses which is the unbiased OLS estimate (and hence the REML estimate) of the pooled standard error. One further correction is often applied to $ g_i $, in that the ratio given by Equation A4.28a is a biased estimator of $ (\\mu_t - \\mu_c)/\\sigma_p $, which can be adjusted by using",
       "symbols_used": [
         "\\overline{z}_{i,c}",
         "\\overline{z}_{i,t}",
-        "c",
         "g_{i}",
         "n_{i,c}",
         "n_{i,t}",
-        "p",
         "s_{i,c}^{2}",
         "s_{i,p}",
         "s_{i,p}^{2}",
-        "s_{i,t}^{2}",
-        "t"
+        "s_{i,t}^{2}"
       ],
       "symbols_defined": [
         "g_{i}"
@@ -1176,14 +1133,12 @@
       "subsection": "Standardizing Effect Sizes",
       "position": 47,
       "source_position": 47,
-      "depth": 5,
+      "depth": 2,
       "context_text": "Another common standardization in the literature is Hedge's g, which uses which is the unbiased OLS estimate (and hence the REML estimate) of the pooled standard error. One further correction is often applied to $ g_i $, in that the ratio given by Equation A4.28a is a biased estimator of $ (\\mu_t - \\mu_c)/\\sigma_p $, which can be adjusted by using",
       "symbols_used": [
-        "c",
         "g_{i}",
         "n_{i,c}",
-        "n_{i,t}",
-        "t"
+        "n_{i,t}"
       ],
       "symbols_defined": []
     },
@@ -1225,7 +1180,9 @@
         "s_{i}^{2}",
         "z_{i,r}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "z_{i,r}"
+      ]
     },
     {
       "id": "formula_A4.51",
@@ -1282,7 +1239,6 @@
       "symbols_used": [
         "T_{i}",
         "\\overline{T}",
-        "k",
         "s_{i}^{2}",
         "w_{i}"
       ],
@@ -1302,7 +1258,6 @@
       "depth": 0,
       "context_text": "In other words, we use a weighted average, with each study weighted by its precision (studies with smaller standard errors receive larger weights). The meta-analysis standard error, $ s_{\\overline{T}} $, for the global estimate, $ \\overline{T} $, is",
       "symbols_used": [
-        "k",
         "s_{T}^{2}",
         "w_{i}"
       ],
@@ -1346,7 +1301,6 @@
         "Q",
         "T_{i}",
         "\\overline{T}",
-        "k",
         "s_{i}^{2}"
       ],
       "symbols_defined": [
@@ -1369,8 +1323,7 @@
         "T_{i}",
         "\\theta",
         "b_{j}",
-        "e_{i}",
-        "m"
+        "e_{i}"
       ],
       "symbols_defined": [
         "T_{i}"
@@ -1480,7 +1433,6 @@
         "\\mu",
         "b_{j}",
         "e_{i}",
-        "m",
         "u_{i}"
       ],
       "symbols_defined": [
@@ -1545,15 +1497,11 @@
       "subsection": "Bias When Estimating Magnitudes",
       "position": 64,
       "source_position": 64,
-      "depth": 1,
+      "depth": 0,
       "context_text": "Finally, consider a random-effects setting, in which the parameter of interest, $\\theta_{ii}$ in a given study (i) is drawn from normal distribution with a mean of $\\mu$ and a variance of $\\sigma_{\\mu}^{2}$, so $\\theta_{i} \\sim N(\\mu, \\sigma_{\\mu}^{2})$. Suppose we assume the observed effect, $T_{i}$, for this study is also normal, but with an additional sampling error, $\\sigma_{e}^{2}$, so that $T_{i} \\sim N(\\mu, \\sigma_{u}^{2} + \\sigma_{e}^{2})$. This additional variance has no effect on our estimate of the desired mean, $\\mu$, as $E[T_{i}] = \\mu$. However, in many setting in quantitative genetics (as well as ecology and evolution), our interest may be in the absolute magnitude, $|\\theta|$, of the effect, rather than its mean value. An important example of this type of inquiry is the estimation of the average strength of selection, $|\\beta|$, on a trait (Chapters 29 and 30). As noted by Hereford et al. (2004) and Morrissey (2016), $E[|T|] > E[\\|\\theta\\|]$ when $\\sigma_{e}^{2} > 0$, which will result in an overestimate of the expected absolute value of the effect. In particular, if $\\mu = 0$, then (Example A4.11), which yields a relative error of which can be a significant overestimation of the average magnitude of an effect if the error variance is large relative to the effect variance ([[SEE_FIGURE:A4.8]]). Morrissey (2016) presented several additional examples where the concern of a meta-analysis is in some measure of dispersion about a mean, in which case the error variance associated with using an estimate $ (T_i) $ will result in an upwardly biased estimator. Morrissey showed how the use of appropriate mixed models helps to resolve this concern.",
       "symbols_used": [
         "T",
-        "\\mathrm{e}",
-        "\\mathrm{h}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{w}",
+        "\\mathrm{while}",
         "\\pi",
         "\\sigma_{e}^{2}",
         "\\sigma_{u}",
@@ -2366,23 +2314,6 @@
           "review_note": "Nearest upstream formula match."
         },
         {
-          "type": "formula",
-          "target_id": "formula_A4.21",
-          "via_symbol": "p",
-          "relation": "defines_symbol",
-          "reason": "p defined by nearest upstream formula in appendix4",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "p",
-          "symbol_role": "variable",
-          "sense_id": "formula_A4.21::p",
-          "canonical_sense_id": "appendix4::estimating-n-0-mixture-models::p",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
           "type": "variable_definition",
           "target_id": null,
           "via_symbol": "s_{i,p}",
@@ -2407,64 +2338,25 @@
     },
     {
       "dependent_id": "formula_A4.46",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_A4.21",
-          "via_symbol": "p",
-          "relation": "defines_symbol",
-          "reason": "p defined by nearest upstream formula in appendix4",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "p",
-          "symbol_role": "variable",
-          "sense_id": "formula_A4.21::p",
-          "canonical_sense_id": "appendix4::estimating-n-0-mixture-models::p",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "variable_definition",
-          "target_id": null,
-          "via_symbol": "s_{i,p}^{2}",
-          "relation": "text_definition",
-          "reason": "s_{i,p}^{2} is explained in nearby text",
-          "confidence": 0.55,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "text_definition",
-          "canonical_symbol": "s_i,p^2",
-          "symbol_role": "symbol",
-          "sense_id": null,
-          "canonical_sense_id": null,
-          "edge_weight": 0.65,
-          "review_note": "nearby_text:where_definition",
-          "definition": "the pooled standard error",
-          "meaning": "the pooled standard error",
-          "source_excerpt": "the pooled standard error",
-          "source_chunk_id": "appendix4_027"
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_A4.47",
       "prerequisites": [
         {
           "type": "formula",
-          "target_id": "formula_A4.21",
-          "via_symbol": "p",
+          "target_id": "formula_A4.46",
+          "via_symbol": "s_{i,p}^{2}",
           "relation": "defines_symbol",
-          "reason": "p defined by nearest upstream formula in appendix4",
+          "reason": "s_{i,p}^{2} defined by nearest upstream formula in appendix4",
           "confidence": 0.84,
           "cross_chapter": false,
           "edge_status": "accepted",
           "edge_evidence": "exact_match",
-          "canonical_symbol": "p",
-          "symbol_role": "variable",
-          "sense_id": "formula_A4.21::p",
-          "canonical_sense_id": "appendix4::estimating-n-0-mixture-models::p",
+          "canonical_symbol": "s_i,p^2",
+          "symbol_role": "symbol",
+          "sense_id": "formula_A4.46::s_{i,p}^{2}",
+          "canonical_sense_id": "appendix4::standardizing-effect-sizes::s_i,p^2",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
         }
@@ -2744,25 +2636,7 @@
     },
     {
       "dependent_id": "formula_A4.65",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_A4.59",
-          "via_symbol": "\\mathrm{w}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{w} defined by nearest upstream formula in appendix4",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "w",
-          "symbol_role": "symbol",
-          "sense_id": "formula_A4.59::w_{i}",
-          "canonical_sense_id": "appendix4::fixed-effects-random-effects-and-mixed-model-meta-analysis::w_i",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_A4.66",
@@ -2827,6 +2701,12 @@
     "canonical:n_e,Cheverud": [
       "formula_A4.10::n_{e,Cheverud}"
     ],
+    "n_{e,Li-Ji}": [
+      "formula_A4.11::n_{e,Li-Ji}"
+    ],
+    "canonical:n_e,Li-Ji": [
+      "formula_A4.11::n_{e,Li-Ji}"
+    ],
     "\\phi_{u}": [
       "formula_A4.14::\\phi_{u}"
     ],
@@ -2857,6 +2737,20 @@
     ],
     "\\mathbf{p}": [
       "formula_A4.22::\\mathbf{p}"
+    ],
+    "\\mathrm{FDR}": [
+      "formula_A4.23::\\mathrm{FDR}",
+      "formula_A4.40::\\mathrm{FDR}"
+    ],
+    "canonical:FDR": [
+      "formula_A4.23::\\mathrm{FDR}",
+      "formula_A4.40::\\mathrm{FDR}"
+    ],
+    "\\mathrm{FPR}": [
+      "formula_A4.24::\\mathrm{FPR}"
+    ],
+    "canonical:FPR": [
+      "formula_A4.24::\\mathrm{FPR}"
     ],
     "\\widehat{\\delta}_{k}": [
       "formula_A4.34::\\widehat{\\delta}_{k}"
@@ -2893,24 +2787,6 @@
     ],
     "canonical:\\hat{R}": [
       "formula_A4.39::\\widehat{R}"
-    ],
-    "\\mathrm{D}": [
-      "formula_A4.40::\\mathrm{D}"
-    ],
-    "canonical:D": [
-      "formula_A4.40::\\mathrm{D}"
-    ],
-    "\\mathrm{F}": [
-      "formula_A4.40::\\mathrm{F}"
-    ],
-    "canonical:F": [
-      "formula_A4.40::\\mathrm{F}"
-    ],
-    "\\mathrm{R}": [
-      "formula_A4.40::\\mathrm{R}"
-    ],
-    "canonical:R": [
-      "formula_A4.40::\\mathrm{R}"
     ],
     "\\mathbf{c}": [
       "formula_A4.41::\\mathbf{c}"
@@ -2952,6 +2828,12 @@
     "canonical:D_i": [
       "formula_A4.45::D_{i}"
     ],
+    "s_{i,p}^{2}": [
+      "formula_A4.46::s_{i,p}^{2}"
+    ],
+    "canonical:s_i,p^2": [
+      "formula_A4.46::s_{i,p}^{2}"
+    ],
     "g_{i}": [
       "formula_A4.47::g_{i}"
     ],
@@ -2963,6 +2845,12 @@
     ],
     "canonical:r_i^*": [
       "formula_A4.49::r_{i}^{*}"
+    ],
+    "z_{i,r}": [
+      "formula_A4.50::z_{i,r}"
+    ],
+    "canonical:z_i,r": [
+      "formula_A4.50::z_{i,r}"
     ],
     "r": [
       "formula_A4.51::r"
@@ -3023,49 +2911,15 @@
   },
   "symbol_sense_clusters": [
     {
-      "canonical_sense_id": "appendix4::a-slightly-more-formal-derivation-of-the-estimated-fdr::D",
-      "canonical_symbol": "D",
-      "symbol": "\\mathrm{D}",
+      "canonical_sense_id": "appendix4::a-slightly-more-formal-derivation-of-the-estimated-fdr::FDR",
+      "canonical_symbol": "FDR",
+      "symbol": "\\mathrm{FDR}",
       "chapter_id": "appendix4",
       "subsection": "A (Slightly More) Formal Derivation of the Estimated FDR",
-      "representative_sense_id": "formula_A4.40::\\mathrm{D}",
+      "representative_sense_id": "formula_A4.40::\\mathrm{FDR}",
       "representative_formula_id": "formula_A4.40",
       "member_sense_ids": [
-        "formula_A4.40::\\mathrm{D}"
-      ],
-      "member_formula_ids": [
-        "formula_A4.40"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "appendix4::a-slightly-more-formal-derivation-of-the-estimated-fdr::F",
-      "canonical_symbol": "F",
-      "symbol": "\\mathrm{F}",
-      "chapter_id": "appendix4",
-      "subsection": "A (Slightly More) Formal Derivation of the Estimated FDR",
-      "representative_sense_id": "formula_A4.40::\\mathrm{F}",
-      "representative_formula_id": "formula_A4.40",
-      "member_sense_ids": [
-        "formula_A4.40::\\mathrm{F}"
-      ],
-      "member_formula_ids": [
-        "formula_A4.40"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "appendix4::a-slightly-more-formal-derivation-of-the-estimated-fdr::R",
-      "canonical_symbol": "R",
-      "symbol": "\\mathrm{R}",
-      "chapter_id": "appendix4",
-      "subsection": "A (Slightly More) Formal Derivation of the Estimated FDR",
-      "representative_sense_id": "formula_A4.40::\\mathrm{R}",
-      "representative_formula_id": "formula_A4.40",
-      "member_sense_ids": [
-        "formula_A4.40::\\mathrm{R}"
+        "formula_A4.40::\\mathrm{FDR}"
       ],
       "member_formula_ids": [
         "formula_A4.40"
@@ -3227,6 +3081,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "appendix4::cheverud-s-method-and-other-approach-for-dealing-with-dependence::n_e,Li-Ji",
+      "canonical_symbol": "n_e,Li-Ji",
+      "symbol": "n_{e,Li-Ji}",
+      "chapter_id": "appendix4",
+      "subsection": "Cheverud's Method and Other Approach for Dealing with Dependence",
+      "representative_sense_id": "formula_A4.11::n_{e,Li-Ji}",
+      "representative_formula_id": "formula_A4.11",
+      "member_sense_ids": [
+        "formula_A4.11::n_{e,Li-Ji}"
+      ],
+      "member_formula_ids": [
+        "formula_A4.11"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "appendix4::estimating-n-0-mixture-models::\\phi_A",
       "canonical_symbol": "\\phi_A",
       "symbol": "\\phi_{A}",
@@ -3313,6 +3184,40 @@
       ],
       "member_formula_ids": [
         "formula_A4.14"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "appendix4::fdr-the-false-discovery-rate::FDR",
+      "canonical_symbol": "FDR",
+      "symbol": "\\mathrm{FDR}",
+      "chapter_id": "appendix4",
+      "subsection": "FDR: THE FALSE-DISCOVERY RATE",
+      "representative_sense_id": "formula_A4.23::\\mathrm{FDR}",
+      "representative_formula_id": "formula_A4.23",
+      "member_sense_ids": [
+        "formula_A4.23::\\mathrm{FDR}"
+      ],
+      "member_formula_ids": [
+        "formula_A4.23"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "appendix4::fdr-the-false-discovery-rate::FPR",
+      "canonical_symbol": "FPR",
+      "symbol": "\\mathrm{FPR}",
+      "chapter_id": "appendix4",
+      "subsection": "FDR: THE FALSE-DISCOVERY RATE",
+      "representative_sense_id": "formula_A4.24::\\mathrm{FPR}",
+      "representative_formula_id": "formula_A4.24",
+      "member_sense_ids": [
+        "formula_A4.24::\\mathrm{FPR}"
+      ],
+      "member_formula_ids": [
+        "formula_A4.24"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -3655,6 +3560,40 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "appendix4::standardizing-effect-sizes::s_i,p^2",
+      "canonical_symbol": "s_i,p^2",
+      "symbol": "s_{i,p}^{2}",
+      "chapter_id": "appendix4",
+      "subsection": "Standardizing Effect Sizes",
+      "representative_sense_id": "formula_A4.46::s_{i,p}^{2}",
+      "representative_formula_id": "formula_A4.46",
+      "member_sense_ids": [
+        "formula_A4.46::s_{i,p}^{2}"
+      ],
+      "member_formula_ids": [
+        "formula_A4.46"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "appendix4::standardizing-effect-sizes::z_i,r",
+      "canonical_symbol": "z_i,r",
+      "symbol": "z_{i,r}",
+      "chapter_id": "appendix4",
+      "subsection": "Standardizing Effect Sizes",
+      "representative_sense_id": "formula_A4.50::z_{i,r}",
+      "representative_formula_id": "formula_A4.50",
+      "member_sense_ids": [
+        "formula_A4.50::z_{i,r}"
+      ],
+      "member_formula_ids": [
+        "formula_A4.50"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "appendix4::stouffer-s-z-score::Z_s",
       "canonical_symbol": "Z_s",
       "symbol": "Z_{s}",
@@ -3731,6 +3670,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A4.17",
@@ -3765,6 +3708,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A4.17",
@@ -3799,6 +3746,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A4.17",
@@ -3833,6 +3784,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A4.17",
@@ -3867,6 +3822,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A4.17",
@@ -3901,6 +3860,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A4.17",
@@ -3935,6 +3898,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A4.14",
@@ -3955,12 +3922,38 @@
       ]
     },
     {
+      "dependent_id": "formula_A4.47",
+      "symbol": "s_{i,p}",
+      "family_key": "s,p",
+      "reason": "family-only symbol match; requires semantic review before entering the main graph",
+      "edge_status": "ambiguous",
+      "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
+      "candidates": [
+        {
+          "target_id": "formula_A4.46",
+          "chapter_id": "appendix4",
+          "via_symbol": "s_{i,p}^{2}",
+          "family_key": "s,p",
+          "match_type": "family_candidate",
+          "confidence": 0.45
+        }
+      ]
+    },
+    {
       "dependent_id": "formula_A4.65",
       "symbol": "\\sigma_{u}",
       "family_key": "\\sigma",
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A4.60",

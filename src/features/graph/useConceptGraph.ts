@@ -1,16 +1,18 @@
 import { useCallback, useState } from 'react';
 import type { ConceptGraphPayload, ConceptReference, ConceptView, ConceptViewEdge } from '../../shared/types/conceptGraph';
+import { LruCache } from '../../shared/utils/lruCache';
 import { loadJSON } from '../../shared/utils/loadJSON';
 
 interface ConceptGraphCache {
-  chapters: Map<string, ConceptGraphPayload>;
+  chapters: LruCache<string, ConceptGraphPayload>;
   pending: Map<string, Promise<ConceptGraphPayload>>;
 }
 
-const conceptGraphCache: ConceptGraphCache = { chapters: new Map(), pending: new Map() };
+const conceptGraphCache: ConceptGraphCache = { chapters: new LruCache(6), pending: new Map() };
 
 const FORMULA_ARTIFACT_CONCEPT_RE = /^formula\s+\S+\s+(?:relationship|result|concept)$/i;
-const SYMBOL_FRAGMENT_CONCEPT_RE = /(?:\b(?:simeq|frac|left|right|mathrm)\b|simeq|frac|left|right|simmathrm|simleft)/i;
+const PARSER_TOKEN_CONCEPT_RE = /^(?:simeq|frac|left|right|mathrm|simmathrm|simleft)$/i;
+const LATEX_COMMAND_CONCEPT_RE = /\\(?:left|right|simeq|approx|frac|sum|prod|int|mathrm)(?=[^A-Za-z]|$)/i;
 const RAW_SYMBOL_CONCEPT_RE = /^(?:[A-Za-z]|[A-Za-z]_[A-Za-z0-9]+|[A-Za-z]\s+Sub\s+[A-Za-z0-9]+|[A-Za-z]\s+Power\s+[A-Za-z0-9]+)$/i;
 const GENERIC_SYMBOL_CONCEPT_RE = /^(?:pi constant|order term|nablaw-bar|d-hat)$/i;
 
@@ -21,7 +23,7 @@ function isSymbolOnlyConcept(value: { name?: string; title?: string; defined_sym
   if (!name) return false;
   if (/^updated\s+/i.test(name)) return true;
   if (RAW_SYMBOL_CONCEPT_RE.test(name)) return true;
-  if (SYMBOL_FRAGMENT_CONCEPT_RE.test(name)) return true;
+  if (PARSER_TOKEN_CONCEPT_RE.test(name) || LATEX_COMMAND_CONCEPT_RE.test(name)) return true;
   if (GENERIC_SYMBOL_CONCEPT_RE.test(name)) return true;
   if (/[=<>]|\\(?:left|right|simeq|approx|frac|sum|prod|int)(?=[^A-Za-z]|$)/i.test(compactSymbol)) return true;
   if (/\\(?:left|right|simeq|frac|sum|int)(?=[^A-Za-z]|$)/i.test(compactSymbol)) return true;
@@ -178,9 +180,10 @@ export function useConceptGraph(): ConceptGraphApi {
 
   const loadConceptChapter = useCallback(async (chapterId: string) => {
     if (!chapterId) return null;
-    if (conceptGraphCache.chapters.has(chapterId)) {
+    const cachedChapter = conceptGraphCache.chapters.get(chapterId);
+    if (cachedChapter) {
       setError(null);
-      return conceptGraphCache.chapters.get(chapterId)!;
+      return cachedChapter;
     }
 
     let promise = conceptGraphCache.pending.get(chapterId);

@@ -48,12 +48,8 @@ export function createConceptLearningStep(
   total: number,
   source: ConceptLearningSource = 'chapter_sequence',
   navigationEntry?: ConceptNavigationEntry,
-  learnedConceptIds: Set<string> = new Set(),
-  layer: ChapterLayer = 'backbone',
 ): ConceptLearningStep {
   const prerequisiteConceptIds = navigationEntry?.prerequisite_concept_ids || [];
-  const missingPrerequisites = prerequisiteConceptIds.filter((conceptId) => !learnedConceptIds.has(conceptId));
-  const locked = layer === 'backbone' && missingPrerequisites.length > 0;
   const relatedConceptIds = node.relatedConceptIds?.length ? node.relatedConceptIds : [node.conceptId || ''].filter(Boolean);
   return {
     node,
@@ -67,9 +63,54 @@ export function createConceptLearningStep(
     source,
     prerequisiteConceptIds,
     relatedConceptIds,
-    locked,
-    lockedReason: locked ? '前置概念完成后解锁' : undefined,
+    locked: false,
   };
+}
+
+function conceptLearningIds(step: ConceptLearningStep): string[] {
+  return [...new Set([step.conceptId, ...step.relatedConceptIds].filter(Boolean))];
+}
+
+function isConceptStepLearned(step: ConceptLearningStep, learnedConceptIds: Set<string>): boolean {
+  return conceptLearningIds(step).some((conceptId) => learnedConceptIds.has(conceptId));
+}
+
+function isConceptStepComplete(input: {
+  step: ConceptLearningStep;
+  learnedConceptIds: Set<string>;
+}): boolean {
+  return isConceptStepLearned(input.step, input.learnedConceptIds);
+}
+
+function isConceptStepLocked(input: {
+  steps: ConceptLearningStep[];
+  index: number;
+  currentIndex: number;
+  learnedConceptIds: Set<string>;
+  layer: ChapterLayer;
+}): boolean {
+  if (input.layer !== 'backbone') return false;
+  if (input.index <= 0) return false;
+  if (input.index === input.currentIndex) return false;
+  if (isConceptStepComplete({ step: input.steps[input.index], learnedConceptIds: input.learnedConceptIds })) return false;
+  const previousStep = input.steps[input.index - 1];
+  return !isConceptStepComplete({ step: previousStep, learnedConceptIds: input.learnedConceptIds });
+}
+
+function applyConceptLearningLocks(input: {
+  steps: ConceptLearningStep[];
+  currentIndex: number;
+  learnedConceptIds: Set<string>;
+  layer: ChapterLayer;
+}): ConceptLearningStep[] {
+  return input.steps.map((step, index) => {
+    const locked = isConceptStepLocked({ ...input, index });
+    return {
+      ...step,
+      locked,
+      lockedReason: locked ? '先完成前一个推荐概念' : undefined,
+    };
+  });
 }
 
 function targetFromReference(reference: ConceptReference, currentView: ConceptView): ConceptLearningTarget | null {
@@ -141,11 +182,14 @@ export function buildConceptLearningNav(input: {
   const navigationLookup = new Map((input.conceptNavigation || []).map((entry) => [entry.concept_id, entry]));
   const learnedConceptIds = input.learnedConceptIds || new Set<string>();
   const layer = input.layer || 'backbone';
-  const currentIndex = input.nodes.findIndex((node) =>
-    Boolean(input.routeConceptId && (node.conceptId === input.routeConceptId || node.relatedConceptIds?.includes(input.routeConceptId))) ||
-    Boolean(!input.routeConceptId && input.selectedFormulaId && node.formulaId === input.selectedFormulaId)
-  );
-  const steps = input.nodes.map((node, index) => createConceptLearningStep(node, index, input.nodes.length, 'chapter_sequence', node.conceptId ? navigationLookup.get(node.conceptId) : undefined, learnedConceptIds, layer));
+  const routeConceptId = input.routeConceptId || '';
+  const routeConceptIndex = routeConceptId
+    ? input.nodes.findIndex((node) => node.conceptId === routeConceptId || Boolean(node.relatedConceptIds?.includes(routeConceptId)))
+    : -1;
+  const formulaIndex = input.selectedFormulaId ? input.nodes.findIndex((node) => node.formulaId === input.selectedFormulaId) : -1;
+  const currentIndex = routeConceptIndex >= 0 ? routeConceptIndex : formulaIndex;
+  const unlockedSteps = input.nodes.map((node, index) => createConceptLearningStep(node, index, input.nodes.length, 'chapter_sequence', node.conceptId ? navigationLookup.get(node.conceptId) : undefined));
+  const steps = applyConceptLearningLocks({ steps: unlockedSteps, currentIndex, learnedConceptIds, layer });
   const current = currentIndex >= 0 ? steps[currentIndex] : null;
   const next = currentIndex >= 0 && currentIndex + 1 < steps.length ? steps[currentIndex + 1] : null;
   return {

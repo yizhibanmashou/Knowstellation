@@ -8,6 +8,9 @@ const INTERNAL_REVIEW_FILES = [
   /_symbol_concept_map\.json$/,
   /^concept_merge_candidates\.json$/,
   /^concept_review_audit\.json$/,
+  /^concept_graph_generation_audit\.json$/,
+  /^frontend_sanitization_audit\.json$/,
+  /^product_release_audit\.json$/,
 ];
 
 const INTERNAL_REVIEW_KEYS = new Set([
@@ -61,6 +64,15 @@ test('public concept graph data excludes internal review artifacts', async () =>
     const statementConcepts = [];
     collectFormulaStatementConcepts(payload, statementConcepts);
     assert.deepEqual(statementConcepts, [], `formula-statement concepts leaked from ${path.relative(process.cwd(), file)}`);
+  }
+});
+
+test('public concept graph excludes internal generation and sanitization audits', async () => {
+  const conceptDir = path.resolve('public/data/concept_graph');
+  if (!existsSync(conceptDir)) return;
+
+  for (const fileName of ['concept_graph_generation_audit.json', 'frontend_sanitization_audit.json']) {
+    assert.equal(existsSync(path.join(conceptDir, fileName)), false, `${fileName} is internal audit data`);
   }
 });
 

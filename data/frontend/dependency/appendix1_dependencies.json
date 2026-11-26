@@ -1,7 +1,7 @@
 {
   "chapter_id": "appendix1",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_A1.1",
@@ -654,16 +654,12 @@
       "context_text": "This has a solution of where $ G(x) $ is defined by Equation A1.12 (Kimura 1962). More generally, for any diffusion (regardless of the nature of the boundaries), the probability that the process reaches a value of b before a value of a, given it starts at p (where $ A < a < p < b < B $, with the diffusion defined over $ A < x < B $), is",
       "symbols_used": [
         "G",
-        "a",
-        "b",
         "d",
         "p",
         "u_{b,a}",
         "x"
       ],
       "symbols_defined": [
-        "a",
-        "b",
         "u_{b,a}"
       ]
     },
@@ -688,7 +684,9 @@
         "t",
         "x_{t}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\bar{t}_{a,b}"
+      ]
     },
     {
       "id": "formula_A1.31",
@@ -732,7 +730,9 @@
         "p",
         "x"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\bar{t}_{a,b}"
+      ]
     },
     {
       "id": "formula_A1.33",
@@ -1138,7 +1138,6 @@
         "\\mathrm{N}",
         "a",
         "b",
-        "t",
         "x_{0}",
         "x_{t}"
       ],
@@ -1579,27 +1578,6 @@
       "dependent_id": "formula_A1.30",
       "prerequisites": [
         {
-          "type": "variable_definition",
-          "target_id": null,
-          "via_symbol": "\\bar{t}_{a,b}",
-          "relation": "text_definition",
-          "reason": "\\bar{t}_{a,b} is explained in nearby text",
-          "confidence": 0.55,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "text_definition",
-          "canonical_symbol": "\\overline{t}_a,b",
-          "symbol_role": "symbol",
-          "sense_id": null,
-          "canonical_sense_id": null,
-          "edge_weight": 0.65,
-          "review_note": "nearby_text:let_definition",
-          "definition": "the expected time that a diffusion spends in the interval $ (a,b) $ given it starts at frequency p, then",
-          "meaning": "the expected time that a diffusion spends in the interval $ (a,b) $ given it starts at frequency p, then",
-          "source_excerpt": "the expected time that a diffusion spends in the interval $ (a,b) $ given it starts at frequency p, then",
-          "source_chunk_id": "appendix1_012"
-        },
-        {
           "type": "formula",
           "target_id": "formula_A1.25",
           "via_symbol": "\\varphi",
@@ -1935,23 +1913,19 @@
     "canonical:u": [
       "formula_A1.28::u"
     ],
-    "a": [
-      "formula_A1.29::a"
-    ],
-    "canonical:a": [
-      "formula_A1.29::a"
-    ],
-    "b": [
-      "formula_A1.29::b"
-    ],
-    "canonical:b": [
-      "formula_A1.29::b"
-    ],
     "u_{b,a}": [
       "formula_A1.29::u_{b,a}"
     ],
     "canonical:u_b,a": [
       "formula_A1.29::u_{b,a}"
+    ],
+    "\\bar{t}_{a,b}": [
+      "formula_A1.30::\\bar{t}_{a,b}",
+      "formula_A1.32::\\bar{t}_{a,b}"
+    ],
+    "canonical:\\overline{t}_a,b": [
+      "formula_A1.30::\\bar{t}_{a,b}",
+      "formula_A1.32::\\bar{t}_{a,b}"
     ],
     "h": [
       "formula_A1.31::h",
@@ -2128,40 +2102,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "appendix1::probability-of-fixation::a",
-      "canonical_symbol": "a",
-      "symbol": "a",
-      "chapter_id": "appendix1",
-      "subsection": "Probability of Fixation",
-      "representative_sense_id": "formula_A1.29::a",
-      "representative_formula_id": "formula_A1.29",
-      "member_sense_ids": [
-        "formula_A1.29::a"
-      ],
-      "member_formula_ids": [
-        "formula_A1.29"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "appendix1::probability-of-fixation::b",
-      "canonical_symbol": "b",
-      "symbol": "b",
-      "chapter_id": "appendix1",
-      "subsection": "Probability of Fixation",
-      "representative_sense_id": "formula_A1.29::b",
-      "representative_formula_id": "formula_A1.29",
-      "member_sense_ids": [
-        "formula_A1.29::b"
-      ],
-      "member_formula_ids": [
-        "formula_A1.29"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "appendix1::probability-of-fixation::u",
       "canonical_symbol": "u",
       "symbol": "u",
@@ -2318,6 +2258,25 @@
       "member_formula_ids": [
         "formula_A1.39",
         "formula_A1.45"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "appendix1::time-to-fixation::\\overline{t}_a,b",
+      "canonical_symbol": "\\overline{t}_a,b",
+      "symbol": "\\bar{t}_{a,b}",
+      "chapter_id": "appendix1",
+      "subsection": "Time to Fixation",
+      "representative_sense_id": "formula_A1.30::\\bar{t}_{a,b}",
+      "representative_formula_id": "formula_A1.30",
+      "member_sense_ids": [
+        "formula_A1.30::\\bar{t}_{a,b}",
+        "formula_A1.32::\\bar{t}_{a,b}"
+      ],
+      "member_formula_ids": [
+        "formula_A1.30",
+        "formula_A1.32"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9

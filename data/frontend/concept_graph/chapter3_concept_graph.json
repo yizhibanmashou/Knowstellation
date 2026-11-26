@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter3",
   "version": 1,
-  "generated_at": "2026-06-20T05:36:21.951Z",
+  "generated_at": "2026-11-26T02:47:31.520Z",
   "source": {
     "formula_dependency_graph": "data/frontend/dependency/chapter3_dependencies.json",
     "symbol_sense_prompts": "data/frontend/symbol_sense/prompts/chapter3.jsonl",
@@ -11,13 +11,13 @@
   "summary": {
     "chapter_id": "chapter3",
     "formulas_processed": 42,
-    "symbol_concept_entries": 169,
-    "unique_concepts": 168,
-    "concept_views": 7,
-    "prerequisite_edges": 7,
-    "introduced_edges": 24,
-    "low_confidence_entries": 5,
-    "formula_edges_used": 7
+    "symbol_concept_entries": 146,
+    "unique_concepts": 146,
+    "concept_views": 5,
+    "prerequisite_edges": 5,
+    "introduced_edges": 20,
+    "low_confidence_entries": 15,
+    "formula_edges_used": 5
   },
   "chapter_storyline": [],
   "views": [
@@ -54,7 +54,10 @@
           "view_id": "concept_chapter3_formula_3_1_used_n_e",
           "source_sentence": "Thus, in an expanding or declining population, the rates of inbreeding and allele-frequency drift can differ in any particular generation (Templeton 2006).",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -114,21 +117,24 @@
           "confidence": 0.95,
           "relation": "successor_for",
           "concept_type": "quantity_concept",
-          "definition": "The probability that two gametes taken at random from the parent population are identical by descent, i.e., derived from the same parent.",
-          "definition_zh": "从亲本群体中随机抽取的两个配子来自同一亲本（即同源）的概率。",
+          "definition": "Allele Frequency is a named concept used by this formula and its same-chapter dependencies.",
+          "definition_zh": "第t代中由同一亲本产生的合子的期望比例，即两个随机选取的成功配子来自同一亲本的概率；等于1/N_e。",
           "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
           "review_status": "flagged",
           "review_flags": [
+            "weak_evidence",
             "llm_validated",
             "generic_defined_concept_name"
-          ]
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "Using this definition of , many of the results in the previous chapter can be generalized, at least to a first-order approximation.",
       "review_status": "edited",
       "review_flags": [
-        "auto_canonical_merge",
-        "weak_evidence"
+        "auto_canonical_merge"
       ],
       "evidence": [
         {
@@ -145,7 +151,7 @@
         },
         {
           "chunk_id": "formula_3.23a",
-          "block_index": 26,
+          "block_index": 23,
           "block_type": "derivation",
           "sentence": "alleles identical by descent can appear in the same individual."
         }
@@ -155,8 +161,8 @@
       "chapter_id": "chapter3",
       "concept_id": "canonical_chapter3_allele_frequency",
       "name": "Allele Frequency",
-      "definition": "The probability that two gametes taken at random from the parent population are identical by descent, i.e., derived from the same parent.",
-      "definition_zh": "从亲本群体中随机抽取的两个配子来自同一亲本（即同源）的概率。",
+      "definition": "Allele Frequency is a named concept used by this formula and its same-chapter dependencies.",
+      "definition_zh": "第t代中由同一亲本产生的合子的期望比例，即两个随机选取的成功配子来自同一亲本的概率；等于1/N_e。",
       "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_3.2",
       "defined_symbol": "P_{t}",
@@ -202,15 +208,18 @@
               "view_id": "concept_chapter3_formula_3_1_used_n_e",
               "source_sentence": "Thus, in an expanding or declining population, the rates of inbreeding and allele-frequency drift can differ in any particular generation (Templeton 2006).",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "Using this definition of , many of the results in the previous chapter can be generalized, at least to a first-order approximation.",
           "review_status": "edited",
           "review_flags": [
-            "auto_canonical_merge",
-            "weak_evidence"
-          ]
+            "auto_canonical_merge"
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -230,7 +239,10 @@
           "canonical_concept_name": "Population Size",
           "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -278,7 +290,7 @@
           "concept_id": "concept_chapter3_formula_3_2_defined_p_t",
           "view_id": "concept_chapter3_formula_3_2_defined_p_t",
           "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
-          "review_status": "flagged"
+          "review_status": "edited"
         },
         {
           "formula_id": "formula_3.5",
@@ -314,12 +326,20 @@
           "definition_zh": "模型中表示的个体数或基因拷贝数。",
           "source_sentence": "(k_i - 1)/N_{t-1} = E(k^2) - \\mu_k = \\sigma_k^2 + \\mu_k(\\mu_k - 1) $, and that because all zygotes are derived from two gametes, $ N_{t-1}\\mu_k = 2N_t $.",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [
+            "weak_evidence",
+            "dependency_anchor",
+            "llm_validated"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
       "review_status": "flagged",
       "review_flags": [
+        "weak_evidence",
         "llm_validated",
         "generic_defined_concept_name"
       ],
@@ -369,11 +389,11 @@
           "symbol": "P_{t}",
           "via_symbol": "P_{t}",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.9,
           "relation": "formula_prerequisite_concept",
           "concept_type": "quantity_concept",
-          "definition": "The probability that two gametes taken at random from the parent population are identical by descent, i.e., derived from the same parent.",
-          "definition_zh": "从亲本群体中随机抽取的两个配子来自同一亲本（即同源）的概率。",
+          "definition": "Allele Frequency is a named concept used by this formula and its same-chapter dependencies.",
+          "definition_zh": "第t代中由同一亲本产生的合子的期望比例，即两个随机选取的成功配子来自同一亲本的概率；等于1/N_e。",
           "canonical_concept_name": "Allele Frequency",
           "canonical_concept_id": "canonical_allele_frequency",
           "view_id": "canonical_chapter3_allele_frequency",
@@ -398,9 +418,11 @@
               "source_sentence": "Using this definition of , many of the results in the previous chapter can be generalized, at least to a first-order approximation.",
               "review_status": "edited",
               "review_flags": [
-                "auto_canonical_merge",
-                "weak_evidence"
-              ]
+                "auto_canonical_merge"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
@@ -420,7 +442,10 @@
               "canonical_concept_name": "Population Size",
               "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter3_formula_3_5_used_n_t_2",
@@ -438,38 +463,47 @@
               "view_id": "concept_chapter3_formula_3_5_used_n_t_2",
               "source_sentence": "$ ways of drawing gene pairs (the 4 because each parent carries two genes).",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
           "review_status": "flagged",
           "review_flags": [
+            "weak_evidence",
             "llm_validated",
             "generic_defined_concept_name"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
         {
-          "concept_id": "concept_chapter3_formula_3_35b_used_c",
-          "name": "Cost",
-          "symbol": "C",
+          "concept_id": "concept_chapter3_formula_3_34_used_e_u_2s",
+          "name": "Frequency of Mutation-Free Gametes Under Background Selection",
+          "symbol": "e^{-U/(2s)}",
           "defined_by_formula_id": null,
-          "formula_label": "Formula 3.35b",
+          "formula_label": "Formula 3.34",
           "clickable": false,
-          "confidence": 0.89,
-          "concept_type": "quantity_concept",
-          "definition": "The rate at which recombination separates linked loci.",
-          "definition_zh": "重组率表示连锁位点被重组分开的速率，决定中性位点逃离选择扫荡影响的机会。",
-          "canonical_concept_name": "Cost",
-          "canonical_concept_id": "canonical_cost",
-          "view_id": "concept_chapter3_formula_3_35b_used_c",
-          "source_sentence": "Moreover, because $s$ is expected to be $\\ll 1$, and for an entire chromosome, $C$ is of order 1.0, Equation 3.35a can be roughly approximated as [formula] (3.35b) where U/C is equivalent to the diploid...",
+          "confidence": 0.86,
+          "concept_type": "domain_concept",
+          "definition": "The exponential factor e^{-U/(2s)} gives the frequency of gametes carrying no deleterious mutations, where U is the deleterious mutation rate per genome per generation and s is the selection coefficient against each deleterious mutation; it arises under background selection with complete linkage.",
+          "definition_zh": "指数因子 e^{-U/(2s)} 表示不携带有害突变的配子的频率，其中 U 为每代每个基因组的有害突变率，s 为每个有害突变的選擇系数；该式在完全连锁的背景选择下成立。",
+          "canonical_concept_name": "Frequency of Mutation-Free Gametes Under Background Selection",
+          "canonical_concept_id": "canonical_frequency_of_mutation_free_gametes_under_background_selection",
+          "view_id": "concept_chapter3_formula_3_34_used_e_u_2s",
+          "source_sentence": "ruyama 1966), the frequency of such mutation-free gametes is simply $ e^{-U/(2s)} $, leading to the conclusion that with complete linkage, selection against segregating deleterious mutations leads to...",
           "review_status": "edited",
           "review_flags": [
-            "weak_evidence",
-            "auto_canonical_merge"
-          ]
+            "repaired_definition",
+            "context_grounded",
+            "llm_validated"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_4_used_sigma_k_2",
@@ -490,9 +524,11 @@
           "review_flags": [
             "weak_evidence",
             "template_definition",
-            "formula_or_symbol_artifact",
             "auto_rejected"
-          ]
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_11a_used_sigma_mf_2",
@@ -510,7 +546,10 @@
           "view_id": "concept_chapter3_formula_3_11a_used_sigma_mf_2",
           "source_sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_11a_used_sigma_mm_2",
@@ -528,27 +567,10 @@
           "view_id": "concept_chapter3_formula_3_11a_used_sigma_mm_2",
           "source_sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY",
           "review_status": "edited",
-          "review_flags": []
-        },
-        {
-          "concept_id": "concept_chapter3_formula_3_8_used_p",
-          "name": "Probability Operator",
-          "symbol": "p",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 3.8",
-          "clickable": false,
-          "confidence": 0.82,
-          "concept_type": "quantity_concept",
-          "definition": "A quantity measuring how likely an event or state transition is.",
-          "definition_zh": "衡量某个事件或状态转移发生可能性的数量。",
-          "canonical_concept_name": "Probability Operator",
-          "canonical_concept_id": "canonical_probability_operator",
-          "view_id": "concept_chapter3_formula_3_8_used_p",
-          "source_sentence": "However, with selfing permitted, [formula] (3.8) where $ \\sigma_{o,p} $ is the covariance of the numbers of successful male $ (p,\\mathrm{pollen}) $ and female $ (o,\\mathrm{ovule}) $ gametes per parent (Crow...",
-          "review_status": "flagged",
-          "review_flags": [
-            "generic_defined_concept_name"
-          ]
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_8_used_sigma_o_p",
@@ -566,9 +588,10 @@
           "view_id": "concept_chapter3_formula_3_8_used_sigma_o_p",
           "source_sentence": "However, with selfing permitted, [formula] (3.8) where $ \\sigma_{o,p} $ is the covariance of the numbers of successful male $ (p,\\mathrm{pollen}) $ and female $ (o,\\mathrm{ovule}) $ gametes per parent (Crow...",
           "review_status": "edited",
-          "review_flags": [
-            "auto_canonical_merge"
-          ]
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_10_used_sigma_sk_2",
@@ -586,7 +609,10 @@
           "view_id": "concept_chapter3_formula_3_10_used_sigma_sk_2",
           "source_sentence": "Skipping the intermediate steps, we simply note that [formula] (3.10) where $s$ denotes the sex $(m$ or $f)$, and $\\mu_{sk}$ and $\\sigma_{sk}^{2}$ are the mean and variance of gamete production by sex $s$...",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_11a_used_phi",
@@ -606,7 +632,10 @@
           "review_status": "edited",
           "review_flags": [
             "auto_canonical_merge"
-          ]
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_11b_used_sigma_ff_2",
@@ -624,7 +653,10 @@
           "view_id": "concept_chapter3_formula_3_11b_used_sigma_ff_2",
           "source_sentence": "ing $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the variance of male progeny number, $ \\sigma_{mf}^{2} $ is the...",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_11b_used_sigma_fm_2",
@@ -642,7 +674,31 @@
           "view_id": "concept_chapter3_formula_3_11b_used_sigma_fm_2",
           "source_sentence": "ing $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the variance of male progeny number, $ \\sigma_{mf}^{2} $ is the...",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_chapter3_formula_3_29a_used_sigma_w_2",
+          "name": "Fitness Variance",
+          "symbol": "\\sigma_{w}^{2}",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula 3.29a",
+          "clickable": false,
+          "confidence": 0.82,
+          "concept_type": "quantity_concept",
+          "definition": "A measure of spread around the mean.",
+          "definition_zh": "衡量一个量围绕平均值分散程度的指标。",
+          "canonical_concept_name": "Fitness Variance",
+          "canonical_concept_id": "canonical_fitness_variance",
+          "view_id": "concept_chapter3_formula_3_29a_used_sigma_w_2",
+          "source_sentence": "d sex ratio and $ N/2 $ families.",
+          "review_status": "edited",
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -656,15 +712,15 @@
             "via_symbol": "P_{t}"
           },
           "clickable": true,
-          "confidence": 0.95
+          "confidence": 0.9
         },
         {
-          "from": "concept_chapter3_formula_3_35b_used_c",
+          "from": "concept_chapter3_formula_3_34_used_e_u_2s",
           "to": "canonical_population_size",
           "relation": "introduced_for",
-          "symbol": "C",
+          "symbol": "e^{-U/(2s)}",
           "clickable": false,
-          "confidence": 0.89
+          "confidence": 0.86
         },
         {
           "from": "concept_chapter3_formula_3_4_used_sigma_k_2",
@@ -711,14 +767,6 @@
           "to": "canonical_population_size",
           "relation": "introduced_for",
           "symbol": "\\sigma_{k}^{2}",
-          "clickable": false,
-          "confidence": 0.82
-        },
-        {
-          "from": "concept_chapter3_formula_3_8_used_p",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "p",
           "clickable": false,
           "confidence": 0.82
         },
@@ -851,6 +899,14 @@
           "confidence": 0.82
         },
         {
+          "from": "concept_chapter3_formula_3_31_used_s",
+          "to": "canonical_population_size",
+          "relation": "introduced_for",
+          "symbol": "s",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
           "from": "concept_chapter3_formula_3_32_used_s",
           "to": "canonical_population_size",
           "relation": "introduced_for",
@@ -859,44 +915,12 @@
           "confidence": 0.82
         },
         {
-          "from": "concept_chapter3_formula_3_34_used_s",
+          "from": "concept_chapter3_formula_3_32_used_e_2us",
           "to": "canonical_population_size",
           "relation": "introduced_for",
-          "symbol": "s",
+          "symbol": "e^{-2Us}",
           "clickable": false,
           "confidence": 0.82
-        },
-        {
-          "from": "concept_chapter3_formula_3_35a_used_s",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "s",
-          "clickable": false,
-          "confidence": 0.82
-        },
-        {
-          "from": "concept_chapter3_formula_3_8_used_t",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "t",
-          "clickable": false,
-          "confidence": 0.81
-        },
-        {
-          "from": "concept_chapter3_formula_3_11a_used_t",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "t",
-          "clickable": false,
-          "confidence": 0.81
-        },
-        {
-          "from": "concept_chapter3_formula_3_35a_used_c",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "C",
-          "clickable": false,
-          "confidence": 0.81
         },
         {
           "from": "concept_chapter3_formula_3_27a_used_e",
@@ -931,14 +955,6 @@
           "confidence": 0.76
         },
         {
-          "from": "concept_chapter3_formula_3_32_used_e_2us",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "e^{-2Us}",
-          "clickable": false,
-          "confidence": 0.76
-        },
-        {
           "from": "concept_chapter3_formula_3_35b_used_e_u_c",
           "to": "canonical_population_size",
           "relation": "introduced_for",
@@ -947,42 +963,10 @@
           "confidence": 0.76
         },
         {
-          "from": "concept_chapter3_formula_3_6_used_t",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "t",
-          "clickable": false,
-          "confidence": 0.74
-        },
-        {
-          "from": "concept_chapter3_formula_3_10_used_t",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "t",
-          "clickable": false,
-          "confidence": 0.74
-        },
-        {
-          "from": "concept_chapter3_formula_3_11b_used_t",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "t",
-          "clickable": false,
-          "confidence": 0.74
-        },
-        {
           "from": "concept_chapter3_formula_3_30b_used_delta",
           "to": "canonical_population_size",
           "relation": "introduced_for",
           "symbol": "\\delta",
-          "clickable": false,
-          "confidence": 0.74
-        },
-        {
-          "from": "concept_chapter3_formula_3_34_used_e_u_2s",
-          "to": "canonical_population_size",
-          "relation": "introduced_for",
-          "symbol": "e^{-U/(2s)}",
           "clickable": false,
           "confidence": 0.68
         }
@@ -1291,6 +1275,19 @@
           "review_status": "edited"
         },
         {
+          "formula_id": "formula_3.31",
+          "formula_label": "Formula 3.31",
+          "formula_latex": "f_{s}\\simeq(4N s)^{-c/s}",
+          "formula_position": 36,
+          "formula_section": "SELECTION, RECOMBINATION, AND HITCHHIKING EFFECTS",
+          "formula_subsection": "Selective Sweeps and Genetic Draft",
+          "symbol": "N",
+          "concept_id": "concept_chapter3_formula_3_31_dependency_anchor_n",
+          "view_id": "concept_chapter3_formula_3_31_dependency_anchor_n",
+          "source_sentence": "the gamete in which the new favorable mutation arose.",
+          "review_status": "edited"
+        },
+        {
           "formula_id": "formula_3.32",
           "formula_label": "Formula 3.32",
           "formula_latex": "N_{e}\\simeq\\frac{N}{1+2U s}\\simeq N e^{-2U s}",
@@ -1372,13 +1369,17 @@
           "confidence": 0.95,
           "relation": "successor_for",
           "concept_type": "quantity_concept",
-          "definition": "A quantity indexing the stage, generation, or interval of the process.",
-          "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
+          "definition": "The average parental age at reproduction weighted by age-specific survival and fecundity in an age-structured population.",
+          "definition_zh": "年龄结构群体中按各年龄存活率与繁殖力加权计算的亲本平均生育世代时间。",
           "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
           "review_status": "flagged",
           "review_flags": [
+            "llm_validated",
             "generic_defined_concept_name"
-          ]
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "canonical_heterozygosity",
@@ -1401,58 +1402,41 @@
           "review_status": "edited",
           "review_flags": [
             "auto_canonical_merge"
-          ]
-        },
-        {
-          "concept_id": "concept_chapter3_formula_3_31_defined_f_s",
-          "view_id": "concept_chapter3_formula_3_31_defined_f_s",
-          "name": "fitness of the gamete carrying the new favorable mutation",
-          "canonical_concept_id": "canonical_fitness_of_the_gamete_carrying_the_new_favorable_mutation",
-          "canonical_concept_name": "fitness of the gamete carrying the new favorable mutation",
-          "defined_by_formula_id": "formula_3.31",
-          "from_formula_id": "formula_3.31",
-          "formula_label": "Formula 3.31",
-          "symbol": "f_{s}",
-          "via_symbol": "f_{s}",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "quantity_concept",
-          "definition": "The relative reproductive success of the gamete that contains the new favorable mutation.",
-          "definition_zh": "携带新有利突变的配子的相对繁殖成功率。",
-          "source_sentence": "the gamete in which the new favorable mutation arose.",
-          "review_status": "edited",
-          "review_flags": [
-            "weak_evidence",
-            "llm_validated"
-          ]
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "(k_i - 1)/N_{t-1} = E(k^2) - \\mu_k = \\sigma_k^2 + \\mu_k(\\mu_k - 1) $, and that because all zygotes are derived from two gametes, $ N_{t-1}\\mu_k = 2N_t $.",
       "review_status": "edited",
-      "review_flags": [],
+      "review_flags": [
+        "weak_evidence",
+        "dependency_anchor",
+        "llm_validated"
+      ],
       "evidence": [
         {
           "chunk_id": "formula_3.3",
-          "block_index": 4,
+          "block_index": 2,
           "block_type": "derivation",
           "sentence": "(k_i - 1)/N_{t-1} = E(k^2) - \\mu_k = \\sigma_k^2 + \\mu_k(\\mu_k - 1) $, and that because all zygotes are derived from two gametes, $ N_{t-1}\\mu_k = 2N_t $."
         },
         {
           "chunk_id": "formula_3.4",
-          "block_index": 5,
+          "block_index": 3,
           "block_type": "derivation",
           "sentence": "Equation 3.2 simplifies greatly under a number of conditions."
         },
         {
           "chunk_id": "formula_3.6",
-          "block_index": 7,
+          "block_index": 5,
           "block_type": "derivation",
           "sentence": "Employing the same kinds of substitutions used for Equation 3.3, [formula] (3.6) and for constant N (which implies $ \\mu_{k}=2 $), [formula] (3.7) GENERAL CONSIDERATIONS MONOECY"
         },
         {
           "chunk_id": "formula_3.7",
-          "block_index": 8,
+          "block_index": 6,
           "block_type": "derivation",
           "sentence": "Employing the same kinds of substitutions used for Equation 3.3, [formula] (3.6) and for constant N (which implies $ \\mu_{k}=2 $), [formula] (3.7) GENERAL CONSIDERATIONS MONOECY"
         },
@@ -1464,7 +1448,7 @@
         },
         {
           "chunk_id": "formula_3.8",
-          "block_index": 9,
+          "block_index": 7,
           "block_type": "derivation",
           "sentence": "However, with selfing permitted, [formula] (3.8) where $ \\sigma_{o,p} $ is the covariance of the numbers of successful male $ (p,\\mathrm{pollen}) $ and female $ (o,\\mathrm{ovule}) $ gametes per parent (Crow..."
         },
@@ -1476,31 +1460,31 @@
         },
         {
           "chunk_id": "formula_3.9",
-          "block_index": 10,
+          "block_index": 8,
           "block_type": "derivation",
           "sentence": "shared ancestor with probability 0.5, the probability that O inherits both genes from the shared grandparent is 1/4."
         },
         {
           "chunk_id": "formula_3.10",
-          "block_index": 11,
+          "block_index": 9,
           "block_type": "derivation",
           "sentence": "Skipping the intermediate steps, we simply note that [formula] (3.10) where $s$ denotes the sex $(m$ or $f)$, and $\\mu_{sk}$ and $\\sigma_{sk}^{2}$ are the mean and variance of gamete production by sex $s$..."
         },
         {
           "chunk_id": "formula_3.11a",
-          "block_index": 12,
+          "block_index": 10,
           "block_type": "derivation",
           "sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY"
         },
         {
           "chunk_id": "formula_3.11b",
-          "block_index": 13,
+          "block_index": 11,
           "block_type": "derivation",
           "sentence": "ing $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the variance of male progeny number, $ \\sigma_{mf}^{2} $ is the..."
         },
         {
           "chunk_id": "formula_3.12",
-          "block_index": 14,
+          "block_index": 12,
           "block_type": "derivation",
           "sentence": "{m,t-1} $ and $ N_{ef} = N_{f,t-1} $."
         }
@@ -1510,8 +1494,8 @@
       "chapter_id": "chapter3",
       "concept_id": "canonical_process_time",
       "name": "Process Time",
-      "definition": "A quantity indexing the stage, generation, or interval of the process.",
-      "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
+      "definition": "The average parental age at reproduction weighted by age-specific survival and fecundity in an age-structured population.",
+      "definition_zh": "年龄结构群体中按各年龄存活率与繁殖力加权计算的亲本平均生育世代时间。",
       "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_3.13",
       "defined_symbol": "T",
@@ -1520,7 +1504,7 @@
       "formula_position": 13,
       "formula_section": "The Genetic Effective Size of a Population: Introduction",
       "formula_subsection": "AGE STRUCTURE",
-      "confidence": 0.95,
+      "confidence": 0.92,
       "prerequisite_concepts": [
         {
           "concept_id": "canonical_population_size",
@@ -1549,43 +1533,51 @@
               "symbol": "P_{t}",
               "via_symbol": "P_{t}",
               "clickable": true,
-              "confidence": 0.95,
+              "confidence": 0.9,
               "relation": "formula_prerequisite_concept",
               "concept_type": "quantity_concept",
-              "definition": "The probability that two gametes taken at random from the parent population are identical by descent, i.e., derived from the same parent.",
-              "definition_zh": "从亲本群体中随机抽取的两个配子来自同一亲本（即同源）的概率。",
+              "definition": "Allele Frequency is a named concept used by this formula and its same-chapter dependencies.",
+              "definition_zh": "第t代中由同一亲本产生的合子的期望比例，即两个随机选取的成功配子来自同一亲本的概率；等于1/N_e。",
               "canonical_concept_name": "Allele Frequency",
               "canonical_concept_id": "canonical_allele_frequency",
               "view_id": "canonical_chapter3_allele_frequency",
               "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
               "review_status": "flagged",
               "review_flags": [
+                "weak_evidence",
                 "llm_validated",
                 "generic_defined_concept_name"
-              ]
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
             {
-              "concept_id": "concept_chapter3_formula_3_35b_used_c",
-              "name": "Cost",
-              "symbol": "C",
+              "concept_id": "concept_chapter3_formula_3_34_used_e_u_2s",
+              "name": "Frequency of Mutation-Free Gametes Under Background Selection",
+              "symbol": "e^{-U/(2s)}",
               "defined_by_formula_id": null,
-              "formula_label": "Formula 3.35b",
+              "formula_label": "Formula 3.34",
               "clickable": false,
-              "confidence": 0.89,
-              "concept_type": "quantity_concept",
-              "definition": "The rate at which recombination separates linked loci.",
-              "definition_zh": "重组率表示连锁位点被重组分开的速率，决定中性位点逃离选择扫荡影响的机会。",
-              "canonical_concept_name": "Cost",
-              "canonical_concept_id": "canonical_cost",
-              "view_id": "concept_chapter3_formula_3_35b_used_c",
-              "source_sentence": "Moreover, because $s$ is expected to be $\\ll 1$, and for an entire chromosome, $C$ is of order 1.0, Equation 3.35a can be roughly approximated as [formula] (3.35b) where U/C is equivalent to the diploid...",
+              "confidence": 0.86,
+              "concept_type": "domain_concept",
+              "definition": "The exponential factor e^{-U/(2s)} gives the frequency of gametes carrying no deleterious mutations, where U is the deleterious mutation rate per genome per generation and s is the selection coefficient against each deleterious mutation; it arises under background selection with complete linkage.",
+              "definition_zh": "指数因子 e^{-U/(2s)} 表示不携带有害突变的配子的频率，其中 U 为每代每个基因组的有害突变率，s 为每个有害突变的選擇系数；该式在完全连锁的背景选择下成立。",
+              "canonical_concept_name": "Frequency of Mutation-Free Gametes Under Background Selection",
+              "canonical_concept_id": "canonical_frequency_of_mutation_free_gametes_under_background_selection",
+              "view_id": "concept_chapter3_formula_3_34_used_e_u_2s",
+              "source_sentence": "ruyama 1966), the frequency of such mutation-free gametes is simply $ e^{-U/(2s)} $, leading to the conclusion that with complete linkage, selection against segregating deleterious mutations leads to...",
               "review_status": "edited",
               "review_flags": [
-                "weak_evidence",
-                "auto_canonical_merge"
-              ]
+                "repaired_definition",
+                "context_grounded",
+                "llm_validated"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter3_formula_3_4_used_sigma_k_2",
@@ -1603,7 +1595,10 @@
               "view_id": "concept_chapter3_formula_3_4_used_sigma_k_2",
               "source_sentence": "Equation 3.2 simplifies greatly under a number of conditions.",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter3_formula_3_11a_used_sigma_mf_2",
@@ -1621,7 +1616,10 @@
               "view_id": "concept_chapter3_formula_3_11a_used_sigma_mf_2",
               "source_sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter3_formula_3_11a_used_sigma_mm_2",
@@ -1639,12 +1637,20 @@
               "view_id": "concept_chapter3_formula_3_11a_used_sigma_mm_2",
               "source_sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "(k_i - 1)/N_{t-1} = E(k^2) - \\mu_k = \\sigma_k^2 + \\mu_k(\\mu_k - 1) $, and that because all zygotes are derived from two gametes, $ N_{t-1}\\mu_k = 2N_t $.",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [
+            "weak_evidence",
+            "dependency_anchor",
+            "llm_validated"
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -1664,7 +1670,10 @@
           "view_id": "concept_chapter3_formula_3_14_used_t_ff",
           "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_14_used_t_fm",
@@ -1682,7 +1691,10 @@
           "view_id": "concept_chapter3_formula_3_14_used_t_fm",
           "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_14_used_t_mf",
@@ -1700,7 +1712,10 @@
           "view_id": "concept_chapter3_formula_3_14_used_t_mf",
           "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_14_used_t_mm",
@@ -1718,7 +1733,10 @@
           "view_id": "concept_chapter3_formula_3_14_used_t_mm",
           "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -1820,12 +1838,16 @@
           "review_status": "edited",
           "review_flags": [
             "auto_canonical_merge"
-          ]
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
       "review_status": "flagged",
       "review_flags": [
+        "llm_validated",
         "generic_defined_concept_name"
       ],
       "evidence": [
@@ -1837,7 +1859,7 @@
         },
         {
           "chunk_id": "formula_3.13",
-          "block_index": 15,
+          "block_index": 13,
           "block_type": "derivation",
           "sentence": "For an ideal monocious population, [formula] (3.13) where $ \\ell_i $ is the probability of surviving to age $ i $, $ b_i $ is the expected number of offspring produced by parents of age $ i $, and $ \\tau $..."
         },
@@ -1849,7 +1871,7 @@
         },
         {
           "chunk_id": "formula_3.14",
-          "block_index": 16,
+          "block_index": 14,
           "block_type": "derivation",
           "sentence": "For a dioecious population, $ T $ is further complicated by the need to average over males $ (m) $ and females $ (f) $, [formula] (3.14) where $ T_{mf} $, for example, is the average age of male parents of..."
         }
@@ -1871,126 +1893,6 @@
       "formula_subsection": "VARIABLE POPULATION SIZE",
       "confidence": 0.95,
       "prerequisite_concepts": [
-        {
-          "concept_id": "canonical_process_time",
-          "view_id": "canonical_process_time",
-          "name": "Process Time",
-          "canonical_concept_id": "canonical_process_time",
-          "canonical_concept_name": "Process Time",
-          "defined_by_formula_id": "formula_3.13",
-          "from_formula_id": "formula_3.14",
-          "formula_label": "Formula 3.13",
-          "symbol": "T",
-          "via_symbol": "T",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "concept_prerequisite",
-          "concept_type": "quantity_concept",
-          "definition": "A quantity indexing the stage, generation, or interval of the process.",
-          "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "canonical_population_size",
-              "view_id": "canonical_population_size",
-              "name": "Population Size",
-              "canonical_concept_id": "canonical_population_size",
-              "canonical_concept_name": "Population Size",
-              "defined_by_formula_id": "formula_3.3",
-              "from_formula_id": "formula_3.3",
-              "formula_label": "Formula 3.3",
-              "symbol": "N_{e}",
-              "via_symbol": "N_{e}",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "The number of individuals or gene copies represented by the population model.",
-              "definition_zh": "模型中表示的个体数或基因拷贝数。",
-              "source_sentence": "(k_i - 1)/N_{t-1} = E(k^2) - \\mu_k = \\sigma_k^2 + \\mu_k(\\mu_k - 1) $, and that because all zygotes are derived from two gametes, $ N_{t-1}\\mu_k = 2N_t $.",
-              "review_status": "edited",
-              "review_flags": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter3_formula_3_14_used_t_ff",
-              "name": "Ff Time",
-              "symbol": "T_{ff}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.14",
-              "clickable": false,
-              "confidence": 0.85,
-              "concept_type": "domain_concept",
-              "definition": "A quantity indexing the stage, generation, or interval of the process.",
-              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
-              "canonical_concept_name": "Ff Time",
-              "canonical_concept_id": "canonical_ff_time",
-              "view_id": "concept_chapter3_formula_3_14_used_t_ff",
-              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
-              "review_status": "edited",
-              "review_flags": []
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_14_used_t_fm",
-              "name": "Fm Time",
-              "symbol": "T_{fm}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.14",
-              "clickable": false,
-              "confidence": 0.85,
-              "concept_type": "domain_concept",
-              "definition": "A quantity indexing the stage, generation, or interval of the process.",
-              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
-              "canonical_concept_name": "Fm Time",
-              "canonical_concept_id": "canonical_fm_time",
-              "view_id": "concept_chapter3_formula_3_14_used_t_fm",
-              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
-              "review_status": "edited",
-              "review_flags": []
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_14_used_t_mf",
-              "name": "Mf Time",
-              "symbol": "T_{mf}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.14",
-              "clickable": false,
-              "confidence": 0.85,
-              "concept_type": "domain_concept",
-              "definition": "A quantity indexing the stage, generation, or interval of the process.",
-              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
-              "canonical_concept_name": "Mf Time",
-              "canonical_concept_id": "canonical_mf_time",
-              "view_id": "concept_chapter3_formula_3_14_used_t_mf",
-              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
-              "review_status": "edited",
-              "review_flags": []
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_14_used_t_mm",
-              "name": "Mm Time",
-              "symbol": "T_{mm}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.14",
-              "clickable": false,
-              "confidence": 0.85,
-              "concept_type": "domain_concept",
-              "definition": "A quantity indexing the stage, generation, or interval of the process.",
-              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
-              "canonical_concept_name": "Mm Time",
-              "canonical_concept_id": "canonical_mm_time",
-              "view_id": "concept_chapter3_formula_3_14_used_t_mm",
-              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
-              "review_status": "edited",
-              "review_flags": []
-            }
-          ],
-          "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
-          "review_status": "flagged",
-          "review_flags": [
-            "generic_defined_concept_name"
-          ]
-        },
         {
           "concept_id": "canonical_population_size",
           "view_id": "canonical_population_size",
@@ -2018,43 +1920,51 @@
               "symbol": "P_{t}",
               "via_symbol": "P_{t}",
               "clickable": true,
-              "confidence": 0.95,
+              "confidence": 0.9,
               "relation": "formula_prerequisite_concept",
               "concept_type": "quantity_concept",
-              "definition": "The probability that two gametes taken at random from the parent population are identical by descent, i.e., derived from the same parent.",
-              "definition_zh": "从亲本群体中随机抽取的两个配子来自同一亲本（即同源）的概率。",
+              "definition": "Allele Frequency is a named concept used by this formula and its same-chapter dependencies.",
+              "definition_zh": "第t代中由同一亲本产生的合子的期望比例，即两个随机选取的成功配子来自同一亲本的概率；等于1/N_e。",
               "canonical_concept_name": "Allele Frequency",
               "canonical_concept_id": "canonical_allele_frequency",
               "view_id": "canonical_chapter3_allele_frequency",
               "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
               "review_status": "flagged",
               "review_flags": [
+                "weak_evidence",
                 "llm_validated",
                 "generic_defined_concept_name"
-              ]
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
             {
-              "concept_id": "concept_chapter3_formula_3_35b_used_c",
-              "name": "Cost",
-              "symbol": "C",
+              "concept_id": "concept_chapter3_formula_3_34_used_e_u_2s",
+              "name": "Frequency of Mutation-Free Gametes Under Background Selection",
+              "symbol": "e^{-U/(2s)}",
               "defined_by_formula_id": null,
-              "formula_label": "Formula 3.35b",
+              "formula_label": "Formula 3.34",
               "clickable": false,
-              "confidence": 0.89,
-              "concept_type": "quantity_concept",
-              "definition": "The rate at which recombination separates linked loci.",
-              "definition_zh": "重组率表示连锁位点被重组分开的速率，决定中性位点逃离选择扫荡影响的机会。",
-              "canonical_concept_name": "Cost",
-              "canonical_concept_id": "canonical_cost",
-              "view_id": "concept_chapter3_formula_3_35b_used_c",
-              "source_sentence": "Moreover, because $s$ is expected to be $\\ll 1$, and for an entire chromosome, $C$ is of order 1.0, Equation 3.35a can be roughly approximated as [formula] (3.35b) where U/C is equivalent to the diploid...",
+              "confidence": 0.86,
+              "concept_type": "domain_concept",
+              "definition": "The exponential factor e^{-U/(2s)} gives the frequency of gametes carrying no deleterious mutations, where U is the deleterious mutation rate per genome per generation and s is the selection coefficient against each deleterious mutation; it arises under background selection with complete linkage.",
+              "definition_zh": "指数因子 e^{-U/(2s)} 表示不携带有害突变的配子的频率，其中 U 为每代每个基因组的有害突变率，s 为每个有害突变的選擇系数；该式在完全连锁的背景选择下成立。",
+              "canonical_concept_name": "Frequency of Mutation-Free Gametes Under Background Selection",
+              "canonical_concept_id": "canonical_frequency_of_mutation_free_gametes_under_background_selection",
+              "view_id": "concept_chapter3_formula_3_34_used_e_u_2s",
+              "source_sentence": "ruyama 1966), the frequency of such mutation-free gametes is simply $ e^{-U/(2s)} $, leading to the conclusion that with complete linkage, selection against segregating deleterious mutations leads to...",
               "review_status": "edited",
               "review_flags": [
-                "weak_evidence",
-                "auto_canonical_merge"
-              ]
+                "repaired_definition",
+                "context_grounded",
+                "llm_validated"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter3_formula_3_4_used_sigma_k_2",
@@ -2072,7 +1982,10 @@
               "view_id": "concept_chapter3_formula_3_4_used_sigma_k_2",
               "source_sentence": "Equation 3.2 simplifies greatly under a number of conditions.",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter3_formula_3_11a_used_sigma_mf_2",
@@ -2090,7 +2003,10 @@
               "view_id": "concept_chapter3_formula_3_11a_used_sigma_mf_2",
               "source_sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter3_formula_3_11a_used_sigma_mm_2",
@@ -2108,18 +2024,167 @@
               "view_id": "concept_chapter3_formula_3_11a_used_sigma_mm_2",
               "source_sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY",
               "review_status": "edited",
-              "review_flags": []
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "Again making the assumption that the population is stable in terms of size, sex ratio, and age composition, the effective size of an age-structured population with separate sexes is [formula] (3.15) where $...",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [
+            "weak_evidence",
+            "dependency_anchor",
+            "llm_validated"
+          ],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "canonical_process_time",
+          "view_id": "canonical_process_time",
+          "name": "Process Time",
+          "canonical_concept_id": "canonical_process_time",
+          "canonical_concept_name": "Process Time",
+          "defined_by_formula_id": "formula_3.13",
+          "from_formula_id": "formula_3.14",
+          "formula_label": "Formula 3.13",
+          "symbol": "T",
+          "via_symbol": "T",
+          "clickable": true,
+          "confidence": 0.92,
+          "relation": "concept_prerequisite",
+          "concept_type": "quantity_concept",
+          "definition": "The average parental age at reproduction weighted by age-specific survival and fecundity in an age-structured population.",
+          "definition_zh": "年龄结构群体中按各年龄存活率与繁殖力加权计算的亲本平均生育世代时间。",
+          "prerequisite_concepts": [
+            {
+              "concept_id": "canonical_population_size",
+              "view_id": "canonical_population_size",
+              "name": "Population Size",
+              "canonical_concept_id": "canonical_population_size",
+              "canonical_concept_name": "Population Size",
+              "defined_by_formula_id": "formula_3.3",
+              "from_formula_id": "formula_3.3",
+              "formula_label": "Formula 3.3",
+              "symbol": "N_{e}",
+              "via_symbol": "N_{e}",
+              "clickable": true,
+              "confidence": 0.95,
+              "relation": "context_prerequisite",
+              "concept_type": "quantity_concept",
+              "definition": "The number of individuals or gene copies represented by the population model.",
+              "definition_zh": "模型中表示的个体数或基因拷贝数。",
+              "source_sentence": "(k_i - 1)/N_{t-1} = E(k^2) - \\mu_k = \\sigma_k^2 + \\mu_k(\\mu_k - 1) $, and that because all zygotes are derived from two gametes, $ N_{t-1}\\mu_k = 2N_t $.",
+              "review_status": "edited",
+              "review_flags": [
+                "weak_evidence",
+                "dependency_anchor",
+                "llm_validated"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            }
+          ],
+          "introduced_concepts": [
+            {
+              "concept_id": "concept_chapter3_formula_3_14_used_t_ff",
+              "name": "Ff Time",
+              "symbol": "T_{ff}",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula 3.14",
+              "clickable": false,
+              "confidence": 0.85,
+              "concept_type": "domain_concept",
+              "definition": "A quantity indexing the stage, generation, or interval of the process.",
+              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
+              "canonical_concept_name": "Ff Time",
+              "canonical_concept_id": "canonical_ff_time",
+              "view_id": "concept_chapter3_formula_3_14_used_t_ff",
+              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
+              "review_status": "edited",
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            },
+            {
+              "concept_id": "concept_chapter3_formula_3_14_used_t_fm",
+              "name": "Fm Time",
+              "symbol": "T_{fm}",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula 3.14",
+              "clickable": false,
+              "confidence": 0.85,
+              "concept_type": "domain_concept",
+              "definition": "A quantity indexing the stage, generation, or interval of the process.",
+              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
+              "canonical_concept_name": "Fm Time",
+              "canonical_concept_id": "canonical_fm_time",
+              "view_id": "concept_chapter3_formula_3_14_used_t_fm",
+              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
+              "review_status": "edited",
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            },
+            {
+              "concept_id": "concept_chapter3_formula_3_14_used_t_mf",
+              "name": "Mf Time",
+              "symbol": "T_{mf}",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula 3.14",
+              "clickable": false,
+              "confidence": 0.85,
+              "concept_type": "domain_concept",
+              "definition": "A quantity indexing the stage, generation, or interval of the process.",
+              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
+              "canonical_concept_name": "Mf Time",
+              "canonical_concept_id": "canonical_mf_time",
+              "view_id": "concept_chapter3_formula_3_14_used_t_mf",
+              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
+              "review_status": "edited",
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            },
+            {
+              "concept_id": "concept_chapter3_formula_3_14_used_t_mm",
+              "name": "Mm Time",
+              "symbol": "T_{mm}",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula 3.14",
+              "clickable": false,
+              "confidence": 0.85,
+              "concept_type": "domain_concept",
+              "definition": "A quantity indexing the stage, generation, or interval of the process.",
+              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
+              "canonical_concept_name": "Mm Time",
+              "canonical_concept_id": "canonical_mm_time",
+              "view_id": "concept_chapter3_formula_3_14_used_t_mm",
+              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
+              "review_status": "edited",
+              "review_flags": [],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
+            }
+          ],
+          "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
+          "review_status": "flagged",
+          "review_flags": [
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
         {
           "concept_id": "concept_chapter3_formula_3_17_used_h_0",
-          "name": "Baseline Heterozygosity",
+          "name": "Loss-Conditioned Function",
           "symbol": "H_{0}",
           "defined_by_formula_id": null,
           "formula_label": "Formula 3.17",
@@ -2128,35 +2193,40 @@
           "concept_type": "quantity_concept",
           "definition": "A function conditioned on paths leading to loss.",
           "definition_zh": "在路径最终丢失这一条件下定义的函数。",
-          "canonical_concept_name": "Baseline Heterozygosity",
-          "canonical_concept_id": "canonical_baseline_heterozygosity",
+          "canonical_concept_name": "Loss-Conditioned Function",
+          "canonical_concept_id": "canonical_loss_conditioned_function",
           "view_id": "concept_chapter3_formula_3_17_used_h_0",
           "source_sentence": "sity after t generations as a population with variable size over the same period.",
           "review_status": "edited",
           "review_flags": [
-            "weak_evidence",
             "auto_canonical_merge"
-          ]
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
-          "concept_id": "concept_chapter3_formula_3_25_used_h_0",
-          "name": "Loss-Conditioned Function",
-          "symbol": "H_0",
+          "concept_id": "concept_chapter3_formula_3_22_used_h_0",
+          "name": "Baseline Heterozygosity",
+          "symbol": "H_{0}",
           "defined_by_formula_id": null,
-          "formula_label": "Formula 3.25",
+          "formula_label": "Formula 3.22",
           "clickable": false,
           "confidence": 0.84,
           "concept_type": "quantity_concept",
           "definition": "The reference heterozygosity level used before or without the sweep effect.",
           "definition_zh": "作为参照的杂合度水平，通常表示没有扫荡影响或扫荡前的遗传多样性。",
-          "canonical_concept_name": "Loss-Conditioned Function",
-          "canonical_concept_id": "canonical_loss_conditioned_function",
-          "view_id": "concept_chapter3_formula_3_25_used_h_0",
-          "source_sentence": "In fact, even under a random-mating scheme, if family sizes are equilibrated, provided $N \\geq 4$, the erosion of heterozygosity is [formula] (3.25) where $t$ is the number of generations after the onset of...",
+          "canonical_concept_name": "Baseline Heterozygosity",
+          "canonical_concept_id": "canonical_baseline_heterozygosity",
+          "view_id": "concept_chapter3_formula_3_22_used_h_0",
+          "source_sentence": "n of such lines is equivalent to a series of populations, each consisting of a single individual, and after t generations of selfing, the expected fraction of heterozygotes at any locus is reduced to...",
           "review_status": "edited",
           "review_flags": [
-            "weak_evidence"
-          ]
+            "auto_canonical_merge"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_16_used_n_e_i",
@@ -2174,7 +2244,10 @@
           "view_id": "concept_chapter3_formula_3_16_used_n_e_i",
           "source_sentence": "terozygosity over $ t $ generations is no longer $ [1 - (1/2N_e)]^t $ but rather is now a product of $ t $ terms, each incorporating the effective population size of a particular generation such that...",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter3_formula_3_25_used_t",
@@ -2183,7 +2256,7 @@
           "defined_by_formula_id": null,
           "formula_label": "Formula 3.25",
           "clickable": false,
-          "confidence": 0.81,
+          "confidence": 0.82,
           "concept_type": "domain_concept",
           "definition": "A quantity indexing the stage, generation, or interval of the process.",
           "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
@@ -2193,48 +2266,14 @@
           "source_sentence": "In fact, even under a random-mating scheme, if family sizes are equilibrated, provided $N \\geq 4$, the erosion of heterozygosity is [formula] (3.25) where $t$ is the number of generations after the onset of...",
           "review_status": "flagged",
           "review_flags": [
-            "weak_evidence",
             "generic_defined_concept_name"
-          ]
-        },
-        {
-          "concept_id": "concept_chapter3_formula_3_17_used_e",
-          "name": "Expectation Operator",
-          "symbol": "e",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 3.17",
-          "clickable": false,
-          "confidence": 0.76,
-          "concept_type": "domain_concept",
-          "definition": "Sity after t generations as a population with variable size over the same period.",
-          "definition_zh": "Expectation Operator 表示一组取值的中心水平，用来把个体差异汇总成可比较的总体量。",
-          "canonical_concept_name": "Expectation Operator",
-          "canonical_concept_id": "canonical_expectation_operator",
-          "view_id": "concept_chapter3_formula_3_17_used_e",
-          "source_sentence": "sity after t generations as a population with variable size over the same period.",
-          "review_status": "flagged",
-          "review_flags": [
-            "weak_evidence",
-            "template_definition",
-            "formula_or_symbol_artifact",
-            "auto_rejected",
-            "low_confidence"
-          ]
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
-        {
-          "from": "canonical_process_time",
-          "to": "canonical_heterozygosity",
-          "relation": "concept_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_3.14",
-            "to": "formula_3.16",
-            "via_symbol": "T"
-          },
-          "clickable": true,
-          "confidence": 0.95
-        },
         {
           "from": "canonical_population_size",
           "to": "canonical_heterozygosity",
@@ -2243,6 +2282,18 @@
             "from": "formula_3.15",
             "to": "formula_3.16",
             "via_symbol": "N_{e}"
+          },
+          "clickable": true,
+          "confidence": 0.92
+        },
+        {
+          "from": "canonical_process_time",
+          "to": "canonical_heterozygosity",
+          "relation": "concept_prerequisite",
+          "derived_from_formula_edge": {
+            "from": "formula_3.14",
+            "to": "formula_3.16",
+            "via_symbol": "T"
           },
           "clickable": true,
           "confidence": 0.92
@@ -2272,6 +2323,14 @@
           "confidence": 0.84
         },
         {
+          "from": "concept_chapter3_formula_3_16_used_h_0",
+          "to": "canonical_heterozygosity",
+          "relation": "introduced_for",
+          "symbol": "H_{0}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
           "from": "concept_chapter3_formula_3_16_used_n_e_i",
           "to": "canonical_heterozygosity",
           "relation": "introduced_for",
@@ -2284,6 +2343,22 @@
           "to": "canonical_heterozygosity",
           "relation": "introduced_for",
           "symbol": "N_{e,i}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_chapter3_formula_3_23b_used_h_0",
+          "to": "canonical_heterozygosity",
+          "relation": "introduced_for",
+          "symbol": "H_{0}",
+          "clickable": false,
+          "confidence": 0.82
+        },
+        {
+          "from": "concept_chapter3_formula_3_24_used_h_0",
+          "to": "canonical_heterozygosity",
+          "relation": "introduced_for",
+          "symbol": "H_{0}",
           "clickable": false,
           "confidence": 0.82
         },
@@ -2301,71 +2376,7 @@
           "relation": "introduced_for",
           "symbol": "t",
           "clickable": false,
-          "confidence": 0.81
-        },
-        {
-          "from": "concept_chapter3_formula_3_16_used_h_0",
-          "to": "canonical_heterozygosity",
-          "relation": "introduced_for",
-          "symbol": "H_{0}",
-          "clickable": false,
-          "confidence": 0.78
-        },
-        {
-          "from": "concept_chapter3_formula_3_23b_used_h_0",
-          "to": "canonical_heterozygosity",
-          "relation": "introduced_for",
-          "symbol": "H_{0}",
-          "clickable": false,
-          "confidence": 0.78
-        },
-        {
-          "from": "concept_chapter3_formula_3_24_used_h_0",
-          "to": "canonical_heterozygosity",
-          "relation": "introduced_for",
-          "symbol": "H_{0}",
-          "clickable": false,
-          "confidence": 0.78
-        },
-        {
-          "from": "concept_chapter3_formula_3_17_used_e",
-          "to": "canonical_heterozygosity",
-          "relation": "introduced_for",
-          "symbol": "e",
-          "clickable": false,
-          "confidence": 0.76
-        },
-        {
-          "from": "concept_chapter3_formula_3_22_used_t",
-          "to": "canonical_heterozygosity",
-          "relation": "introduced_for",
-          "symbol": "t",
-          "clickable": false,
-          "confidence": 0.74
-        },
-        {
-          "from": "concept_chapter3_formula_3_23b_used_t",
-          "to": "canonical_heterozygosity",
-          "relation": "introduced_for",
-          "symbol": "t",
-          "clickable": false,
-          "confidence": 0.74
-        },
-        {
-          "from": "concept_chapter3_formula_3_24_used_t",
-          "to": "canonical_heterozygosity",
-          "relation": "introduced_for",
-          "symbol": "t",
-          "clickable": false,
-          "confidence": 0.74
-        },
-        {
-          "from": "concept_chapter3_formula_3_16_used_e",
-          "to": "canonical_heterozygosity",
-          "relation": "introduced_for",
-          "symbol": "e",
-          "clickable": false,
-          "confidence": 0.68
+          "confidence": 0.82
         }
       ],
       "canonical_concept_id": "canonical_heterozygosity",
@@ -2451,31 +2462,7 @@
           "review_status": "edited"
         }
       ],
-      "successor_concepts": [
-        {
-          "concept_id": "concept_chapter3_formula_3_18_coverage",
-          "view_id": "concept_chapter3_formula_3_18_coverage",
-          "name": "Distribution Relation",
-          "canonical_concept_id": "canonical_distribution_relation",
-          "canonical_concept_name": "Distribution Relation",
-          "defined_by_formula_id": "formula_3.18",
-          "from_formula_id": "formula_3.18",
-          "formula_label": "Formula 3.18",
-          "symbol": "\\mathcal{R}_{3_18}",
-          "via_symbol": "\\mathcal{R}_{3_18}",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "quantity_relation",
-          "definition": "Distribution Relation keeps Formula 3.18 connected to the VARIABLE POPULATION SIZE derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 3.18 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "^{t-1}\\frac{1}{2N_{e,i}}\\right) $$ (3.17) which may be compared to $$ H_{t}\\simeq H_{0}e^{-t/2N_{e}} $$ for the ideal case of constant effective size. Equating the exponents of these two expressions, $$ N_{e}^{*}\\simeq\\frac{t}{1/N_{e,0}+1/N_{e,1}+\\cdots+1/N_{e,t-1}} $$ (3.18)",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ]
-        }
-      ],
+      "successor_concepts": [],
       "source_sentence": "terozygosity over $ t $ generations is no longer $ [1 - (1/2N_e)]^t $ but rather is now a product of $ t $ terms, each incorporating the effective population size of a particular generation such that...",
       "review_status": "edited",
       "review_flags": [
@@ -2484,498 +2471,233 @@
       "evidence": [
         {
           "chunk_id": "formula_3.16",
-          "block_index": 18,
+          "block_index": 16,
           "block_type": "derivation",
           "sentence": "terozygosity over $ t $ generations is no longer $ [1 - (1/2N_e)]^t $ but rather is now a product of $ t $ terms, each incorporating the effective population size of a particular generation such that..."
         },
         {
           "chunk_id": "formula_3.17",
-          "block_index": 19,
+          "block_index": 17,
           "block_type": "derivation",
           "sentence": "sity after t generations as a population with variable size over the same period."
         },
         {
           "chunk_id": "formula_3.22",
-          "block_index": 25,
+          "block_index": 22,
           "block_type": "derivation",
           "sentence": "n of such lines is equivalent to a series of populations, each consisting of a single individual, and after t generations of selfing, the expected fraction of heterozygotes at any locus is reduced to..."
         },
         {
           "chunk_id": "formula_3.23b",
-          "block_index": 27,
+          "block_index": 24,
           "block_type": "derivation",
           "sentence": "uation under full-sib mating is [formula] (3.23a) and in one of the first applications of matrices in population genetics, Haldane (1937a) provided the approximation [formula] (3.23b) The Genetic Effective..."
         },
         {
           "chunk_id": "formula_3.24",
-          "block_index": 28,
+          "block_index": 25,
           "block_type": "derivation",
           "sentence": "-cousins (Figure 3.2, left)."
         },
         {
           "chunk_id": "formula_3.25",
-          "block_index": 29,
+          "block_index": 26,
           "block_type": "derivation",
           "sentence": "In fact, even under a random-mating scheme, if family sizes are equilibrated, provided $N \\geq 4$, the erosion of heterozygosity is [formula] (3.25) where $t$ is the number of generations after the onset of..."
         }
       ]
-    },
-    {
-      "chapter_id": "chapter3",
-      "concept_id": "concept_chapter3_formula_3_18_coverage",
-      "view_id": "concept_chapter3_formula_3_18_coverage",
-      "name": "Distribution Relation",
-      "definition": "Distribution Relation keeps Formula 3.18 connected to the VARIABLE POPULATION SIZE derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-      "definition_zh": "Formula 3.18 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-      "concept_type": "quantity_relation",
-      "defined_by_formula_id": "formula_3.18",
-      "defined_symbol": "\\mathcal{R}_{3_18}",
-      "supporting_formula_label": "Formula 3.18",
-      "supporting_formula_latex": "N_{e}^{*}\\simeq\\frac{t}{1/N_{e,0}+1/N_{e,1}+\\cdots+1/N_{e,t-1}}",
-      "formula_position": 18,
-      "formula_section": "The Genetic Effective Size of a Population: Introduction",
-      "formula_subsection": "VARIABLE POPULATION SIZE",
-      "confidence": 0.82,
-      "canonical_concept_id": "canonical_chapter3_distribution_relation",
-      "canonical_concept_name": "Distribution Relation",
-      "prerequisite_concepts": [
-        {
-          "concept_id": "canonical_heterozygosity",
-          "view_id": "canonical_heterozygosity",
-          "name": "Heterozygosity",
-          "canonical_concept_id": "canonical_heterozygosity",
-          "canonical_concept_name": "Heterozygosity",
-          "defined_by_formula_id": "formula_3.16",
-          "from_formula_id": "formula_3.16",
-          "formula_label": "Formula 3.16",
-          "symbol": "H_{t}",
-          "via_symbol": "H_{t}",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "context_prerequisite",
-          "concept_type": "quantity_concept",
-          "definition": "The probability that two randomly sampled alleles at a locus are different.",
-          "definition_zh": "杂合度表示随机抽取两个等位基因时二者不同的概率，是衡量遗传多样性的核心量。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "canonical_process_time",
-              "view_id": "canonical_process_time",
-              "name": "Process Time",
-              "canonical_concept_id": "canonical_process_time",
-              "canonical_concept_name": "Process Time",
-              "defined_by_formula_id": "formula_3.13",
-              "from_formula_id": "formula_3.14",
-              "formula_label": "Formula 3.13",
-              "symbol": "T",
-              "via_symbol": "T",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "concept_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "A quantity indexing the stage, generation, or interval of the process.",
-              "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
-              "source_sentence": "For age-structured populations, we must consider instead , the total number of newborns entering the population during each unit of time, as well as the number of time units per generation.",
-              "review_status": "flagged",
-              "review_flags": [
-                "generic_defined_concept_name"
-              ]
-            },
-            {
-              "concept_id": "canonical_population_size",
-              "view_id": "canonical_population_size",
-              "name": "Population Size",
-              "canonical_concept_id": "canonical_population_size",
-              "canonical_concept_name": "Population Size",
-              "defined_by_formula_id": "formula_3.3",
-              "from_formula_id": "formula_3.15",
-              "formula_label": "Formula 3.3",
-              "symbol": "N_{e}",
-              "via_symbol": "N_{e}",
-              "clickable": true,
-              "confidence": 0.92,
-              "relation": "concept_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "The number of individuals or gene copies represented by the population model.",
-              "definition_zh": "模型中表示的个体数或基因拷贝数。",
-              "source_sentence": "Again making the assumption that the population is stable in terms of size, sex ratio, and age composition, the effective size of an age-structured population with separate sexes is [formula] (3.15) where $...",
-              "review_status": "edited",
-              "review_flags": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter3_formula_3_17_used_h_0",
-              "name": "Baseline Heterozygosity",
-              "symbol": "H_{0}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.17",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "A function conditioned on paths leading to loss.",
-              "definition_zh": "在路径最终丢失这一条件下定义的函数。",
-              "canonical_concept_name": "Baseline Heterozygosity",
-              "canonical_concept_id": "canonical_baseline_heterozygosity",
-              "view_id": "concept_chapter3_formula_3_17_used_h_0",
-              "source_sentence": "sity after t generations as a population with variable size over the same period.",
-              "review_status": "edited",
-              "review_flags": [
-                "weak_evidence",
-                "auto_canonical_merge"
-              ]
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_22_used_h_0",
-              "name": "Baseline Heterozygosity",
-              "symbol": "H_{0}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.22",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "The reference heterozygosity level used before or without the sweep effect.",
-              "definition_zh": "作为参照的杂合度水平，通常表示没有扫荡影响或扫荡前的遗传多样性。",
-              "canonical_concept_name": "Baseline Heterozygosity",
-              "canonical_concept_id": "canonical_baseline_heterozygosity",
-              "view_id": "concept_chapter3_formula_3_22_used_h_0",
-              "source_sentence": "n of such lines is equivalent to a series of populations, each consisting of a single individual, and after t generations of selfing, the expected fraction of heterozygotes at any locus is reduced to...",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ]
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_25_used_h_0",
-              "name": "Loss-Conditioned Function",
-              "symbol": "H_0",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.25",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "The reference heterozygosity level used before or without the sweep effect.",
-              "definition_zh": "作为参照的杂合度水平，通常表示没有扫荡影响或扫荡前的遗传多样性。",
-              "canonical_concept_name": "Loss-Conditioned Function",
-              "canonical_concept_id": "canonical_loss_conditioned_function",
-              "view_id": "concept_chapter3_formula_3_25_used_h_0",
-              "source_sentence": "In fact, even under a random-mating scheme, if family sizes are equilibrated, provided $N \\geq 4$, the erosion of heterozygosity is [formula] (3.25) where $t$ is the number of generations after the onset of...",
-              "review_status": "edited",
-              "review_flags": [
-                "weak_evidence"
-              ]
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_16_used_n_e_i",
-              "name": "Population Size",
-              "symbol": "N_{e,i}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.16",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "domain_concept",
-              "definition": "The number of individuals or gene copies represented by the population model.",
-              "definition_zh": "模型中表示的个体数或基因拷贝数。",
-              "canonical_concept_name": "Population Size",
-              "canonical_concept_id": "canonical_population_size",
-              "view_id": "concept_chapter3_formula_3_16_used_n_e_i",
-              "source_sentence": "terozygosity over $ t $ generations is no longer $ [1 - (1/2N_e)]^t $ but rather is now a product of $ t $ terms, each incorporating the effective population size of a particular generation such that...",
-              "review_status": "edited",
-              "review_flags": []
-            }
-          ],
-          "source_sentence": "terozygosity over $ t $ generations is no longer $ [1 - (1/2N_e)]^t $ but rather is now a product of $ t $ terms, each incorporating the effective population size of a particular generation such that...",
-          "review_status": "edited",
-          "review_flags": [
-            "auto_canonical_merge"
-          ]
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "canonical_heterozygosity",
-          "to": "concept_chapter3_formula_3_18_coverage",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_3.16",
-            "to": "formula_3.18",
-            "via_symbol": "H_{t}"
-          },
-          "clickable": true,
-          "confidence": 0.95
-        }
-      ],
-      "successor_concepts": [],
-      "source_sentence": "^{t-1}\\frac{1}{2N_{e,i}}\\right) $$ (3.17) which may be compared to $$ H_{t}\\simeq H_{0}e^{-t/2N_{e}} $$ for the ideal case of constant effective size. Equating the exponents of these two expressions, $$ N_{e}^{*}\\simeq\\frac{t}{1/N_{e,0}+1/N_{e,1}+\\cdots+1/N_{e,t-1}} $$ (3.18)",
-      "review_status": "edited",
-      "review_flags": [
-        "coverage_backfill"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_3.18:coverage",
-          "formula_id": "formula_3.18",
-          "symbol": "\\mathcal{R}_{3_18}",
-          "role": "defined",
-          "sentence": "^{t-1}\\frac{1}{2N_{e,i}}\\right) $$ (3.17) which may be compared to $$ H_{t}\\simeq H_{0}e^{-t/2N_{e}} $$ for the ideal case of constant effective size. Equating the exponents of these two expressions, $$ N_{e}^{*}\\simeq\\frac{t}{1/N_{e,0}+1/N_{e,1}+\\cdots+1/N_{e,t-1}} $$ (3.18)"
-        }
-      ]
-    },
-    {
-      "chapter_id": "chapter3",
-      "concept_id": "concept_chapter3_formula_3_31_defined_f_s",
-      "name": "fitness of the gamete carrying the new favorable mutation",
-      "definition": "The relative reproductive success of the gamete that contains the new favorable mutation.",
-      "definition_zh": "携带新有利突变的配子的相对繁殖成功率。",
-      "concept_type": "quantity_concept",
-      "defined_by_formula_id": "formula_3.31",
-      "defined_symbol": "f_{s}",
-      "supporting_formula_label": "Formula 3.31",
-      "supporting_formula_latex": "f_{s}\\simeq(4N s)^{-c/s}",
-      "formula_position": 36,
-      "formula_section": "SELECTION, RECOMBINATION, AND HITCHHIKING EFFECTS",
-      "formula_subsection": "Selective Sweeps and Genetic Draft",
-      "confidence": 0.92,
-      "prerequisite_concepts": [
-        {
-          "concept_id": "canonical_population_size",
-          "name": "Population Size",
-          "defined_by_formula_id": "formula_3.3",
-          "from_formula_id": "formula_3.30b",
-          "formula_label": "Formula 3.3",
-          "symbol": "N_{e}",
-          "via_symbol": "N_{e}",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "concept_prerequisite",
-          "concept_type": "quantity_concept",
-          "definition": "The number of individuals or gene copies represented by the population model.",
-          "definition_zh": "模型中表示的个体数或基因拷贝数。",
-          "canonical_concept_name": "Population Size",
-          "canonical_concept_id": "canonical_population_size",
-          "view_id": "canonical_population_size",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "canonical_chapter3_allele_frequency",
-              "name": "Allele Frequency",
-              "defined_by_formula_id": "formula_3.2",
-              "from_formula_id": "formula_3.2",
-              "formula_label": "Formula 3.2",
-              "symbol": "P_{t}",
-              "via_symbol": "P_{t}",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "formula_prerequisite_concept",
-              "concept_type": "quantity_concept",
-              "definition": "The probability that two gametes taken at random from the parent population are identical by descent, i.e., derived from the same parent.",
-              "definition_zh": "从亲本群体中随机抽取的两个配子来自同一亲本（即同源）的概率。",
-              "canonical_concept_name": "Allele Frequency",
-              "canonical_concept_id": "canonical_allele_frequency",
-              "view_id": "canonical_chapter3_allele_frequency",
-              "source_sentence": "Because a total of $ N_{t-1}\\mu_k $ successful gametes are produced, the expected fraction of zygotes derived from the same parent is [formula] (3.2) where the denominator is the total number of pairs of...",
-              "review_status": "flagged",
-              "review_flags": [
-                "llm_validated",
-                "generic_defined_concept_name"
-              ]
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter3_formula_3_35b_used_c",
-              "name": "Cost",
-              "symbol": "C",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.35b",
-              "clickable": false,
-              "confidence": 0.89,
-              "concept_type": "quantity_concept",
-              "definition": "The rate at which recombination separates linked loci.",
-              "definition_zh": "重组率表示连锁位点被重组分开的速率，决定中性位点逃离选择扫荡影响的机会。",
-              "canonical_concept_name": "Cost",
-              "canonical_concept_id": "canonical_cost",
-              "view_id": "concept_chapter3_formula_3_35b_used_c",
-              "source_sentence": "Moreover, because $s$ is expected to be $\\ll 1$, and for an entire chromosome, $C$ is of order 1.0, Equation 3.35a can be roughly approximated as [formula] (3.35b) where U/C is equivalent to the diploid...",
-              "review_status": "edited",
-              "review_flags": [
-                "weak_evidence",
-                "auto_canonical_merge"
-              ]
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_4_used_sigma_k_2",
-              "name": "Indexed Variance",
-              "symbol": "\\sigma_{k}^{2}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.4",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "A measure of spread around the mean.",
-              "definition_zh": "衡量一个量围绕平均值分散程度的指标。",
-              "canonical_concept_name": "Indexed Variance",
-              "canonical_concept_id": "canonical_indexed_variance",
-              "view_id": "concept_chapter3_formula_3_4_used_sigma_k_2",
-              "source_sentence": "Equation 3.2 simplifies greatly under a number of conditions.",
-              "review_status": "edited",
-              "review_flags": []
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_11a_used_sigma_mf_2",
-              "name": "Mf Variance",
-              "symbol": "\\sigma_{mf}^{2}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.11a",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "A measure of spread around the mean.",
-              "definition_zh": "衡量一个量围绕平均值分散程度的指标。",
-              "canonical_concept_name": "Mf Variance",
-              "canonical_concept_id": "canonical_mf_variance",
-              "view_id": "concept_chapter3_formula_3_11a_used_sigma_mf_2",
-              "source_sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY",
-              "review_status": "edited",
-              "review_flags": []
-            },
-            {
-              "concept_id": "concept_chapter3_formula_3_11a_used_sigma_mm_2",
-              "name": "Mm Variance",
-              "symbol": "\\sigma_{mm}^{2}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 3.11a",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "A measure of spread around the mean.",
-              "definition_zh": "衡量一个量围绕平均值分散程度的指标。",
-              "canonical_concept_name": "Mm Variance",
-              "canonical_concept_id": "canonical_mm_variance",
-              "view_id": "concept_chapter3_formula_3_11a_used_sigma_mm_2",
-              "source_sentence": "Letting $\\phi$ be the sex ratio (proportion of females), [formula] (3.11a) [formula] (3.11b) where for male parents, $ \\sigma_{mm}^{2} $ is the var GENERAL CONSIDERATIONS DIOECY",
-              "review_status": "edited",
-              "review_flags": []
-            }
-          ],
-          "source_sentence": "Incorporation of these technical issues by Wiehe and Stephan (1993) led to an expression identical in form to Equation 3.30a, with being replaced by a term that is smaller in absolute value.",
-          "review_status": "edited",
-          "review_flags": []
-        }
-      ],
-      "introduced_concepts": [
-        {
-          "concept_id": "concept_chapter3_formula_3_31_used_c",
-          "name": "Recombination Rate",
-          "symbol": "c",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 3.31",
-          "clickable": false,
-          "confidence": 0.82,
-          "concept_type": "quantity_concept",
-          "definition": "The rate at which recombination separates linked loci.",
-          "definition_zh": "重组率表示连锁位点被重组分开的速率，决定中性位点逃离选择扫荡影响的机会。",
-          "canonical_concept_name": "Recombination Rate",
-          "canonical_concept_id": "canonical_recombination_rate",
-          "view_id": "concept_chapter3_formula_3_31_used_c",
-          "source_sentence": "the gamete in which the new favorable mutation arose.",
-          "review_status": "edited",
-          "review_flags": []
-        },
-        {
-          "concept_id": "concept_chapter3_formula_3_31_used_n",
-          "name": "Population Size",
-          "symbol": "N",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 3.31",
-          "clickable": false,
-          "confidence": 0.82,
-          "concept_type": "domain_concept",
-          "definition": "The number of individuals or gene copies represented by the population model.",
-          "definition_zh": "模型中表示的个体数或基因拷贝数。",
-          "canonical_concept_name": "Population Size",
-          "canonical_concept_id": "canonical_population_size",
-          "view_id": "concept_chapter3_formula_3_31_used_n",
-          "source_sentence": "the gamete in which the new favorable mutation arose.",
-          "review_status": "edited",
-          "review_flags": []
-        },
-        {
-          "concept_id": "concept_chapter3_formula_3_31_used_s",
-          "name": "Selection Coefficient",
-          "symbol": "s",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 3.31",
-          "clickable": false,
-          "confidence": 0.82,
-          "concept_type": "domain_concept",
-          "definition": "A parameter measuring the strength of selection.",
-          "definition_zh": "衡量选择强度的参数。",
-          "canonical_concept_name": "Selection Coefficient",
-          "canonical_concept_id": "canonical_selection_coefficient",
-          "view_id": "concept_chapter3_formula_3_31_used_s",
-          "source_sentence": "the gamete in which the new favorable mutation arose.",
-          "review_status": "edited",
-          "review_flags": [
-            "auto_canonical_merge"
-          ]
-        }
-      ],
-      "edges": [
-        {
-          "from": "canonical_population_size",
-          "to": "concept_chapter3_formula_3_31_defined_f_s",
-          "relation": "concept_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_3.30b",
-            "to": "formula_3.31",
-            "via_symbol": "N_{e}"
-          },
-          "clickable": true,
-          "confidence": 0.95
-        },
-        {
-          "from": "concept_chapter3_formula_3_31_used_c",
-          "to": "concept_chapter3_formula_3_31_defined_f_s",
-          "relation": "introduced_for",
-          "symbol": "c",
-          "clickable": false,
-          "confidence": 0.82
-        },
-        {
-          "from": "concept_chapter3_formula_3_31_used_n",
-          "to": "concept_chapter3_formula_3_31_defined_f_s",
-          "relation": "introduced_for",
-          "symbol": "N",
-          "clickable": false,
-          "confidence": 0.82
-        },
-        {
-          "from": "concept_chapter3_formula_3_31_used_s",
-          "to": "concept_chapter3_formula_3_31_defined_f_s",
-          "relation": "introduced_for",
-          "symbol": "s",
-          "clickable": false,
-          "confidence": 0.82
-        }
-      ],
-      "canonical_concept_id": "canonical_chapter3_fitness_of_the_gamete_carrying_the_new_favorable_mutation",
-      "canonical_concept_name": "fitness of the gamete carrying the new favorable mutation",
-      "view_id": "concept_chapter3_formula_3_31_defined_f_s",
-      "successor_concepts": [],
-      "source_sentence": "the gamete in which the new favorable mutation arose.",
-      "review_status": "edited",
-      "review_flags": [
-        "weak_evidence",
-        "llm_validated"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_3.31",
-          "block_index": 42,
-          "block_type": "derivation",
-          "sentence": "the gamete in which the new favorable mutation arose."
-        }
-      ]
     }
-  ]
+  ],
+  "generation_audit": {
+    "chapter_id": "chapter3",
+    "input_view_count": 6,
+    "output_view_count": 5,
+    "filtered_count": 0,
+    "internalized_count": 2,
+    "cleaning_hit_count": 10,
+    "filtered_by_reason": {},
+    "internalized_by_reason": {
+      "provenance_coverage_backfill": 2,
+      "already_internal": 1
+    },
+    "cleaning_hits_by_reason": {
+      "generic_defined_concept_name": 9,
+      "template_definition": 1
+    },
+    "examples_by_reason": {
+      "generic_defined_concept_name": [
+        {
+          "stage": "view",
+          "concept_id": "canonical_chapter3_allele_frequency",
+          "name": "Allele Frequency",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "canonical_process_time",
+          "name": "Process Time",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "canonical_chapter3_allele_frequency",
+          "name": "Allele Frequency",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite",
+          "concept_id": "canonical_chapter3_allele_frequency",
+          "name": "Allele Frequency",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "canonical_process_time",
+          "name": "Process Time",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "canonical_chapter3_allele_frequency",
+          "name": "Allele Frequency",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite",
+          "concept_id": "canonical_process_time",
+          "name": "Process Time",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "canonical_chapter3_allele_frequency",
+          "name": "Allele Frequency",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        }
+      ],
+      "provenance_coverage_backfill": [
+        {
+          "stage": "view",
+          "concept_id": "concept_chapter3_formula_3_18_coverage",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "concept_chapter3_formula_3_18_coverage",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        }
+      ],
+      "already_internal": [
+        {
+          "stage": "view",
+          "concept_id": "concept_chapter3_formula_3_18_coverage",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        }
+      ],
+      "template_definition": [
+        {
+          "stage": "introduced",
+          "concept_id": "concept_chapter3_formula_3_4_used_sigma_k_2",
+          "name": "Indexed Variance",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "template_definition",
+            "auto_rejected"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        }
+      ]
+    },
+    "validation_probe": {
+      "right_rejected": true,
+      "wright_fisher_preserved": true
+    }
+  }
 }

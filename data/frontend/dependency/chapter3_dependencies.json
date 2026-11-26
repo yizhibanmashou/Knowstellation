@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter3",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_3.1",
@@ -122,8 +122,7 @@
         "N_{e}",
         "N_{t-1}",
         "\\mu_{k}",
-        "\\sigma_{k}^{2}",
-        "t"
+        "\\sigma_{k}^{2}"
       ],
       "symbols_defined": [
         "N_{e}"
@@ -163,10 +162,7 @@
         "N_{e}",
         "N_{t-1}",
         "\\mu_{k}^{2}",
-        "\\sigma_{o,p}",
-        "o",
-        "p",
-        "t"
+        "\\sigma_{o,p}"
       ],
       "symbols_defined": [
         "N_{e}"
@@ -205,8 +201,7 @@
         "N_{es}",
         "N_{s,t-2}",
         "\\mu_{sk}",
-        "\\sigma_{sk}^{2}",
-        "t"
+        "\\sigma_{sk}^{2}"
       ],
       "symbols_defined": [
         "N_{es}"
@@ -229,8 +224,7 @@
         "\\phi",
         "\\sigma_{mf}^{2}",
         "\\sigma_{mm,mf}",
-        "\\sigma_{mm}^{2}",
-        "t"
+        "\\sigma_{mm}^{2}"
       ],
       "symbols_defined": [
         "N_{em}"
@@ -253,8 +247,7 @@
         "\\phi",
         "\\sigma_{ff}^{2}",
         "\\sigma_{fm,ff}",
-        "\\sigma_{fm}^{2}",
-        "t"
+        "\\sigma_{fm}^{2}"
       ],
       "symbols_defined": [
         "N_{ef}"
@@ -365,9 +358,7 @@
       "symbols_used": [
         "H_{0}",
         "H_{t}",
-        "N_{e,i}",
-        "e",
-        "i"
+        "N_{e,i}"
       ],
       "symbols_defined": [
         "H_{t}"
@@ -387,9 +378,7 @@
       "symbols_used": [
         "H_{0}",
         "H_{t}",
-        "N_{e,i}",
-        "e",
-        "i"
+        "N_{e,i}"
       ],
       "symbols_defined": []
     },
@@ -482,8 +471,7 @@
       "context_text": "n of such lines is equivalent to a series of populations, each consisting of a single individual, and after t generations of selfing, the expected fraction of heterozygotes at any locus is reduced to $$ H_{t}=H_{0}(1/2)^{t} $$ (3.22) where $ H_{0} $ denotes the initial level of variation. After t = 3 generations, only 12.5% of the initial heterozygosity remains (Figure 3.1).",
       "symbols_used": [
         "H_{0}",
-        "H_{t}",
-        "t"
+        "H_{t}"
       ],
       "symbols_defined": [
         "H_{t}"
@@ -522,8 +510,7 @@
       "context_text": "uation under full-sib mating is $$ f_{t}=\\frac{1}{4}(1+2f_{t-1}+f_{t-2}) $$ (3.23a) and in one of the first applications of matrices in population genetics, Haldane (1937a) provided the approximation $$ H_{t}\\simeq H_{0}(0.81)^{t} $$ (3.23b)",
       "symbols_used": [
         "H_{0}",
-        "H_{t}",
-        "t"
+        "H_{t}"
       ],
       "symbols_defined": []
     },
@@ -540,8 +527,7 @@
       "context_text": "-cousins (Figure 3.2, left). Starting with four unrelated individuals, it then takes three generations for alleles that are identical by descent (IBD) to appear in the same individual, and thereafter $$ H_{t}\\simeq H_{0}(0.92)^{t} $$ (3.24)",
       "symbols_used": [
         "H_{0}",
-        "H_{t}",
-        "t"
+        "H_{t}"
       ],
       "symbols_defined": []
     },
@@ -744,7 +730,6 @@
       "context_text": "the gamete in which the new favorable mutation arose. With free recombination $ f_s \\simeq 0 $, but with complete linkage, $ f_s = 1 $, returning us to Equation 3.30a. The general form for $ f_s $ is $$ f_{s}\\simeq(4N s)^{-c/s} $$ (3.31) which will be further discussed in Chapter 8.",
       "symbols_used": [
         "N",
-        "c",
         "f_{s}",
         "s"
       ],
@@ -799,9 +784,7 @@
       "context_text": "ruyama 1966), the frequency of such mutation-free gametes is simply $ e^{-U/(2s)} $, leading to the conclusion that with complete linkage, selection against segregating deleterious mutations leads to $$ N_{e}=N e^{-U/(2s)} $$ (3.34)",
       "symbols_used": [
         "N_{e}",
-        "U",
-        "e^{-U/(2s)}",
-        "s"
+        "e^{-U/(2s)}"
       ],
       "symbols_defined": [
         "N_{e}"
@@ -819,11 +802,8 @@
       "depth": 0,
       "context_text": "Hudson and Kaplan (1994) extended this result to allow for recombination, assuming that the latter operates at uniform rates per physical distance over chromosomal regions. Their results show that $$ N_{e}\\simeq N e^{-U/(2s+C)} $$ (3.35a) where $C$ denotes the rate of recombination between the ends of the region. Because $1/(2s + C) \\gg s$, Equation 3.35a predicts a much smaller $N_e$ than that obtained for freely recombining loci (Eq",
       "symbols_used": [
-        "C",
         "N_{e}",
-        "U",
-        "e^{-U/(2s+C)}",
-        "s"
+        "e^{-U/(2s+C)}"
       ],
       "symbols_defined": []
     },
@@ -839,9 +819,7 @@
       "depth": 1,
       "context_text": "loci in the immediate vicinity of the neutral locus. Moreover, because $s$ is expected to be $\\ll 1$, and for an entire chromosome, $C$ is of order 1.0, Equation 3.35a can be roughly approximated as $$ N_{e}\\simeq N e^{-U/C} $$ (3.35b) where U/C is equivalent to the diploid deleterious mutation rate per unit of recombination (Hudson and Kaplan 1994, 1995). This result, which has been obtained by several different methods (Barton 19",
       "symbols_used": [
-        "C",
         "N_{e}",
-        "U",
         "e^{-U/C}"
       ],
       "symbols_defined": []
@@ -1885,6 +1863,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.3",
@@ -1935,6 +1917,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2009,6 +1995,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2091,6 +2081,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.16",
@@ -2109,6 +2103,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2143,6 +2141,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.16",
@@ -2161,6 +2163,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.16",
@@ -2187,6 +2193,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.16",
@@ -2213,6 +2223,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.16",
@@ -2239,6 +2253,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2345,6 +2363,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2379,6 +2401,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2413,6 +2439,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2447,6 +2477,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2481,6 +2515,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2515,6 +2553,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2549,6 +2591,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2583,6 +2629,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2705,6 +2755,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2739,6 +2793,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2773,6 +2831,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",
@@ -2807,6 +2869,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_3.10",

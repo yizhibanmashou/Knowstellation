@@ -1,6 +1,10 @@
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  isFormulaReferenceDependency,
+  publicConceptAuditVerdict,
+} from './concept_graph/concept_name_validation.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const REVIEW_DIR = resolve(ROOT, 'tmp/concept-review');
@@ -128,29 +132,30 @@ function conceptMeaningKey(value = {}, canonicalLookup = new Map()) {
   return `${title}:${symbol}`;
 }
 
-function isFormulaReferenceText(value = '') {
-  return /^(?:equation|formula)\s+[A-Za-z]?\d+(?:\.\d+)?[a-z]?$/i.test(normalizeConceptText(value));
-}
-
-function isFormulaReferenceDependency(reference = {}) {
-  return normalizeConceptText(reference.relation || '') === 'explicit_reference'
-    || isFormulaReferenceText(reference.via_symbol)
-    || isFormulaReferenceText(reference.derived_from_formula_edge?.via_symbol);
-}
-
 const FORMULA_ARTIFACT_NAME_RE = /^formula\s+\S+\s+(?:relationship|result|concept)$/i;
-const SYMBOL_FRAGMENT_CONCEPT_NAME_RE = /(?:\b(?:simeq|frac|left|right|mathrm|simmathrm|simleft)\b)/i;
+const PARSER_TOKEN_CONCEPT_NAME_RE = /^(?:simeq|frac|left|right|mathrm|simmathrm|simleft)$/i;
+const LATEX_COMMAND_CONCEPT_NAME_RE = /\\(?:left|right|simeq|approx|frac|sum|prod|int|mathrm)(?=[^A-Za-z]|$)/i;
 const RAW_SYMBOL_CONCEPT_NAME_RE = /^(?:[A-Za-z]|[A-Za-z]_[A-Za-z0-9]+|[A-Za-z]\s+Sub\s+[A-Za-z0-9]+|[A-Za-z]\s+Power\s+[A-Za-z0-9]+)$/i;
 const GENERIC_SYMBOL_CONCEPT_NAME_RE = /^(?:change|delta|alpha|beta|gamma|pi constant|time|order term|nablaw-bar|d-hat)$/i;
+
+function publicConceptVerdict(view = {}) {
+  return publicConceptAuditVerdict({
+    ...view,
+    concept_name: view.concept_name || view.name || view.title,
+    symbol: view.symbol || view.defined_symbol,
+    defined_symbol: view.defined_symbol || view.symbol,
+  });
+}
 
 function isSymbolOnlyConcept(view = {}) {
   const name = normalizeConceptText(view.name || view.title || '');
   const symbol = normalizeConceptText(view.defined_symbol || view.symbol || '');
   const compactSymbol = symbol.replace(/\s+/g, '');
   if (!name) return false;
+  if (publicConceptVerdict(view).validation_reasons.length) return true;
   if (/^updated\s+/i.test(name)) return true;
   if (RAW_SYMBOL_CONCEPT_NAME_RE.test(name)) return true;
-  if (SYMBOL_FRAGMENT_CONCEPT_NAME_RE.test(name)) return true;
+  if (PARSER_TOKEN_CONCEPT_NAME_RE.test(name) || LATEX_COMMAND_CONCEPT_NAME_RE.test(name)) return true;
   if (/[=<>]|\\(?:left|right|simeq|approx|frac|sum|prod|int)(?=[^A-Za-z]|$)/i.test(compactSymbol)) return true;
   if (/\\(?:left|right|simeq|frac|sum|int)(?=[^A-Za-z]|$)/i.test(compactSymbol)) return true;
   if (/^[A-Za-z](?:_\{?[A-Za-z0-9]+\}?|_[A-Za-z0-9]+)$/.test(compactSymbol) && /^(?:[A-Za-z]_|[A-Za-z]\s+Sub\b)/i.test(name)) return true;
@@ -164,6 +169,7 @@ function isFormulaStatementConcept(view = {}) {
   const symbol = String(view.defined_symbol || view.symbol || '').trim();
   const type = String(view.concept_type || '').toLowerCase();
   return (
+    !publicConceptVerdict(view).public ||
     id.endsWith('_statement') ||
     type === 'formula_evidence_view' ||
     type === 'formula_symbol' ||
@@ -397,8 +403,22 @@ async function buildConceptSearchIndex(conceptDir, canonicalLookup) {
     chapters,
     items,
   };
+async function writeTextWithRetry(filePath, text) {
+  let lastError = null;
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    try {
+      await writeFile(filePath, text, 'utf8');
+      return;
+    } catch (error) {
+      lastError = error;
+      await new Promise((resolveDelay) => setTimeout(resolveDelay, 120 * (attempt + 1)));
+    }
+  }
+  throw lastError;
+}
+
   await mkdir(conceptDir, { recursive: true });
-  await writeFile(resolve(conceptDir, 'concept_search_index.json'), `${JSON.stringify(index, null, 2)}\n`, 'utf8');
+  await writeTextWithRetry(resolve(conceptDir, 'concept_search_index.json'), `${JSON.stringify(index, null, 2)}\n`);
   console.log(`Generated ${items.length} concept search entries in ${conceptDir}`);
 }
 

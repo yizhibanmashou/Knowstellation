@@ -188,6 +188,58 @@ test('import-concept-merge-llm-results sends exhausted retry attempts to human f
   }
 });
 
+test('import-concept-merge-llm-results rejects unsafe canonical concept names from LLM output', async () => {
+  const tempDir = await mkdtemp(path.join(tmpdir(), 'concept-merge-import-strict-name-'));
+  const inputDir = path.join(tempDir, 'input');
+  const outputDir = path.join(tempDir, 'output');
+  const candidatesPath = path.join(inputDir, 'concept_merge_candidates.json');
+  const resultsPath = path.join(tempDir, 'merge-results.jsonl');
+  await mkdir(inputDir, { recursive: true });
+  await writeFixtures(inputDir, candidatesPath);
+  await writeFile(
+    resultsPath,
+    JSON.stringify(batchResult('chapter_test_merge_0001', {
+      group_id: 'chapter_test_merge_0001',
+      decision: 'merge_all',
+      canonical_concept_id: 'canonical_right',
+      canonical_concept_name: 'right',
+      member_decisions: [
+        { stable_key: 'chapter_test::formula_1::used::N', action: 'merge_to_canonical' },
+      ],
+      confidence: 0.91,
+      review_notes: 'Unsafe parser artifact name.',
+    })) + '\n',
+    'utf8',
+  );
+
+  try {
+    await execFileAsync(process.execPath, [
+      path.resolve('scripts/import-concept-merge-llm-results.mjs'),
+      '--input',
+      resultsPath,
+      '--input-dir',
+      inputDir,
+      '--output-dir',
+      outputDir,
+      '--candidates',
+      candidatesPath,
+    ]);
+
+    const summary = JSON.parse(await readFile(path.join(outputDir, 'llm_merge_import_summary.json'), 'utf8'));
+    assert.equal(summary.counts.accepted_entries, 0);
+    assert.equal(summary.counts.rejected_results, 1);
+    assert.equal(summary.counts.retry_queue_entries, 1);
+
+    const retryQueue = (await readFile(path.join(outputDir, 'llm_merge_retry_queue.jsonl'), 'utf8'))
+      .trim()
+      .split(/\r?\n/)
+      .map((line) => JSON.parse(line));
+    assert.ok(retryQueue[0].input.previous_rejection.reasons.includes('parser_artifact_token'));
+  } finally {
+    await rm(tempDir, { recursive: true, force: true });
+  }
+});
+
 async function writeFixtures(inputDir: string, candidatesPath: string) {
   await writeFile(
     path.join(inputDir, 'chapter_test_symbol_concept_map.json'),

@@ -114,7 +114,7 @@
       "chapter_id": "chapter4",
       "label": "Formula 4.3b",
       "display_name": "Formula 4.3b",
-      "importance": 19.3344,
+      "importance": 16.3344,
       "latex_preview": "a_{n}=\\sum_{j=1}^{n-1}1/j"
     },
     {
@@ -199,21 +199,12 @@
       "latex_preview": "p(z)=\\left(2\\pi\\sigma^{2}\\right)^{-1/2}\\exp\\left(\\frac{-(z-\\mu)^{2}}{2\\sigma^{2}}\\right)"
     },
     {
-      "id": "formula_5.3b",
-      "chapter": "5",
-      "chapter_id": "chapter5",
-      "label": "Formula 5.3b",
-      "display_name": "selection 5.3b",
-      "importance": 20.6038,
-      "latex_preview": "p_{t}=\\frac{p_{0}}{p_{0}+(1-p_{0})e^{-st}}"
-    },
-    {
       "id": "formula_5.12b",
       "chapter": "5",
       "chapter_id": "chapter5",
       "label": "Formula 5.12b",
       "display_name": "Formula 5.12b",
-      "importance": 20.2319,
+      "importance": 20.2494,
       "latex_preview": "\\nabla\\overline{W}=\\begin{pmatrix}\\partial\\overline{W}/\\partial p_{1}\\\\ \\vdots\\\\ \\partial\\overline{W}/\\partial p_{n}\\end{pmatrix}"
     },
     {
@@ -224,6 +215,15 @@
       "display_name": "Formula 5.17a",
       "importance": 17.6631,
       "latex_preview": "w_{i}=\\int w(z)p_{i}(z)d z\\simeq\\int w(z)p(z-\\alpha_{i})d z"
+    },
+    {
+      "id": "formula_5.3b",
+      "chapter": "5",
+      "chapter_id": "chapter5",
+      "label": "Formula 5.3b",
+      "display_name": "selection 5.3b",
+      "importance": 17.5862,
+      "latex_preview": "p_{t}=\\frac{p_{0}}{p_{0}+(1-p_{0})e^{-st}}"
     },
     {
       "id": "formula_6.2a",
@@ -280,6 +280,15 @@
       "latex_preview": "R_{z}=\\overline{z}^{\\prime}-\\overline{z}=\\sigma(w_{i},z_{i})+E(w_{i}\\overline{\\delta}_{i})"
     },
     {
+      "id": "formula_6.9a",
+      "chapter": "6",
+      "chapter_id": "chapter6",
+      "label": "Formula 6.9a",
+      "display_name": "Formula 6.9a",
+      "importance": 14.64,
+      "latex_preview": "\\overline{\\delta}_{i}=\\overline{z}_{i}-z_{i}=\\mu+b(z_{i}-\\mu)+e_{i}-z_{i}=(b-1)(z_{i}-\\mu)+e_{i}"
+    },
+    {
       "id": "formula_7.9",
       "chapter": "7",
       "chapter_id": "chapter7",
@@ -289,21 +298,12 @@
       "latex_preview": "u_{f}(p_{0})=p_{0}"
     },
     {
-      "id": "formula_7.23",
-      "chapter": "7",
-      "chapter_id": "chapter7",
-      "label": "Formula 7.23",
-      "display_name": "selection 7.23",
-      "importance": 13.2988,
-      "latex_preview": "\\mathrm{erf}(x)=(2/\\sqrt{\\pi})\\int_{0}^{x}e^{-y^{2}}dy"
-    },
-    {
       "id": "formula_7.6d",
       "chapter": "7",
       "chapter_id": "chapter7",
       "label": "Formula 7.6d",
       "display_name": "Formula 7.6d",
-      "importance": 11.6437,
+      "importance": 11.6612,
       "latex_preview": "\\widetilde{p}=\\sqrt{\\frac{\\mu}{s}}"
     },
     {
@@ -312,7 +312,7 @@
       "chapter_id": "chapter7",
       "label": "Formula 7.18a",
       "display_name": "Formula 7.18a",
-      "importance": 11.5756,
+      "importance": 11.5931,
       "latex_preview": "u_{f}(p_{0}\\mid s,h)\\simeq\\frac{\\displaystyle\\int_{0}^{p_{0}}e^{G(x)}\\; dx}{\\displaystyle\\int_{0}^{1}e^{G(x)}\\; dx}"
     },
     {
@@ -321,17 +321,26 @@
       "chapter_id": "chapter7",
       "label": "Formula 7.25",
       "display_name": "Formula 7.25",
-      "importance": 9.8531,
+      "importance": 9.8706,
       "latex_preview": "u_{f}(1/2N)=\\frac{\\mathrm{erf}\\{[1/2N)-(0.5/\\omega)]\\sqrt{4\\theta\\omega}\\}+\\mathrm{erf}\\{\\sqrt{\\theta/\\omega}\\}}{\\mathrm{erf}\\{[1-(0.5/\\omega)]\\sqrt{4\\theta\\omega}\\}+\\mathrm{erf}\\{\\sqrt{\\theta/\\omega}\\}}"
     },
     {
-      "id": "formula_7.1",
+      "id": "formula_7.6a",
       "chapter": "7",
       "chapter_id": "chapter7",
-      "label": "Formula 7.1",
-      "display_name": "selection 7.1",
-      "importance": 8.5831,
-      "latex_preview": "p^{\\prime}=p\\frac{W_{\\mathrm{a}}}{\\overline{W}}"
+      "label": "Formula 7.6a",
+      "display_name": "Formula 7.6a",
+      "importance": 8.5812,
+      "latex_preview": "\\widetilde{p}=\\frac{(1+\\mu)h s-\\sqrt{[h s(1+\\mu)]^{2}-4(1-2h)\\mu s}}{2(2h-1)s}"
+    },
+    {
+      "id": "formula_7.50",
+      "chapter": "7",
+      "chapter_id": "chapter7",
+      "label": "Formula 7.50",
+      "display_name": "Formula 7.50",
+      "importance": 8.5625,
+      "latex_preview": "r_{e}\\simeq(2\\mu/s_{d})(2N\\mu)[2s_{b}(N_{e}/N)]=\\frac{8N_{e}\\mu^{2}s_{b}}{s_{d}}"
     },
     {
       "id": "formula_8.8a",
@@ -397,6 +406,15 @@
       "latex_preview": "q(\\infty)=q(0)+\\Delta_{q}=q(0)+f_{s}\\delta_{q}(0)=q(0)+f_{s}[1-q(0)]=f_{s}+q(0)(1-f_{s})"
     },
     {
+      "id": "formula_8.24b",
+      "chapter": "8",
+      "chapter_id": "chapter8",
+      "label": "Formula 8.24b",
+      "display_name": "Formula 8.24b",
+      "importance": 14.6362,
+      "latex_preview": "\\frac{\\pi}{\\pi_{0}}\\simeq\\frac{c_{0}}{c_{0}+\\lambda\\gamma\\kappa}=\\frac{1}{1+\\lambda\\gamma\\kappa/c_{0}}"
+    },
+    {
       "id": "formula_9.30b",
       "chapter": "9",
       "chapter_id": "chapter9",
@@ -406,21 +424,12 @@
       "latex_preview": "h=\\sum_{i=1}^{n}n_{i}\\left(\\frac{i}{n}\\right)^{2}"
     },
     {
-      "id": "formula_9.13a",
-      "chapter": "9",
-      "chapter_id": "chapter9",
-      "label": "Formula 9.13a",
-      "display_name": "Formula 9.13a",
-      "importance": 16.2563,
-      "latex_preview": "p=\\left\\{\\begin{aligned}&0&\\text{if}\\theta\\leq0\\\\&\\theta&\\text{for}0<\\theta<1\\\\&1&\\text{if}\\theta\\geq1\\end{aligned}\\right."
-    },
-    {
       "id": "formula_9.22a",
       "chapter": "9",
       "chapter_id": "chapter9",
       "label": "Formula 9.22a",
       "display_name": "Formula 9.22a",
-      "importance": 16.1681,
+      "importance": 16.1856,
       "latex_preview": "\\begin{aligned}&E(\\zeta_{i})=\\frac{\\theta}{i}\\qquad for\\qquad1\\leq i\\leq n-1\\\\ &\\\\ &E(\\eta_{i})=E(\\zeta_{i})+E(\\zeta_{n-i})=\\frac{\\theta}{i}+\\frac{\\theta}{n-i}=\\frac{\\theta}{i}\\frac{n}{n-i}\\quad for\\quad1\\leq i\\leq[n/2]\\\\ \\end{aligned}"
     },
     {
@@ -429,8 +438,17 @@
       "chapter_id": "chapter9",
       "label": "Formula 9.7b",
       "display_name": "Formula 9.7b",
-      "importance": 13.8806,
+      "importance": 13.8981,
       "latex_preview": "\\mathbf{X}=\\begin{pmatrix}1&t_{1}\\\\\\vdots&\\vdots\\\\1&t_{k}\\end{pmatrix},\\quad\\boldsymbol{\\beta}=\\begin{pmatrix}\\mu\\\\\\boldsymbol{\\beta}\\end{pmatrix},\\qquad\\widehat{\\boldsymbol{\\beta}}=(\\mathbf{X}^{T}\\mathbf{V}^{-1}\\mathbf{X})^{-1}\\mathbf{X}^{T}\\mathbf{V}^{-1}\\mathbf{y}"
+    },
+    {
+      "id": "formula_9.13a",
+      "chapter": "9",
+      "chapter_id": "chapter9",
+      "label": "Formula 9.13a",
+      "display_name": "Formula 9.13a",
+      "importance": 13.2212,
+      "latex_preview": "p=\\left\\{\\begin{aligned}&0&\\text{if}\\theta\\leq0\\\\&\\theta&\\text{for}0<\\theta<1\\\\&1&\\text{if}\\theta\\geq1\\end{aligned}\\right."
     },
     {
       "id": "formula_9.3",
@@ -442,13 +460,13 @@
       "latex_preview": "\\mathbf{V}=\\left(\\begin{array}{cc}\\sigma^{2}\\left(\\widehat{p}_{0}\\right)&\\sigma\\left(\\widehat{p}_{0},\\widehat{p}_{t}\\right)\\\\ \\sigma\\left(\\widehat{p}_{0},\\widehat{p}_{t}\\right)&\\sigma^{2}\\left(\\widehat{p}_{t}\\right)\\end{array}\\right)"
     },
     {
-      "id": "formula_9.5c",
+      "id": "formula_9.5b",
       "chapter": "9",
       "chapter_id": "chapter9",
-      "label": "Formula 9.5c",
-      "display_name": "Formula 9.5c",
-      "importance": 11.5312,
-      "latex_preview": "V_{ii}=\\frac{1}{2n_{t_{i}}}+\\frac{t_{i}}{2N_{e}}\\left(1-\\frac{1}{2n_{t_{i}}}\\right)\\simeq\\frac{1}{2n_{t_{i}}}+\\frac{t_{i}}{2N_{e}}"
+      "label": "Formula 9.5b",
+      "display_name": "Formula 9.5b",
+      "importance": 11.5,
+      "latex_preview": "\\mathbf{y}=2\\begin{pmatrix}\\sin^{-1}\\left[\\sqrt{p_{1}}\\right]\\\\ \\vdots\\\\ \\sin^{-1}\\left[\\sqrt{p_{k}}\\right]\\end{pmatrix},\\qquad\\mathbf{1}=\\begin{pmatrix}1\\\\ \\vdots\\\\ 1\\end{pmatrix}"
     },
     {
       "id": "formula_10.16a",
@@ -469,21 +487,12 @@
       "latex_preview": "\\phi(x\\mid N_{e},\\boldsymbol{\\Delta})=\\int\\phi(x\\mid N_{e}s)\\varphi(s\\mid\\boldsymbol{\\Delta})ds"
     },
     {
-      "id": "formula_10.3d",
-      "chapter": "10",
-      "chapter_id": "chapter10",
-      "label": "Formula 10.3d",
-      "display_name": "Formula 10.3d",
-      "importance": 8.5625,
-      "latex_preview": "\\mathrm{Var}(D_{i})=\\widehat{\\theta}_{i}\\left(\\widehat{\\tau}+\\frac{1+\\widehat{\\delta}}{2}\\right)+\\left(\\frac{\\widehat{\\theta}_{i}(1+\\widehat{\\delta})}{2}\\right)^{2}"
-    },
-    {
       "id": "formula_10.5a",
       "chapter": "10",
       "chapter_id": "chapter10",
       "label": "Formula 10.5a",
       "display_name": "MK 10.5a",
-      "importance": 8.1913,
+      "importance": 8.2088,
       "latex_preview": "\\frac{D_{a}}{D_{s}}=\\frac{2t\\mu_{a}}{2t\\mu_{s}}=\\frac{2t\\mu f n_{a}}{2t\\mu n_{s}}=f\\frac{n_{a}}{n_{s}},\\quad\\frac{P_{a}}{P_{s}}=\\frac{S_{a}}{S_{s}}=\\frac{a_{n}\\theta_{a}}{a_{n}\\theta_{s}}=\\frac{4N_{e}\\mu f n_{a}}{4N_{e}\\mu n_{s}}=f\\frac{n_{a}}{n_{s}}"
     },
     {
@@ -492,7 +501,7 @@
       "chapter_id": "chapter10",
       "label": "Formula 10.5b",
       "display_name": "Formula 10.5b",
-      "importance": 7.2656,
+      "importance": 7.2831,
       "latex_preview": "D_{a}/D_{s}=P_{a}/P_{s}"
     },
     {
@@ -501,8 +510,17 @@
       "chapter_id": "chapter10",
       "label": "Formula 10.16b",
       "display_name": "Formula 10.16b",
-      "importance": 7.2375,
+      "importance": 7.255,
       "latex_preview": "\\alpha=\\frac{\\lambda}{\\lambda+\\mu p_{0}}"
+    },
+    {
+      "id": "formula_10.25a",
+      "chapter": "10",
+      "chapter_id": "chapter10",
+      "label": "Formula 10.25a",
+      "display_name": "selection 10.25a",
+      "importance": 7.195,
+      "latex_preview": "\\omega=\\frac{K_{a}}{K_{s}}=\\frac{f\\mu_{s}+2\\gamma p_{b}\\mu_{s}}{\\mu_{s}}=f+2\\gamma p_{b}=p_{0}+2\\gamma p_{b}"
     },
     {
       "id": "formula_11.3a",
@@ -937,31 +955,13 @@
       "latex_preview": "R_{C}(t)=b_{C}S_{C}(t)+e_{t}\\quad for t=1,\\cdots,T"
     },
     {
-      "id": "formula_18.19",
-      "chapter": "18",
-      "chapter_id": "chapter18",
-      "label": "Formula 18.19",
-      "display_name": "selection 18.19",
-      "importance": 17.4856,
-      "latex_preview": "\\mathrm{Var}(\\widehat{h}_{r}^{2})\\simeq\\frac{(T/N)\\widehat{h}_{r}^{2}+1/M}{T^{2}\\cdot\\overline{\\imath}^{2}}=\\frac{(1/TN)\\widehat{h}_{r}^{2}+1/(T^{2}M)}{\\overline{\\imath}^{2}}\\simeq\\frac{\\widehat{h}_{r}^{2}}{TN\\overline{\\imath}^{2}}"
-    },
-    {
       "id": "formula_18.38a",
       "chapter": "18",
       "chapter_id": "chapter18",
       "label": "Formula 18.38a",
       "display_name": "Formula 18.38a",
-      "importance": 16.2325,
+      "importance": 16.25,
       "latex_preview": "C_{k}=m+A\\cdot k+D_{0}+D\\cdot k+D_{q}\\cdot k^{2}"
-    },
-    {
-      "id": "formula_18.15c",
-      "chapter": "18",
-      "chapter_id": "chapter18",
-      "label": "Formula 18.15c",
-      "display_name": "Formula 18.15c",
-      "importance": 15.6275,
-      "latex_preview": "V_{ij}=\\left\\{\\begin{array}{ll}\\left(\\frac{1}{M_{0}}+2f_{i}\\right)h^{2}\\sigma_{z}^{2}+\\sigma_{z}^{2}/M_{i}&for i=j\\\\\\left(\\frac{1}{M_{0}}+2f_{i}\\right)h^{2}\\sigma_{z}^{2}&for i<j\\end{array}\\right."
     },
     {
       "id": "formula_18.38e",
@@ -969,7 +969,7 @@
       "chapter_id": "chapter18",
       "label": "Formula 18.38e",
       "display_name": "Formula 18.38e",
-      "importance": 14.665,
+      "importance": 14.5775,
       "latex_preview": "C_{k\\times j}(rm)=C_{k\\times j}+\\frac{D_{q}}{4}(k-j)^{2}"
     },
     {
@@ -982,13 +982,22 @@
       "latex_preview": "\\mathbf{y}=\\mathbf{X}\\boldsymbol{\\beta}+\\mathbf{Z}\\mathbf{a}+\\mathbf{e}"
     },
     {
-      "id": "formula_19.5e",
+      "id": "formula_19.17a",
       "chapter": "19",
       "chapter_id": "chapter19",
-      "label": "Formula 19.5e",
-      "display_name": "Formula 19.5e",
-      "importance": 27.6469,
-      "latex_preview": "\\mathbf{V a r}(\\widehat{\\mathbf{a}}-\\mathbf{a})=\\sigma_{e}^{2}\\left(\\mathbf{Z}^{T}\\mathbf{M}\\mathbf{Z}+\\lambda\\mathbf{A}^{-1}\\right)^{-1}"
+      "label": "Formula 19.17a",
+      "display_name": "Formula 19.17a",
+      "importance": 29.6219,
+      "latex_preview": "\\mathbf{a}=\\mathbf{T}\\mathbf{w}=\\mathbf{T}\\begin{pmatrix}\\mathbf{a}_{b}\\\\ \\mathbf{s}\\end{pmatrix}"
+    },
+    {
+      "id": "formula_19.25b",
+      "chapter": "19",
+      "chapter_id": "chapter19",
+      "label": "Formula 19.25b",
+      "display_name": "Formula 19.25b",
+      "importance": 20.255,
+      "latex_preview": "\\mathbf{V}\\mathbf{a}\\mathbf{r}(\\mathbf{y})=\\mathbf{V}=\\sigma_{A}^{2}\\mathbf{Z}\\mathbf{A}\\mathbf{Z}^{T}+\\sigma_{D}^{2}\\mathbf{Z}\\mathbf{D}\\mathbf{Z}^{T}+\\sigma_{e}^{2}\\mathbf{I}"
     },
     {
       "id": "formula_19.18c",
@@ -996,17 +1005,8 @@
       "chapter_id": "chapter19",
       "label": "Formula 19.18c",
       "display_name": "Formula 19.18c",
-      "importance": 19.2806,
+      "importance": 19.2631,
       "latex_preview": "\\mathbf{A}=\\mathbf{T}\\boldsymbol{\\Lambda}\\mathbf{T}^{T}"
-    },
-    {
-      "id": "formula_19.20c",
-      "chapter": "19",
-      "chapter_id": "chapter19",
-      "label": "Formula 19.20c",
-      "display_name": "Formula 19.20c",
-      "importance": 18.9037,
-      "latex_preview": "\\mathbf{V a r}(\\mathbf{y})=\\mathbf{V}=\\sigma_{A}^{2}\\mathbf{Z}\\mathbf{A}\\mathbf{Z}^{T}+\\sigma_{u}^{2}\\mathbf{W}\\mathbf{W}^{T}+\\sigma_{e}^{2}\\mathbf{I}"
     },
     {
       "id": "formula_19.25a",
@@ -1018,13 +1018,13 @@
       "latex_preview": "\\mathbf{y}=\\mathbf{X}\\boldsymbol{\\beta}+\\mathbf{Z}\\mathbf{a}+\\mathbf{Z}\\mathbf{d}+\\mathbf{e}"
     },
     {
-      "id": "formula_19.25d",
+      "id": "formula_19.2b",
       "chapter": "19",
       "chapter_id": "chapter19",
-      "label": "Formula 19.25d",
-      "display_name": "Formula 19.25d",
-      "importance": 11.5525,
-      "latex_preview": "\\mathbf{V a r}(\\mathbf{e}^{*})=\\sigma_{D}^{2}\\mathbf{Z D}\\mathbf{Z}^{T}+\\sigma_{e}^{2}\\mathbf{I}"
+      "label": "Formula 19.2b",
+      "display_name": "Formula 19.2b",
+      "importance": 11.5487,
+      "latex_preview": "\\mathbf{V}=\\sigma_{z}^{2}\\cdot\\left(h^{2}\\mathbf{Z}\\mathbf{A}\\mathbf{Z}^{T}+(1-h^{2})\\mathbf{I}\\right)"
     },
     {
       "id": "formula_20.2",
@@ -1207,6 +1207,24 @@
       "latex_preview": "A_{T_{i}}=A_{i n c f,i}+(1-r)(n-1)A_{s_{i}}"
     },
     {
+      "id": "formula_22.68",
+      "chapter": "22",
+      "chapter_id": "chapter22",
+      "label": "Formula 22.68",
+      "display_name": "Formula 22.68",
+      "importance": 18.6494,
+      "latex_preview": "w_{d,i}=\\beta_{w_{d}|z}\\big(A_{d_{i}}+g(n-1)A_{s_{i}}\\big)\\quad\\mathrm{a n d}\\quad w_{s,j}=\\beta_{w_{d}|z}\\big(A_{s_{j}}+g\\big[A_{d_{j}}+(n-2)A_{s_{j}}\\big]\\big)"
+    },
+    {
+      "id": "formula_22.49c",
+      "chapter": "22",
+      "chapter_id": "chapter22",
+      "label": "Formula 22.49c",
+      "display_name": "Formula 22.49c",
+      "importance": 17.355,
+      "latex_preview": "R_{W,s}=\\frac{\\sigma(A_{d},A_{s})+r(n-1)\\sigma^{2}(A_{s})}{\\overline{W}}"
+    },
+    {
       "id": "formula_22.67a",
       "chapter": "22",
       "chapter_id": "chapter22",
@@ -1223,24 +1241,6 @@
       "display_name": "selection 22.60b",
       "importance": 15.6813,
       "latex_preview": "w_{i}=a+\\beta_{w_{d}|z}\\Bigg(z_{i}+g\\sum_{j\\neq i}z_{j}\\Bigg)+\\epsilon_{i}=a+\\beta_{w_{d}|z}I_{i}+\\epsilon_{i}"
-    },
-    {
-      "id": "formula_22.68",
-      "chapter": "22",
-      "chapter_id": "chapter22",
-      "label": "Formula 22.68",
-      "display_name": "Formula 22.68",
-      "importance": 15.6494,
-      "latex_preview": "w_{d,i}=\\beta_{w_{d}|z}\\big(A_{d_{i}}+g(n-1)A_{s_{i}}\\big)\\quad\\mathrm{a n d}\\quad w_{s,j}=\\beta_{w_{d}|z}\\big(A_{s_{j}}+g\\big[A_{d_{j}}+(n-2)A_{s_{j}}\\big]\\big)"
-    },
-    {
-      "id": "formula_22.41",
-      "chapter": "22",
-      "chapter_id": "chapter22",
-      "label": "Formula 22.41",
-      "display_name": "Formula 22.41",
-      "importance": 15.5944,
-      "latex_preview": "\\sigma(\\mathbf{e})=\\sigma^{2}(e)\\mathbf{R},\\quad\\mathrm{w h e r e}\\quad R_{i j}=\\left\\{\\begin{array}{l l}0&i\\mathrm{a n d}j\\mathrm{i n d i f e r e n t g r o u p s}\\\\ \\rho&i\\mathrm{a n d}j\\mathrm{i n t h e s a m e g r o u p}\\\\ 1&i=k\\end{array}\\right."
     },
     {
       "id": "formula_22.28a",
@@ -1288,12 +1288,21 @@
       "latex_preview": "\\sigma_{G}(T,t)=(1+f_{t})\\sigma_{A}^{2}+(1-f_{T})(\\sigma_{D}^{2}+f_{t}\\iota^{*})+\\frac{f_{T}+3f_{t}}{2}\\sigma_{ADI}+f_{t}\\sigma_{DI}^{2}"
     },
     {
+      "id": "formula_23.1b",
+      "chapter": "23",
+      "chapter_id": "chapter23",
+      "label": "Formula 23.1b",
+      "display_name": "Formula 23.1b",
+      "importance": 20.615,
+      "latex_preview": "B=\\sum_{k=1}^{n}\\sum_{i=1}^{n_{k}}\\delta_{kii}p_{ki}"
+    },
+    {
       "id": "formula_23.44",
       "chapter": "23",
       "chapter_id": "chapter23",
       "label": "Formula 23.44",
       "display_name": "Formula 23.44",
-      "importance": 19.2775,
+      "importance": 19.26,
       "latex_preview": "I_{ij}=b\\overline{z}_{i.}+z_{ij}"
     },
     {
@@ -1302,17 +1311,8 @@
       "chapter_id": "chapter23",
       "label": "Formula 23.45",
       "display_name": "breeder 23.45",
-      "importance": 15.94,
+      "importance": 15.9225,
       "latex_preview": "R_{y}(T)=\\bar{\\imath}\\frac{\\sigma(I_{ij},y_{T})}{\\sigma(I_{ij})}"
-    },
-    {
-      "id": "formula_23.1b",
-      "chapter": "23",
-      "chapter_id": "chapter23",
-      "label": "Formula 23.1b",
-      "display_name": "Formula 23.1b",
-      "importance": 14.58,
-      "latex_preview": "B=\\sum_{k=1}^{n}\\sum_{i=1}^{n_{k}}\\delta_{kii}p_{ki}"
     },
     {
       "id": "formula_24.14b",
@@ -1333,21 +1333,12 @@
       "latex_preview": "\\sigma_{A}^{2}(\\mathrm{within-family})=\\frac{\\sigma_{a}^{2}}{2}=\\frac{\\sigma_{A}^{2}}{2}\\left[1+\\left(1-\\frac{1}{n_{e}}\\right)\\kappa h^{2}\\right]"
     },
     {
-      "id": "formula_24.16",
-      "chapter": "24",
-      "chapter_id": "chapter24",
-      "label": "Formula 24.16",
-      "display_name": "Formula 24.16",
-      "importance": 25.2863,
-      "latex_preview": "G=\\sum_{i=1}^{n}\\left(X_{fa,i}+X_{mo,i}\\right)"
-    },
-    {
       "id": "formula_24.3",
       "chapter": "24",
       "chapter_id": "chapter24",
       "label": "Formula 24.3",
       "display_name": "Formula 24.3",
-      "importance": 21.9806,
+      "importance": 21.9981,
       "latex_preview": "n_{e}=\\frac{n}{1+c_{v}^{2}}"
     },
     {
@@ -1356,7 +1347,7 @@
       "chapter_id": "chapter24",
       "label": "Formula 24.2c",
       "display_name": "Formula 24.2c",
-      "importance": 21.9169,
+      "importance": 21.9344,
       "latex_preview": "\\Delta\\sigma_{a}^{2}(t)=0\\qquad and\\qquad\\Delta d(t)=-\\frac{d(t)+\\kappa h^{2}(t)\\sigma_{A}^{2}(t)}{2}"
     },
     {
@@ -1365,7 +1356,7 @@
       "chapter_id": "chapter24",
       "label": "Formula 24.4",
       "display_name": "Formula 24.4",
-      "importance": 17.5763,
+      "importance": 17.5938,
       "latex_preview": "d=-\\kappa\\left(1-\\frac{1}{n_{e}}\\right)h^{2}\\sigma_{A}^{2}"
     },
     {
@@ -1374,7 +1365,7 @@
       "chapter_id": "chapter24",
       "label": "Formula 24.2a",
       "display_name": "selection 24.2a",
-      "importance": 16.26,
+      "importance": 16.1725,
       "latex_preview": "\\Delta\\sigma_{a}^{2}(t)=-\\left[\\frac{\\sigma_{a}^{2}(t)}{2N_{e}}+\\left(1-\\frac{1}{N_{e}}\\right)\\frac{\\kappa h^{2}(t)\\sigma_{A}^{2}(t)}{2n}\\right]"
     },
     {
@@ -1522,31 +1513,31 @@
       "latex_preview": "x=\\frac{r\\sqrt{n}}{2d}"
     },
     {
-      "id": "formula_27.8a",
-      "chapter": "27",
-      "chapter_id": "chapter27",
-      "label": "Formula 27.8a",
-      "display_name": "selection 27.8a",
-      "importance": 4.2681,
-      "latex_preview": "\\pi_{j}=\\frac{s_{j}}{\\sum_{\\ell=1}^{k}s_{\\ell}}"
-    },
-    {
       "id": "formula_27.9b",
       "chapter": "27",
       "chapter_id": "chapter27",
       "label": "Formula 27.9b",
       "display_name": "Formula 27.9b",
-      "importance": 4.2138,
+      "importance": 7.2313,
       "latex_preview": "\\begin{align*}\\pi_{j,i}=\\frac{1}{i-1}\\sum\\limits_{k=j}^{i-1}\\frac{1}{k}\\quad{\\rm for}\\quad j<i\\end{align*}"
     },
     {
-      "id": "formula_27.9d",
+      "id": "formula_27.4b",
       "chapter": "27",
       "chapter_id": "chapter27",
-      "label": "Formula 27.9d",
-      "display_name": "Formula 27.9d",
-      "importance": 2.5981,
-      "latex_preview": "\\frac{(i+2)(7i+6)}{144}"
+      "label": "Formula 27.4b",
+      "display_name": "Formula 27.4b",
+      "importance": 5.5575,
+      "latex_preview": "E[x_{[k]}]\\simeq\\frac{1}{\\lambda}\\left[\\ln\\left(\\frac{\\lambda n}{2}\\right)-\\sum_{i=1}^{k-1}\\frac{1}{i}+0.5772\\right]"
+    },
+    {
+      "id": "formula_27.8a",
+      "chapter": "27",
+      "chapter_id": "chapter27",
+      "label": "Formula 27.8a",
+      "display_name": "selection 27.8a",
+      "importance": 4.2331,
+      "latex_preview": "\\pi_{j}=\\frac{s_{j}}{\\sum_{\\ell=1}^{k}s_{\\ell}}"
     },
     {
       "id": "formula_28.3f",
@@ -1567,21 +1558,12 @@
       "latex_preview": "\\sigma_{m}^{2}=\\frac{\\widetilde{\\sigma}_{A}^{2}}{2N_{e}}+\\left(1-\\frac{1}{N_{e}}\\right)\\frac{\\widetilde{\\sigma}_{A}^{4}}{2n V_{s}}\\simeq\\frac{\\widetilde{\\sigma}_{A}^{2}}{2N_{e}}+\\frac{\\widetilde{\\sigma}_{A}^{4}}{2n V_{s}}"
     },
     {
-      "id": "formula_28.4b",
-      "chapter": "28",
-      "chapter_id": "chapter28",
-      "label": "Formula 28.4b",
-      "display_name": "selection 28.4b",
-      "importance": 26.6175,
-      "latex_preview": "s_{i}=\\frac{a_{i}}{2V_{s}}\\bigg[a_{i}(2p_{i}-1)+2(\\theta-\\overline{z})\\bigg]"
-    },
-    {
       "id": "formula_28.46b",
       "chapter": "28",
       "chapter_id": "chapter28",
       "label": "Formula 28.46b",
       "display_name": "selection 28.46b",
-      "importance": 26.2069,
+      "importance": 26.2244,
       "latex_preview": "\\widehat{V}_{s}=\\frac{\\sigma_{\\alpha}^{2}(3\\kappa_{4}+2\\overline{k})}{2s}=3\\frac{\\sigma_{\\alpha}^{2}\\kappa_{4}}{2s}+2\\frac{\\sigma_{\\alpha}^{2}n\\mu}{s^{2}}=3\\frac{\\sigma_{\\alpha}^{2}\\kappa_{4}}{2s}+\\frac{\\sigma_{m}^{2}}{s^{2}}"
     },
     {
@@ -1590,7 +1572,7 @@
       "chapter_id": "chapter28",
       "label": "Formula 28.45b",
       "display_name": "selection 28.45b",
-      "importance": 24.9481,
+      "importance": 24.9656,
       "latex_preview": "\\widetilde{\\sigma}_{A}^{2}=\\frac{\\sigma_{m}^{2}}{s}"
     },
     {
@@ -1599,7 +1581,7 @@
       "chapter_id": "chapter28",
       "label": "Formula 28.30d",
       "display_name": "selection 28.30d",
-      "importance": 21.9125,
+      "importance": 21.93,
       "latex_preview": "E(s_{i})=\\frac{E(\\alpha_{i}^{2})}{2V_{s}}=\\frac{\\sigma_{\\alpha_{i}}^{2}}{2V_{s}}"
     },
     {
@@ -1608,17 +1590,8 @@
       "chapter_id": "chapter28",
       "label": "Formula 28.14a",
       "display_name": "Formula 28.14a",
-      "importance": 20.665,
+      "importance": 20.5775,
       "latex_preview": "\\widetilde{\\sigma}_{A}^{2}=\\sqrt{2n V_{s}\\sigma_{m}^{2}}"
-    },
-    {
-      "id": "formula_28.3i",
-      "chapter": "28",
-      "chapter_id": "chapter28",
-      "label": "Formula 28.3i",
-      "display_name": "selection 28.3i",
-      "importance": 20.6463,
-      "latex_preview": "w(z)=1+\\beta(z-\\mu_{z})+\\frac{\\gamma}{2}\\Biggl[(z-\\mu_{z})^{2}-\\sigma_{z}^{2}\\Biggr]+e"
     },
     {
       "id": "formula_28.4c",
@@ -1628,15 +1601,6 @@
       "display_name": "selection 28.4c",
       "importance": 19.0275,
       "latex_preview": "s_{i}\\simeq-\\frac{a_{i}^{2}}{2V_{s}}"
-    },
-    {
-      "id": "formula_28.21c",
-      "chapter": "28",
-      "chapter_id": "chapter28",
-      "label": "Formula 28.21c",
-      "display_name": "Formula 28.21c",
-      "importance": 18.595,
-      "latex_preview": "\\begin{aligned}\\frac{\\partial p(x)}{\\partial t}&=\\frac{\\partial p(x)}{\\partial t}(\\mathrm{sel})+\\frac{\\partial p(x)}{\\partial t}(\\mathrm{mut})=0\\\\\\frac{-p(x)[x^{2}-\\sigma^{2}(x)]}{2V_{s}}&-\\mu p(x)+\\mu\\int p(x-\\alpha)f(\\alpha)d\\alpha=0\\end{aligned}"
     },
     {
       "id": "formula_28.28a",
@@ -1657,6 +1621,15 @@
       "latex_preview": "2C_{i}(t)=2\\sum_{j=1}^{n}C_{ij}(t)"
     },
     {
+      "id": "formula_28.3i",
+      "chapter": "28",
+      "chapter_id": "chapter28",
+      "label": "Formula 28.3i",
+      "display_name": "selection 28.3i",
+      "importance": 17.6463,
+      "latex_preview": "w(z)=1+\\beta(z-\\mu_{z})+\\frac{\\gamma}{2}\\Biggl[(z-\\mu_{z})^{2}-\\sigma_{z}^{2}\\Biggr]+e"
+    },
+    {
       "id": "formula_28.14c",
       "chapter": "28",
       "chapter_id": "chapter28",
@@ -1664,6 +1637,15 @@
       "display_name": "Formula 28.14c",
       "importance": 17.3431,
       "latex_preview": "\\widetilde{\\sigma}_{A}^{2}=\\sqrt{2n\\sigma_{m}^{2}(V_{s}+n\\sigma_{m}^{2}/2)}+n\\sigma_{m}^{2}"
+    },
+    {
+      "id": "formula_28.21c",
+      "chapter": "28",
+      "chapter_id": "chapter28",
+      "label": "Formula 28.21c",
+      "display_name": "Formula 28.21c",
+      "importance": 17.245,
+      "latex_preview": "\\begin{aligned}\\frac{\\partial p(x)}{\\partial t}&=\\frac{\\partial p(x)}{\\partial t}(\\mathrm{sel})+\\frac{\\partial p(x)}{\\partial t}(\\mathrm{mut})=0\\\\\\frac{-p(x)[x^{2}-\\sigma^{2}(x)]}{2V_{s}}&-\\mu p(x)+\\mu\\int p(x-\\alpha)f(\\alpha)d\\alpha=0\\end{aligned}"
     },
     {
       "id": "formula_28.23d",
@@ -1682,6 +1664,15 @@
       "display_name": "Formula 28.12a",
       "importance": 15.7156,
       "latex_preview": "\\widetilde{\\sigma}_{A}^{2}\\simeq4n\\overline{{\\mu}}V_{s}"
+    },
+    {
+      "id": "formula_28.4b",
+      "chapter": "28",
+      "chapter_id": "chapter28",
+      "label": "Formula 28.4b",
+      "display_name": "selection 28.4b",
+      "importance": 14.6525,
+      "latex_preview": "s_{i}=\\frac{a_{i}}{2V_{s}}\\bigg[a_{i}(2p_{i}-1)+2(\\theta-\\overline{z})\\bigg]"
     },
     {
       "id": "formula_29.29c",
@@ -1754,6 +1745,24 @@
       "display_name": "selection 29.20b",
       "importance": 15.9794,
       "latex_preview": "\\begin{align*}\\int{\\partial w(z)\\over\\partial z}p(z)dz=E_z\\left[{\\partial w(z)\\over\\partial z}\\right]\\end{align*}"
+    },
+    {
+      "id": "formula_29.30f",
+      "chapter": "29",
+      "chapter_id": "chapter29",
+      "label": "Formula 29.30f",
+      "display_name": "Formula 29.30f",
+      "importance": 14.6456,
+      "latex_preview": "\\overline{W}=E_{z}\\left[a+b_{1}z+b_{2}(z-\\mu)^{2}\\right]=a+b_{1}\\mu+b_{2}\\sigma_{2}^{2}"
+    },
+    {
+      "id": "formula_29.36b",
+      "chapter": "29",
+      "chapter_id": "chapter29",
+      "label": "Formula 29.36b",
+      "display_name": "Formula 29.36b",
+      "importance": 14.5706,
+      "latex_preview": "\\begin{aligned}\\operatorname{logit}[p(z)]=\\ln\\left[\\frac{p(z)}{1-p(z)}\\right]=\\begin{cases}a+b z&(univariate case)\\\\a+\\sum_{i}b_{i}z_{i}=a+\\mathbf{b}^{T}\\mathbf{z}&(multivariate case)\\end{cases}\\end{aligned}"
     },
     {
       "id": "formula_30.4b",
@@ -1954,22 +1963,22 @@
       "latex_preview": "B=\\frac{n}{m-1}\\sum_{i=1}^{m}(\\overline{\\theta}_{i}.-\\overline{\\theta}_{..})^{2}"
     },
     {
-      "id": "formula_A3.5",
-      "chapter": "33",
-      "chapter_id": "appendix3",
-      "label": "Formula A3.5",
-      "display_name": "Formula A3.5",
-      "importance": 5.5494,
-      "latex_preview": "\\mathrm{SE}^{2}[\\widehat{I}(y)]=\\frac{1}{n}\\left[\\frac{1}{n-1}\\sum_{i=1}^{n}\\left(f(y\\mid x_{i})-\\widehat{I}(y)\\right)^{2}\\right]"
-    },
-    {
       "id": "formula_A3.58",
       "chapter": "33",
       "chapter_id": "appendix3",
       "label": "Formula A3.58",
       "display_name": "Formula A3.58",
-      "importance": 4.2281,
+      "importance": 4.2456,
       "latex_preview": "p(x)=\\int p(x\\mid y)p(y)dy=E_{y}\\left[p(x\\mid y)\\right]"
+    },
+    {
+      "id": "formula_A3.43",
+      "chapter": "33",
+      "chapter_id": "appendix3",
+      "label": "Formula A3.43",
+      "display_name": "Formula A3.43",
+      "importance": 3.915,
+      "latex_preview": "\\widehat{n}=\\frac{\\widehat{\\gamma}(0)}{\\mathrm{Var}\\left(\\widehat{h}\\right)}"
     },
     {
       "id": "formula_A4.21",
@@ -1977,7 +1986,7 @@
       "chapter_id": "appendix4",
       "label": "Formula A4.21",
       "display_name": "Formula A4.21",
-      "importance": 42.9719,
+      "importance": 33.9719,
       "latex_preview": "\\ell(p)=(1-\\pi_{0})\\phi_{A}(p)+\\pi_{0}\\phi_{u}(p)=(1-\\pi_{0})\\frac{\\Gamma(a+b)}{\\Gamma(a)\\Gamma(b)}p^{a-1}(1-p)^{b-1}+\\pi_{0}"
     },
     {
@@ -2040,7 +2049,7 @@
       "chapter_id": "appendix5",
       "label": "Formula A5.8",
       "display_name": "Formula A5.8",
-      "importance": 53.6469,
+      "importance": 52.2969,
       "latex_preview": "\\mathbf{x}=\\sum_{i=1}^{n}Proj(\\mathbf{x}on\\mathbf{y}_{i})"
     },
     {
@@ -2062,13 +2071,13 @@
       "latex_preview": "\\mathbf{V_{y}}=\\mathbf{U}^{T}\\mathbf{V_{x}}\\mathbf{U}=\\boldsymbol{\\Lambda}"
     },
     {
-      "id": "formula_A5.6",
+      "id": "formula_A5.4",
       "chapter": "35",
       "chapter_id": "appendix5",
-      "label": "Formula A5.6",
-      "display_name": "Formula A5.6",
-      "importance": 18.8875,
-      "latex_preview": "\\mathbf{P r o j}(\\mathbf{x}\\mathbf{o n}\\mathbf{y})=(\\mathbf{x}^{T}\\mathbf{y})\\mathbf{y}=(\\cos(\\theta)\\left|\\left|\\mathbf{x}\\right|\\right|)\\mathbf{y}"
+      "label": "Formula A5.4",
+      "display_name": "Formula A5.4",
+      "importance": 16.2194,
+      "latex_preview": "\\begin{align*}\\theta=\\cos^{-1}\\left({\\bf{y}^T\\bf{x}\\over||\\bf{x}||~||\\bf{y}||}\\right)\\end{align*}"
     },
     {
       "id": "formula_A5.1",
@@ -2076,17 +2085,8 @@
       "chapter_id": "appendix5",
       "label": "Formula A5.1",
       "display_name": "Formula A5.1",
-      "importance": 16.2862,
+      "importance": 16.1988,
       "latex_preview": "\\begin{align*}||\\mathbf{x}||=\\sqrt{x_1^2+x_2^2+\\cdots+x_n^2}=\\sqrt{\\mathbf{x}^T\\mathbf{x}}\\end{align*}"
-    },
-    {
-      "id": "formula_A5.4",
-      "chapter": "35",
-      "chapter_id": "appendix5",
-      "label": "Formula A5.4",
-      "display_name": "Formula A5.4",
-      "importance": 16.2019,
-      "latex_preview": "\\begin{align*}\\theta=\\cos^{-1}\\left({\\bf{y}^T\\bf{x}\\over||\\bf{x}||~||\\bf{y}||}\\right)\\end{align*}"
     },
     {
       "id": "formula_A5.35",

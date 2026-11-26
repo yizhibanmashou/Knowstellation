@@ -110,6 +110,39 @@ class SymbolExtractionTest(unittest.TestCase):
         self.assertIn(r"\mathbf{V}", used)
         self.assertIn(r"\mathbf{x}", used)
 
+    def test_styled_function_words_do_not_split_into_dependency_symbols(self):
+        result = extract_symbols(
+            r"\mathrm{SE}(\overline{\theta})+\mathbf{V a r}(\widehat{\beta})"
+            r"+\mathbf{P r o j}(\mathbf{x}\mathbf{o n}\mathbf{y})+\mathbf{P}"
+        )
+        used = {item["symbol"] for item in result["symbols_used"]}
+
+        self.assertIn(r"\mathbf{P}", used)
+        for polluted in (
+            r"\mathrm{E}",
+            r"\mathrm{S}",
+            r"\mathbf{V}",
+            r"\mathbf{a}",
+            r"\mathbf{r}",
+            r"\mathbf{j}",
+            r"\mathbf{o}",
+            r"\mathbf{Proj}",
+            r"\mathbf{Var}",
+            r"\mathrm{SE}",
+        ):
+            self.assertNotIn(polluted, used)
+
+    def test_styled_multi_letter_identifiers_remain_atomic(self):
+        result = extract_symbols(r"\mathrm{AIC}_{c}=x+\mathrm{rEHH}_{i}")
+        used = {item["symbol"] for item in result["symbols_used"]}
+        defined = {item["symbol"] for item in result["symbols_defined"]}
+
+        self.assertIn(r"\mathrm{AIC}_{c}", used)
+        self.assertIn(r"\mathrm{AIC}_{c}", defined)
+        self.assertIn(r"\mathrm{rEHH}_{i}", used)
+        self.assertNotIn(r"\mathrm{A}", used)
+        self.assertNotIn(r"\mathrm{E}", used)
+
     def test_alignment_markers_are_not_part_of_symbols(self):
         result = extract_symbols(r"\begin{align*} R_{z}&=\overline{z}'-\overline{z} \end{align*}")
         used = {item["symbol"] for item in result["symbols_used"]}
@@ -239,7 +272,11 @@ class DependencyBuilderTest(unittest.TestCase):
         self.assertFalse(
             any(prereq.get("edge_evidence") == "family_candidate" for prereq in target_dependency["prerequisites"])
         )
-        self.assertTrue(any(entry["symbol"] == "metric_D" and entry["edge_evidence"] == "family_candidate" for entry in ambiguous))
+        reviewed = next(entry for entry in ambiguous if entry["symbol"] == "metric_D")
+        self.assertEqual(reviewed["edge_evidence"], "family_candidate")
+        self.assertEqual(reviewed["review_status"], "reviewed_unresolved")
+        self.assertEqual(reviewed["resolution"], "quarantined")
+        self.assertNotIn("target_id", reviewed)
 
     def test_low_precision_family_candidate_is_suppressed(self):
         formulas = [

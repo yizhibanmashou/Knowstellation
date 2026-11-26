@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter15",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_15.1a",
@@ -139,7 +139,6 @@
         "\\sigma_{AA}^{2}",
         "\\sigma_{z}^{2}",
         "c",
-        "i",
         "t"
       ],
       "symbols_defined": [
@@ -394,8 +393,7 @@
         "R",
         "S_{t}",
         "T",
-        "\\beta_{T,t}",
-        "t"
+        "\\beta_{T,t}"
       ],
       "symbols_defined": [
         "R"
@@ -461,10 +459,7 @@
         "R",
         "S_{t,i}",
         "T",
-        "\\beta_{T,t}",
-        "i",
-        "n",
-        "t"
+        "\\beta_{T,t}"
       ],
       "symbols_defined": [
         "R"
@@ -485,10 +480,7 @@
         "R",
         "S_{t,i}",
         "T",
-        "\\beta_{T,t,i}",
-        "i",
-        "n",
-        "t"
+        "\\beta_{T,t,i}"
       ],
       "symbols_defined": [
         "R"
@@ -512,7 +504,6 @@
         "\\sigma^{2}(A^{i})",
         "\\sigma_{z}^{2}",
         "\\tau",
-        "i",
         "t"
       ],
       "symbols_defined": [
@@ -532,7 +523,6 @@
       "context_text": "Recalling Equation 15.5b, $$ \\sum_{\\tau=1}^{t}\\left(\\frac{1}{2^{i-1}}\\right)^{\\tau}=\\frac{x(1-x^{t})}{1-x},\\quad\\mathrm{w h e r e}\\quad x=(1/2)^{i-1} $$ (15.13b)",
       "symbols_used": [
         "\\tau",
-        "i",
         "x",
         "x^{t}"
       ],
@@ -550,7 +540,6 @@
       "depth": 0,
       "context_text": "The limit of this sum (as $ t \\to \\infty $) is $$ \\frac{x}{1-x}=\\frac{(1/2)^{i-1}}{1-(1/2)^{i-1}}=\\frac{1}{2^{i-1}-1} $$ (15.13c) Because the scaled initial contribution, $ R_{A^{i}}(1)/[S\\sigma^{2}(A^{i})/\\sigma_{z}^{2}] $, equals $ (1/2)^{i-1} $, the additional total increment to response beyond that seen in the first generat",
       "symbols_used": [
-        "i",
         "x"
       ],
       "symbols_defined": []
@@ -591,7 +580,9 @@
         "\\mu_{t}^{*}",
         "\\rho"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mu_{t+1}"
+      ]
     },
     {
       "id": "formula_15.15",
@@ -610,7 +601,9 @@
         "\\mu_{t}",
         "\\rho"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mu_{t+1}"
+      ]
     },
     {
       "id": "formula_15.16a",
@@ -957,16 +950,16 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 43,
       "source_position": 47,
-      "depth": 2,
+      "depth": 0,
       "context_text": "ma_A^2 / (2 - m) $, which in turn alters the covariance between $ z $ and $ A $ (Falconer 1965; Kirkpatrick and Lande 1989; see LW Equation 23.12a). The resulting regression slope (at equilibrium) is $$ b_{A|z}=h^{2}\\frac{2}{2-m} $$ (15.23a)",
       "symbols_used": [
-        "A",
         "b_{A|z}",
         "h^{2}",
-        "m",
-        "z"
+        "m"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "b_{A|z}"
+      ]
     },
     {
       "id": "formula_15.23b",
@@ -977,7 +970,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 44,
       "source_position": 48,
-      "depth": 3,
+      "depth": 2,
       "context_text": "The expected breeding value in the offspring is the average of the breeding values of the selected parents, which (from Equations 15.22c and 15.23a) yields $$ \\mu_{A}(t+1)=\\frac{A_{m o}^{*}(t)+A_{f a}^{*}(t)}{2}=\\mu_{A}(t)+\\frac{h^{2}}{2-m}\\Biggl(S_{m o}(t)+S_{f a}(t)\\Biggr) $$ (15.23b)",
       "symbols_used": [
         "A_{fa}^{*}",
@@ -1002,7 +995,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 45,
       "source_position": 49,
-      "depth": 4,
+      "depth": 3,
       "context_text": "Substituting this result for the average of the breeding values in Equation 15.22b and using $ \\mu_{mo}^{*}(t) = \\mu_{z}(t) + S_{mo}(t) $ yields $$ \\mu_{z}(t+1)=\\mu_{A}(t)+\\frac{h^{2}}{2-m}\\Biggl(S_{m o}(t)+S_{f a}(t)\\Biggr)+m\\Biggl(\\mu_{z}(t)+S_{m o}(t)\\Biggr) $$ (15.24)",
       "symbols_used": [
         "S_{fa}",
@@ -1026,7 +1019,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 46,
       "source_position": 50,
-      "depth": 4,
+      "depth": 3,
       "context_text": "+S_{mo}(t)\\bigg)\\Bigg]\\\\-\\Bigg[\\mu_{A}(t-1)+\\frac{h^{2}}{2-m}\\bigg(S_{mo}(t-1)+S_{fa}(t-1)\\bigg)+m\\bigg(\\mu_{z}(t-1)+S_{mo}(t-1)\\bigg)\\Bigg]\\end{align*} $$ which, using Equation 15.23b, simplifies to $$ \\begin{align*}\\Delta\\mu_z(t)={h^2\\over2-m}\\Big(S_{mo}(t)+S_{fa}(t)\\Big)+m S_{mo}(t)+m\\Big(\\Delta\\mu_z(t-1)-S_{mo}(t-1)\\Big)\\end{align*} $$ (15.25) This result can be interpreted as follows: the first two terms are the change in character value resulting from selection in generation $ t $ due to genetic $ (h^2 / [2 - m]) $ and maternal $ (m) $ c",
       "symbols_used": [
         "S_{fa}",
@@ -1051,7 +1044,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 47,
       "source_position": 53,
-      "depth": 3,
+      "depth": 1,
       "context_text": "ing that an equilibrium for maternal effects has been reached such that Equation 15.23a holds and then starting with an unselected base population, the response to a single generation of selection is $$ \\begin{align*}\\Delta\\mu_z(1)={h^2\\over2-m}\\bigg(S_{mo}(1)+S_{fa}(1)\\bigg)+mS_{mo}(1)\\end{align*} $$ (15.26)",
       "symbols_used": [
         "S_{fa}",
@@ -1075,7 +1068,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 48,
       "source_position": 54,
-      "depth": 4,
+      "depth": 2,
       "context_text": "f Equation 15.26 is that if $m < 0$, there is some possibility of a reversed response, with $\\Delta\\mu_z$ being opposite in sign from $S$. If $S_{fa} = S_{mo} = S$, a reversed response is expected if $$ m<1-\\sqrt{1+2h^{2}} $$ (15.27a)",
       "symbols_used": [
         "h^{2}",
@@ -1109,7 +1102,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 50,
       "source_position": 56,
-      "depth": 5,
+      "depth": 4,
       "context_text": "more detail, consider the dilution model with constant directional selection occurring equally on both sexes, i.e., $ S_{fa}(t) = S_{mo}(t) = S $ for $ t \\geq 1 $. Iteration of Equation 15.25 yields $$ \\Delta\\mu_{z}(t)=S\\bigg[\\frac{2h^{2}}{(1-m)(2-m)}\\bigg(1-m^{t}\\bigg)+m^{t}\\bigg] $$ (15.28a) which (for $ |m|<1 $) converges to $$ \\Delta\\mu_{z}=S\\frac{2h^{2}}{(1-m)(2-m)} $$ (15.28b)",
       "symbols_used": [
         "S",
@@ -1134,7 +1127,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 51,
       "source_position": 57,
-      "depth": 6,
+      "depth": 5,
       "context_text": "S_{mo}(t) = S $ for $ t \\geq 1 $. Iteration of Equation 15.25 yields $$ \\Delta\\mu_{z}(t)=S\\bigg[\\frac{2h^{2}}{(1-m)(2-m)}\\bigg(1-m^{t}\\bigg)+m^{t}\\bigg] $$ (15.28a) which (for $ |m|<1 $) converges to $$ \\Delta\\mu_{z}=S\\frac{2h^{2}}{(1-m)(2-m)} $$ (15.28b)",
       "symbols_used": [
         "S",
@@ -1154,7 +1147,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 52,
       "source_position": 58,
-      "depth": 6,
+      "depth": 5,
       "context_text": "ne, the rate of convergence is considerably slower. Summing over the single-generation changes (Equation 15.28a) and recalling Equation 15.5b, the cumulative response to t generations of selection is $$ R(t)=\\sum_{i=1}^{t}\\Delta\\mu_{z}(i)=\\frac{S}{1-m}\\bigg[t\\frac{2h^{2}}{2-m}+m\\left(1-m^{t}\\right)\\bigg(1-\\frac{2h^{2}}{(1-m)(2-m)}\\bigg)\\bigg] $$ (15.29a) which converges (for $ |m|<1 $) to $$ \\frac{S}{1-m}\\left[\\frac{2h^{2}}{2-m}\\left(t-\\frac{m}{1-m}\\right)+m\\right] $$ (15.29b)",
       "symbols_used": [
         "R",
@@ -1199,7 +1192,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 54,
       "source_position": 60,
-      "depth": 6,
+      "depth": 5,
       "context_text": "t generation $ t $, and suppose we denote by $ \\tau $ the number of generations since selection was stopped. Iterating Equation 15.25 with $ S(t) = S $, $ S(t + \\tau) = 0 $ for $ \\tau \\geq 1 $ yields $$ \\Delta\\mu_{z}(t+\\tau)=m^{\\tau}\\left[\\Delta\\mu_{z}(t)-S\\right] $$ (15.30) where $ \\Delta\\mu_{z}(t) $ is given by Equation 15.28a. Thus, the selection response continues even after the cessation of selection (Figure 15.3), a feature that Kirkpatrick and Lande (1989) called",
       "symbols_used": [
         "S",
@@ -1223,7 +1216,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 55,
       "source_position": 61,
-      "depth": 7,
+      "depth": 6,
       "context_text": "ture that Kirkpatrick and Lande (1989) called evolutionary momentum. Using Equation 15.5b to sum Equation 15.30 over $ \\tau $ yields the cumulative response following the last generation of selection $$ R^{*}(\\tau)=\\frac{m(1-m^{\\tau})}{1-m}\\left[\\Delta\\mu_{z}(t)-S\\right] $$ (15.31) which, as $ \\tau \\rightarrow \\infty $, converges to $$ \\begin{align*}R^*=S{m\\left(1-m^t\\right)\\over1-m}\\left[{2h^2\\over(1-m)(2-m)}-1\\right]\\end{align*} $$ (15.32)",
       "symbols_used": [
         "R^{*}",
@@ -1246,7 +1239,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 56,
       "source_position": 62,
-      "depth": 7,
+      "depth": 6,
       "context_text": "e cumulative response following the last generation of selection $$ R^{*}(\\tau)=\\frac{m(1-m^{\\tau})}{1-m}\\left[\\Delta\\mu_{z}(t)-S\\right] $$ (15.31) which, as $ \\tau \\rightarrow \\infty $, converges to $$ \\begin{align*}R^*=S{m\\left(1-m^t\\right)\\over1-m}\\left[{2h^2\\over(1-m)(2-m)}-1\\right]\\end{align*} $$ (15.32)",
       "symbols_used": [
         "R",
@@ -1266,7 +1259,7 @@
       "subsection": "Selection Response Under Falconer's Dilution Model",
       "position": 57,
       "source_position": 63,
-      "depth": 8,
+      "depth": 7,
       "context_text": "Summing Equations 15.29a and 15.32, the permanent response to t generations of selection is $$ \\begin{align*}R(t)+R^*=t h^2\\, S\\begin{array}{c}2\\ $ 1-m)(2-m)\\end{array}\\end{align*} $$ (15.33) which is just t times the asymptotic response (Equation 15.28b). If $ R^* $ is opposite in sign to S, there is some erosion of the cumulative response upon relaxation of selection (we have already se",
       "symbols_used": [
         "R",
@@ -1328,7 +1321,6 @@
         "G_{d}",
         "e",
         "m",
-        "o",
         "z_{m,mo}"
       ],
       "symbols_defined": [
@@ -1344,7 +1336,7 @@
       "subsection": "Separate Direct and Maternal Traits",
       "position": 61,
       "source_position": 67,
-      "depth": 7,
+      "depth": 6,
       "context_text": "z$ depends on two components, a direct response, $R_d$, due to changes in $G_d$ and a response, $R_m$, due to changes in the maternal trait (which influences the phenotype of the direct trait), hence $$ R_{z}(t)=\\Delta\\mu_{z}(t)=R_{d}(t)+m R_{m}(t-1) $$ (15.35b) where the generation index value of $ (t-1) $ in the maternal response occurs because its contribution to the change in z for the population in generation t depends on the values in their mothers (wh",
       "symbols_used": [
         "R_{d}",
@@ -1416,7 +1408,7 @@
       "subsection": "Separate Direct and Maternal Traits",
       "position": 64,
       "source_position": 70,
-      "depth": 7,
+      "depth": 6,
       "context_text": "1992) are $$ R_{d}(t)=\\left(G_{d d}+\\frac{m}{2}G_{m d}\\right)\\beta_{z}(t)+G_{m d}\\beta_{m}(t) $$ (15.36a) $$ R_{m}(t)=\\left(G_{md}+\\frac{m}{2}G_{mm}\\right)\\beta_{z}(t)+G_{mm}\\beta_{m}(t) $$ (15.36b) $$ R_{z}(t)=R_{d}(t)+mR_{m}(t-1)+m\\left[P_{mm}\\Delta\\beta_{m}(t-1)+P_{mz}\\Delta\\beta_{z}(t-1)\\right] $$ (15.36c)",
       "symbols_used": [
         "P_{mm}",
@@ -1443,7 +1435,7 @@
       "subsection": "Separate Direct and Maternal Traits",
       "position": 65,
       "source_position": 71,
-      "depth": 8,
+      "depth": 7,
       "context_text": "tion differentials following the start of selection, so that (after the first generation) terms involving $ \\Delta\\beta $ (changes in $ \\beta $) are zero. Equations 15.36b and 15.36c then simplify to $$ \\begin{aligned}R_{m}(t)&=\\left(G_{md}+\\frac{m}{2}G_{mm}\\right)\\beta_{z}+G_{mm}\\beta_{m}&(\\text{ⅰ }\\\\R_{z}(t)&=\\left(G_{dd}+\\frac{m}{2}G_{md}\\right)\\beta_{z}+G_{md}\\beta_{m}+mR_{m}(t-1)\\\\&=\\left(G_{dd}+\\frac{m}{2}G_{md}\\right)\\beta_{z}+G_{md}\\beta_{m}+m\\left[\\left(G_{md}+\\frac{m}{2}G_{mm}\\right)\\beta_{z}+G_{mm}\\beta_{m}\\right]\\\\&=\\left(G_{dd}+\\frac{3m}{2}G_{md}+\\frac{m^{2}}{2}G_{mm}\\right)\\beta_{z}+\\left(G_{md}+mG_{mm}\\right)\\beta_{m}&(1^{\\prime}\\text{ⅰ })\\end{aligned} $$ (15.37b)",
       "symbols_used": [
         "G_{dd}",
@@ -1470,7 +1462,7 @@
       "subsection": "Separate Direct and Maternal Traits",
       "position": 66,
       "source_position": 72,
-      "depth": 9,
+      "depth": 8,
       "context_text": "m,mo} $), which simplifies Equations 15.37a and 15.37b. If we assume that there is no direct selection on the maternal performance trait, $ \\beta_{m} = 0 $, the response equations further simplify to $$ R_{m}=\\left(G_{md}+\\frac{1}{2}G_{mm}\\right)\\beta_{z} $$ (15.38a) $$ R_{z}=\\left(G_{d d}+\\frac{3}{2}G_{m d}+\\frac{1}{2}G_{m m}\\right)\\beta_{z} $$ (15.38b)",
       "symbols_used": [
         "G_{md}",
@@ -1683,7 +1675,6 @@
         "\\beta_{ms}",
         "\\beta_{m}",
         "\\beta_{z}",
-        "d",
         "e_{i}",
         "w_{i}",
         "z_{d,i}",
@@ -2142,19 +2133,19 @@
         {
           "type": "formula",
           "target_id": "formula_15.14b",
-          "via_symbol": "Equation 15.14b",
-          "relation": "explicit_reference",
-          "reason": "Context explicitly references Equation 15.14b",
+          "via_symbol": "\\mu_{t+1}",
+          "relation": "defines_symbol",
+          "reason": "\\mu_{t+1} defined by nearest upstream formula in chapter15; nearby text also cites the formula.",
           "confidence": 0.98,
           "cross_chapter": false,
           "edge_status": "accepted",
-          "edge_evidence": "explicit_reference",
-          "canonical_symbol": "15.14b",
-          "symbol_role": "reference",
-          "sense_id": null,
-          "canonical_sense_id": null,
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\mu_t+1",
+          "symbol_role": "symbol",
+          "sense_id": "formula_15.14b::\\mu_{t+1}",
+          "canonical_sense_id": "chapter15::response-due-to-environmental-correlations::\\mu_t+1",
           "edge_weight": 1.0,
-          "review_note": "Explicit source citation from nearby text."
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
     },
@@ -2540,25 +2531,7 @@
     },
     {
       "dependent_id": "formula_15.23a",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_15.21",
-          "via_symbol": "z",
-          "relation": "defines_symbol",
-          "reason": "z defined by nearest upstream formula in chapter15",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "z",
-          "symbol_role": "variable",
-          "sense_id": "formula_15.21::z",
-          "canonical_sense_id": "chapter15::selection-response-under-falconer-s-dilution-model::z",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_15.23b",
@@ -3393,6 +3366,14 @@
     "canonical:R_{A^i}": [
       "formula_15.13a::R_{A^{i}}"
     ],
+    "\\mu_{t+1}": [
+      "formula_15.14b::\\mu_{t+1}",
+      "formula_15.15::\\mu_{t+1}"
+    ],
+    "canonical:\\mu_t+1": [
+      "formula_15.14b::\\mu_{t+1}",
+      "formula_15.15::\\mu_{t+1}"
+    ],
     "\\widetilde{R}": [
       "formula_15.17b::\\widetilde{R}"
     ],
@@ -3424,6 +3405,12 @@
       "formula_15.26::\\mu_z",
       "formula_15.28a::\\mu_{z}",
       "formula_15.30::\\mu_{z}"
+    ],
+    "b_{A|z}": [
+      "formula_15.23a::b_{A|z}"
+    ],
+    "canonical:b_A|z": [
+      "formula_15.23a::b_{A|z}"
     ],
     "\\mu_{A}": [
       "formula_15.23b::\\mu_{A}"
@@ -3764,6 +3751,25 @@
       "confidence": 0.9
     },
     {
+      "canonical_sense_id": "chapter15::response-due-to-environmental-correlations::\\mu_t+1",
+      "canonical_symbol": "\\mu_t+1",
+      "symbol": "\\mu_{t+1}",
+      "chapter_id": "chapter15",
+      "subsection": "RESPONSE DUE TO ENVIRONMENTAL CORRELATIONS",
+      "representative_sense_id": "formula_15.14b::\\mu_{t+1}",
+      "representative_formula_id": "formula_15.14b",
+      "member_sense_ids": [
+        "formula_15.14b::\\mu_{t+1}",
+        "formula_15.15::\\mu_{t+1}"
+      ],
+      "member_formula_ids": [
+        "formula_15.14b",
+        "formula_15.15"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
+    },
+    {
       "canonical_sense_id": "chapter15::response-due-to-environmental-correlations::\\tilde{R}",
       "canonical_symbol": "\\tilde{R}",
       "symbol": "\\widetilde{R}",
@@ -3882,6 +3888,23 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter15::selection-response-under-falconer-s-dilution-model::b_A|z",
+      "canonical_symbol": "b_A|z",
+      "symbol": "b_{A|z}",
+      "chapter_id": "chapter15",
+      "subsection": "Selection Response Under Falconer's Dilution Model",
+      "representative_sense_id": "formula_15.23a::b_{A|z}",
+      "representative_formula_id": "formula_15.23a",
+      "member_sense_ids": [
+        "formula_15.23a::b_{A|z}"
+      ],
+      "member_formula_ids": [
+        "formula_15.23a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter15::selection-response-under-falconer-s-dilution-model::z",

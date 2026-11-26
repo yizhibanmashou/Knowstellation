@@ -74,11 +74,26 @@ export function StarField({ nodes: starNodes, visible, onEnterNode, rightReserve
         ref={mountRef}
         className={`starfield-root ${rightReserve || rightReserveClassName ? 'starfield-root--reserved-right' : ''} ${rightReserveClassName || ''} ${visible ? 'starfield-root--visible' : 'starfield-root--hidden'}`}
         style={rightReserve ? ({ '--starfield-right-reserve': `${rightReserve}px` } as React.CSSProperties) : undefined}
-        aria-hidden={!visible}
+        aria-hidden="true"
       >
         <div className="evolution-overlay" />
-        {renderError ? <div className="starfield-error" role="status">{renderError}</div> : null}
       </div>
+      {visible && starNodes.length ? (
+        <nav className="starfield-accessible-nav" aria-label="Star map navigation">
+          <p>Keyboard navigation</p>
+          <ul>
+            {starNodes.map((node) => (
+              <li key={node.id}>
+                <button type="button" onClick={() => onEnterNode(node)}>
+                  <span>{node.fullLabel || node.displayLabel || node.label}</span>
+                  {node.title && node.title !== node.fullLabel ? <small>{node.title}</small> : null}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ) : null}
+      {renderError ? <div className="starfield-error" role="status">{renderError}</div> : null}
       {hover}
       {card}
     </>

@@ -5,6 +5,7 @@ process.env.no_proxy = [process.env.no_proxy, '127.0.0.1', 'localhost', '::1'].f
 
 export default defineConfig({
   testDir: './e2e',
+  outputDir: 'tmp/playwright/test-results',
   timeout: 30_000,
   expect: {
     timeout: 8_000,
@@ -18,6 +19,10 @@ export default defineConfig({
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
+  ],
+  reporter: [
+    ['list'],
+    ['html', { outputFolder: 'tmp/playwright/report', open: 'never' }],
   ],
   webServer: {
     command: 'npm run build && npm run preview -- --port 5317 --strictPort',

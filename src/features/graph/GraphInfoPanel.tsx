@@ -639,11 +639,11 @@ export function GraphInfoPanel({
         </p>
         {story ? <p className="graph-info-panel__origin">Storyline: {storyTitle}</p> : null}
         <div className="graph-info-panel__metadata-row">
-          <div className="graph-info-panel__language-toggle" aria-label="公式旁注语言">
-            <button type="button" className={language === 'en' ? 'active' : ''} onClick={() => setLanguage('en')}>
+          <div className="graph-info-panel__language-toggle" role="group" aria-label="公式旁注语言">
+            <button type="button" className={language === 'en' ? 'active' : ''} aria-pressed={language === 'en'} onClick={() => setLanguage('en')}>
               {copy.languageEnglish}
             </button>
-            <button type="button" className={language === 'zh' ? 'active' : ''} onClick={() => setLanguage('zh')}>
+            <button type="button" className={language === 'zh' ? 'active' : ''} aria-pressed={language === 'zh'} onClick={() => setLanguage('zh')}>
               {copy.languageChinese}
             </button>
           </div>

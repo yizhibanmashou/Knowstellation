@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter7",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_7.1",
@@ -142,13 +142,7 @@
       "depth": 2,
       "context_text": "with a solution of $$ \\widetilde{p}=\\frac{(1+\\mu)h s-\\sqrt{[h s(1+\\mu)]^{2}-4(1-2h)\\mu s}}{2(2h-1)s} $$ (7.6a) assuming $ s > \\mu $. For the general case of intermediate dominance ( $ 0 < h \\leq 1 $) $$ \\tilde{p}\\simeq\\frac{\\mu}{h s},\\quad\\mathrm{p r o v i d e d}\\quad h\\gg\\sqrt{\\mu/s} $$ (7.6b)",
       "symbols_used": [
-        "\\mathrm{d}",
-        "\\mathrm{e}",
-        "\\mathrm{i}",
-        "\\mathrm{o}",
-        "\\mathrm{p}",
-        "\\mathrm{r}",
-        "\\mathrm{v}",
+        "\\mathrm{provided}",
         "\\mu",
         "\\tilde{p}",
         "h",
@@ -294,7 +288,6 @@
       "context_text": "n fitness behave additively, such that each copy of allele a changes fitness by s (giving fitnesses of 1, 1 + s, and 1 + 2s) $$ u_{f}(p_{0})\\simeq\\frac{1-e^{-4N_{e}sp_{0}}}{1-e^{-4N_{e}s}} $$ (7.10a) $$ \\simeq p_{0}+2N_{e}sp_{0}(1-p_{0})\\quad when2N_{e}|s|\\leq1 $$ (7.10b)",
       "symbols_used": [
         "N_{e}",
-        "e",
         "h",
         "n",
         "p_{0}",
@@ -385,7 +378,6 @@
       "context_text": "idence times of mutations that eventually become lost, $ \\Phi_{l}(x) $. From Equation 8.70 in Kimura (1983), the unconditional mean residence time for mutations (regardless of being fixed or lost) is $$ \\begin{align*}\\Phi(x)={{2N_e(1-e^{-S(1-x)})\\over Nx(1-x)(1-e^{-S})}}\\end{align*} $$ (7.13b) and using the fact that $$ \\begin{align*}\\Phi(x)=u_f(1/2N)\\cdot\\Phi_f(x)+[1-u_f(1/2N)]\\cdot\\Phi_l(x)\\end{align*} $$ (7.13c) yields the residual times conditional upon eventual loss $$ \\Phi_{l}(x)=\\fr",
       "symbols_used": [
         "N_e",
-        "S",
         "\\Phi",
         "e^{-S(1-x)}",
         "e^{-S}",
@@ -615,8 +607,7 @@
         "h",
         "p_{0}",
         "s",
-        "u_{f}",
-        "x"
+        "u_{f}"
       ],
       "symbols_defined": []
     },
@@ -775,9 +766,6 @@
       "symbols_used": [
         "N_{e}",
         "\\mathbf{erf}",
-        "\\mathbf{e}",
-        "\\mathbf{f}",
-        "\\mathbf{r}",
         "\\pi",
         "e^{N_{e}s}",
         "s",
@@ -797,9 +785,7 @@
       "depth": 0,
       "context_text": "sed on empirical information on $ N_{e}/N $; Chapters 3 and 4), then $$ u_{f}(1/2N)\\simeq\\frac{\\sqrt{N_{e}s/\\pi}}{N\\cdot e^{N_{e}s}\\cdot\\mathbf{erf}(\\sqrt{N_{e}s})} $$ (7.22) where the error function $$ \\mathrm{erf}(x)=(2/\\sqrt{\\pi})\\int_{0}^{x}e^{-y^{2}}dy $$ (7.23) is the cumulative frequency of a unit normal (Abramowitz and Stegun 1972). If the efficiency of selection is sufficiently low ( $ N_e s \\ll 2 $), then $ u_f(1/2N) \\simeq 1/(2N) $, as expected for an",
       "symbols_used": [
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{r}",
+        "\\mathrm{erf}",
         "\\pi",
         "d",
         "e^{-y^{2}}",
@@ -807,9 +793,7 @@
         "y"
       ],
       "symbols_defined": [
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{r}"
+        "\\mathrm{erf}"
       ]
     },
     {
@@ -845,9 +829,7 @@
       "context_text": "$, such that after passage through a fitness bottleneck, fixation of the underdominant allele leads to an increase in mean population fitness. Letting $ \\theta = N_e s $, and $ \\omega = 1 + (t/2s) $ $$ u_{f}(1/2N)=\\frac{\\mathrm{erf}\\{[1/2N)-(0.5/\\omega)]\\sqrt{4\\theta\\omega}\\}+\\mathrm{erf}\\{\\sqrt{\\theta/\\omega}\\}}{\\mathrm{erf}\\{[1-(0.5/\\omega)]\\sqrt{4\\theta\\omega}\\}+\\mathrm{erf}\\{\\sqrt{\\theta/\\omega}\\}} $$ (7.25)",
       "symbols_used": [
         "N",
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{r}",
+        "\\mathrm{erf}",
         "\\omega",
         "\\theta",
         "u_{f}"
@@ -912,7 +894,6 @@
         "T",
         "\\Delta",
         "e^{-t/2N_e}",
-        "j",
         "p_0",
         "p_j",
         "p_t",
@@ -936,7 +917,6 @@
       "symbols_used": [
         "N_{e}",
         "e^{-t/2N_{e}}",
-        "j",
         "t"
       ],
       "symbols_defined": []
@@ -1177,15 +1157,14 @@
       "subsection": "JOINT INTERACTION OF SELECTION, DRIFT, AND MUTATION",
       "position": 54,
       "source_position": 62,
-      "depth": 1,
+      "depth": 0,
       "context_text": "metric mutation ( $ \\mu = v $). If we let $ S_i = 4N_e s_i $ (assuming diploidy), the equilibrium probability that i is the fixed (or nearly so) allele is completely independent of the mutation rate, $$ \\widetilde{p}_{i}=\\frac{e^{S_{i}}}{T},\\quad\\mathrm{w h e r e}\\quad T=\\sum_{i=1}^{n}e^{S_{i}} $$ (7.38) and $n$ is the number of alleles. Whereas the Sella-Hirsh model makes no assumptions about fitness ordering between alleles, Lynch's (2012b) model assumes there will be an ordered fitness increase in",
       "symbols_used": [
         "S",
         "T",
         "\\widetilde{p}_{i}",
         "e",
-        "e^{S_{i}}",
-        "n"
+        "e^{S_{i}}"
       ],
       "symbols_defined": [
         "\\widetilde{p}_{i}"
@@ -1200,7 +1179,7 @@
       "subsection": "JOINT INTERACTION OF SELECTION, DRIFT, AND MUTATION",
       "position": 55,
       "source_position": 63,
-      "depth": 1,
+      "depth": 0,
       "context_text": "e constant $k$ setting the granularity of fitness change between adjacent alleles, and a fitness of 1.0 being approached asymptotically as $i \\to \\infty$. In this case, the stationary distribution is $$ \\widetilde{p}_{i}=\\frac{(v/\\mu)^{i}e^{-S_{i}}}{T},\\quad\\mathrm{w h e r e}\\quad T=\\sum_{i=1}^{\\infty}(v/\\mu)^{i}e^{-S_{i}} $$ (7.39) and $ S_i = 4N_e e^{-ki} $.",
       "symbols_used": [
         "S",
@@ -1227,10 +1206,7 @@
       "depth": 4,
       "context_text": "deleterious recessive allele a, with a selective disadvantage, s, in homozygotes. Recalling Equation 7.6d reveals that the mean population fitness when this locus is in selection-mutation balance is $$ \\overline{W}=1-s\\cdot\\mathrm{f r e q}(a a)=1-s\\left(\\sqrt{\\frac{\\mu}{s}}\\right)^{2}=1-\\mu $$ (7.40a) Because the expected frequency of recessive homozygotes is inversely proportional to the selective disadvantage, the reduction in mean fitness (the $ \\text{mutation load} $) is independent of the str",
       "symbols_used": [
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{q}",
-        "\\mathrm{r}",
+        "\\mathrm{freq}",
         "\\mu",
         "\\overline{W}",
         "a",
@@ -1275,7 +1251,6 @@
       "depth": 6,
       "context_text": "h $ p_0 $ being the frequency of the clone with the minimum number of mutations in one generation and $ p'_0 $ being its frequency in the next generation. Then, accounting for selection and mutation, $$ p_{0}^{\\prime}=\\frac{p_{0}W_{0}e^{-U}}{\\overline{W}} $$ (7.41) where $ \\overline{W} $ is the mean population fitness, $ W_0 = 1 $ is the fitness of the optimal genotype, and $ e^{-U} $ is the fraction of the members of this class that do not acquire mutations. N",
       "symbols_used": [
-        "U",
         "W_{0}",
         "\\overline{W}",
         "e^{-U}",
@@ -1727,23 +1702,6 @@
           "canonical_sense_id": "chapter7::selection-and-mutation-at-single-loci::\\tilde{p}",
           "edge_weight": 0.82,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_7.1",
-          "via_symbol": "\\mathrm{p}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{p} defined by nearest upstream formula in chapter7",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "p",
-          "symbol_role": "symbol",
-          "sense_id": "formula_7.1::p^{\\prime}",
-          "canonical_sense_id": "chapter7::selection-and-mutation-at-single-loci::p^\\prime",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         }
       ]
     },
@@ -2327,17 +2285,17 @@
         {
           "type": "formula",
           "target_id": "formula_7.23",
-          "via_symbol": "\\mathrm{e}",
+          "via_symbol": "\\mathrm{erf}",
           "relation": "defines_symbol",
-          "reason": "\\mathrm{e} defined by nearest upstream formula in chapter7",
+          "reason": "\\mathrm{erf} defined by nearest upstream formula in chapter7",
           "confidence": 0.84,
           "cross_chapter": false,
           "edge_status": "accepted",
           "edge_evidence": "exact_match",
-          "canonical_symbol": "e",
+          "canonical_symbol": "erf",
           "symbol_role": "symbol",
-          "sense_id": "formula_7.23::\\mathrm{e}",
-          "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::e",
+          "sense_id": "formula_7.23::\\mathrm{erf}",
+          "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::erf",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
         },
@@ -2611,47 +2569,12 @@
           "meaning": "4N_e s_i $ (assuming diploidy), the equilibrium probability that i is the fixed (or nearly so) allele is completely independent of the mutation rate, (7",
           "source_excerpt": "4N_e s_i $ (assuming diploidy), the equilibrium probability that i is the fixed (or nearly so) allele is completely independent of the mutation rate, (7",
           "source_chunk_id": "chapter7_011"
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_7.23",
-          "via_symbol": "e",
-          "relation": "defines_symbol",
-          "reason": "e defined by nearest upstream formula in chapter7",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "e",
-          "symbol_role": "variable",
-          "sense_id": "formula_7.23::\\mathrm{e}",
-          "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::e",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
     {
       "dependent_id": "formula_7.39",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_7.23",
-          "via_symbol": "e",
-          "relation": "defines_symbol",
-          "reason": "e defined by nearest upstream formula in chapter7",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "e",
-          "symbol_role": "variable",
-          "sense_id": "formula_7.23::\\mathrm{e}",
-          "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::e",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_7.40a",
@@ -2672,23 +2595,6 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_7.23",
-          "via_symbol": "\\mathrm{e}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{e} defined by nearest upstream formula in chapter7",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "e",
-          "symbol_role": "symbol",
-          "sense_id": "formula_7.23::\\mathrm{e}",
-          "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::e",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -3132,23 +3038,11 @@
       "formula_7.18b::G",
       "formula_7.20a::G"
     ],
-    "\\mathrm{e}": [
-      "formula_7.23::\\mathrm{e}"
+    "\\mathrm{erf}": [
+      "formula_7.23::\\mathrm{erf}"
     ],
-    "canonical:e": [
-      "formula_7.23::\\mathrm{e}"
-    ],
-    "\\mathrm{f}": [
-      "formula_7.23::\\mathrm{f}"
-    ],
-    "canonical:f": [
-      "formula_7.23::\\mathrm{f}"
-    ],
-    "\\mathrm{r}": [
-      "formula_7.23::\\mathrm{r}"
-    ],
-    "canonical:r": [
-      "formula_7.23::\\mathrm{r}"
+    "canonical:erf": [
+      "formula_7.23::\\mathrm{erf}"
     ],
     "p_t": [
       "formula_7.28a::p_t"
@@ -3246,49 +3140,15 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::e",
-      "canonical_symbol": "e",
-      "symbol": "\\mathrm{e}",
+      "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::erf",
+      "canonical_symbol": "erf",
+      "symbol": "\\mathrm{erf}",
       "chapter_id": "chapter7",
       "subsection": "Fixation of Overdominant and Underdominant Alleles",
-      "representative_sense_id": "formula_7.23::\\mathrm{e}",
+      "representative_sense_id": "formula_7.23::\\mathrm{erf}",
       "representative_formula_id": "formula_7.23",
       "member_sense_ids": [
-        "formula_7.23::\\mathrm{e}"
-      ],
-      "member_formula_ids": [
-        "formula_7.23"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::f",
-      "canonical_symbol": "f",
-      "symbol": "\\mathrm{f}",
-      "chapter_id": "chapter7",
-      "subsection": "Fixation of Overdominant and Underdominant Alleles",
-      "representative_sense_id": "formula_7.23::\\mathrm{f}",
-      "representative_formula_id": "formula_7.23",
-      "member_sense_ids": [
-        "formula_7.23::\\mathrm{f}"
-      ],
-      "member_formula_ids": [
-        "formula_7.23"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter7::fixation-of-overdominant-and-underdominant-alleles::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "chapter7",
-      "subsection": "Fixation of Overdominant and Underdominant Alleles",
-      "representative_sense_id": "formula_7.23::\\mathrm{r}",
-      "representative_formula_id": "formula_7.23",
-      "member_sense_ids": [
-        "formula_7.23::\\mathrm{r}"
+        "formula_7.23::\\mathrm{erf}"
       ],
       "member_formula_ids": [
         "formula_7.23"

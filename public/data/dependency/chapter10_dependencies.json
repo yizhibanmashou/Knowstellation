@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter10",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_10.1a",
@@ -77,7 +77,6 @@
       "depth": 0,
       "context_text": "More formally, the HKA test statistic, $ X^{2} $, is given by $$ X^{2}=\\sum_{i=1}^{L}X_{i}^{2} $$ (10.2a) where $$ X_{i}^{2}=\\frac{\\left(S_{i}^{A}-\\widehat{E}[S_{i}^{A}]\\right)^{2}}{\\mathrm{Var}(S_{i}^{A})}+\\frac{\\left(S_{i}^{B}-\\widehat{E}[S_{i}^{B}]\\right)^{2}}{\\mathrm{Var}(S_{i}^{B})}+\\frac{\\left(D_{i",
       "symbols_used": [
-        "L",
         "X^{2}",
         "X_{i}^{2}"
       ],
@@ -101,9 +100,6 @@
         "S_{i}^{A}",
         "S_{i}^{B}",
         "X_{i}^{2}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\widehat{E}"
       ],
       "symbols_defined": [
@@ -151,9 +147,6 @@
       "symbols_used": [
         "S_{i}^{A}",
         "S_{i}^{B}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\widehat{\\delta}",
         "\\widehat{\\delta}^{2}",
         "\\widehat{\\theta}_{i}",
@@ -165,11 +158,7 @@
         "i^{2}",
         "n_{x}"
       ],
-      "symbols_defined": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_10.3c",
@@ -202,22 +191,15 @@
       "subsection": "The Hudson-Kreitman-Aguadé (HKA) Test",
       "position": 8,
       "source_position": 9,
-      "depth": 1,
+      "depth": 0,
       "context_text": "t{\\theta}_{i}^{2}b_{n_{B}},\\quad b_{n_{x}}=\\sum_{i=1}^{n_{x}-1}\\frac{1}{i^{2}} $$ (10.3b) $$ \\widehat{E}[D_{i}]=\\widehat{\\theta}_{i}\\left(\\widehat{\\tau}+\\frac{1+\\widehat{\\delta}}{2}\\right) $$ (10.3c) $$ \\mathrm{Var}(D_{i})=\\widehat{\\theta}_{i}\\left(\\widehat{\\tau}+\\frac{1+\\widehat{\\delta}}{2}\\right)+\\left(\\frac{\\widehat{\\theta}_{i}(1+\\widehat{\\delta})}{2}\\right)^{2} $$ (10.3d)",
       "symbols_used": [
         "D_{i}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\widehat{\\delta}",
         "\\widehat{\\tau}",
         "\\widehat{\\theta}_{i}"
       ],
-      "symbols_defined": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_10.4a",
@@ -231,7 +213,6 @@
       "depth": 0,
       "context_text": "following system of equations for estimating the unknown parameters $ (\\theta_1, \\cdots, \\theta_l, \\delta, \\tau) $, given the $ 1 \\leq i \\leq L $ observed values of $ S_i^A $, $ S_i^B $, and $ D_i $. $$ \\sum_{i=1}^{L}S_{i}^{A}=a_{n_{A}}\\sum_{i=1}^{L}\\widehat{\\theta}_{i} $$ (10.4a) $$ \\sum_{i=1}^{L}S_{i}^{B}=\\widehat{\\delta}a_{n_{B}}\\sum_{i=1}^{L}\\widehat{\\theta}_{i} $$ (10.4b) $$ \\sum_{i=1}^{L}D_{i}=\\left(\\widehat{\\tau}+\\frac{1+\\widehat{\\delta}}{2}\\right)\\sum_{i=1}^{L}\\widehat",
       "symbols_used": [
-        "L",
         "S_{i}^{A}",
         "\\widehat{\\theta}_{i}",
         "a_{n_{A}}"
@@ -250,7 +231,6 @@
       "depth": 0,
       "context_text": "cdots, \\theta_l, \\delta, \\tau) $, given the $ 1 \\leq i \\leq L $ observed values of $ S_i^A $, $ S_i^B $, and $ D_i $. $$ \\sum_{i=1}^{L}S_{i}^{A}=a_{n_{A}}\\sum_{i=1}^{L}\\widehat{\\theta}_{i} $$ (10.4a) $$ \\sum_{i=1}^{L}S_{i}^{B}=\\widehat{\\delta}a_{n_{B}}\\sum_{i=1}^{L}\\widehat{\\theta}_{i} $$ (10.4b) $$ \\sum_{i=1}^{L}D_{i}=\\left(\\widehat{\\tau}+\\frac{1+\\widehat{\\delta}}{2}\\right)\\sum_{i=1}^{L}\\widehat{\\theta}_{i} $$ (10.4c) $$ S_{i}^{A}+S_{i}^{B}+D_{i}=\\widehat{\\theta}_{i}\\left(\\widehat{\\tau}+\\fra",
       "symbols_used": [
-        "L",
         "S_{i}^{B}",
         "\\widehat{\\delta}",
         "\\widehat{\\theta}_{i}",
@@ -271,7 +251,6 @@
       "context_text": "i^B $, and $ D_i $. $$ \\sum_{i=1}^{L}S_{i}^{A}=a_{n_{A}}\\sum_{i=1}^{L}\\widehat{\\theta}_{i} $$ (10.4a) $$ \\sum_{i=1}^{L}S_{i}^{B}=\\widehat{\\delta}a_{n_{B}}\\sum_{i=1}^{L}\\widehat{\\theta}_{i} $$ (10.4b) $$ \\sum_{i=1}^{L}D_{i}=\\left(\\widehat{\\tau}+\\frac{1+\\widehat{\\delta}}{2}\\right)\\sum_{i=1}^{L}\\widehat{\\theta}_{i} $$ (10.4c) $$ S_{i}^{A}+S_{i}^{B}+D_{i}=\\widehat{\\theta}_{i}\\left(\\widehat{\\tau}+\\frac{1+\\widehat{\\delta}}{2}+a_{n_{A}}+\\widehat{\\delta}\\cdot a_{n_{B}}\\right)\\quad for i=1,\\cdots,L-1 $$ (10.4d)",
       "symbols_used": [
         "D_{i}",
-        "L",
         "\\widehat{\\delta}",
         "\\widehat{\\tau}",
         "\\widehat{\\theta}_{i}"
@@ -568,7 +547,6 @@
       "depth": 0,
       "context_text": "considerable power can be obtained by estimating the expected value, $ E[\\alpha] = \\overline{\\alpha} $, over a number of loci. To accomplish this task, Fay et al. (2001, 2002) suggested the estimator $$ \\widehat{\\overline{\\alpha}}_{F a y}=1-\\frac{\\overline{D}_{s}}{\\overline{D}_{a}}\\left(\\frac{\\overline{P_{a}}}{\\overline{P_{s}}}\\right) $$ (10.8a) where the bar implies the average of that quantity over all sampled genes, e.g., $ \\overline{D}_s $ is the average number of silent substitutions over all the sampled genes. Note that we use $ \\alpha",
       "symbols_used": [
-        "F",
         "P_{a}",
         "P_{s}",
         "\\overline{D}_{a}",
@@ -576,9 +554,7 @@
         "\\overline{P_{a}}",
         "\\overline{P_{s}}",
         "\\overline{\\alpha}",
-        "\\widehat{\\overline{\\alpha}}",
-        "a",
-        "y"
+        "\\widehat{\\overline{\\alpha}}"
       ],
       "symbols_defined": []
     },
@@ -1025,7 +1001,6 @@
       "symbols_used": [
         "N_{e}",
         "\\phi",
-        "n",
         "s",
         "x",
         "x^{n}"
@@ -1188,7 +1163,7 @@
       "subsection": "Bayesian Extensions",
       "position": 52,
       "source_position": 65,
-      "depth": 2,
+      "depth": 0,
       "context_text": "tions in the same gene) as a function of just two parameters ( $ \\mu_\\gamma $, $ \\sigma_\\gamma^2 $). Formally, the selection coefficient associated with the jth new replacement mutation at locus i is $$ \\gamma_{i,j}=\\gamma_{i},\\quad\\mathrm{w h e r e}\\;\\gamma_{i}\\;\\mathrm{i s a\\; s i n g l e\\; d r a w\\; f r o m\\; a}\\; N(\\mu_{\\gamma},\\sigma_{\\gamma}^{2}) $$ (10.17a) Because the divergence time, $ \\tau $, is a common factor over all genes, this allows information to be borrowed across loci (i.e., all loci contribute to the estimation of $ \\tau $), improving power",
       "symbols_used": [
         "N",
@@ -1199,6 +1174,7 @@
         "\\mathrm{e}",
         "\\mathrm{f}",
         "\\mathrm{g}",
+        "\\mathrm{isa\\;single\\;draw\\;from\\;a}",
         "\\mathrm{i}",
         "\\mathrm{l}",
         "\\mathrm{m}",
@@ -1208,10 +1184,11 @@
         "\\mathrm{s}",
         "\\mathrm{w}",
         "\\mu_{\\gamma}",
-        "\\sigma_{\\gamma}^{2}",
-        "j"
+        "\\sigma_{\\gamma}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\gamma_{i,j}"
+      ]
     },
     {
       "id": "formula_10.17b",
@@ -1222,7 +1199,7 @@
       "subsection": "Bayesian Extensions",
       "position": 53,
       "source_position": 66,
-      "depth": 3,
+      "depth": 1,
       "context_text": "-specific mean, $ \\mu_{\\gamma,i} $, and a variance, $ \\sigma_w^2 $, assumed to be common over all loci (again allowing us to share information over genes). This model can be more compactly written as $$ \\begin{align*}\\gamma_{i,j}\\sim N(\\mu_{\\gamma,i},\\sigma_w^2),\\quad{\\rm where}\\quad\\mu_{\\gamma,i}\\sim N(\\mu_{\\gamma},\\sigma_\\gamma^2)\\end{align*} $$ (10.17b) which has three distribution parameters to estimate: $ \\mu_{\\gamma}, \\sigma_{\\gamma}^{2} $, and $ \\sigma_{w}^{2} $. Comparison with Equation 10.17a shows that each replacement mutation at a given loc",
       "symbols_used": [
         "N",
@@ -1233,7 +1210,6 @@
         "\\sigma_w^2",
         "e",
         "h",
-        "j",
         "r",
         "w"
       ],
@@ -1249,7 +1225,7 @@
       "position": 54,
       "source_position": 67,
       "depth": 0,
-      "context_text": "n mutate to one of nine other codons following a single base change (Figure 10.4). The model given by Goldman and Yang (1994) defines the following relative rates for movement between codons i and j, $$ Q_{ij}=\\left\\{\\begin{aligned}&0&\\text{if i and j differ at more than one position}\\\\&\\pi_{j}&\\text{for a silent transversion}\\\\&\\kappa\\pi_{j}&\\text{for a silent transition}\\\\&\\omega\\pi_{j}&\\text{for a replacement transversion}\\\\&\\omega\\kappa\\pi_{j}&\\text{for a replacement transition}\\end{aligned}\\right.\\quad \\text{for }1\\leq i,j\\leq61 $$ (10.18)",
+      "context_text": "n mutate to one of nine other codons following a single base change (Figure 10.4). The model given by Goldman and Yang (1994) defines the following relative rates for movement between codons i and j, $$ Q_{ij}=\\left\\{\\begin{aligned}&0&if i and j differ at more than one position\\\\&\\pi_{j}&for a silent transversion\\\\&\\kappa\\pi_{j}&for a silent transition\\\\&\\omega\\pi_{j}&for a replacement transversion\\\\&\\omega\\kappa\\pi_{j}&for a replacement transition\\end{aligned}\\right.\\quad for1\\leq i,j\\leq61 $$ (10.18)",
       "symbols_used": [
         "Q_{ij}",
         "\\kappa",
@@ -1306,20 +1282,14 @@
       "subsection": "Maximum-likelihood-based Codon Tests",
       "position": 56,
       "source_position": 69,
-      "depth": 2,
+      "depth": 0,
       "context_text": "The corresponding elements of the $ 61 \\times 61 $ matrix P are $$ P_{ij}(t)=\\Pr(\\mathrm{codon}=i\\mathrm{at}\\mathrm{time}t|\\mathrm{codon}\\mathrm{is}j\\mathrm{at}\\mathrm{time}t=0) $$ (10.20)",
       "symbols_used": [
         "P_{ij}",
-        "\\mathrm{a}",
-        "\\mathrm{c}",
-        "\\mathrm{d}",
-        "\\mathrm{e}",
-        "\\mathrm{i}",
-        "\\mathrm{m}",
-        "\\mathrm{n}",
-        "\\mathrm{o}",
-        "\\mathrm{s}",
-        "\\mathrm{t}",
+        "\\mathrm{at}",
+        "\\mathrm{codon}",
+        "\\mathrm{is}",
+        "\\mathrm{time}",
         "j"
       ],
       "symbols_defined": [
@@ -1361,7 +1331,7 @@
       "position": 58,
       "source_position": 71,
       "depth": 1,
-      "context_text": "e-model (LW Chapter 13), with the codons in a sequence being drawn from one of several selection categories, each with different ω values. For codons from selection category k, Equation 10.18 becomes $$ Q_{ij}^{(k)}=\\begin{cases}0&\\text{if i and j differ at more than one position}\\\\\\pi_{j}&\\text{for a silent transversion}\\\\\\kappa\\pi_{j}&\\text{for a silent transition}\\\\\\omega^{(k)}\\pi_{j}&\\text{for a replacement transversion}\\\\\\omega^{(k)}\\kappa\\pi_{j}&\\text{for a replacement transition}\\end{cases} $$ (10.22a)",
+      "context_text": "e-model (LW Chapter 13), with the codons in a sequence being drawn from one of several selection categories, each with different ω values. For codons from selection category k, Equation 10.18 becomes $$ Q_{ij}^{(k)}=\\begin{cases}0&if i and j differ at more than one position\\\\\\pi_{j}&for a silent transversion\\\\\\kappa\\pi_{j}&for a silent transition\\\\\\omega^{(k)}\\pi_{j}&for a replacement transversion\\\\\\omega^{(k)}\\kappa\\pi_{j}&for a replacement transition\\end{cases} $$ (10.22a)",
       "symbols_used": [
         "Q_{ij}^{(k)}",
         "\\kappa",
@@ -1376,7 +1346,6 @@
         "h",
         "i_{j}",
         "j",
-        "k",
         "l",
         "m",
         "n",
@@ -1387,7 +1356,9 @@
         "t",
         "v"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "Q_{ij}^{(k)}"
+      ]
     },
     {
       "id": "formula_10.22b",
@@ -1408,7 +1379,6 @@
         "d",
         "e",
         "i",
-        "k",
         "l",
         "n",
         "o",
@@ -1436,12 +1406,9 @@
       "symbols_used": [
         "\\omega",
         "\\omega^{(k)}",
-        "a",
         "c",
-        "d",
         "e",
         "i",
-        "k",
         "l",
         "n",
         "o",
@@ -1474,7 +1441,6 @@
         "a",
         "c",
         "i",
-        "k",
         "l",
         "s"
       ],
@@ -1633,7 +1599,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_10.1a::\\pi_{i}",
           "canonical_sense_id": "chapter10::a-history-of-selection-alters-the-ratio-of-polymorphic-to-divergent-sites::\\pi_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1696,32 +1662,14 @@
           "symbol_role": "symbol",
           "sense_id": "formula_10.3a::\\widehat{E}",
           "canonical_sense_id": "chapter10::the-hudson-kreitman-aguad-hka-test::\\hat{E}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
     },
     {
       "dependent_id": "formula_10.3d",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_10.3b",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter10; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_10.3b::\\mathrm{V}",
-          "canonical_sense_id": "chapter10::the-hudson-kreitman-aguad-hka-test::V",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_10.4a",
@@ -1828,7 +1776,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1850,7 +1798,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1914,7 +1862,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_10.7b::\\widehat{\\eta}_{a}",
           "canonical_sense_id": "chapter10::estimating-the-fraction-alpha-of-substitutions-that-are-adaptive::\\hat{\\eta}_a",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1936,7 +1884,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2009,7 +1957,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2039,7 +1987,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2056,7 +2004,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2073,7 +2021,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2090,7 +2038,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2132,7 +2080,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_10.11a::\\widehat{\\lambda}",
           "canonical_sense_id": "chapter10::estimating-the-rate-lambda-of-adaptive-substitutions::\\hat{\\lambda}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2149,7 +2097,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_10.11c::\\widehat{\\tau}",
           "canonical_sense_id": "chapter10::estimating-the-rate-lambda-of-adaptive-substitutions::\\hat{\\tau}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2199,7 +2147,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_10.14a::\\phi",
           "canonical_sense_id": "chapter10::basic-structure-of-the-model::\\phi",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2221,7 +2169,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_10.14b::\\phi",
           "canonical_sense_id": "chapter10::basic-structure-of-the-model::\\phi",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2243,7 +2191,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_10.14b::\\phi",
           "canonical_sense_id": "chapter10::basic-structure-of-the-model::\\phi",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2299,7 +2247,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2321,7 +2269,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2343,32 +2291,14 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
     },
     {
       "dependent_id": "formula_10.17a",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_10.3d",
-          "via_symbol": "\\mathrm{a}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{a} defined by nearest upstream formula in chapter10",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "a",
-          "symbol_role": "symbol",
-          "sense_id": "formula_10.3d::\\mathrm{a}",
-          "canonical_sense_id": "chapter10::the-hudson-kreitman-aguad-hka-test::a",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_10.17b",
@@ -2376,19 +2306,19 @@
         {
           "type": "formula",
           "target_id": "formula_10.17a",
-          "via_symbol": "Equation 10.17a",
-          "relation": "explicit_reference",
-          "reason": "Context explicitly references Equation 10.17a",
+          "via_symbol": "\\gamma_{i,j}",
+          "relation": "defines_symbol",
+          "reason": "\\gamma_{i,j} defined by nearest upstream formula in chapter10; nearby text also cites the formula.",
           "confidence": 0.98,
           "cross_chapter": false,
           "edge_status": "accepted",
-          "edge_evidence": "explicit_reference",
-          "canonical_symbol": "10.17a",
-          "symbol_role": "reference",
-          "sense_id": null,
-          "canonical_sense_id": null,
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation from nearby text."
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\gamma_i,j",
+          "symbol_role": "symbol",
+          "sense_id": "formula_10.17a::\\gamma_{i,j}",
+          "canonical_sense_id": "chapter10::bayesian-extensions::\\gamma_i,j",
+          "edge_weight": 1,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
     },
@@ -2420,25 +2350,7 @@
     },
     {
       "dependent_id": "formula_10.20",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_10.3d",
-          "via_symbol": "\\mathrm{a}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{a} defined by nearest upstream formula in chapter10",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "a",
-          "symbol_role": "symbol",
-          "sense_id": "formula_10.3d::\\mathrm{a}",
-          "canonical_sense_id": "chapter10::the-hudson-kreitman-aguad-hka-test::a",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_10.21",
@@ -2457,7 +2369,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2479,7 +2391,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2505,7 +2417,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2543,7 +2455,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2560,7 +2472,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2582,7 +2494,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2599,7 +2511,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2631,30 +2543,6 @@
     "canonical:\\hat{E}": [
       "formula_10.3a::\\widehat{E}",
       "formula_10.3c::\\widehat{E}"
-    ],
-    "\\mathrm{V}": [
-      "formula_10.3b::\\mathrm{V}",
-      "formula_10.3d::\\mathrm{V}"
-    ],
-    "canonical:V": [
-      "formula_10.3b::\\mathrm{V}",
-      "formula_10.3d::\\mathrm{V}"
-    ],
-    "\\mathrm{a}": [
-      "formula_10.3b::\\mathrm{a}",
-      "formula_10.3d::\\mathrm{a}"
-    ],
-    "canonical:a": [
-      "formula_10.3b::\\mathrm{a}",
-      "formula_10.3d::\\mathrm{a}"
-    ],
-    "\\mathrm{r}": [
-      "formula_10.3b::\\mathrm{r}",
-      "formula_10.3d::\\mathrm{r}"
-    ],
-    "canonical:r": [
-      "formula_10.3b::\\mathrm{r}",
-      "formula_10.3d::\\mathrm{r}"
     ],
     "\\widehat{\\eta}_{a}": [
       "formula_10.7b::\\widehat{\\eta}_{a}"
@@ -2770,6 +2658,12 @@
     "canonical:\\mu_b": [
       "formula_10.16e::\\mu_{b}"
     ],
+    "\\gamma_{i,j}": [
+      "formula_10.17a::\\gamma_{i,j}"
+    ],
+    "canonical:\\gamma_i,j": [
+      "formula_10.17a::\\gamma_{i,j}"
+    ],
     "Q_{ij}": [
       "formula_10.18::Q_{ij}"
     ],
@@ -2787,6 +2681,12 @@
     ],
     "canonical:P_ij": [
       "formula_10.20::P_{ij}"
+    ],
+    "Q_{ij}^{(k)}": [
+      "formula_10.22a::Q_{ij}^{(k)}"
+    ],
+    "canonical:Q_ij^(k)": [
+      "formula_10.22a::Q_{ij}^{(k)}"
     ],
     "\\omega": [
       "formula_10.25a::\\omega"
@@ -2977,6 +2877,23 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter10::bayesian-extensions::\\gamma_i,j",
+      "canonical_symbol": "\\gamma_i,j",
+      "symbol": "\\gamma_{i,j}",
+      "chapter_id": "chapter10",
+      "subsection": "Bayesian Extensions",
+      "representative_sense_id": "formula_10.17a::\\gamma_{i,j}",
+      "representative_formula_id": "formula_10.17a",
+      "member_sense_ids": [
+        "formula_10.17a::\\gamma_{i,j}"
+      ],
+      "member_formula_ids": [
+        "formula_10.17a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter10::connecting-the-parameters-of-adaptive-evolution::\\alpha",
@@ -3236,23 +3153,21 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter10::the-hudson-kreitman-aguad-hka-test::V",
-      "canonical_symbol": "V",
-      "symbol": "\\mathrm{V}",
+      "canonical_sense_id": "chapter10::maximum-likelihood-based-codon-tests::Q_ij^(k)",
+      "canonical_symbol": "Q_ij^(k)",
+      "symbol": "Q_{ij}^{(k)}",
       "chapter_id": "chapter10",
-      "subsection": "The Hudson-Kreitman-Aguadé (HKA) Test",
-      "representative_sense_id": "formula_10.3b::\\mathrm{V}",
-      "representative_formula_id": "formula_10.3b",
+      "subsection": "Maximum-likelihood-based Codon Tests",
+      "representative_sense_id": "formula_10.22a::Q_{ij}^{(k)}",
+      "representative_formula_id": "formula_10.22a",
       "member_sense_ids": [
-        "formula_10.3b::\\mathrm{V}",
-        "formula_10.3d::\\mathrm{V}"
+        "formula_10.22a::Q_{ij}^{(k)}"
       ],
       "member_formula_ids": [
-        "formula_10.3b",
-        "formula_10.3d"
+        "formula_10.22a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter10::the-hudson-kreitman-aguad-hka-test::X^2",
@@ -3306,82 +3221,7 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter10::the-hudson-kreitman-aguad-hka-test::a",
-      "canonical_symbol": "a",
-      "symbol": "\\mathrm{a}",
-      "chapter_id": "chapter10",
-      "subsection": "The Hudson-Kreitman-Aguadé (HKA) Test",
-      "representative_sense_id": "formula_10.3b::\\mathrm{a}",
-      "representative_formula_id": "formula_10.3b",
-      "member_sense_ids": [
-        "formula_10.3b::\\mathrm{a}",
-        "formula_10.3d::\\mathrm{a}"
-      ],
-      "member_formula_ids": [
-        "formula_10.3b",
-        "formula_10.3d"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter10::the-hudson-kreitman-aguad-hka-test::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "chapter10",
-      "subsection": "The Hudson-Kreitman-Aguadé (HKA) Test",
-      "representative_sense_id": "formula_10.3b::\\mathrm{r}",
-      "representative_formula_id": "formula_10.3b",
-      "member_sense_ids": [
-        "formula_10.3b::\\mathrm{r}",
-        "formula_10.3d::\\mathrm{r}"
-      ],
-      "member_formula_ids": [
-        "formula_10.3b",
-        "formula_10.3d"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_10.18",
-      "symbol": "\\pi_{j}",
-      "family_key": "\\pi",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_10.1a",
-          "chapter_id": "chapter10",
-          "via_symbol": "\\pi_{i}",
-          "family_key": "\\pi",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_10.22a",
-      "symbol": "\\pi_{j}",
-      "family_key": "\\pi",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_10.1a",
-          "chapter_id": "chapter10",
-          "via_symbol": "\\pi_{i}",
-          "family_key": "\\pi",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

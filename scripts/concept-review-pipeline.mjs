@@ -60,6 +60,7 @@ async function main() {
     '--output-dir',
     outputDir,
   ];
+  if (options.openOnly) ruleArgs.push('--open-only');
   if (options.apply) ruleArgs.push('--apply');
   await runNodeScript('scripts/auto-fix-concept-review.mjs', ruleArgs, report, 'rules_first_scan');
   const ruleSummary = await readJson(path.join(outputDir, 'auto_fix_summary.json'));
@@ -259,6 +260,11 @@ async function collectAndImport({ cycle, inputPath, manifestPath, inputDir, outp
     '--output-dir',
     outputDir,
   ], report, `collect_llm_results_${cycle}`);
+
+  const collectSummary = await readJson(path.join(outputDir, 'llm_result_collect_summary.json'));
+  if (Number(collectSummary?.counts?.input_lines || 0) > 0 && Number(collectSummary?.counts?.parsed_results || 0) === 0) {
+    throw new Error(`LLM result collection produced no valid repairs in cycle ${cycle}; import was stopped to prevent stale-result reuse.`);
+  }
 
   const importArgs = [
     'import-llm-results',
@@ -551,6 +557,7 @@ function parseArgs(args) {
     else if (arg === '--concurrency') options.concurrency = positiveInteger(args[++index], null, '--concurrency');
     else if (arg === '--progress') options.progress = args[++index];
     else if (arg === '--no-cohort') options.cohort = false;
+    else if (arg === '--open-only') options.openOnly = true;
     else throw new Error(`Unknown option: ${arg}`);
   }
   return options;
@@ -643,6 +650,7 @@ Options:
   --model <name>         Override model (default: deepseek-chat for chat-completions)
   --concurrency N        Number of LLM requests to run in parallel
   --max-retry-cycles N   Retry invalid LLM repairs before human fallback (default 2)
+  --open-only            Process only unreviewed/needs_revision/ambiguous concepts
   --no-cohort            Do not collapse repeated queue items into cohort tasks
 `);
 }

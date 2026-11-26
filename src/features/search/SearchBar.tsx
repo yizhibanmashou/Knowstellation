@@ -25,6 +25,7 @@ interface SearchBarProps {
   chapterNavigator?: ChapterNavigatorPayload;
   size?: 'default' | 'compact';
   tone?: 'dark' | 'light' | 'nav';
+  onActivateSearch?: () => void;
 }
 
 const SEARCH_SUGGESTIONS = ['2.1', '杂合度', '有效群体大小', 'selection', 'kappa'];
@@ -62,7 +63,7 @@ function aggregateConceptResults(results: ConceptSearchResult[]): ConceptSearchR
   return rankSearchResults([...groups.values()]);
 }
 
-export function SearchBar({ searchIndex, conceptIndex = [], chapterNavigator, size = 'default', tone = 'dark' }: SearchBarProps) {
+export function SearchBar({ searchIndex, conceptIndex = [], chapterNavigator, size = 'default', tone = 'dark', onActivateSearch }: SearchBarProps) {
   const navigate = useNavigate();
   const copy = getUiCopy(DEFAULT_LANGUAGE);
   const panelId = useId();
@@ -266,7 +267,10 @@ export function SearchBar({ searchIndex, conceptIndex = [], chapterNavigator, si
   return (
     <form
       onSubmit={submit}
-      onFocus={() => setIsFocused(true)}
+      onFocus={() => {
+        setIsFocused(true);
+        onActivateSearch?.();
+      }}
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setIsFocused(false);
       }}

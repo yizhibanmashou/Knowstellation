@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import type { ThemeRoute } from '../../shared/types/learning';
 import { rawFormulaNumber } from '../../shared/utils/constants';
@@ -10,19 +10,20 @@ interface ThemeRouteCardProps {
 
 export function ThemeRouteCard({ route }: ThemeRouteCardProps) {
   const [open, setOpen] = useState(false);
+  const previewId = useId();
   const navigate = useNavigate();
   const copy = getUiCopy(DEFAULT_LANGUAGE).navigator;
   const first = route.formula_ids[0];
 
   return (
     <article className={`learning-card ${open ? 'learning-card--open' : ''}`}>
-      <button type="button" className="learning-card__summary" onClick={() => setOpen((value) => !value)}>
+      <button type="button" className="learning-card__summary" onClick={() => setOpen((value) => !value)} aria-expanded={open} aria-controls={previewId}>
         <span className="learning-card__eyebrow">{copy.themeRoute}</span>
         <strong>{route.title_zh || route.title_en}</strong>
         <span>{route.formula_ids.length} {copy.formulas} · {route.difficulty}</span>
       </button>
       {open ? (
-        <div className="learning-card__preview">
+        <div id={previewId} className="learning-card__preview">
           <p>{route.description_zh || route.description_en}</p>
           <div className="learning-card__sequence">
             {route.formula_ids.slice(0, 5).map((id) => (

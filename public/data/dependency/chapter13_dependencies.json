@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter13",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_13.1",
@@ -1603,7 +1603,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1658,7 +1658,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.6a::\\bar{\\imath}",
           "canonical_sense_id": "chapter13::the-selection-intensity-bar-nu::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1692,7 +1692,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.8a::w",
           "canonical_sense_id": "chapter13::the-robertson-price-identity-s-sigma-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1709,7 +1709,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.7a::S",
           "canonical_sense_id": "chapter13::the-robertson-price-identity-s-sigma-w-z::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1731,7 +1731,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1936,7 +1936,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.10b::R_{y}",
           "canonical_sense_id": "chapter13::accuracy::R_y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1958,7 +1958,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.11a::R_{y}",
           "canonical_sense_id": "chapter13::accuracy::R_y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1980,7 +1980,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2002,7 +2002,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.8c::R",
           "canonical_sense_id": "chapter13::the-robertson-price-identity-s-sigma-w-z::R",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2036,7 +2036,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.12a::z_{ij}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-stratified-mass-selection::z_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2058,7 +2058,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.12a::z_{ij}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-stratified-mass-selection::z_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2080,7 +2080,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2097,7 +2097,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.14a::\\rho",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-stratified-mass-selection::\\rho",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2114,7 +2114,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.6a::\\bar{\\imath}",
           "canonical_sense_id": "chapter13::the-selection-intensity-bar-nu::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2131,7 +2131,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.12a::z_{ij}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-stratified-mass-selection::z_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2153,7 +2153,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2170,7 +2170,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.14b::R",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-stratified-mass-selection::R",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2187,7 +2187,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.6a::\\bar{\\imath}",
           "canonical_sense_id": "chapter13::the-selection-intensity-bar-nu::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2260,7 +2260,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_13.12b::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-stratified-mass-selection::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2282,7 +2282,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_13.12b::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-stratified-mass-selection::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2304,7 +2304,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.16a::z_{ij}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::z_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2326,7 +2326,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.16a::z_{ij}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::z_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2348,7 +2348,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2365,7 +2365,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.17b::\\overline{z}_{i}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2387,7 +2387,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.17b::\\overline{z}_{i}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2409,7 +2409,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.18a::\\rho",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::\\rho",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2426,7 +2426,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.6a::\\bar{\\imath}",
           "canonical_sense_id": "chapter13::the-selection-intensity-bar-nu::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2443,7 +2443,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.17b::\\overline{z}_{i}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2465,7 +2465,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.17b::\\overline{z}_{i}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2482,7 +2482,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.18a::\\rho",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::\\rho",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2521,7 +2521,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.17b::\\overline{z}_{i}",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2547,7 +2547,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2564,7 +2564,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.20::r_{y}",
           "canonical_sense_id": "chapter13::adjustments-for-overlapping-generations::r_y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2581,7 +2581,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.18a::\\rho",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::\\rho",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2603,7 +2603,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.21a::r_{y}",
           "canonical_sense_id": "chapter13::maximizing-response-under-the-breeder-s-equation::r_y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2625,7 +2625,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2642,7 +2642,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.18b::R",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::R",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2659,7 +2659,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.6a::\\bar{\\imath}",
           "canonical_sense_id": "chapter13::the-selection-intensity-bar-nu::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2681,7 +2681,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2698,7 +2698,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.18b::R",
           "canonical_sense_id": "chapter13::reducing-environmental-noise-repeated-measures-selection::R",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2715,7 +2715,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.6a::\\bar{\\imath}",
           "canonical_sense_id": "chapter13::the-selection-intensity-bar-nu::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2737,7 +2737,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.7a::S",
           "canonical_sense_id": "chapter13::the-robertson-price-identity-s-sigma-w-z::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2785,7 +2785,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.23b::\\mathbf{R}",
           "canonical_sense_id": "chapter13::the-multivariate-breeder-s-equation::R",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2901,7 +2901,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2923,7 +2923,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3001,7 +3001,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.23c::P_{ij}",
           "canonical_sense_id": "chapter13::the-multivariate-breeder-s-equation::P_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3023,7 +3023,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3040,7 +3040,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3057,7 +3057,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.25a::\\boldsymbol{\\beta}",
           "canonical_sense_id": "chapter13::accounting-for-phenotypic-correlations-the-selection-gradient::\\beta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3079,7 +3079,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3096,7 +3096,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.24c::R_{1}",
           "canonical_sense_id": "chapter13::response-with-two-traits::R_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3113,7 +3113,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.26a::\\mathbf{R}",
           "canonical_sense_id": "chapter13::the-robertson-price-identity-s-sigma-w-z::R",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3130,7 +3130,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.25a::\\boldsymbol{\\beta}",
           "canonical_sense_id": "chapter13::accounting-for-phenotypic-correlations-the-selection-gradient::\\beta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3152,7 +3152,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_13.24c::R_{1}",
           "canonical_sense_id": "chapter13::response-with-two-traits::R_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3207,7 +3207,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.25b::w",
           "canonical_sense_id": "chapter13::accounting-for-phenotypic-correlations-the-selection-gradient::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3229,7 +3229,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_13.25a::\\boldsymbol{\\beta}",
           "canonical_sense_id": "chapter13::accounting-for-phenotypic-correlations-the-selection-gradient::\\beta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3251,7 +3251,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_13.25b::w",
           "canonical_sense_id": "chapter13::accounting-for-phenotypic-correlations-the-selection-gradient::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3273,7 +3273,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3290,7 +3290,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4151,344 +4151,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_13.10b",
-      "symbol": "\\bar{\\imath}_{z}",
-      "family_key": "\\imath",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.6a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\bar{\\imath}",
-          "family_key": "\\imath",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.11a",
-      "symbol": "\\bar{\\imath}_{z}",
-      "family_key": "\\imath",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.6a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\bar{\\imath}",
-          "family_key": "\\imath",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.11b",
-      "symbol": "\\bar{\\imath}_{z}",
-      "family_key": "\\imath",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.6a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\bar{\\imath}",
-          "family_key": "\\imath",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.11c",
-      "symbol": "\\bar{\\imath}_{z}",
-      "family_key": "\\imath",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.6a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\bar{\\imath}",
-          "family_key": "\\imath",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.16a",
-      "symbol": "E_{i}",
-      "family_key": "E",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.3",
-          "chapter_id": "chapter13",
-          "via_symbol": "E_{s}",
-          "family_key": "E",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.17b",
-      "symbol": "E_{i}",
-      "family_key": "E",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.3",
-          "chapter_id": "chapter13",
-          "via_symbol": "E_{s}",
-          "family_key": "E",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.20",
-      "symbol": "\\bar{\\imath}_{d}",
-      "family_key": "\\imath",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.6a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\bar{\\imath}",
-          "family_key": "\\imath",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.21a",
-      "symbol": "\\bar{\\imath}_{d}",
-      "family_key": "\\imath",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.6a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\bar{\\imath}",
-          "family_key": "\\imath",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.21b",
-      "symbol": "\\bar{\\imath}_{d}",
-      "family_key": "\\imath",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.6a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\bar{\\imath}",
-          "family_key": "\\imath",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.21b",
-      "symbol": "\\rho_{d}",
-      "family_key": "\\rho",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.11e",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.14a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.18a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.24b",
-      "symbol": "\\rho_{z}^{2}",
-      "family_key": "\\rho",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.11e",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.14a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.18a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.24c",
-      "symbol": "\\rho_{z}^{2}",
-      "family_key": "\\rho",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.11e",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.14a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.18a",
-          "chapter_id": "chapter13",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_13.29",
-      "symbol": "\\mathbf{R}",
-      "family_key": "R",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_13.10b",
-          "chapter_id": "chapter13",
-          "via_symbol": "R_{y}",
-          "family_key": "R",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.11a",
-          "chapter_id": "chapter13",
-          "via_symbol": "R_{y}",
-          "family_key": "R",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.11c",
-          "chapter_id": "chapter13",
-          "via_symbol": "R_{A_{y}}",
-          "family_key": "R",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.24c",
-          "chapter_id": "chapter13",
-          "via_symbol": "R_{1}",
-          "family_key": "R",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.26c",
-          "chapter_id": "chapter13",
-          "via_symbol": "R_{1}",
-          "family_key": "R",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.26d",
-          "chapter_id": "chapter13",
-          "via_symbol": "R_{i}",
-          "family_key": "R",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.4a",
-          "chapter_id": "chapter13",
-          "via_symbol": "R_{da}",
-          "family_key": "R",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_13.4b",
-          "chapter_id": "chapter13",
-          "via_symbol": "R_{so}",
-          "family_key": "R",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

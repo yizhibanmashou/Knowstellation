@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter22",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_22.1a",
@@ -65,7 +65,6 @@
         "\\mu",
         "e_i",
         "h",
-        "i",
         "t",
         "w",
         "z_i"
@@ -340,7 +339,6 @@
         "\\sigma^{2}(A_{s})",
         "\\sigma_{z}^{2}",
         "a",
-        "d",
         "h_{d}^{2}",
         "h_{s}^{2}",
         "n"
@@ -521,7 +519,6 @@
       "symbols_used": [
         "P_{s_{i},2}",
         "P_{s_{i},n}",
-        "d",
         "n"
       ],
       "symbols_defined": [
@@ -545,12 +542,11 @@
         "\\sigma^{2}(P_{d})",
         "\\sigma^{2}(P_{s,2})",
         "\\sigma_{z,n}^{2}",
-        "d",
-        "n",
-        "s",
-        "z"
+        "n"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\sigma_{z,n}^{2}"
+      ]
     },
     {
       "id": "formula_22.10c",
@@ -569,11 +565,11 @@
         "\\sigma^{2}(A_{s,2})",
         "\\sigma^{2}(A_{s,n})",
         "a",
-        "d",
-        "n",
-        "s"
+        "n"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "A_{s,n}"
+      ]
     },
     {
       "id": "formula_22.10d",
@@ -590,13 +586,10 @@
         "A_{T,n}",
         "A_{d}",
         "A_{s,2}",
-        "T",
         "\\sigma^{2}(A_{T,n})",
         "\\sigma^{2}(A_{d})",
         "\\sigma^{2}(A_{s,2})",
-        "d",
-        "n",
-        "s"
+        "n"
       ],
       "symbols_defined": [
         "\\sigma^{2}"
@@ -850,8 +843,6 @@
         "A_{s}",
         "\\sigma^{2}(A_{d})",
         "e",
-        "i",
-        "j",
         "n",
         "r",
         "z"
@@ -875,8 +866,6 @@
         "A_{s}",
         "\\sigma^{2}(A_{s})",
         "e",
-        "i",
-        "j",
         "n",
         "r",
         "z"
@@ -897,8 +886,6 @@
       "symbols_used": [
         "P_{d_{i}}",
         "P_{m,j}",
-        "j",
-        "m",
         "z_{i}"
       ],
       "symbols_defined": [
@@ -1107,7 +1094,6 @@
         "A_{T_{i}}",
         "A_{T}",
         "\\sigma^{2}(A_{T})",
-        "n",
         "z_{j}"
       ],
       "symbols_defined": []
@@ -1170,8 +1156,7 @@
         "A_{T_{k}}",
         "\\sigma^{2}",
         "e_{j}",
-        "e_{k}",
-        "n"
+        "e_{k}"
       ],
       "symbols_defined": [
         "\\sigma^{2}"
@@ -1193,7 +1178,6 @@
         "A_{T_{k}}",
         "A_{T}",
         "\\sigma^{2}(A_{T})",
-        "n",
         "r_{ij}"
       ],
       "symbols_defined": []
@@ -1281,7 +1265,7 @@
       "position": 55,
       "source_position": 65,
       "depth": 0,
-      "context_text": "ental values can be correlated within the same individual, while the second term accounts for the shared environmental values contributed by the other n−2 group members. Putting these together yields $$ \\sigma(e_{i},e_{j})=\\left\\{\\begin{array}{ll}\\sigma^{2}(e)&i=j\\\\ \\rho\\sigma^{2}(e)&i\\neq j,\\text{ i and j in the same group}\\\\ 0&i\\neq j,\\text{ i and j in different groups}\\end{array}\\right. $$ (22.23a) where $$ \\sigma^{2}(e)=\\sigma^{2}(E_{d})+(n-1)\\sigma^{2}(E_{s})\\quad and\\quad\\rho=\\frac{2\\sigma(E_{d},E_{s})+(n-2)\\sigma^{2}(E_{s})}{\\sigma^{2}(e)} $$ (22.23b)",
+      "context_text": "ental values can be correlated within the same individual, while the second term accounts for the shared environmental values contributed by the other n−2 group members. Putting these together yields $$ \\sigma(e_{i},e_{j})=\\left\\{\\begin{array}{ll}\\sigma^{2}(e)&i=j\\\\ \\rho\\sigma^{2}(e)&i\\neq j,i and j in the same group\\\\ 0&i\\neq j,i and j in different groups\\end{array}\\right. $$ (22.23a) where $$ \\sigma^{2}(e)=\\sigma^{2}(E_{d})+(n-1)\\sigma^{2}(E_{s})\\quad and\\quad\\rho=\\frac{2\\sigma(E_{d},E_{s})+(n-2)\\sigma^{2}(E_{s})}{\\sigma^{2}(e)} $$ (22.23b)",
       "symbols_used": [
         "\\rho",
         "\\sigma^{2}(e)",
@@ -1315,7 +1299,7 @@
       "position": 56,
       "source_position": 66,
       "depth": 0,
-      "context_text": "elds $$ \\sigma(e_{i},e_{j})=\\left\\{\\begin{array}{ll}\\sigma^{2}(e)&i=j\\\\ \\rho\\sigma^{2}(e)&i\\neq j,\\text{ i and j in the same group}\\\\ 0&i\\neq j,\\text{ i and j in different groups}\\end{array}\\right. $$ (22.23a) where $$ \\sigma^{2}(e)=\\sigma^{2}(E_{d})+(n-1)\\sigma^{2}(E_{s})\\quad and\\quad\\rho=\\frac{2\\sigma(E_{d},E_{s})+(n-2)\\sigma^{2}(E_{s})}{\\sigma^{2}(e)} $$ (22.23b)",
+      "context_text": "elds $$ \\sigma(e_{i},e_{j})=\\left\\{\\begin{array}{ll}\\sigma^{2}(e)&i=j\\\\ \\rho\\sigma^{2}(e)&i\\neq j,i and j in the same group\\\\ 0&i\\neq j,i and j in different groups\\end{array}\\right. $$ (22.23a) where $$ \\sigma^{2}(e)=\\sigma^{2}(E_{d})+(n-1)\\sigma^{2}(E_{s})\\quad and\\quad\\rho=\\frac{2\\sigma(E_{d},E_{s})+(n-2)\\sigma^{2}(E_{s})}{\\sigma^{2}(e)} $$ (22.23b)",
       "symbols_used": [
         "E_{d}",
         "E_{s}",
@@ -1324,7 +1308,6 @@
         "\\sigma^{2}(E_{s})",
         "\\sigma^{2}(e)",
         "a",
-        "d",
         "e",
         "n"
       ],
@@ -1686,7 +1669,6 @@
         "A_{T}",
         "I",
         "g",
-        "n",
         "z_{j}"
       ],
       "symbols_defined": []
@@ -2000,7 +1982,6 @@
         "I",
         "b_{1}",
         "b_{2}",
-        "i",
         "z_{j}"
       ],
       "symbols_defined": [
@@ -2022,7 +2003,6 @@
         "I",
         "b_{1}",
         "b_{2}",
-        "i",
         "z_{j}"
       ],
       "symbols_defined": [
@@ -2090,7 +2070,6 @@
         "A_{s}",
         "\\mathbf{a}",
         "\\mathbf{c}",
-        "d",
         "n"
       ],
       "symbols_defined": [
@@ -2137,7 +2116,6 @@
         "\\sigma_{z}^{2}",
         "a",
         "g",
-        "i",
         "m",
         "n",
         "s",
@@ -2349,11 +2327,8 @@
         "A_{d}",
         "A_{s}",
         "\\mathbf{A}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}_{d}",
         "\\mathbf{a}_{s}",
-        "\\mathbf{r}",
         "\\sigma^{2}(A_{d})",
         "\\sigma^{2}(A_{s})"
       ],
@@ -2379,8 +2354,7 @@
         "a",
         "g",
         "i",
-        "m",
-        "s"
+        "m"
       ],
       "symbols_defined": [
         "\\mathbf{G}"
@@ -2403,12 +2377,9 @@
         "\\mathbf{0}",
         "\\mathbf{A}",
         "\\mathbf{I}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}_{d}",
         "\\mathbf{a}_{s}",
         "\\mathbf{e}",
-        "\\mathbf{r}",
         "\\sigma^{2}(A_{d})",
         "\\sigma^{2}(A_{s})",
         "\\sigma^{2}(e)"
@@ -2472,13 +2443,11 @@
         "\\sigma^{2}(e)",
         "a_{2}",
         "b",
-        "d",
         "e",
         "g",
         "i",
         "l",
-        "m",
-        "s"
+        "m"
       ],
       "symbols_defined": []
     },
@@ -2497,21 +2466,8 @@
         "R_{ij}",
         "\\mathbf{R}",
         "\\mathbf{e}",
-        "\\mathrm{a}",
-        "\\mathrm{d}",
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{g}",
-        "\\mathrm{h}",
-        "\\mathrm{i}",
-        "\\mathrm{m}",
-        "\\mathrm{n}",
-        "\\mathrm{o}",
-        "\\mathrm{p}",
-        "\\mathrm{r}",
-        "\\mathrm{s}",
-        "\\mathrm{t}",
-        "\\mathrm{u}",
+        "\\mathrm{indiferentgroups}",
+        "\\mathrm{inthesamegroup}",
         "\\rho",
         "\\sigma^{2}(e)",
         "j",
@@ -2631,8 +2587,7 @@
       "context_text": "re the vector Pz is a function of the data z adjusted by the estimated fixed effects, $ \\mathbf{X}\\hat{\\beta} $ (i.e., centered to have a mean of zero). Now consider covariance structures of the form $$ \\mathbf{V}=\\sum_{i=1}^{n}\\mathbf{V}_{i}\\theta_{i} $$ (22.45a) where $ V_i $ is a matrix of known constants and the $ \\theta_i $ are unknown variances and covariances to be estimated. This is the structure for all of the V matrices presented in this chapter. The",
       "symbols_used": [
         "\\mathbf{V}_{i}",
-        "\\theta_{i}",
-        "n"
+        "\\theta_{i}"
       ],
       "symbols_defined": [
         "\\mathbf{V}"
@@ -2654,11 +2609,7 @@
         "\\mathbf{P}",
         "\\mathbf{V}_{i}",
         "\\mathbf{V}_{j}",
-        "\\mathrm{a}",
-        "\\mathrm{c}",
-        "\\mathrm{e}",
-        "\\mathrm{r}",
-        "\\mathrm{t}"
+        "\\mathrm{trace}"
       ],
       "symbols_defined": [
         "F_{ij}"
@@ -2916,9 +2867,7 @@
         "R_{W,d}",
         "R_{W,s}",
         "R_{W}",
-        "d",
-        "n",
-        "s"
+        "n"
       ],
       "symbols_defined": [
         "R_{W}"
@@ -2945,7 +2894,9 @@
         "n",
         "r"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{W,d}"
+      ]
     },
     {
       "id": "formula_22.49c",
@@ -2968,7 +2919,9 @@
         "n",
         "r"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{W,s}"
+      ]
     },
     {
       "id": "formula_22.50a",
@@ -3025,7 +2978,6 @@
         "A_{s,2}",
         "A_{s}",
         "\\sigma^{2}(A_{s,2})",
-        "d",
         "n",
         "r"
       ],
@@ -3118,8 +3070,6 @@
         "A_{T_{i}}",
         "A_{incf,i}",
         "A_{s_{i}}",
-        "c",
-        "f",
         "n",
         "r"
       ],
@@ -3136,15 +3086,14 @@
       "subsection": "Inclusive Fitness",
       "position": 133,
       "source_position": 156,
-      "depth": 2,
+      "depth": 6,
       "context_text": "associative effects, we can similarly decompose the change in mean individual fitness, $ R_{W} $, into change in mean inclusive fitness, $ R_{W,incf} $, plus a residual response. From Equation 22.51c $$ R_{W}=R_{W,incf}+(1-r)(n-1)R_{W,s} $$ (22.52a) showing that the total response in fitness is the change in inclusive fitness plus any response in the residual of the mean social value (after the effects of group relatives are absorbed into inclus",
       "symbols_used": [
         "R_{W,incf}",
         "R_{W,s}",
         "R_{W}",
         "n",
-        "r",
-        "s"
+        "r"
       ],
       "symbols_defined": [
         "R_{W}"
@@ -3167,7 +3116,9 @@
         "W",
         "\\overline{W}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{W,incf}"
+      ]
     },
     {
       "id": "formula_22.52c",
@@ -3216,7 +3167,9 @@
         "\\overline{W}",
         "\\sigma^{2}(A_{incf})"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{W,incf}"
+      ]
     },
     {
       "id": "formula_22.52e",
@@ -3227,7 +3180,7 @@
       "subsection": "Inclusive Fitness",
       "position": 137,
       "source_position": 160,
-      "depth": 6,
+      "depth": 8,
       "context_text": "of individual fitness decline despite the continual increase in mean inclusive fitness? The reason is a decline in the mean (residual) social value. Recalling Equation 22.49c, Equation 22.52a becomes $$ R_{W}-R_{W,i n c f}=\\frac{(1-r)(n-1)}{\\overline{W}}\\Biggl(\\sigma(A_{d},A_{s})+r(n-1)\\sigma^{2}(A_{s})\\Biggr) $$ (22.52e)",
       "symbols_used": [
         "A_{d}",
@@ -3236,9 +3189,6 @@
         "R_{W}",
         "\\overline{W}",
         "\\sigma^{2}(A_{s})",
-        "c",
-        "f",
-        "i",
         "n",
         "r"
       ],
@@ -3253,7 +3203,7 @@
       "subsection": "Inclusive Fitness",
       "position": 138,
       "source_position": 161,
-      "depth": 7,
+      "depth": 9,
       "context_text": "if the covariance between direct and associative effects is sufficiently negative, any increase in inclusive fitness is more than countered by the decline in the mean social environment. When r = 0, $$ R_{W}-R_{W,incf}=\\frac{(n-1)\\sigma(A_{d},A_{s})}{\\overline{W}} $$ (22.52f) which can be positive or negative, depending on the sign of the covariance. Note, from Equation 22.52e, that increasing the relatedness, r, of group members decreases the residual response between me",
       "symbols_used": [
         "A_{d}",
@@ -3362,9 +3312,6 @@
       "depth": 0,
       "context_text": "as a direct fitnesses model, e.g., Taylor and Frank 1996; Taylor et al. 2007). Following Queller (1992a), we let the relative fitness of some focal individual, i, interacting with its neighbor, j, be $$ w_{i}=w_{0}+w_{d,i}+w_{s,j} $$ (22.55a)",
       "symbols_used": [
-        "d",
-        "j",
-        "s",
         "w_{0}",
         "w_{d,i}",
         "w_{i}",
@@ -3866,8 +3813,6 @@
         "\\beta_{w_{d}|z}",
         "\\epsilon_{i}^{*}",
         "g",
-        "j",
-        "s",
         "w_{d,i}",
         "w_{i}",
         "w_{s,j}"
@@ -3892,16 +3837,14 @@
         "A_{d,j}",
         "\\beta_{w_{d}|z}",
         "a",
-        "d",
         "g",
-        "i",
-        "j",
         "n",
-        "s",
         "w_{d,i}",
         "w_{s,j}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "w_{d,i}"
+      ]
     },
     {
       "id": "formula_22.63c",
@@ -3912,7 +3855,7 @@
       "subsection": "Group and Kin Selection: Models Without Trait Associative Effects",
       "position": 167,
       "source_position": 190,
-      "depth": 0,
+      "depth": 9,
       "context_text": "e the associative component $ (w_{s,j}) $ is the contribution from genes in j toward i's fitness. From Price's equation, we have the response as the sum of direct and associative contributions, where $$ R_{i,d}=\\sigma(w_{d,i},A_{i})=\\beta_{w_{d}|z}\\sigma(A_{d,i},A_{i})=\\beta_{w_{d}|z}\\sigma^{2}(A_{d}) $$ (22.63c) which is the breeder’s equation, while any additional contribution from i due to genes in j is given by $$ R_{i,j}=\\sigma(w_{s,j},A_{i})=g\\beta_{w_{d}|z}\\sigma(A_{d,j},A_{i})=r g\\beta_{w_{d}|z}\\sigma",
       "symbols_used": [
         "A_{d,i}",
@@ -3923,7 +3866,9 @@
         "\\sigma^{2}(A_{d})",
         "w_{d,i}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{i,d}"
+      ]
     },
     {
       "id": "formula_22.63d",
@@ -3944,12 +3889,12 @@
         "\\beta_{w_{d}|z}",
         "\\sigma^{2}(A_{d})",
         "g",
-        "j",
         "r",
-        "s",
         "w_{s,j}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{i,j}"
+      ]
     },
     {
       "id": "formula_22.64a",
@@ -4035,7 +3980,6 @@
         "\\beta_{w_{s}|z}",
         "\\beta_{w|\\Deltaz}",
         "\\beta_{w|\\overline{z}}",
-        "d",
         "n"
       ],
       "symbols_defined": []
@@ -4189,7 +4133,9 @@
         "w_{d,i}",
         "w_{s,j}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "w_{d,i}"
+      ]
     },
     {
       "id": "formula_22.69a",
@@ -4200,15 +4146,12 @@
       "subsection": "Group and Kin Selection in the Associative-effects Framework",
       "position": 179,
       "source_position": 204,
-      "depth": 9,
+      "depth": 10,
       "context_text": "Likewise, to see the role of relatedness, the generalization of the predicted response given by Equation 22.67a to include the direct and associative components of fitness becomes $$ \\Delta\\mu_{A_{T}}=\\sigma(w_{i},A_{T_{i}})=\\sigma(w_{d,i},A_{T_{i}})+\\sum_{j\\neq i}\\sigma(w_{s,j},A_{T_{i}}) $$ (22.69a)",
       "symbols_used": [
         "A_{T_{i}}",
         "\\Delta",
         "\\mu_{A_{T}}",
-        "d",
-        "j",
-        "s",
         "w_{d,i}",
         "w_{i}",
         "w_{s,j}"
@@ -4257,7 +4200,9 @@
         "w_{d,i}",
         "w_{s,j}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "w_{d,i}"
+      ]
     },
     {
       "id": "formula_22.70b",
@@ -4268,7 +4213,7 @@
       "subsection": "Group and Kin Selection in the Associative-effects Framework",
       "position": 182,
       "source_position": 207,
-      "depth": 10,
+      "depth": 12,
       "context_text": "Conversely, in the absence of any relatives within a group, $ w_{s,j} $ does not contribute to the selection response, which from Equation 22.68 is entirely determined by $$ w_{d,i}=\\beta_{w_{d}|z}\\left[A_{d_{i}}+g(n-1)A_{s_{i}}\\right] $$ (22.70b)",
       "symbols_used": [
         "A_{d_{i}}",
@@ -4278,7 +4223,9 @@
         "n",
         "w_{d,i}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "w_{d,i}"
+      ]
     },
     {
       "id": "formula_22.70c",
@@ -6858,23 +6805,6 @@
         },
         {
           "type": "formula",
-          "target_id": "formula_22.6b",
-          "via_symbol": "\\mathrm{h}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{h} defined by nearest upstream formula in chapter22",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "h",
-          "symbol_role": "symbol",
-          "sense_id": "formula_22.6b::h_{d^{\\prime}}^{2}",
-          "canonical_sense_id": "chapter22::the-total-breeding-value-tbv-and-t-2::h_{d^\\prime}^2",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
-        {
-          "type": "formula",
           "target_id": "formula_22.28f",
           "via_symbol": "\\rho",
           "relation": "defines_symbol",
@@ -7689,6 +7619,23 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_22.49c",
+          "via_symbol": "R_{W,s}",
+          "relation": "defines_symbol",
+          "reason": "R_{W,s} defined by nearest upstream formula in chapter22",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "R_W,s",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.49c::R_{W,s}",
+          "canonical_sense_id": "chapter22::change-in-mean-fitness-when-associative-effects-are-present::R_W,s",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -7840,6 +7787,23 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_22.52b",
+          "via_symbol": "R_{W,incf}",
+          "relation": "defines_symbol",
+          "reason": "R_{W,incf} defined by nearest upstream formula in chapter22; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "R_W,incf",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.52b::R_{W,incf}",
+          "canonical_sense_id": "chapter22::inclusive-fitness::R_W,incf",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
     },
@@ -7879,6 +7843,23 @@
           "canonical_sense_id": "chapter22::inclusive-fitness::R_W",
           "edge_weight": 1.0,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_22.52d",
+          "via_symbol": "R_{W,incf}",
+          "relation": "defines_symbol",
+          "reason": "R_{W,incf} defined by nearest upstream formula in chapter22; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "R_W,incf",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.52d::R_{W,incf}",
+          "canonical_sense_id": "chapter22::inclusive-fitness::R_W,incf",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
     },
@@ -7916,6 +7897,23 @@
           "symbol_role": "parameter",
           "sense_id": "formula_22.52a::R_{W}",
           "canonical_sense_id": "chapter22::inclusive-fitness::R_W",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_22.52d",
+          "via_symbol": "R_{W,incf}",
+          "relation": "defines_symbol",
+          "reason": "R_{W,incf} defined by nearest upstream formula in chapter22; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "R_W,incf",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.52d::R_{W,incf}",
+          "canonical_sense_id": "chapter22::inclusive-fitness::R_W,incf",
           "edge_weight": 1.0,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
@@ -8740,7 +8738,25 @@
     },
     {
       "dependent_id": "formula_22.63c",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_22.63b",
+          "via_symbol": "w_{d,i}",
+          "relation": "defines_symbol",
+          "reason": "w_{d,i} defined by nearest upstream formula in chapter22; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "w_d,i",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.63b::w_{d,i}",
+          "canonical_sense_id": "chapter22::group-and-kin-selection-models-without-trait-associative-effects::w_d,i",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_22.63d",
@@ -9205,19 +9221,19 @@
         {
           "type": "formula",
           "target_id": "formula_22.63b",
-          "via_symbol": "Equation 22.63b",
-          "relation": "explicit_reference",
-          "reason": "Context explicitly references Equation 22.63b",
+          "via_symbol": "w_{d,i}",
+          "relation": "defines_symbol",
+          "reason": "w_{d,i} defined by nearest upstream formula in chapter22; nearby text also cites the formula.",
           "confidence": 0.98,
           "cross_chapter": false,
           "edge_status": "accepted",
-          "edge_evidence": "explicit_reference",
-          "canonical_symbol": "22.63b",
-          "symbol_role": "reference",
-          "sense_id": null,
-          "canonical_sense_id": null,
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "w_d,i",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.63b::w_{d,i}",
+          "canonical_sense_id": "chapter22::group-and-kin-selection-models-without-trait-associative-effects::w_d,i",
           "edge_weight": 1.0,
-          "review_note": "Explicit source citation from nearby text."
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -9294,6 +9310,23 @@
         },
         {
           "type": "formula",
+          "target_id": "formula_22.68",
+          "via_symbol": "w_{d,i}",
+          "relation": "defines_symbol",
+          "reason": "w_{d,i} defined by nearest upstream formula in chapter22",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "w_d,i",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.68::w_{d,i}",
+          "canonical_sense_id": "chapter22::group-and-kin-selection-in-the-associative-effects-framework::w_d,i",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
           "target_id": "formula_22.63a",
           "via_symbol": "w_{i}",
           "relation": "defines_symbol",
@@ -9356,19 +9389,19 @@
         {
           "type": "formula",
           "target_id": "formula_22.68",
-          "via_symbol": "Equation 22.68",
-          "relation": "explicit_reference",
-          "reason": "Context explicitly references Equation 22.68",
+          "via_symbol": "w_{d,i}",
+          "relation": "defines_symbol",
+          "reason": "w_{d,i} defined by nearest upstream formula in chapter22; nearby text also cites the formula.",
           "confidence": 0.98,
           "cross_chapter": false,
           "edge_status": "accepted",
-          "edge_evidence": "explicit_reference",
-          "canonical_symbol": "22.68",
-          "symbol_role": "reference",
-          "sense_id": null,
-          "canonical_sense_id": null,
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "w_d,i",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.68::w_{d,i}",
+          "canonical_sense_id": "chapter22::group-and-kin-selection-in-the-associative-effects-framework::w_d,i",
           "edge_weight": 1.0,
-          "review_note": "Explicit source citation from nearby text."
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -9425,6 +9458,23 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_22.70a",
+          "via_symbol": "w_{d,i}",
+          "relation": "defines_symbol",
+          "reason": "w_{d,i} defined by nearest upstream formula in chapter22; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "w_d,i",
+          "symbol_role": "symbol",
+          "sense_id": "formula_22.70a::w_{d,i}",
+          "canonical_sense_id": "chapter22::group-and-kin-selection-in-the-associative-effects-framework::w_d,i",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -9625,6 +9675,18 @@
       "formula_22.9::P_{s_{i},n}",
       "formula_22.10a::P_{s_{i},n}"
     ],
+    "\\sigma_{z,n}^{2}": [
+      "formula_22.10b::\\sigma_{z,n}^{2}"
+    ],
+    "canonical:\\sigma_z,n^2": [
+      "formula_22.10b::\\sigma_{z,n}^{2}"
+    ],
+    "A_{s,n}": [
+      "formula_22.10c::A_{s,n}"
+    ],
+    "canonical:A_s,n": [
+      "formula_22.10c::A_{s,n}"
+    ],
     "R_{z}": [
       "formula_22.15a::R_{z}"
     ],
@@ -9786,11 +9848,31 @@
       "formula_22.49a::R_{W}",
       "formula_22.52a::R_{W}"
     ],
+    "R_{W,d}": [
+      "formula_22.49b::R_{W,d}"
+    ],
+    "canonical:R_W,d": [
+      "formula_22.49b::R_{W,d}"
+    ],
+    "R_{W,s}": [
+      "formula_22.49c::R_{W,s}"
+    ],
+    "canonical:R_W,s": [
+      "formula_22.49c::R_{W,s}"
+    ],
     "A_{incf,i}": [
       "formula_22.51a::A_{incf,i}"
     ],
     "canonical:A_incf,i": [
       "formula_22.51a::A_{incf,i}"
+    ],
+    "R_{W,incf}": [
+      "formula_22.52b::R_{W,incf}",
+      "formula_22.52d::R_{W,incf}"
+    ],
+    "canonical:R_W,incf": [
+      "formula_22.52b::R_{W,incf}",
+      "formula_22.52d::R_{W,incf}"
     ],
     "w_{i}": [
       "formula_22.55a::w_{i}",
@@ -9816,6 +9898,30 @@
     "canonical:g": [
       "formula_22.60a::g"
     ],
+    "w_{d,i}": [
+      "formula_22.63b::w_{d,i}",
+      "formula_22.68::w_{d,i}",
+      "formula_22.70a::w_{d,i}",
+      "formula_22.70b::w_{d,i}"
+    ],
+    "canonical:w_d,i": [
+      "formula_22.63b::w_{d,i}",
+      "formula_22.68::w_{d,i}",
+      "formula_22.70a::w_{d,i}",
+      "formula_22.70b::w_{d,i}"
+    ],
+    "R_{i,d}": [
+      "formula_22.63c::R_{i,d}"
+    ],
+    "canonical:R_i,d": [
+      "formula_22.63c::R_{i,d}"
+    ],
+    "R_{i,j}": [
+      "formula_22.63d::R_{i,j}"
+    ],
+    "canonical:R_i,j": [
+      "formula_22.63d::R_{i,j}"
+    ],
     "\\beta_{w_{d}|z}": [
       "formula_22.64b::\\beta_{w_{d}|z}"
     ],
@@ -9824,6 +9930,23 @@
     ]
   },
   "symbol_sense_clusters": [
+    {
+      "canonical_sense_id": "chapter22::a-s-as-a-function-of-group-size::A_s,n",
+      "canonical_symbol": "A_s,n",
+      "symbol": "A_{s,n}",
+      "chapter_id": "chapter22",
+      "subsection": "$ A_{s} $ as a Function of Group Size",
+      "representative_sense_id": "formula_22.10c::A_{s,n}",
+      "representative_formula_id": "formula_22.10c",
+      "member_sense_ids": [
+        "formula_22.10c::A_{s,n}"
+      ],
+      "member_formula_ids": [
+        "formula_22.10c"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
     {
       "canonical_sense_id": "chapter22::a-s-as-a-function-of-group-size::P_{s_i,n}",
       "canonical_symbol": "P_{s_i,n}",
@@ -9856,6 +9979,23 @@
       ],
       "member_formula_ids": [
         "formula_22.10d"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter22::a-s-as-a-function-of-group-size::\\sigma_z,n^2",
+      "canonical_symbol": "\\sigma_z,n^2",
+      "symbol": "\\sigma_{z,n}^{2}",
+      "chapter_id": "chapter22",
+      "subsection": "$ A_{s} $ as a Function of Group Size",
+      "representative_sense_id": "formula_22.10b::\\sigma_{z,n}^{2}",
+      "representative_formula_id": "formula_22.10b",
+      "member_sense_ids": [
+        "formula_22.10b::\\sigma_{z,n}^{2}"
+      ],
+      "member_formula_ids": [
+        "formula_22.10b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -9916,6 +10056,40 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter22::change-in-mean-fitness-when-associative-effects-are-present::R_W,d",
+      "canonical_symbol": "R_W,d",
+      "symbol": "R_{W,d}",
+      "chapter_id": "chapter22",
+      "subsection": "Change in Mean Fitness When Associative Effects are Present",
+      "representative_sense_id": "formula_22.49b::R_{W,d}",
+      "representative_formula_id": "formula_22.49b",
+      "member_sense_ids": [
+        "formula_22.49b::R_{W,d}"
+      ],
+      "member_formula_ids": [
+        "formula_22.49b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter22::change-in-mean-fitness-when-associative-effects-are-present::R_W,s",
+      "canonical_symbol": "R_W,s",
+      "symbol": "R_{W,s}",
+      "chapter_id": "chapter22",
+      "subsection": "Change in Mean Fitness When Associative Effects are Present",
+      "representative_sense_id": "formula_22.49c::R_{W,s}",
+      "representative_formula_id": "formula_22.49c",
+      "member_sense_ids": [
+        "formula_22.49c::R_{W,s}"
+      ],
+      "member_formula_ids": [
+        "formula_22.49c"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter22::change-in-mean-fitness-when-associative-effects-are-present::S_W",
@@ -10210,6 +10384,27 @@
       "confidence": 0.9
     },
     {
+      "canonical_sense_id": "chapter22::group-and-kin-selection-in-the-associative-effects-framework::w_d,i",
+      "canonical_symbol": "w_d,i",
+      "symbol": "w_{d,i}",
+      "chapter_id": "chapter22",
+      "subsection": "Group and Kin Selection in the Associative-effects Framework",
+      "representative_sense_id": "formula_22.68::w_{d,i}",
+      "representative_formula_id": "formula_22.68",
+      "member_sense_ids": [
+        "formula_22.68::w_{d,i}",
+        "formula_22.70a::w_{d,i}",
+        "formula_22.70b::w_{d,i}"
+      ],
+      "member_formula_ids": [
+        "formula_22.68",
+        "formula_22.70a",
+        "formula_22.70b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
+    },
+    {
       "canonical_sense_id": "chapter22::group-and-kin-selection-models-without-trait-associative-effects::R",
       "canonical_symbol": "R",
       "symbol": "R",
@@ -10229,6 +10424,40 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter22::group-and-kin-selection-models-without-trait-associative-effects::R_i,d",
+      "canonical_symbol": "R_i,d",
+      "symbol": "R_{i,d}",
+      "chapter_id": "chapter22",
+      "subsection": "Group and Kin Selection: Models Without Trait Associative Effects",
+      "representative_sense_id": "formula_22.63c::R_{i,d}",
+      "representative_formula_id": "formula_22.63c",
+      "member_sense_ids": [
+        "formula_22.63c::R_{i,d}"
+      ],
+      "member_formula_ids": [
+        "formula_22.63c"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter22::group-and-kin-selection-models-without-trait-associative-effects::R_i,j",
+      "canonical_symbol": "R_i,j",
+      "symbol": "R_{i,j}",
+      "chapter_id": "chapter22",
+      "subsection": "Group and Kin Selection: Models Without Trait Associative Effects",
+      "representative_sense_id": "formula_22.63d::R_{i,j}",
+      "representative_formula_id": "formula_22.63d",
+      "member_sense_ids": [
+        "formula_22.63d::R_{i,j}"
+      ],
+      "member_formula_ids": [
+        "formula_22.63d"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter22::group-and-kin-selection-models-without-trait-associative-effects::\\beta_{w_d|z}",
@@ -10260,6 +10489,23 @@
       ],
       "member_formula_ids": [
         "formula_22.60a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter22::group-and-kin-selection-models-without-trait-associative-effects::w_d,i",
+      "canonical_symbol": "w_d,i",
+      "symbol": "w_{d,i}",
+      "chapter_id": "chapter22",
+      "subsection": "Group and Kin Selection: Models Without Trait Associative Effects",
+      "representative_sense_id": "formula_22.63b::w_{d,i}",
+      "representative_formula_id": "formula_22.63b",
+      "member_sense_ids": [
+        "formula_22.63b::w_{d,i}"
+      ],
+      "member_formula_ids": [
+        "formula_22.63b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -10356,6 +10602,25 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter22::inclusive-fitness::R_W,incf",
+      "canonical_symbol": "R_W,incf",
+      "symbol": "R_{W,incf}",
+      "chapter_id": "chapter22",
+      "subsection": "Inclusive Fitness",
+      "representative_sense_id": "formula_22.52b::R_{W,incf}",
+      "representative_formula_id": "formula_22.52b",
+      "member_sense_ids": [
+        "formula_22.52b::R_{W,incf}",
+        "formula_22.52d::R_{W,incf}"
+      ],
+      "member_formula_ids": [
+        "formula_22.52b",
+        "formula_22.52d"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
     },
     {
       "canonical_sense_id": "chapter22::inclusive-fitness::\\sigma^2",
@@ -10947,12 +11212,38 @@
   ],
   "ambiguous": [
     {
+      "dependent_id": "formula_22.10d",
+      "symbol": "A_{T,n}",
+      "family_key": "A,n",
+      "reason": "family-only symbol match; requires semantic review before entering the main graph",
+      "edge_status": "ambiguous",
+      "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
+      "candidates": [
+        {
+          "target_id": "formula_22.10c",
+          "chapter_id": "chapter22",
+          "via_symbol": "A_{s,n}",
+          "family_key": "A,n",
+          "match_type": "family_candidate",
+          "confidence": 0.45
+        }
+      ]
+    },
+    {
       "dependent_id": "formula_22.16c",
       "symbol": "\\sigma^{2}(z)",
       "family_key": "\\sigma_var",
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.5a",
@@ -10979,6 +11270,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.5a",
@@ -11005,6 +11300,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.5a",
@@ -11031,6 +11330,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.28a",
@@ -11065,6 +11368,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.28a",
@@ -11099,6 +11406,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.15a",
@@ -11141,6 +11452,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.16a",
@@ -11207,6 +11522,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.28a",
@@ -11241,6 +11560,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.51a",
@@ -11259,6 +11582,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.51a",
@@ -11277,6 +11604,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_22.51a",

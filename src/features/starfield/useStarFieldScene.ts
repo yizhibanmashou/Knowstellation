@@ -493,7 +493,9 @@ export function useStarFieldScene({
       });
 
       layer.filamentLines.forEach((line, index) => {
-        const opacityPulse = layer.filamentBaseOpacities[index] * (0.86 + Math.sin(now * 0.00042 + index * 1.1) * 0.18);
+        const opacityPulse = reducedMotion()
+          ? layer.filamentBaseOpacities[index]
+          : layer.filamentBaseOpacities[index] * (0.86 + Math.sin(now * 0.00042 + index * 1.1) * 0.18);
         setLineOpacity(line, layer.opacity, opacityPulse, now * 0.001);
       });
     };
@@ -511,23 +513,26 @@ export function useStarFieldScene({
       const targetSpeed = selectedRef.current ? 0 : 1;
       rotationSpeedRef.current = THREE.MathUtils.lerp(rotationSpeedRef.current, targetSpeed, dampingFactor(targetSpeed ? 1.7 : 3.2, deltaSeconds));
 
+      const motionReduced = reducedMotion();
       if (!dragging) {
-        if (!reducedMotion()) {
+        if (!motionReduced) {
           constellation.rotation.y += dragVelocity.y;
           constellation.rotation.x += dragVelocity.x;
           constellation.rotation.x = THREE.MathUtils.clamp(constellation.rotation.x, -0.62, 0.62);
           dragVelocity.x *= Math.exp(-5.8 * deltaSeconds);
           dragVelocity.y *= Math.exp(-5.8 * deltaSeconds);
+          constellation.rotation.y += 0.00055 * rotationSpeedRef.current;
+          constellation.rotation.x += Math.sin(now * 0.0001) * 0.00016 * rotationSpeedRef.current;
         }
-        constellation.rotation.y += 0.00055 * rotationSpeedRef.current;
-        constellation.rotation.x += Math.sin(now * 0.0001) * 0.00016 * rotationSpeedRef.current;
       }
 
-      core.rotation.y -= 0.0006;
-      dust.rotation.y -= 0.00008;
-      dust.rotation.x = Math.sin(now * 0.00006) * 0.015;
-      fineDust.rotation.y += 0.000035;
-      fineDust.rotation.x = Math.sin(now * 0.000045) * 0.01;
+      if (!motionReduced) {
+        core.rotation.y -= 0.0006;
+        dust.rotation.y -= 0.00008;
+        dust.rotation.x = Math.sin(now * 0.00006) * 0.015;
+        fineDust.rotation.y += 0.000035;
+        fineDust.rotation.x = Math.sin(now * 0.000045) * 0.01;
+      }
 
       layers.slice().forEach((layer) => animateLayer(layer, now, deltaSeconds));
 

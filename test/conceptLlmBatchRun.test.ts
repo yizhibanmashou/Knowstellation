@@ -228,6 +228,47 @@ test('run-concept-llm-batches can run requests concurrently while preserving out
   }
 });
 
+test('run-concept-llm-batches aborts stalled requests and records a failure', async () => {
+  const tempDir = await mkdtemp(path.join(tmpdir(), 'concept-llm-run-timeout-'));
+  const outputPath = path.join(tempDir, 'llm-output.jsonl');
+  const batchPath = path.join(tempDir, 'batch_0001_openai-responses.jsonl');
+  await writeFile(batchPath, JSON.stringify(openAiBatchTask('chapter_test::formula_timeout::used::P')) + '\n', 'utf8');
+  const server = createServer(() => {
+    // Intentionally leave the response open so the client timeout owns recovery.
+  });
+
+  try {
+    const apiUrl = await listen(server);
+    await execFileAsync(process.execPath, [
+      path.resolve('scripts/run-concept-llm-batches.mjs'),
+      '--batch-file',
+      batchPath,
+      '--output',
+      outputPath,
+      '--api-url',
+      apiUrl,
+      '--api-key-env',
+      'CONCEPT_TEST_API_KEY',
+      '--request-timeout-ms',
+      '50',
+      '--retries',
+      '0',
+    ], {
+      env: { ...process.env, CONCEPT_TEST_API_KEY: 'test-key' },
+    });
+
+    const output = JSON.parse((await readFile(outputPath, 'utf8')).trim());
+    assert.equal(output.custom_id, 'chapter_test::formula_timeout::used::P');
+    assert.equal(output.error.type, 'request_error');
+    const summary = JSON.parse(await readFile(outputPath.replace(/\.jsonl$/i, '_summary.json'), 'utf8'));
+    assert.equal(summary.counts.failed, 1);
+    assert.equal(summary.source.request_timeout_ms, 50);
+  } finally {
+    await close(server);
+    await rm(tempDir, { recursive: true, force: true });
+  }
+});
+
 function openAiBatchTask(customId: string) {
   return {
     custom_id: customId,

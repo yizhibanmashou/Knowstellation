@@ -1,7 +1,7 @@
 {
   "chapter_id": "appendix2",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_A2.1",
@@ -15,15 +15,10 @@
       "depth": 0,
       "context_text": "The foundation of Bayesian statistics is Bayes' theorem. Suppose we observe a random variable, x, and wish to make inferences about another random variable, $ \\theta $, in the case where $ \\theta $ is drawn from some distribution, $ \\operatorname{Pr}(\\theta) $. From the definition of conditional probability where (for now) x and $ \\theta $ are discrete random variables. Again from the definition of conditional probability, we can express the joint probability by conditioning on $ \\theta $ to give",
       "symbols_used": [
-        "\\mathrm{P}",
-        "\\mathrm{r}",
         "\\theta",
         "x"
       ],
-      "symbols_defined": [
-        "\\mathrm{P}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_A2.2",
@@ -54,15 +49,10 @@
       "depth": 0,
       "context_text": "Putting these together yields Bayes' theorem",
       "symbols_used": [
-        "\\mathrm{P}",
-        "\\mathrm{r}",
         "\\theta",
         "x"
       ],
-      "symbols_defined": [
-        "\\mathrm{P}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_A2.4",
@@ -745,9 +735,7 @@
         "\\mathbf{x}",
         "\\partial^{2}",
         "\\theta_{i}",
-        "\\theta_{j}",
-        "i",
-        "j"
+        "\\theta_{j}"
       ],
       "symbols_defined": [
         "\\mathbf{I}"
@@ -808,7 +796,6 @@
         "\\mu",
         "\\pi",
         "\\sigma^{2}",
-        "n",
         "x_{i}"
       ],
       "symbols_defined": []
@@ -1381,7 +1368,6 @@
       "context_text": "This is the generalization of the factorial function from the integers to any positive number. If $n$ is an integer, then $\\Gamma(n) = (n - 1)!$ Using integration by parts, one can show that $\\Gamma$ satisfies the following identities The chi-square ($ \\chi^2 $) distribution is a special case of the gamma, as a $ \\chi^2 $ random variable with $ n $ degrees of freedom follows a gamma distribution with parameters $ \\alpha = n/2 $ and $ \\beta = 1/2 $ ($ \\lambda = 2 $), namely, $ \\chi_n^2 \\sim \\Gamma(\\frac{n}{2}, 1/2) $, giving the density function as Hence for $ x \\sim \\chi_{n}^{2} $,",
       "symbols_used": [
         "e^{-x/2}",
-        "n",
         "p",
         "x",
         "x^{n/2-1}"
@@ -1565,8 +1551,7 @@
         "S^{2}",
         "\\mathbf{x}",
         "\\mu",
-        "\\sigma^{2}",
-        "n"
+        "\\sigma^{2}"
       ],
       "symbols_defined": []
     },
@@ -1625,7 +1610,7 @@
       "subsection": "Gaussian Likelihood With Unknown Variance: Scaled Inverse- $ \\chi^{2} $ Priors",
       "position": 71,
       "source_position": 71,
-      "depth": 1,
+      "depth": 0,
       "context_text": "Equation A2.30a shows the resulting posterior is also a scaled inverse $ \\chi^2 $ distribution with parameters $ \\nu_n = (n + \\nu_0) $ and $ \\sigma_n^2 = (nS^2 + \\sigma_0^2) $. Hence,",
       "symbols_used": [
         "\\chi_{\\nu_{0},\\sigma_{0}^{2}}^{-2}",
@@ -1640,7 +1625,9 @@
         "\\mathrm{p}",
         "\\mathrm{r}",
         "\\mathrm{s}",
+        "\\mathrm{the~prior~}",
         "\\mathrm{t}",
+        "\\mathrm{yields~the~posterior}",
         "\\mathrm{y}",
         "\\mu",
         "\\nu",
@@ -1657,14 +1644,11 @@
       "subsection": "Student's t Distribution",
       "position": 72,
       "source_position": 72,
-      "depth": 1,
+      "depth": 0,
       "context_text": "The final distribution needed for a Bayesian analysis of a Gaussian likelihood is the $t$ (or Student's $t$) distribution. Suppose that $x_i \\sim N(\\mu, \\sigma^2)$, so for $n$ independent draws, $\\overline{x} \\sim N(\\mu, \\sigma^2/n)$. This implies that $(\\overline{x} - \\mu)/\\sqrt{\\sigma^2/n} \\sim U$, where $U \\sim N(0,1)$ denotes a unit normal. Likewise, the sample variance, $\\text{Var}(x)$, follows a scaled chi-square distribution, with $\\text{Var}(x) \\sim (n-1)\\sigma^2\\chi_{n-1}^2$ (LW Equation A5.14c). When the estimated variance, $\\text{Var}(x)$, is used in place of the true variance, $\\sigma^2$, the quantity $(\\overline{x} - \\mu)/\\sqrt{\\text{Var}(x)/n}$ follows a $t$ distribution with $n - 1$ degrees of freedom, giving rise to the very familiar $t$-test. Notice that",
       "symbols_used": [
         "U",
         "\\chi_{n-1}^{2}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\mu",
         "\\overline{x}",
         "\\sigma^{2}",
@@ -1672,7 +1656,9 @@
         "t_{n-1}",
         "x"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "t_{n-1}"
+      ]
     },
     {
       "id": "formula_A2.74",
@@ -1969,8 +1955,6 @@
         "a",
         "d",
         "h",
-        "i",
-        "k",
         "n",
         "t",
         "w",
@@ -2102,7 +2086,6 @@
         "\\pi",
         "\\pi^{-k(k-1)/k}",
         "i",
-        "k",
         "n",
         "p"
       ],
@@ -2131,7 +2114,6 @@
         "\\pi",
         "\\pi^{-k(k-1)/k}",
         "i",
-        "k",
         "n",
         "p"
       ],
@@ -2226,7 +2208,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.6::p",
           "canonical_sense_id": "appendix2::from-likelihood-to-bayesian-analysis::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2248,7 +2230,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.6::p",
           "canonical_sense_id": "appendix2::from-likelihood-to-bayesian-analysis::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2270,7 +2252,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.6::p",
           "canonical_sense_id": "appendix2::from-likelihood-to-bayesian-analysis::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2296,7 +2278,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.10::p",
           "canonical_sense_id": "appendix2::from-likelihood-to-bayesian-analysis::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2326,7 +2308,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.13::p",
           "canonical_sense_id": "appendix2::marginal-posterior-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2352,7 +2334,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.14::\\widehat{\\theta}",
           "canonical_sense_id": "appendix2::summarizing-the-posterior-distribution::\\hat{\\theta}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2369,7 +2351,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.13::p",
           "canonical_sense_id": "appendix2::marginal-posterior-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2391,7 +2373,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.13::p",
           "canonical_sense_id": "appendix2::marginal-posterior-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2413,7 +2395,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.13::p",
           "canonical_sense_id": "appendix2::marginal-posterior-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2443,7 +2425,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.20::\\pi_{0}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::\\pi_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2460,7 +2442,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_A2.19::p_{0}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::p_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2482,7 +2464,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.20::\\pi_{0}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::\\pi_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2499,7 +2481,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_A2.19::p_{0}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::p_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2525,7 +2507,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.20::\\pi_{0}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::\\pi_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2542,7 +2524,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_A2.19::p_{0}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::p_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2564,7 +2546,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.13::p",
           "canonical_sense_id": "appendix2::marginal-posterior-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2594,7 +2576,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.20::\\pi_{0}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::\\pi_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2611,7 +2593,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_A2.19::p_{0}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::p_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2645,7 +2627,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.31::I",
           "canonical_sense_id": "appendix2::the-jeffreys-prior::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2662,7 +2644,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.30::p",
           "canonical_sense_id": "appendix2::diffuse-priors::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2688,7 +2670,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.33::\\mathbf{I}",
           "canonical_sense_id": "appendix2::the-jeffreys-prior::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2705,7 +2687,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.30::p",
           "canonical_sense_id": "appendix2::diffuse-priors::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2747,7 +2729,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.39::p",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2769,7 +2751,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.39::p",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2791,7 +2773,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.39::p",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2821,7 +2803,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.44::\\sigma_{*}^{2}",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::\\sigma_*^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2838,7 +2820,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.39::p",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2860,7 +2842,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.44::\\sigma_{*}^{2}",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::\\sigma_*^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2877,7 +2859,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.39::p",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2899,7 +2881,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.44::\\sigma_{*}^{2}",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::\\sigma_*^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2921,7 +2903,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.44::\\sigma_{*}^{2}",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-known-variance-and-unknown-mean::\\sigma_*^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2959,7 +2941,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.52::p",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2985,7 +2967,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.54::p",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3011,7 +2993,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.56::\\mu_{x}",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\mu_x",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3041,7 +3023,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.59::\\Gamma",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\Gamma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3063,7 +3045,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.60::p",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3085,7 +3067,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.59::\\Gamma",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\Gamma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3111,7 +3093,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.62::p",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3133,7 +3115,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.59::\\Gamma",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\Gamma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3159,7 +3141,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.65::p",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3193,54 +3175,18 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.70::S^{2}",
           "canonical_sense_id": "appendix2::gaussian-likelihood-with-unknown-variance-scaled-inverse-chi-2-priors::S^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
     },
     {
       "dependent_id": "formula_A2.72",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_A2.3",
-          "via_symbol": "\\mathrm{r}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{r} defined by nearest upstream formula in appendix2",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "r",
-          "symbol_role": "symbol",
-          "sense_id": "formula_A2.3::\\mathrm{r}",
-          "canonical_sense_id": "appendix2::bayes-theorem::r",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_A2.73",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_A2.3",
-          "via_symbol": "\\mathrm{r}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{r} defined by nearest upstream formula in appendix2",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "r",
-          "symbol_role": "symbol",
-          "sense_id": "formula_A2.3::\\mathrm{r}",
-          "canonical_sense_id": "appendix2::bayes-theorem::r",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_A2.74",
@@ -3267,7 +3213,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.75::t_{\\nu}",
           "canonical_sense_id": "appendix2::student-s-t-distribution::t_\\nu",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3289,7 +3235,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.59::\\Gamma",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\Gamma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3331,7 +3277,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.81::\\nu_{n}",
           "canonical_sense_id": "appendix2::general-gaussian-likelihood-unknown-mean-and-variance::\\nu_n",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3353,7 +3299,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_A2.27::p_{i}",
           "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::p_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3375,7 +3321,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.59::\\Gamma",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\Gamma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3423,7 +3369,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.59::\\Gamma",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\Gamma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3453,7 +3399,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.59::\\Gamma",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\Gamma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3470,7 +3416,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.90::\\mathbf{W}",
           "canonical_sense_id": "appendix2::wishart-and-inverse-wishart-distributions::W",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3509,7 +3455,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_A2.59::\\Gamma",
           "canonical_sense_id": "appendix2::gamma-chi-2-inverse-gamma-and-chi-2-distributions::\\Gamma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3526,7 +3472,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_A2.90::\\mathbf{W}",
           "canonical_sense_id": "appendix2::wishart-and-inverse-wishart-distributions::W",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3571,22 +3517,6 @@
     }
   ],
   "symbol_index": {
-    "\\mathrm{P}": [
-      "formula_A2.1::\\mathrm{P}",
-      "formula_A2.3::\\mathrm{P}"
-    ],
-    "canonical:P": [
-      "formula_A2.1::\\mathrm{P}",
-      "formula_A2.3::\\mathrm{P}"
-    ],
-    "\\mathrm{r}": [
-      "formula_A2.1::\\mathrm{r}",
-      "formula_A2.3::\\mathrm{r}"
-    ],
-    "canonical:r": [
-      "formula_A2.1::\\mathrm{r}",
-      "formula_A2.3::\\mathrm{r}"
-    ],
     "p": [
       "formula_A2.5::p",
       "formula_A2.6::p",
@@ -3733,6 +3663,12 @@
     "canonical:S^2": [
       "formula_A2.70::S^{2}"
     ],
+    "t_{n-1}": [
+      "formula_A2.73::t_{n-1}"
+    ],
+    "canonical:t_n-1": [
+      "formula_A2.73::t_{n-1}"
+    ],
     "t_{\\nu}": [
       "formula_A2.74::t_{\\nu}",
       "formula_A2.75::t_{\\nu}"
@@ -3786,25 +3722,6 @@
   },
   "symbol_sense_clusters": [
     {
-      "canonical_sense_id": "appendix2::bayes-theorem::P",
-      "canonical_symbol": "P",
-      "symbol": "\\mathrm{P}",
-      "chapter_id": "appendix2",
-      "subsection": "BAYES' THEOREM",
-      "representative_sense_id": "formula_A2.1::\\mathrm{P}",
-      "representative_formula_id": "formula_A2.1",
-      "member_sense_ids": [
-        "formula_A2.1::\\mathrm{P}",
-        "formula_A2.3::\\mathrm{P}"
-      ],
-      "member_formula_ids": [
-        "formula_A2.1",
-        "formula_A2.3"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
       "canonical_sense_id": "appendix2::bayes-theorem::p",
       "canonical_symbol": "p",
       "symbol": "p",
@@ -3820,25 +3737,6 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "appendix2::bayes-theorem::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "appendix2",
-      "subsection": "BAYES' THEOREM",
-      "representative_sense_id": "formula_A2.1::\\mathrm{r}",
-      "representative_formula_id": "formula_A2.1",
-      "member_sense_ids": [
-        "formula_A2.1::\\mathrm{r}",
-        "formula_A2.3::\\mathrm{r}"
-      ],
-      "member_formula_ids": [
-        "formula_A2.1",
-        "formula_A2.3"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
     },
     {
       "canonical_sense_id": "appendix2::bayes-factors-and-hypothesis-testing::B_0",
@@ -4272,6 +4170,23 @@
       "confidence": 0.9
     },
     {
+      "canonical_sense_id": "appendix2::student-s-t-distribution::t_n-1",
+      "canonical_symbol": "t_n-1",
+      "symbol": "t_{n-1}",
+      "chapter_id": "appendix2",
+      "subsection": "Student's t Distribution",
+      "representative_sense_id": "formula_A2.73::t_{n-1}",
+      "representative_formula_id": "formula_A2.73",
+      "member_sense_ids": [
+        "formula_A2.73::t_{n-1}"
+      ],
+      "member_formula_ids": [
+        "formula_A2.73"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "appendix2::the-beta-and-dirichlet-distributions::\\alpha_0",
       "canonical_symbol": "\\alpha_0",
       "symbol": "\\alpha_{0}",
@@ -4399,498 +4314,5 @@
       "confidence": 0.9
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_A2.15",
-      "symbol": "\\boldsymbol{\\theta}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.16",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.17",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.18",
-      "symbol": "\\theta_{0}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.19",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.20",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.21",
-      "symbol": "\\pi_{1}",
-      "family_key": "\\pi",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.20",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\pi_{0}",
-          "family_key": "\\pi",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.23",
-      "symbol": "\\pi_{i}",
-      "family_key": "\\pi",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.20",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\pi_{0}",
-          "family_key": "\\pi",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.23",
-      "symbol": "\\theta_{i}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.24",
-      "symbol": "\\pi_{1}",
-      "family_key": "\\pi",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.20",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\pi_{0}",
-          "family_key": "\\pi",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.24",
-      "symbol": "\\theta_{0}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.25",
-      "symbol": "\\theta_{0}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.26",
-      "symbol": "\\pi_{i}",
-      "family_key": "\\pi",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.20",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\pi_{0}",
-          "family_key": "\\pi",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.26",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.27",
-      "symbol": "\\pi_{i}",
-      "family_key": "\\pi",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.20",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\pi_{0}",
-          "family_key": "\\pi",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.27",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.28",
-      "symbol": "\\pi_{1}",
-      "family_key": "\\pi",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.20",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\pi_{0}",
-          "family_key": "\\pi",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.28",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.29",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.30",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.31",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.32",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.33",
-      "symbol": "\\theta_{i}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.34",
-      "symbol": "\\boldsymbol{\\theta}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.14",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\widehat{\\theta}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.72",
-      "symbol": "\\mathrm{p}",
-      "family_key": "p",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.19",
-          "chapter_id": "appendix2",
-          "via_symbol": "p_{0}",
-          "family_key": "p",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_A2.23",
-          "chapter_id": "appendix2",
-          "via_symbol": "p_{i}",
-          "family_key": "p",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_A2.26",
-          "chapter_id": "appendix2",
-          "via_symbol": "p_{i}",
-          "family_key": "p",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_A2.27",
-          "chapter_id": "appendix2",
-          "via_symbol": "p_{i}",
-          "family_key": "p",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_A2.83",
-      "symbol": "\\nu_{0}",
-      "family_key": "\\nu",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_A2.81",
-          "chapter_id": "appendix2",
-          "via_symbol": "\\nu_{n}",
-          "family_key": "\\nu",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

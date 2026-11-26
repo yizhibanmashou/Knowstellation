@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter6",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_6.1",
@@ -15,7 +15,6 @@
       "depth": 0,
       "context_text": "the value of a trait, taking $z = (x - \\mu_x)^2$ or $z = (x - \\mu_x)^4$ gives the response in the variance and the fourth moment, respectively. Averaging over all categories, the mean trait value is $$ \\overline{z}=\\sum_{i=1}^{N}q_{i}z_{i} $$ (6.1)",
       "symbols_used": [
-        "N",
         "\\overline{z}",
         "q_{i}",
         "z_{i}"
@@ -36,7 +35,6 @@
       "depth": 0,
       "context_text": "ose that the members of category i leave a total of $ n_{i} $ descendants (the absolute fitness, $ W_{i} $, for that category). The average number of descendants over categories (the mean fitness) is $$ \\overline{W}=\\sum_{i=1}^{N}q_{i}W_{i} $$ (6.2a)",
       "symbols_used": [
-        "N",
         "W_{i}",
         "\\overline{W}",
         "q_{i}"
@@ -471,7 +469,6 @@
       "symbols_used": [
         "b_{j}",
         "e_{i}",
-        "k",
         "x_{ij}",
         "z_{i}"
       ],
@@ -5161,6 +5158,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_6.35",
@@ -5179,6 +5180,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_6.35",

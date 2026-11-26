@@ -76,6 +76,76 @@
   pointer-events: none;
 }
 
+.starfield-accessible-nav {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 60;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.starfield-accessible-nav:focus-within {
+  width: min(24rem, calc(100% - 2rem));
+  height: auto;
+  max-height: min(34rem, calc(100% - 2rem));
+  padding: 0.75rem;
+  overflow: auto;
+  clip-path: none;
+  white-space: normal;
+  border: 1px solid rgba(125, 211, 252, 0.45);
+  border-radius: 0.9rem;
+  background: rgba(2, 6, 23, 0.96);
+  box-shadow: 0 18px 48px rgba(2, 6, 23, 0.55);
+}
+
+.starfield-accessible-nav p {
+  margin: 0 0 0.5rem;
+  color: rgb(165 243 252);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.starfield-accessible-nav ul {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.starfield-accessible-nav button {
+  width: 100%;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 0.6rem;
+  background: rgba(15, 23, 42, 0.82);
+  color: rgb(241 245 249);
+  text-align: left;
+}
+
+.starfield-accessible-nav button:focus-visible {
+  border-color: rgb(103 232 249);
+  outline: 3px solid rgba(34, 211, 238, 0.35);
+  outline-offset: 2px;
+}
+
+.starfield-accessible-nav button span,
+.starfield-accessible-nav button small {
+  display: block;
+}
+
+.starfield-accessible-nav button small {
+  margin-top: 0.15rem;
+  color: rgb(148 163 184);
+  font-size: 0.75rem;
+}
+
 .starfield-root canvas {
   position: absolute;
   inset: 0;

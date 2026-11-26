@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter4",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_4.1",
@@ -245,9 +245,7 @@
         "d_{r,\\mathrm{max}}",
         "e^{-\\Theta}"
       ],
-      "symbols_defined": [
-        "d_{r,\\mathrm{max}}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_4.9",
@@ -327,8 +325,7 @@
       "symbols_used": [
         "H_{1d}",
         "\\Delta_{L}",
-        "\\pi",
-        "d"
+        "\\pi"
       ],
       "symbols_defined": [
         "\\Delta_{L}"
@@ -551,7 +548,6 @@
         "\\widehat{F}_{2}",
         "\\widehat{p}_{0i}",
         "\\widehat{p}_{1i}",
-        "i",
         "k"
       ],
       "symbols_defined": [
@@ -573,7 +569,6 @@
         "\\widehat{F}_{3}",
         "\\widehat{p}_{0i}",
         "\\widehat{p}_{1i}",
-        "i",
         "k"
       ],
       "symbols_defined": [
@@ -596,9 +591,6 @@
         "N_{e}",
         "N_{e}^{2}",
         "N_{e}^{4}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\tilde{n}",
         "\\tilde{n}^{2}",
         "\\widehat{N}_{e}",
@@ -662,7 +654,6 @@
       "context_text": "ely free of mutations $ (p_{0}) $. Assuming that the number of mutational events per culture is Poisson distributed with expectation m, the expected frequency of mutation-free cultures is then simply $$ E(p_{0})=e^{-m} $$ (4.21)",
       "symbols_used": [
         "e^{-m}",
-        "m",
         "p_{0}"
       ],
       "symbols_defined": [
@@ -706,8 +697,7 @@
         "\\widehat{u}_{o}",
         "f_{0}",
         "f_{t}",
-        "r",
-        "t"
+        "r"
       ],
       "symbols_defined": [
         "\\widehat{u}_{o}"
@@ -843,11 +833,9 @@
       "context_text": "in the deleterious mutation rate of $ \\Delta U $, after accounting for the spatial distribution of random mutations, the total induced selection coefficient against the mutator allele is found to be $$ s_{d,T}\\simeq\\frac{2h s\\cdot\\Delta U(L-1+\\phi)}{L(1+h s)} $$ (4.24a) where $$ \\phi=1+\\ln\\left(\\frac{1+hs-(1-hs)e^{-1}}{2hs}\\right) $$ (4.24b) is the approximate elevation in the average induced fitness effect of mutations on the mutator-bearing chromosome relative to",
       "symbols_used": [
         "L",
-        "T",
         "U",
         "\\Delta",
         "\\phi",
-        "d",
         "h",
         "s_{d,T}"
       ],
@@ -897,7 +885,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.1::\\widehat{\\theta}_{\\pi}",
           "canonical_sense_id": "chapter4::nucleotide-diversity::\\hat{\\theta}_\\pi",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -927,7 +915,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -944,7 +932,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.3a::\\widehat{\\theta}_{S}",
           "canonical_sense_id": "chapter4::number-of-segregating-sites::\\hat{\\theta}_S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -961,7 +949,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_4.3b::a_{n}",
           "canonical_sense_id": "chapter4::number-of-segregating-sites::a_n",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -987,7 +975,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_4.3b::a_{n}",
           "canonical_sense_id": "chapter4::number-of-segregating-sites::a_n",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1013,7 +1001,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_4.3b::a_{n}",
           "canonical_sense_id": "chapter4::number-of-segregating-sites::a_n",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1035,7 +1023,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_4.3b::a_{n}",
           "canonical_sense_id": "chapter4::number-of-segregating-sites::a_n",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1154,7 +1142,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.7::\\widehat{\\rho}_{L}",
           "canonical_sense_id": "chapter4::number-of-recombinational-events-in-a-sample-of-alleles::\\hat{\\rho}_L",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1171,7 +1159,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_4.3b::a_{n}",
           "canonical_sense_id": "chapter4::number-of-segregating-sites::a_n",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1223,7 +1211,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.12::\\Delta_{L}",
           "canonical_sense_id": "chapter4::large-scale-analysis::\\Delta_L",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1253,7 +1241,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1295,7 +1283,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.17a::\\widehat{N}_{e}",
           "canonical_sense_id": "chapter4::temporal-change-in-allele-frequencies::\\hat{N}_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1312,7 +1300,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1351,23 +1339,6 @@
         },
         {
           "type": "formula",
-          "target_id": "formula_4.3b",
-          "via_symbol": "\\mathrm{a}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{a} defined by nearest upstream formula in chapter4",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "a",
-          "symbol_role": "symbol",
-          "sense_id": "formula_4.3b::a_{n}",
-          "canonical_sense_id": "chapter4::number-of-segregating-sites::a_n",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
-        {
-          "type": "formula",
           "target_id": "formula_4.18a",
           "via_symbol": "\\widehat{N}_{e}",
           "relation": "defines_symbol",
@@ -1380,7 +1351,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.18a::\\widehat{N}_{e}",
           "canonical_sense_id": "chapter4::temporal-change-in-allele-frequencies::\\hat{N}_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1406,7 +1377,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.20a::\\widehat{u}",
           "canonical_sense_id": "chapter4::divergence-analysis::\\hat{u}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1436,7 +1407,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_4.22a::f_{t}",
           "canonical_sense_id": "chapter4::short-term-enrichment::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1458,7 +1429,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.22b::\\widehat{u}_{o}",
           "canonical_sense_id": "chapter4::short-term-enrichment::\\hat{u}_o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1475,7 +1446,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_4.22a::f_{t}",
           "canonical_sense_id": "chapter4::short-term-enrichment::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1539,7 +1510,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1556,7 +1527,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_4.22a::f_{t}",
           "canonical_sense_id": "chapter4::short-term-enrichment::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1573,7 +1544,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.22b::\\widehat{u}_{o}",
           "canonical_sense_id": "chapter4::short-term-enrichment::\\hat{u}_o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1595,7 +1566,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_4.22b::\\widehat{u}_{o}",
           "canonical_sense_id": "chapter4::short-term-enrichment::\\hat{u}_o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1691,12 +1662,6 @@
     ],
     "canonical:d_r,\\min": [
       "formula_4.8a::d_{r,\\min}"
-    ],
-    "d_{r,\\mathrm{max}}": [
-      "formula_4.8b::d_{r,\\mathrm{max}}"
-    ],
-    "canonical:d_{r,max}": [
-      "formula_4.8b::d_{r,\\mathrm{max}}"
     ],
     "\\widehat{d}_{r}": [
       "formula_4.9::\\widehat{d}_{r}"
@@ -1974,23 +1939,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter4::number-of-recombinational-events-in-a-sample-of-alleles::d_{r,max}",
-      "canonical_symbol": "d_{r,max}",
-      "symbol": "d_{r,\\mathrm{max}}",
-      "chapter_id": "chapter4",
-      "subsection": "Number of Recombinational Events in a Sample of Alleles",
-      "representative_sense_id": "formula_4.8b::d_{r,\\mathrm{max}}",
-      "representative_formula_id": "formula_4.8b",
-      "member_sense_ids": [
-        "formula_4.8b::d_{r,\\mathrm{max}}"
-      ],
-      "member_formula_ids": [
-        "formula_4.8b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "chapter4::number-of-segregating-sites::\\hat{\\theta}_S",
       "canonical_symbol": "\\hat{\\theta}_S",
       "symbol": "\\widehat{\\theta}_{S}",
@@ -2180,336 +2128,5 @@
       "confidence": 0.9
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_4.2",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.1",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{\\pi}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.4a",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.1",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{\\pi}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.3a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.5",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.1",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{\\pi}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.3a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.6a",
-      "symbol": "\\theta_{1}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.1",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{\\pi}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.3a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.6b",
-      "symbol": "\\theta_{1}",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.1",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{\\pi}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.3a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.13a",
-      "symbol": "\\rho_{L}",
-      "family_key": "\\rho",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.10",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\rho}_{L}",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.7",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\rho}_{L}",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.13a",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.1",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{\\pi}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.3a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.13b",
-      "symbol": "\\rho_{L}",
-      "family_key": "\\rho",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.10",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\rho}_{L}",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.7",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\rho}_{L}",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.13b",
-      "symbol": "\\theta",
-      "family_key": "\\theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.1",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{\\pi}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.3a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\theta}_{S}",
-          "family_key": "\\theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.14",
-      "symbol": "\\rho_{L}",
-      "family_key": "\\rho",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.10",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\rho}_{L}",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.7",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{\\rho}_{L}",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.19",
-      "symbol": "N_{e}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.17a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{N}_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.18a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{N}_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.22c",
-      "symbol": "N_{0}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.17a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{N}_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.18a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{N}_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_4.22d",
-      "symbol": "N_{t}",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_4.17a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{N}_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_4.18a",
-          "chapter_id": "chapter4",
-          "via_symbol": "\\widehat{N}_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

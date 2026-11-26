@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter4",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_4.1",
@@ -245,9 +245,7 @@
         "d_{r,\\mathrm{max}}",
         "e^{-\\Theta}"
       ],
-      "symbols_defined": [
-        "d_{r,\\mathrm{max}}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_4.9",
@@ -327,8 +325,7 @@
       "symbols_used": [
         "H_{1d}",
         "\\Delta_{L}",
-        "\\pi",
-        "d"
+        "\\pi"
       ],
       "symbols_defined": [
         "\\Delta_{L}"
@@ -551,7 +548,6 @@
         "\\widehat{F}_{2}",
         "\\widehat{p}_{0i}",
         "\\widehat{p}_{1i}",
-        "i",
         "k"
       ],
       "symbols_defined": [
@@ -573,7 +569,6 @@
         "\\widehat{F}_{3}",
         "\\widehat{p}_{0i}",
         "\\widehat{p}_{1i}",
-        "i",
         "k"
       ],
       "symbols_defined": [
@@ -596,9 +591,6 @@
         "N_{e}",
         "N_{e}^{2}",
         "N_{e}^{4}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\tilde{n}",
         "\\tilde{n}^{2}",
         "\\widehat{N}_{e}",
@@ -662,7 +654,6 @@
       "context_text": "ely free of mutations $ (p_{0}) $. Assuming that the number of mutational events per culture is Poisson distributed with expectation m, the expected frequency of mutation-free cultures is then simply $$ E(p_{0})=e^{-m} $$ (4.21)",
       "symbols_used": [
         "e^{-m}",
-        "m",
         "p_{0}"
       ],
       "symbols_defined": [
@@ -706,8 +697,7 @@
         "\\widehat{u}_{o}",
         "f_{0}",
         "f_{t}",
-        "r",
-        "t"
+        "r"
       ],
       "symbols_defined": [
         "\\widehat{u}_{o}"
@@ -843,11 +833,9 @@
       "context_text": "in the deleterious mutation rate of $ \\Delta U $, after accounting for the spatial distribution of random mutations, the total induced selection coefficient against the mutator allele is found to be $$ s_{d,T}\\simeq\\frac{2h s\\cdot\\Delta U(L-1+\\phi)}{L(1+h s)} $$ (4.24a) where $$ \\phi=1+\\ln\\left(\\frac{1+hs-(1-hs)e^{-1}}{2hs}\\right) $$ (4.24b) is the approximate elevation in the average induced fitness effect of mutations on the mutator-bearing chromosome relative to",
       "symbols_used": [
         "L",
-        "T",
         "U",
         "\\Delta",
         "\\phi",
-        "d",
         "h",
         "s_{d,T}"
       ],
@@ -1351,23 +1339,6 @@
         },
         {
           "type": "formula",
-          "target_id": "formula_4.3b",
-          "via_symbol": "\\mathrm{a}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{a} defined by nearest upstream formula in chapter4",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "a",
-          "symbol_role": "symbol",
-          "sense_id": "formula_4.3b::a_{n}",
-          "canonical_sense_id": "chapter4::number-of-segregating-sites::a_n",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
-        {
-          "type": "formula",
           "target_id": "formula_4.18a",
           "via_symbol": "\\widehat{N}_{e}",
           "relation": "defines_symbol",
@@ -1692,12 +1663,6 @@
     "canonical:d_r,\\min": [
       "formula_4.8a::d_{r,\\min}"
     ],
-    "d_{r,\\mathrm{max}}": [
-      "formula_4.8b::d_{r,\\mathrm{max}}"
-    ],
-    "canonical:d_{r,max}": [
-      "formula_4.8b::d_{r,\\mathrm{max}}"
-    ],
     "\\widehat{d}_{r}": [
       "formula_4.9::\\widehat{d}_{r}"
     ],
@@ -1974,23 +1939,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter4::number-of-recombinational-events-in-a-sample-of-alleles::d_{r,max}",
-      "canonical_symbol": "d_{r,max}",
-      "symbol": "d_{r,\\mathrm{max}}",
-      "chapter_id": "chapter4",
-      "subsection": "Number of Recombinational Events in a Sample of Alleles",
-      "representative_sense_id": "formula_4.8b::d_{r,\\mathrm{max}}",
-      "representative_formula_id": "formula_4.8b",
-      "member_sense_ids": [
-        "formula_4.8b::d_{r,\\mathrm{max}}"
-      ],
-      "member_formula_ids": [
-        "formula_4.8b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "chapter4::number-of-segregating-sites::\\hat{\\theta}_S",
       "canonical_symbol": "\\hat{\\theta}_S",
       "symbol": "\\widehat{\\theta}_{S}",
@@ -2188,6 +2136,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.1",
@@ -2206,6 +2158,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.1",
@@ -2232,6 +2188,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.1",
@@ -2258,6 +2218,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.1",
@@ -2284,6 +2248,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.1",
@@ -2310,6 +2278,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.10",
@@ -2336,6 +2308,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.1",
@@ -2362,6 +2338,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.10",
@@ -2388,6 +2368,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.1",
@@ -2414,6 +2398,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.10",
@@ -2440,6 +2428,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.17a",
@@ -2466,6 +2458,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.17a",
@@ -2492,6 +2488,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_4.17a",

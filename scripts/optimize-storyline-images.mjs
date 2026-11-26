@@ -1,4 +1,4 @@
-import { mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import { basename, extname, parse, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
@@ -108,8 +108,25 @@ async function existingOutputBytes(refs, outputDir) {
 
 async function writeStorylineJson(storylines) {
   const json = `${JSON.stringify(storylines, null, 2)}\n`;
-  await writeFile(STORYLINES_PATH, json, 'utf8');
-  await writeFile(PUBLIC_STORYLINES_PATH, json, 'utf8');
+  for (const filePath of [STORYLINES_PATH, PUBLIC_STORYLINES_PATH]) {
+    let current = '';
+    try {
+      current = await readFile(filePath, 'utf8');
+    } catch (error) {
+      if (error?.code !== 'ENOENT') throw error;
+    }
+    if (current !== json) await writeFile(filePath, json, 'utf8');
+  }
+}
+
+async function isOutputCurrent(sourcePath, outputPath) {
+  try {
+    const [sourceStat, outputStat] = await Promise.all([stat(sourcePath), stat(outputPath)]);
+    return outputStat.size > 0 && outputStat.mtimeMs >= sourceStat.mtimeMs;
+  } catch (error) {
+    if (error?.code === 'ENOENT') return false;
+    throw error;
+  }
 }
 
 export async function optimizeStorylineImages(options = {}) {
@@ -119,6 +136,7 @@ export async function optimizeStorylineImages(options = {}) {
   const quality = Number(options.quality || DEFAULT_QUALITY);
   const effort = Number(options.effort || DEFAULT_EFFORT);
   const updateJson = options.updateJson !== false;
+  const force = options.force === true;
 
   assertSafePaths({ sourceDir, outputDir });
 
@@ -154,15 +172,21 @@ export async function optimizeStorylineImages(options = {}) {
 
   if (updateJson) await writeStorylineJson(storylines);
 
-  await rm(outputDir, { recursive: true, force: true });
   await mkdir(outputDir, { recursive: true });
 
   let sourceBytes = 0;
   let outputBytes = 0;
+  let optimizedCount = 0;
+  let skippedCount = 0;
 
   for (const job of jobs) {
     const inputBytes = await bytes(job.sourcePath);
     sourceBytes += inputBytes;
+    if (!force && await isOutputCurrent(job.sourcePath, job.outputPath)) {
+      outputBytes += await bytes(job.outputPath);
+      skippedCount += 1;
+      continue;
+    }
     await sharp(job.sourcePath)
       .rotate()
       .resize({ width: maxWidth, withoutEnlargement: true })
@@ -170,12 +194,14 @@ export async function optimizeStorylineImages(options = {}) {
       .toFile(job.outputPath);
     const resultBytes = await bytes(job.outputPath);
     outputBytes += resultBytes;
+    optimizedCount += 1;
     const saved = inputBytes ? Math.round((1 - resultBytes / inputBytes) * 100) : 0;
     console.log(`${job.outputName}: ${(inputBytes / 1024).toFixed(0)} KB -> ${(resultBytes / 1024).toFixed(0)} KB (${saved}% saved)`);
   }
 
   return {
-    count: jobs.length,
+    count: optimizedCount,
+    skippedCount,
     sourceBytes,
     outputBytes,
     sourceDir,
@@ -191,6 +217,7 @@ async function main() {
       width: { type: 'string' },
       quality: { type: 'string' },
       effort: { type: 'string' },
+      force: { type: 'boolean', default: false },
       'no-json': { type: 'boolean', default: false },
     },
   });
@@ -201,11 +228,12 @@ async function main() {
     maxWidth: values.width,
     quality: values.quality,
     effort: values.effort,
+    force: values.force,
     updateJson: !values['no-json'],
   });
 
   console.log(
-    `Optimized ${result.count} storyline images: ${(result.sourceBytes / 1024 / 1024).toFixed(2)} MB -> ${(result.outputBytes / 1024 / 1024).toFixed(2)} MB.`,
+    `Optimized ${result.count} storyline images${result.skippedCount ? `; reused ${result.skippedCount} current outputs` : ''}: ${(result.sourceBytes / 1024 / 1024).toFixed(2)} MB -> ${(result.outputBytes / 1024 / 1024).toFixed(2)} MB.`,
   );
 }
 

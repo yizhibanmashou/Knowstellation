@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter28",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_28.1",
@@ -540,9 +540,7 @@
       "symbols_used": [
         "V_{s}",
         "\\Delta",
-        "\\mathrm{e}",
-        "\\mathrm{l}",
-        "\\mathrm{s}",
+        "\\mathrm{sel}",
         "\\overline{z}",
         "\\theta",
         "a_{i}",
@@ -565,9 +563,6 @@
       "symbols_used": [
         "\\Delta",
         "\\mathbf{mut}",
-        "\\mathbf{m}",
-        "\\mathbf{t}",
-        "\\mathbf{u}",
         "\\mu_{i}",
         "p_{i}"
       ],
@@ -631,13 +626,7 @@
       "context_text": "< \\widetilde{p} < 1) $ requires that the strength of selection $ (s_i = a_i^2/[2V_s]) $; Equation 28.4c) on a locus be strong relative to mutation $ \\mu_i $ (Bulmer 1980; Slaktin 1987), namely, that $$ a_{i}^{2}>8\\mu_{i}V_{s},\\quad\\mathrm{i m p l y i n g}\\quad s_{i}>4\\mu_{i} $$ (28.11e)",
       "symbols_used": [
         "V_{s}",
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{m}",
-        "\\mathrm{n}",
-        "\\mathrm{p}",
-        "\\mathrm{y}",
+        "\\mathrm{implying}",
         "\\mu_{i}",
         "a_{i}^{2}",
         "s_{i}"
@@ -684,7 +673,9 @@
         "a_{i}^{2}",
         "s_{i}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\widetilde{\\sigma}_{A(i)}^{2}"
+      ]
     },
     {
       "id": "formula_28.12c",
@@ -790,7 +781,9 @@
         "\\widetilde{p}_{1}^{(i)}",
         "a_{i}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\widetilde{p}_{1}^{(i)}"
+      ]
     },
     {
       "id": "formula_28.13c",
@@ -801,7 +794,7 @@
       "subsection": "Latter-Bulmer Diallelic Models",
       "position": 36,
       "source_position": 51,
-      "depth": 1,
+      "depth": 2,
       "context_text": "de{p}_{-1}^{(i)}\\simeq\\mu_{i}V_{s}/a_{i}^{2} $$ (28.13b) with $ \\widetilde{p}_{0}^{(i)} = 1 - 2\\widetilde{p}_{1}^{(i)} $ (see Turelli 1984 for details). The resulting additive variance for locus i is $$ \\widetilde{\\sigma}_{A(i)}^{2}=2\\Biggl[\\left(-a_{i}\\right)^{2}\\widetilde{p}_{-1}^{(i)}+0^{2}\\widetilde{p}_{0}^{(i)}+a_{i}^{2}\\widetilde{p}_{1}^{(i)}\\Biggr]=4a_{i}^{2}\\left(\\mu_{i}V_{s}/a_{i}^{2}\\right)=4\\mu_{i}V_{s} $$ (28.13c)",
       "symbols_used": [
         "V_{s}",
@@ -813,7 +806,9 @@
         "a_{i}",
         "a_{i}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\widetilde{\\sigma}_{A(i)}^{2}"
+      ]
     },
     {
       "id": "formula_28.14a",
@@ -1072,7 +1067,9 @@
         "\\sigma_{\\alpha_{i}}^{2}",
         "k_{4,i}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "k_{4,i}"
+      ]
     },
     {
       "id": "formula_28.18d",
@@ -1083,7 +1080,7 @@
       "subsection": "Gaussian Versus House-of-Cards Approximations for Continuum-of-alleles Models",
       "position": 49,
       "source_position": 68,
-      "depth": 2,
+      "depth": 3,
       "context_text": "leptokurtosis indicating the presence of rare alleles of large effect. Further, note that the (unscaled) kurtosis in the distribution of genotypic values (twice the haploid value) can be expressed as $$ 2E[\\alpha_{i}^{4}]=4V_{s}\\mu_{i}\\sigma_{\\alpha_{i}}^{2}=\\widetilde{\\sigma}_{A(i)}^{2}\\sigma_{\\alpha_{i}}^{2} $$ (28.18d) with the last step following from Equation 28.11c. Recall from Example 24.11 that this expression for kurtosis has the same form as seen in the rare-alleles model (a constant times the second moment;",
       "symbols_used": [
         "V_{s}",
@@ -1175,8 +1172,7 @@
         "\\beta^{2}",
         "\\mu_{i}",
         "\\sigma_{\\alpha_{i}}^{2}",
-        "\\sigma_{d}^{2}",
-        "n"
+        "\\sigma_{d}^{2}"
       ],
       "symbols_defined": [
         "Z^{2}"
@@ -1191,13 +1187,11 @@
       "subsection": "Summary: Implications of Gaussian Versus HCA Approximations",
       "position": 54,
       "source_position": 77,
-      "depth": 2,
+      "depth": 1,
       "context_text": "sian stabilizing selection (with the population mean set at $ \\theta $). In this setting, Bulmer showed that the expected infinitesimal change in the distribution of allelic effects from selection is $$ \\frac{\\partial p(x)}{\\partial t}(\\mathrm{sel})=\\frac{-p(x)[x^{2}-\\sigma^{2}(x)]}{2V_{s}} $$ (28.21a) where $ \\sigma^{2}(x)=\\sigma^{2}(a) $ is the variance in allelic effects at the focal locus.",
       "symbols_used": [
         "V_{s}",
-        "\\mathrm{e}",
-        "\\mathrm{l}",
-        "\\mathrm{s}",
+        "\\mathrm{sel}",
         "\\sigma^{2}(x)",
         "p",
         "t",
@@ -1220,9 +1214,6 @@
       "symbols_used": [
         "\\alpha",
         "\\mathbf{mut}",
-        "\\mathbf{m}",
-        "\\mathbf{t}",
-        "\\mathbf{u}",
         "\\mu",
         "d",
         "f",
@@ -1240,17 +1231,13 @@
       "subsection": "Gaussian Versus House-of-Cards Approximations for Continuum-of-alleles Models",
       "position": 56,
       "source_position": 70,
-      "depth": 3,
+      "depth": 2,
       "context_text": "and mutation, we can simply sum Equations 28.21a and 28.21b to yield the integro-differential equation for the distribution of allelic effects at time t. The equilibrium distribution is reached when $$ \\begin{aligned}\\frac{\\partial p(x)}{\\partial t}&=\\frac{\\partial p(x)}{\\partial t}(\\mathrm{sel})+\\frac{\\partial p(x)}{\\partial t}(\\mathrm{mut})=0\\\\\\frac{-p(x)[x^{2}-\\sigma^{2}(x)]}{2V_{s}}&-\\mu p(x)+\\mu\\int p(x-\\alpha)f(\\alpha)d\\alpha=0\\end{aligned} $$ (28.21c) or which Bulmer (1989) called the fundamental equation of the continuum-of-alleles model. Most early workers assumed that such an equilibrium distribution exists and that it is unique, but this was n",
       "symbols_used": [
         "V_{s}",
         "\\alpha",
-        "\\mathrm{e}",
-        "\\mathrm{l}",
-        "\\mathrm{m}",
-        "\\mathrm{s}",
-        "\\mathrm{t}",
-        "\\mathrm{u}",
+        "\\mathrm{mut}",
+        "\\mathrm{sel}",
         "\\mu",
         "\\sigma^{2}(x)",
         "a",
@@ -1273,7 +1260,7 @@
       "subsection": "Kimura-Lande-Fleming Continuum-of-alleles Models",
       "position": 57,
       "source_position": 59,
-      "depth": 4,
+      "depth": 3,
       "context_text": "ed to proceed from Equation 28.21c to an explicit solution. Kimura assumed that mutational effects, $ \\alpha $, are sufficiently small to approximate $ p(x - \\alpha) $ by a second-order Taylor series $$ p(x-\\alpha)\\simeq p(x)-\\alpha\\frac{\\partial p(x)}{\\partial x}+\\frac{\\alpha^{2}}{2}\\frac{\\partial^{2}p(x)}{\\partial^{2}x} $$ (28.22a)",
       "symbols_used": [
         "\\alpha",
@@ -1293,7 +1280,7 @@
       "subsection": "Summary: Implications of Gaussian Versus HCA Approximations",
       "position": 58,
       "source_position": 79,
-      "depth": 5,
+      "depth": 4,
       "context_text": "x) = \\sigma^2(a) $, namely, that the effect of a new mutation is much smaller than the current variance in allelic effects. Substituting this approximation into the integral in Equation 28.21c yields $$ \\begin{aligned}&\\mu\\int\\left(p(x)-\\alpha\\frac{\\partial p(x)}{\\partial x}+\\frac{\\alpha^{2}}{2}\\frac{\\partial^{2}p(x)}{\\partial^{2}x}\\right)f(\\alpha)d\\alpha\\\\&=\\mu\\left(p(x)\\int f(\\alpha)d\\alpha-\\frac{\\partial p(x)}{\\partial x}\\int\\alpha f(\\alpha)d\\alpha+\\frac{1}{2}\\frac{\\partial^{2}p(x)}{\\partial^{2}x}\\int\\alpha^{2}f(\\alpha)d\\alpha\\right)\\\\&=\\mu\\left(p(x)+0+\\frac{1}{2}\\frac{\\partial^{2}p(x)}{\\partial^{2}x}\\sigma_{\\alpha}^{2}\\right)\\\\ \\end{aligned} $$ (28.22b) where we have used $ \\int \\alpha f(\\alpha) d\\alpha = E[\\alpha] = 0 $. Using the approximation given by Equation 28.22a, the equilibrium solution of $ p(x) $ satisfies the differential equation $$ \\fr",
       "symbols_used": [
         "\\alpha",
@@ -1317,7 +1304,7 @@
       "subsection": "Summary: Implications of Gaussian Versus HCA Approximations",
       "position": 59,
       "source_position": 80,
-      "depth": 5,
+      "depth": 4,
       "context_text": "8.22b) where we have used $ \\int \\alpha f(\\alpha) d\\alpha = E[\\alpha] = 0 $. Using the approximation given by Equation 28.22a, the equilibrium solution of $ p(x) $ satisfies the differential equation $$ \\frac{-p(x)[x^{2}-\\sigma^{2}(x)]}{2V_{s}}+\\frac{\\mu\\sigma_{\\alpha}^{2}}{2}\\frac{\\partial^{2}p(x)}{\\partial^{2}x}=0 $$ (28.22c)",
       "symbols_used": [
         "V_{s}",
@@ -1393,8 +1380,7 @@
         "\\sigma^{2}(a_{i})",
         "\\sigma_{\\alpha_{i}}^{2}",
         "\\widetilde{\\sigma}_{A}^{2}",
-        "a_{i}",
-        "n"
+        "a_{i}"
       ],
       "symbols_defined": [
         "\\widetilde{\\sigma}_{A}^{2}"
@@ -1430,7 +1416,7 @@
       "subsection": "Summary: Implications of Gaussian Versus HCA Approximations",
       "position": 64,
       "source_position": 85,
-      "depth": 4,
+      "depth": 3,
       "context_text": "this model, the mutational input term in Equation 28.21c, $\\mu \\int p(x - \\alpha) f(\\alpha) d\\alpha$, is replaced by $\\mu f(x)$, yielding a much simpler equation for the equilibrium value of $p(x)$, $$ \\frac{-p(x)[x^{2}-\\sigma^{2}(x)]}{2V_{s}}-\\mu p(x)+\\mu f(x)=0 $$ (28.23a) which has an immediate solution of $$ p(x)=\\frac{2V_{s}\\mu f(x)}{x^{2}-\\sigma^{2}(x)+2V_{s}\\mu} $$ (28.23b) As noted by Bulmer (1989), the $ \\sigma^{2}(x) $ term—the variance in allelic effects, $ \\s",
       "symbols_used": [
         "V_{s}",
@@ -1524,13 +1510,11 @@
       "subsection": "Summary: Implications of Gaussian Versus HCA Approximations",
       "position": 68,
       "source_position": 89,
-      "depth": 2,
+      "depth": 1,
       "context_text": "$ (independent of allelic state, j). Further, let us assume that allele $ A_j $ has effect $ a \\cdot j $. In that case Slatkin showed that the expected allele-frequency change from selection becomes $$ \\frac{\\partial p_{j}}{\\partial t}(\\mathrm{sel})=-\\frac{p_{j}[a^{2}j^{2}-\\sigma^{2}(x)]}{2V_{s}} $$ (28.24a) where $ \\sigma^{2}(x) $ is the variance of allelic effects (which changes through time as the value of $ p_{j} $ change). The change from mutation is $$ \\frac{\\partial p_{j}}{\\partial t}(\\mathbf{m u",
       "symbols_used": [
         "V_{s}",
-        "\\mathrm{e}",
-        "\\mathrm{l}",
-        "\\mathrm{s}",
+        "\\mathrm{sel}",
         "\\sigma^{2}(x)",
         "a^{2}",
         "j^{2}",
@@ -1553,9 +1537,6 @@
       "context_text": "j}[a^{2}j^{2}-\\sigma^{2}(x)]}{2V_{s}} $$ (28.24a) where $ \\sigma^{2}(x) $ is the variance of allelic effects (which changes through time as the value of $ p_{j} $ change). The change from mutation is $$ \\frac{\\partial p_{j}}{\\partial t}(\\mathbf{m u t})=-\\mu p_{j}+\\frac{\\mu}{2}\\left(p_{j-1}+p_{j+1}\\right) $$ (28.24b)",
       "symbols_used": [
         "\\mathbf{mut}",
-        "\\mathbf{m}",
-        "\\mathbf{t}",
-        "\\mathbf{u}",
         "\\mu",
         "p_{j+1}",
         "p_{j-1}",
@@ -1602,7 +1583,6 @@
         "B_{ij}",
         "C_{i^{\\prime}j}",
         "C_{ij^{\\prime}}",
-        "s",
         "t"
       ],
       "symbols_defined": [
@@ -1651,7 +1631,6 @@
         "\\mu_{i}",
         "\\sigma_{\\alpha_{i}}^{2}",
         "r_{ij}",
-        "s",
         "t"
       ],
       "symbols_defined": [
@@ -1672,7 +1651,6 @@
       "symbols_used": [
         "C_{ij}",
         "C_{i}",
-        "n",
         "t"
       ],
       "symbols_defined": [
@@ -1694,7 +1672,6 @@
         "C_{ij}",
         "C_{i}",
         "\\sigma_{A}^{2}(t)",
-        "n",
         "t"
       ],
       "symbols_defined": [
@@ -1762,7 +1739,6 @@
         "\\mathbf{x}^{T}",
         "\\mathbf{x}^{\\prime}",
         "g",
-        "n",
         "x_{i}",
         "x_{i}^{\\prime}"
       ],
@@ -1827,7 +1803,6 @@
       "depth": 3,
       "context_text": "{1}(\\mathbf{x}^{\\prime})^{T}}{V_{s}} $$ (28.26e) Because the resulting distribution of allelic effects after selection is also MVN with co-variance matrix K, it has an associated quadratic product of $$ \\begin{pmatrix}\\mathbf{x}-\\boldsymbol{\\mu}(t)\\\\\\mathbf{x}^{\\prime}-\\boldsymbol{\\mu}(t)\\end{pmatrix}\\mathbf{K}^{-1}\\begin{pmatrix}\\mathbf{x}-\\boldsymbol{\\mu}(t)\\\\\\mathbf{x}^{\\prime}-\\boldsymbol{\\mu}(t)\\end{pmatrix}^{T} $$ (28.26f)",
       "symbols_used": [
-        "T",
         "\\boldsymbol{\\mu}",
         "\\mathbf{K}",
         "\\mathbf{K}^{-1}",
@@ -1971,7 +1946,6 @@
         "C_{j}",
         "V_{s}",
         "\\sigma_{A}^{2}(t)",
-        "s",
         "t"
       ],
       "symbols_defined": [
@@ -1996,7 +1970,6 @@
         "C_{j}",
         "V_{s}",
         "\\sigma_{A}^{2}(t)",
-        "s",
         "t"
       ],
       "symbols_defined": [
@@ -2072,10 +2045,7 @@
       "symbols_used": [
         "V_{s}",
         "\\alpha",
-        "\\mathrm{c}",
-        "\\mathrm{e}",
-        "\\mathrm{h}",
-        "\\mathrm{n}",
+        "\\mathrm{hence}",
         "\\mu_{i}",
         "\\sigma_{\\alpha_{i}}^{2}",
         "\\widetilde{C}_{i}",
@@ -2158,8 +2128,7 @@
         "\\alpha",
         "\\mu_{i}",
         "\\sigma_{\\alpha_{i}}^{2}",
-        "\\widetilde{\\sigma}_{A}^{2}",
-        "n"
+        "\\widetilde{\\sigma}_{A}^{2}"
       ],
       "symbols_defined": [
         "\\widetilde{\\sigma}_{A}^{2}"
@@ -2196,7 +2165,7 @@
       "subsection": "Summary: Implications of Gaussian Versus HCA Approximations",
       "position": 96,
       "source_position": 116,
-      "depth": 4,
+      "depth": 3,
       "context_text": "ose in appearance to a Gaussian (dashed curve). More important, when substituted into Equation 28.21c, it provides an exact solution to the equilibrium distribution of allelic effects, $ p(x) $, with $$ p(x)=\\frac{2^{\\beta-3/2}}{\\pi\\sigma_{\\alpha}}\\cdot\\frac{\\left|\\Gamma\\left(\\frac{\\beta}{2}+i\\frac{x}{\\sigma_{\\alpha}\\sqrt{2}}\\right)\\right|^{2}}{\\Gamma(\\beta)} $$ (28.29b) where $\\Gamma$ denotes the gamma function (Equation A2.26a) extended into the complex plane (with $i = \\sqrt{-1}$). The parameter $\\beta = 2\\tilde{\\sigma}^2(a)/\\sigma_\\alpha^2$ is the ratio of the eq",
       "symbols_used": [
         "\\Gamma",
@@ -2528,17 +2497,14 @@
         "\\sigma_{m}^{2}",
         "a",
         "c",
-        "e",
         "f",
         "g",
         "h",
         "i",
         "l",
-        "m",
         "n",
         "o",
         "r",
-        "s",
         "t",
         "u",
         "v",
@@ -2620,7 +2586,6 @@
       "depth": 5,
       "context_text": "Finally, modeling selection requires a multivariate extension of Equation 28.3b. If z is the vector of k trait values, and $ \\theta $ a vector of optimum values, then $$ W(\\mathbf{z})=\\exp\\left(-\\frac{(\\mathbf{z}-\\boldsymbol{\\theta})\\mathbf{V}_{\\omega}^{-1}(\\mathbf{z}-\\boldsymbol{\\theta})^{T}}{2}\\right) $$ (28.36a) where $ V_{\\omega} $ is a symmetric, positive-definite matrix (a matrix with all positive eigenvalues; see Chapter 30 and Appendix 5 for further details). For weak selection, expanding the quadratic",
       "symbols_used": [
-        "T",
         "W",
         "\\boldsymbol{\\theta}",
         "\\mathbf{V}_{\\omega}^{-1}",
@@ -2647,7 +2612,6 @@
         "\\mathbf{z}",
         "\\theta_{\\ell}",
         "\\theta_{j}",
-        "k",
         "z_{\\ell}",
         "z_{j}"
       ],
@@ -2728,8 +2692,7 @@
         "\\Delta",
         "\\mathbf{V}_{a}",
         "\\mathbf{V}_{m}",
-        "\\mu_{i}",
-        "s"
+        "\\mu_{i}"
       ],
       "symbols_defined": []
     },
@@ -2748,8 +2711,7 @@
         "\\mathbf{V}_{m}",
         "\\mathbf{V}_{s}^{-1}",
         "\\mu_{i}",
-        "\\tilde{\\mathbf{V}}",
-        "a"
+        "\\tilde{\\mathbf{V}}"
       ],
       "symbols_defined": []
     },
@@ -2769,8 +2731,7 @@
         "\\mathbf{V}_{s}^{-1/2}",
         "\\mathbf{V}_{s}^{1/2}",
         "\\mu_{i}",
-        "\\tilde{\\mathbf{V}}",
-        "a"
+        "\\tilde{\\mathbf{V}}"
       ],
       "symbols_defined": []
     },
@@ -2792,8 +2753,7 @@
         "\\sigma_{\\alpha_{j,i}}^{2}",
         "\\widetilde{\\sigma}",
         "\\widetilde{\\sigma}^{2}",
-        "a_{j,i}",
-        "s"
+        "a_{j,i}"
       ],
       "symbols_defined": []
     },
@@ -2812,8 +2772,7 @@
         "V_{s,k}",
         "\\alpha",
         "\\mu_{i}",
-        "\\sigma_{\\alpha_{k,i}}^{2}",
-        "s"
+        "\\sigma_{\\alpha_{k,i}}^{2}"
       ],
       "symbols_defined": []
     },
@@ -2840,7 +2799,9 @@
         "\\sigma_{E_{2}}",
         "\\sigma_{E_{i}}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "V_{s,i}"
+      ]
     },
     {
       "id": "formula_28.39b",
@@ -2886,8 +2847,7 @@
         "\\alpha",
         "\\mu_{i}",
         "\\sigma_{\\alpha_{1,i}}^{2}",
-        "\\sigma_{\\alpha_{2,i}}^{2}",
-        "s"
+        "\\sigma_{\\alpha_{2,i}}^{2}"
       ],
       "symbols_defined": []
     },
@@ -2910,8 +2870,7 @@
         "\\mu_{i}",
         "\\sigma_{\\alpha_{1,i}}^{2}",
         "\\sigma_{\\alpha_{2,i}}^{2}",
-        "\\widetilde{\\sigma}_{A(i)}^{2}",
-        "s"
+        "\\widetilde{\\sigma}_{A(i)}^{2}"
       ],
       "symbols_defined": []
     },
@@ -2955,8 +2914,7 @@
         "V_{s,1}",
         "\\beta_{i}^{2}",
         "\\mu_{i}",
-        "\\widetilde{\\sigma}_{A(i)}^{2}",
-        "s"
+        "\\widetilde{\\sigma}_{A(i)}^{2}"
       ],
       "symbols_defined": []
     },
@@ -2993,15 +2951,8 @@
       "symbols_used": [
         "V_{s,j}",
         "\\alpha_{j,i}^{2}",
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{m}",
-        "\\mathrm{n}",
-        "\\mathrm{p}",
-        "\\mathrm{y}",
+        "\\mathrm{implying}",
         "\\sigma_{\\alpha_{j,i}}^{2}",
-        "k",
         "s_{i}",
         "s_{j,i}"
       ],
@@ -3022,7 +2973,6 @@
         "V_{j,\\ell}",
         "\\alpha_{\\elli}",
         "\\alpha_{k,i}",
-        "k",
         "s_{i}"
       ],
       "symbols_defined": [
@@ -3240,19 +3190,17 @@
       "position": 142,
       "source_position": 164,
       "depth": 6,
-      "context_text": "CA and pleiotropy models (Equations 28.12b and 28.45b), the ratio of the equilibrium additive-genetic variance to the apparent strength of stabilizing selection is rather different between models, as $$ \\widetilde{\\sigma}_{A}^{2}/\\widehat{V}_{s}=\\begin{cases}4n\\mu&\\text{HCA}\\\\4n\\mu/(3\\kappa_{4})&\\text{deleterious pleiotropy }(\\text{with }\\overline{k}\\ll1)\\\\s&\\text{deleterious pleiotropy }(\\text{with }\\overline{k}\\gg1)\\end{cases} $$ (28.47a)",
+      "context_text": "CA and pleiotropy models (Equations 28.12b and 28.45b), the ratio of the equilibrium additive-genetic variance to the apparent strength of stabilizing selection is rather different between models, as $$ \\widetilde{\\sigma}_{A}^{2}/\\widehat{V}_{s}=\\begin{cases}4n\\mu&HCA\\\\4n\\mu/(3\\kappa_{4})&Deleterious pleiotropy(with\\overline{k}\\ll1)\\\\s&Deleterious pleiotropy(with\\overline{k}\\gg1)\\end{cases} $$ (28.47a)",
       "symbols_used": [
-        "A",
         "C",
-        "D",
         "H",
         "\\kappa_{4}",
         "\\mu",
         "\\overline{k}",
         "\\widehat{V}_{s}",
         "\\widetilde{\\sigma}_{A}^{2}",
+        "d",
         "e",
-        "h",
         "i",
         "l",
         "n",
@@ -3262,7 +3210,6 @@
         "s",
         "t",
         "u",
-        "w",
         "y"
       ],
       "symbols_defined": []
@@ -3407,8 +3354,7 @@
       "symbols_used": [
         "V_{s}^{-1}",
         "\\widehat{V}_{s,p}^{-1}",
-        "\\widehat{V}_{s}^{-1}",
-        "p"
+        "\\widehat{V}_{s}^{-1}"
       ],
       "symbols_defined": [
         "\\widehat{V}_{s}^{-1}"
@@ -3513,8 +3459,7 @@
       "symbols_used": [
         "V_{s}",
         "\\widehat{V}_{s,p}",
-        "\\widehat{V}_{s}^{*}",
-        "p"
+        "\\widehat{V}_{s}^{*}"
       ],
       "symbols_defined": [
         "\\widehat{V}_{s}^{*}"
@@ -3553,14 +3498,12 @@
       "depth": 6,
       "context_text": "ly, suppose there are k classes of mutations, the $ i^{th} $ of which has a total selection coefficient of $ s_{T,i} $, and contributes a fraction, $ \\pi_{i} $, of the total mutational variance, then $$ \\widetilde{\\sigma}_{A}^{2}=\\sigma_{m}^{2}\\sum_{i=1}^{k}\\frac{\\pi_{i}}{s_{T,i}}=\\frac{\\sigma_{m}^{2}}{\\left(\\overline{s_{T}}\\right)_{H}}\\quad where\\quad\\left(\\overline{s_{T}}\\right)_{H}=\\left(\\sum_{i=1}^{k}\\frac{\\pi_{i}}{s_{T,i}}\\right)^{-1} $$ (28.51) with $s_T$ in Equation 28.48b replaced by its harmonic mean $(\\overline{s_T})_H$ (weighted by the fraction of $\\sigma_m^2$ accounted for by a particular fitness class), rather than its arithmetic mea",
       "symbols_used": [
-        "H",
         "\\overline{s_{T}}",
         "\\pi_{i}",
         "\\sigma_{m}^{2}",
         "\\widetilde{\\sigma}_{A}^{2}",
         "e",
         "h",
-        "k",
         "r",
         "s_{T,i}",
         "s_{T}",
@@ -4176,23 +4119,6 @@
           "review_note": "Nearest upstream formula match."
         },
         {
-          "type": "formula",
-          "target_id": "formula_28.4b",
-          "via_symbol": "\\mathrm{s}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{s} defined by nearest upstream formula in chapter28",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "s",
-          "symbol_role": "symbol",
-          "sense_id": "formula_28.4b::s_{i}",
-          "canonical_sense_id": "chapter28::stabilizing-selection-on-a-single-trait::s_i",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
-        {
           "type": "variable_definition",
           "target_id": null,
           "via_symbol": "a_{i}",
@@ -4320,23 +4246,6 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.11b",
-          "via_symbol": "\\mathrm{p}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{p} defined by nearest upstream formula in chapter28; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "p",
-          "symbol_role": "symbol",
-          "sense_id": "formula_28.11b::p_{i}",
-          "canonical_sense_id": "chapter28::latter-bulmer-diallelic-models::p_i",
-          "edge_weight": 0.82,
-          "review_note": "Explicit source citation upgraded by nearest upstream family match."
         },
         {
           "type": "formula",
@@ -4742,6 +4651,23 @@
     {
       "dependent_id": "formula_28.13c",
       "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_28.13b",
+          "via_symbol": "\\widetilde{p}_{1}^{(i)}",
+          "relation": "defines_symbol",
+          "reason": "\\widetilde{p}_{1}^{(i)} defined by nearest upstream formula in chapter28; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\tilde{p}_1^(i)",
+          "symbol_role": "symbol",
+          "sense_id": "formula_28.13b::\\widetilde{p}_{1}^{(i)}",
+          "canonical_sense_id": "chapter28::latter-bulmer-diallelic-models::\\tilde{p}_1^(i)",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        },
         {
           "type": "formula",
           "target_id": "formula_28.3f",
@@ -5285,6 +5211,23 @@
           "canonical_sense_id": "chapter28::fitness-models-of-stabilizing-selection::V_s",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_28.13c",
+          "via_symbol": "\\widetilde{\\sigma}_{A(i)}^{2}",
+          "relation": "defines_symbol",
+          "reason": "\\widetilde{\\sigma}_{A(i)}^{2} defined by nearest upstream formula in chapter28",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\tilde{\\sigma}_A(i)^2",
+          "symbol_role": "symbol",
+          "sense_id": "formula_28.13c::\\widetilde{\\sigma}_{A(i)}^{2}",
+          "canonical_sense_id": "chapter28::latter-bulmer-diallelic-models::\\tilde{\\sigma}_A(i)^2",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -5394,23 +5337,6 @@
           "canonical_sense_id": "chapter28::fitness-models-of-stabilizing-selection::V_s",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.4b",
-          "via_symbol": "\\mathrm{s}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{s} defined by nearest upstream formula in chapter28",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "s",
-          "symbol_role": "symbol",
-          "sense_id": "formula_28.4b::s_{i}",
-          "canonical_sense_id": "chapter28::stabilizing-selection-on-a-single-trait::s_i",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         }
       ]
     },
@@ -5471,23 +5397,6 @@
           "canonical_sense_id": "chapter28::fitness-models-of-stabilizing-selection::V_s",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.4b",
-          "via_symbol": "\\mathrm{s}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{s} defined by nearest upstream formula in chapter28",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "s",
-          "symbol_role": "symbol",
-          "sense_id": "formula_28.4b::s_{i}",
-          "canonical_sense_id": "chapter28::stabilizing-selection-on-a-single-trait::s_i",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         }
       ]
     },
@@ -5888,23 +5797,6 @@
           "canonical_sense_id": "chapter28::fitness-models-of-stabilizing-selection::V_s",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.4b",
-          "via_symbol": "\\mathrm{s}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{s} defined by nearest upstream formula in chapter28",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "s",
-          "symbol_role": "symbol",
-          "sense_id": "formula_28.4b::s_{i}",
-          "canonical_sense_id": "chapter28::stabilizing-selection-on-a-single-trait::s_i",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         }
       ]
     },
@@ -6872,23 +6764,6 @@
           "canonical_sense_id": "chapter28::fitness-models-of-stabilizing-selection::V_s",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.14b",
-          "via_symbol": "\\mathrm{n}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{n} defined by nearest upstream formula in chapter28",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "n",
-          "symbol_role": "symbol",
-          "sense_id": "formula_28.14b::n_{e}",
-          "canonical_sense_id": "chapter28::kimura-lande-fleming-continuum-of-alleles-models::n_e",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         },
         {
           "type": "formula",
@@ -8029,6 +7904,23 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_28.13c",
+          "via_symbol": "\\widetilde{\\sigma}_{A(i)}^{2}",
+          "relation": "defines_symbol",
+          "reason": "\\widetilde{\\sigma}_{A(i)}^{2} defined by nearest upstream formula in chapter28",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\tilde{\\sigma}_A(i)^2",
+          "symbol_role": "symbol",
+          "sense_id": "formula_28.13c::\\widetilde{\\sigma}_{A(i)}^{2}",
+          "canonical_sense_id": "chapter28::latter-bulmer-diallelic-models::\\tilde{\\sigma}_A(i)^2",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -8088,6 +7980,23 @@
           "symbol_role": "symbol",
           "sense_id": "formula_28.41b::\\beta_{i}^{2}",
           "canonical_sense_id": "chapter28::hca-results::\\beta_i^2",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_28.13c",
+          "via_symbol": "\\widetilde{\\sigma}_{A(i)}^{2}",
+          "relation": "defines_symbol",
+          "reason": "\\widetilde{\\sigma}_{A(i)}^{2} defined by nearest upstream formula in chapter28",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\tilde{\\sigma}_A(i)^2",
+          "symbol_role": "symbol",
+          "sense_id": "formula_28.13c::\\widetilde{\\sigma}_{A(i)}^{2}",
+          "canonical_sense_id": "chapter28::latter-bulmer-diallelic-models::\\tilde{\\sigma}_A(i)^2",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
         }
@@ -8151,40 +8060,6 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.14b",
-          "via_symbol": "\\mathrm{n}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{n} defined by nearest upstream formula in chapter28",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "n",
-          "symbol_role": "symbol",
-          "sense_id": "formula_28.14b::n_{e}",
-          "canonical_sense_id": "chapter28::kimura-lande-fleming-continuum-of-alleles-models::n_e",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.11b",
-          "via_symbol": "\\mathrm{p}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{p} defined by nearest upstream formula in chapter28",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "p",
-          "symbol_role": "symbol",
-          "sense_id": "formula_28.11b::p_{i}",
-          "canonical_sense_id": "chapter28::latter-bulmer-diallelic-models::p_i",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         },
         {
           "type": "formula",
@@ -8548,23 +8423,6 @@
           "canonical_sense_id": "chapter28::summary-implications-of-gaussian-versus-hca-approximations::p",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.3i",
-          "via_symbol": "w",
-          "relation": "defines_symbol",
-          "reason": "w defined by nearest upstream formula in chapter28",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "w",
-          "symbol_role": "variable",
-          "sense_id": "formula_28.3i::w",
-          "canonical_sense_id": "chapter28::fitness-models-of-stabilizing-selection::w",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -8889,23 +8747,6 @@
           "canonical_sense_id": null,
           "edge_weight": 1.0,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.29b",
-          "via_symbol": "p",
-          "relation": "defines_symbol",
-          "reason": "p defined by nearest upstream formula in chapter28",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "p",
-          "symbol_role": "variable",
-          "sense_id": "formula_28.29b::p",
-          "canonical_sense_id": "chapter28::summary-implications-of-gaussian-versus-hca-approximations::p",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -9184,23 +9025,6 @@
           "symbol_role": "parameter",
           "sense_id": "formula_28.3f::V_{s}",
           "canonical_sense_id": "chapter28::fitness-models-of-stabilizing-selection::V_s",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_28.29b",
-          "via_symbol": "p",
-          "relation": "defines_symbol",
-          "reason": "p defined by nearest upstream formula in chapter28",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "p",
-          "symbol_role": "variable",
-          "sense_id": "formula_28.29b::p",
-          "canonical_sense_id": "chapter28::summary-implications-of-gaussian-versus-hca-approximations::p",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
         }
@@ -9751,11 +9575,31 @@
       "formula_28.11c::\\widetilde{p}_{i}",
       "formula_28.11d::\\widetilde{p}_{i}"
     ],
+    "\\widetilde{\\sigma}_{A(i)}^{2}": [
+      "formula_28.12b::\\widetilde{\\sigma}_{A(i)}^{2}",
+      "formula_28.13c::\\widetilde{\\sigma}_{A(i)}^{2}"
+    ],
+    "canonical:\\tilde{\\sigma}_A(i)^2": [
+      "formula_28.12b::\\widetilde{\\sigma}_{A(i)}^{2}",
+      "formula_28.13c::\\widetilde{\\sigma}_{A(i)}^{2}"
+    ],
+    "\\widetilde{p}_{1}^{(i)}": [
+      "formula_28.13b::\\widetilde{p}_{1}^{(i)}"
+    ],
+    "canonical:\\tilde{p}_1^(i)": [
+      "formula_28.13b::\\widetilde{p}_{1}^{(i)}"
+    ],
     "n_{e}": [
       "formula_28.14b::n_{e}"
     ],
     "canonical:n_e": [
       "formula_28.14b::n_{e}"
+    ],
+    "k_{4,i}": [
+      "formula_28.18c::k_{4,i}"
+    ],
+    "canonical:k_4,i": [
+      "formula_28.18c::k_{4,i}"
     ],
     "Z^{2}": [
       "formula_28.20b::Z^{2}"
@@ -9898,6 +9742,12 @@
     ],
     "\\mathbf{V}_{s}": [
       "formula_28.36c::\\mathbf{V}_{s}"
+    ],
+    "V_{s,i}": [
+      "formula_28.39a::V_{s,i}"
+    ],
+    "canonical:V_s,i": [
+      "formula_28.39a::V_{s,i}"
     ],
     "\\rho_{s}": [
       "formula_28.39b::\\rho_{s}"
@@ -10103,6 +9953,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter28::gaussian-results::V_s,i",
+      "canonical_symbol": "V_s,i",
+      "symbol": "V_{s,i}",
+      "chapter_id": "chapter28",
+      "subsection": "Gaussian Results",
+      "representative_sense_id": "formula_28.39a::V_{s,i}",
+      "representative_formula_id": "formula_28.39a",
+      "member_sense_ids": [
+        "formula_28.39a::V_{s,i}"
+      ],
+      "member_formula_ids": [
+        "formula_28.39a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter28::gaussian-results::W",
       "canonical_symbol": "W",
       "symbol": "W",
@@ -10134,6 +10001,23 @@
       ],
       "member_formula_ids": [
         "formula_28.39b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter28::gaussian-versus-house-of-cards-approximations-for-continuum-of-alleles-models::k_4,i",
+      "canonical_symbol": "k_4,i",
+      "symbol": "k_{4,i}",
+      "chapter_id": "chapter28",
+      "subsection": "Gaussian Versus House-of-Cards Approximations for Continuum-of-alleles Models",
+      "representative_sense_id": "formula_28.18c::k_{4,i}",
+      "representative_formula_id": "formula_28.18c",
+      "member_sense_ids": [
+        "formula_28.18c::k_{4,i}"
+      ],
+      "member_formula_ids": [
+        "formula_28.18c"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -10323,6 +10207,42 @@
       ],
       "member_formula_ids": [
         "formula_28.12c"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter28::latter-bulmer-diallelic-models::\\tilde{\\sigma}_A(i)^2",
+      "canonical_symbol": "\\tilde{\\sigma}_A(i)^2",
+      "symbol": "\\widetilde{\\sigma}_{A(i)}^{2}",
+      "chapter_id": "chapter28",
+      "subsection": "Latter-Bulmer Diallelic Models",
+      "representative_sense_id": "formula_28.12b::\\widetilde{\\sigma}_{A(i)}^{2}",
+      "representative_formula_id": "formula_28.12b",
+      "member_sense_ids": [
+        "formula_28.12b::\\widetilde{\\sigma}_{A(i)}^{2}",
+        "formula_28.13c::\\widetilde{\\sigma}_{A(i)}^{2}"
+      ],
+      "member_formula_ids": [
+        "formula_28.12b",
+        "formula_28.13c"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter28::latter-bulmer-diallelic-models::\\tilde{p}_1^(i)",
+      "canonical_symbol": "\\tilde{p}_1^(i)",
+      "symbol": "\\widetilde{p}_{1}^{(i)}",
+      "chapter_id": "chapter28",
+      "subsection": "Latter-Bulmer Diallelic Models",
+      "representative_sense_id": "formula_28.13b::\\widetilde{p}_{1}^{(i)}",
+      "representative_formula_id": "formula_28.13b",
+      "member_sense_ids": [
+        "formula_28.13b::\\widetilde{p}_{1}^{(i)}"
+      ],
+      "member_formula_ids": [
+        "formula_28.13b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -10974,6 +10894,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.3g",
@@ -10992,6 +10916,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.3g",
@@ -11010,6 +10938,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.3g",
@@ -11028,6 +10960,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.3g",
@@ -11046,6 +10982,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.3g",
@@ -11064,6 +11004,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.3g",
@@ -11084,12 +11028,38 @@
       ]
     },
     {
+      "dependent_id": "formula_28.13c",
+      "symbol": "\\widetilde{p}_{0}^{(i)}",
+      "family_key": "p^i",
+      "reason": "family-only symbol match; requires semantic review before entering the main graph",
+      "edge_status": "ambiguous",
+      "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
+      "candidates": [
+        {
+          "target_id": "formula_28.13b",
+          "chapter_id": "chapter28",
+          "via_symbol": "\\widetilde{p}_{1}^{(i)}",
+          "family_key": "p^i",
+          "match_type": "family_candidate",
+          "confidence": 0.45
+        }
+      ]
+    },
+    {
       "dependent_id": "formula_28.14b",
       "symbol": "\\sigma_{\\alpha_{i}}^{2}",
       "family_key": "\\sigma",
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11124,6 +11094,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11166,6 +11140,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11208,6 +11186,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11250,6 +11232,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11292,6 +11278,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11334,6 +11324,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11376,6 +11370,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11418,6 +11416,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11460,6 +11462,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11510,6 +11516,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11560,6 +11570,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11610,6 +11624,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11676,6 +11694,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -11742,6 +11764,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25c",
@@ -11768,6 +11794,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25c",
@@ -11794,6 +11824,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25e",
@@ -11812,6 +11846,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25c",
@@ -11846,6 +11884,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25e",
@@ -11864,6 +11906,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25d",
@@ -11898,6 +11944,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25e",
@@ -11916,6 +11966,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25c",
@@ -11958,6 +12012,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25e",
@@ -11976,6 +12034,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12042,6 +12104,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12108,6 +12174,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25c",
@@ -12166,6 +12236,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12232,6 +12306,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25c",
@@ -12290,6 +12368,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12356,6 +12438,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12422,6 +12508,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12488,6 +12578,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12562,6 +12656,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12636,6 +12734,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.26b",
@@ -12662,6 +12764,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12744,6 +12850,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12826,6 +12936,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -12860,6 +12974,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -12894,6 +13012,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -12992,6 +13114,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -13026,6 +13152,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -13060,6 +13190,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -13094,6 +13228,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -13128,6 +13266,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -13226,6 +13368,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.34c",
@@ -13244,6 +13390,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -13350,6 +13500,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -13456,6 +13610,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25c",
@@ -13522,6 +13680,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -13628,6 +13790,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.25c",
@@ -13694,6 +13860,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -13800,6 +13970,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -13906,6 +14080,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -14012,6 +14190,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -14118,6 +14300,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -14224,6 +14410,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14266,6 +14456,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14308,6 +14502,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14350,6 +14548,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14392,6 +14594,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14434,6 +14640,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14476,6 +14686,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14518,6 +14732,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -14648,6 +14866,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.14a",
@@ -14778,6 +15000,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14820,6 +15046,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14862,6 +15092,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14904,6 +15138,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14946,6 +15184,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",
@@ -14988,6 +15230,10 @@
       "reason": "3+ same-chapter candidates for the same symbol family",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_28.29c",

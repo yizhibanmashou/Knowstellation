@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter5",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_5.1a",
@@ -326,13 +326,7 @@
       "depth": 1,
       "context_text": "on (1986) showed that if phenotypes are normally distributed with a mean of $ \\mu $ and a variance of $ \\sigma^2 $, then (assuming weak selection, $ \\sigma^2 \\ll \\omega^2 = 1/s $) the mean fitness is $$ \\begin{array}{r l r l}{\\overline{{W}}\\simeq e^{-[\\sigma^{2}+(\\mu-\\theta)^{2}]/(2\\omega^{2})},}&{{}}&{\\mathrm{i m p l y i n g}}&{{}}&{\\ln\\overline{{W}}\\simeq-s[\\sigma^{2}+(\\mu-\\theta)^{2}]/2}\\end{array} $$ (5.6a) Because the mean and variance are functions of the allele frequencies over all loci, our concern is now the partial derivative with respect to the allele frequency $ p_{i} $ at our focal locus. Apply",
       "symbols_used": [
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{m}",
-        "\\mathrm{n}",
-        "\\mathrm{p}",
-        "\\mathrm{y}",
+        "\\mathrm{implying}",
         "\\mu",
         "\\omega",
         "\\overline{W}",
@@ -383,7 +377,6 @@
         "a_{i}^{2}",
         "d",
         "m",
-        "n",
         "p_{i}"
       ],
       "symbols_defined": [
@@ -503,7 +496,7 @@
       "position": 23,
       "source_position": 24,
       "depth": 2,
-      "context_text": "$ W_i < \\overline{W} $, $ A_i $ will decrease in frequency. Finally, if $ W_i = \\overline{W} $, the frequency of $ A_i $ will be unchanged. From Equation 5.7a, the expected allele-frequency change is $$ \\Delta p_{i}=p_{i}^{\\prime}-p_{i}=p_{i}\\frac{W_{i}-\\overline{W}}{\\overline{W}} $$ (5.7c) which implies that at a polymorphic equilibrium (e.g., $ \\hat{p}_i \\neq 0, 1 $), $$ W_{i}=\\overline{W}\\quad \\text{for all } i \\text{ with } 0<\\widehat{p}_{i}<1 $$ (5.7d)",
+      "context_text": "$ W_i < \\overline{W} $, $ A_i $ will decrease in frequency. Finally, if $ W_i = \\overline{W} $, the frequency of $ A_i $ will be unchanged. From Equation 5.7a, the expected allele-frequency change is $$ \\Delta p_{i}=p_{i}^{\\prime}-p_{i}=p_{i}\\frac{W_{i}-\\overline{W}}{\\overline{W}} $$ (5.7c) which implies that at a polymorphic equilibrium (e.g., $ \\hat{p}_i \\neq 0, 1 $), $$ W_{i}=\\overline{W}for all i with0<\\widehat{p}_{i}<1 $$ (5.7d)",
       "symbols_used": [
         "W_{i}",
         "\\Delta",
@@ -523,20 +516,17 @@
       "position": 24,
       "source_position": 25,
       "depth": 1,
-      "context_text": "allele-frequency change is $$ \\Delta p_{i}=p_{i}^{\\prime}-p_{i}=p_{i}\\frac{W_{i}-\\overline{W}}{\\overline{W}} $$ (5.7c) which implies that at a polymorphic equilibrium (e.g., $ \\hat{p}_i \\neq 0, 1 $), $$ W_{i}=\\overline{W}\\quad \\text{for all } i \\text{ with } 0<\\widehat{p}_{i}<1 $$ (5.7d)",
+      "context_text": "allele-frequency change is $$ \\Delta p_{i}=p_{i}^{\\prime}-p_{i}=p_{i}\\frac{W_{i}-\\overline{W}}{\\overline{W}} $$ (5.7c) which implies that at a polymorphic equilibrium (e.g., $ \\hat{p}_i \\neq 0, 1 $), $$ W_{i}=\\overline{W}for all i with0<\\widehat{p}_{i}<1 $$ (5.7d)",
       "symbols_used": [
         "W_{i}",
         "\\overline{W}",
         "\\widehat{p}_{i}",
         "a",
         "f",
-        "h",
         "i",
         "l",
         "o",
-        "r",
-        "t",
-        "w"
+        "r"
       ],
       "symbols_defined": [
         "W_{i}"
@@ -597,7 +587,6 @@
         "W_{jk}",
         "W_{ki}",
         "\\overline{W}",
-        "n",
         "p_{i}",
         "p_{j}",
         "p_{k}"
@@ -638,7 +627,6 @@
       "symbols_used": [
         "W_{j}",
         "\\overline{W}",
-        "n",
         "p_{j}"
       ],
       "symbols_defined": [
@@ -659,7 +647,6 @@
       "symbols_used": [
         "W_{i}",
         "\\overline{W}",
-        "n",
         "p_{i}",
         "p_{j}"
       ],
@@ -679,7 +666,6 @@
       "symbols_used": [
         "\\Delta",
         "\\overline{W}",
-        "n",
         "p_{i}",
         "p_{j}"
       ],
@@ -700,7 +686,6 @@
         "G_{ij}",
         "\\Delta",
         "\\overline{W}",
-        "n",
         "p_{i}",
         "p_{j}"
       ],
@@ -1301,8 +1286,6 @@
         "\\alpha_{k,j}",
         "\\delta_{k,ij}",
         "\\sigma_{A}^{2}",
-        "i",
-        "j",
         "n_{k}",
         "p_{k,i}",
         "p_{k,j}"
@@ -1329,8 +1312,6 @@
         "\\delta_{k,ij}",
         "\\sigma_{z}^{4}",
         "h^{2}",
-        "i",
-        "j",
         "n_{k}",
         "p_{k,i}",
         "p_{k,j}"
@@ -1572,7 +1553,6 @@
         "\\sigma_{z}^{2}",
         "\\sigma_{z}^{4}",
         "h^{2}",
-        "i",
         "n_{k}",
         "p_{k,i}"
       ],
@@ -2035,23 +2015,6 @@
     {
       "dependent_id": "formula_5.6a",
       "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_5.3b",
-          "via_symbol": "\\mathrm{p}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{p} defined by nearest upstream formula in chapter5",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "p",
-          "symbol_role": "symbol",
-          "sense_id": "formula_5.3b::p_{t}",
-          "canonical_sense_id": "chapter5::expected-time-for-allele-frequency-change::p_t",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
         {
           "type": "formula",
           "target_id": "formula_5.4c",

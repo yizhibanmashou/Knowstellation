@@ -32,6 +32,11 @@ import {
   STRUCTURED_BLOCK_PRIORITY,
   SUBSCRIPT_SYMBOL_NAMES,
 } from './calibrations.mjs';
+import {
+  publicConceptAuditVerdict,
+  strictConceptNameValidation,
+  wrightFisherValidationProbe,
+} from './concept_name_validation.mjs';
 import { readJsonIfExists } from './io.mjs';
 import { cleanDefinition, compactText, normalizeSpaces, repairSentenceStart, slug } from './normalization.mjs';
 function conceptDefinitionZh(name, role, conceptType) {
@@ -750,6 +755,9 @@ function conceptQualityFlags({ name, role, symbol, definition, definitionZh, str
   if (role === 'defined' && /^(?:event probability|probability)$/i.test(cleanName)) flags.add('generic_defined_concept_name');
   if (definitionLooksFallback(definition, definitionZh)) flags.add('template_definition');
   if (isFormulaArtifactConcept({ name, concept_name: name, symbol, defined_symbol: symbol })) flags.add('formula_or_symbol_artifact');
+  for (const reason of strictConceptNameValidation({ concept_name: name, symbol, defined_symbol: symbol }).reasons) {
+    flags.add(reason);
+  }
   if (/^(?:i|j|k|l|t)$/.test(normalizeSpaces(symbol)) && role === 'defined') flags.add('index_like_defined_symbol');
   return [...flags];
 }
@@ -984,6 +992,18 @@ function reviewedConceptScore(concept) {
   const statusScore = status === 'approved' ? 4 : status === 'edited' ? 3 : status === 'unreviewed' ? 1 : 0;
   const flagPenalty = Array.isArray(concept.review_flags) ? concept.review_flags.length * 0.03 : 0;
   return statusScore + (Number.isFinite(concept.confidence) ? concept.confidence : 0) - flagPenalty;
+}
+
+function dedupeSymbolConceptEntries(symbolConcepts) {
+  const byStableKey = new Map();
+  for (const concept of symbolConcepts || []) {
+    const key = symbolConceptStableKey(concept);
+    const current = byStableKey.get(key);
+    if (!current || reviewedConceptScore(concept) > reviewedConceptScore(current)) {
+      byStableKey.set(key, concept);
+    }
+  }
+  return [...byStableKey.values()];
 }
 
 function representativeConceptForCluster(concepts, cluster) {
@@ -1872,6 +1892,8 @@ function conceptViewForFormulaCoverage(formula, chapterId) {
     confidence: 0.82,
     review_status: 'edited',
     review_flags: ['coverage_backfill'],
+    internal: true,
+    public: false,
     canonical_concept_id: canonicalIdForDisplayName(chapterId, name),
     canonical_concept_name: name,
     prerequisite_concepts: [],
@@ -2187,6 +2209,7 @@ function filterPrerequisiteConceptReferences(references) {
 function filterRealConceptReferences(references) {
   return (references || []).filter((reference) => (
     !isFormulaArtifactConcept(reference)
+    && !isFormulaReferenceDependency(reference)
     && isPublicReadyConceptReference(reference)
   ));
 }
@@ -2879,6 +2902,73 @@ function addFinalCuratedPublicConceptPrerequisites(views) {
   });
 }
 
+function addChapter18PopulationContext(views, symbolConcepts) {
+  const contexts = [
+    {
+      formulaId: 'formula_18.23a',
+      symbol: 's',
+      targetSymbol: '\\overline{z}_{s,t}',
+    },
+    {
+      formulaId: 'formula_18.23b',
+      symbol: 'c',
+      targetSymbol: '\\overline{z}_{c,t}',
+    },
+  ];
+  const contextByTarget = new Map();
+
+  for (const context of contexts) {
+    const concept = (symbolConcepts || []).find((candidate) => (
+      candidate.formula_id === context.formulaId
+      && candidate.role === 'used'
+      && symbolKey(candidate.symbol || '') === symbolKey(context.symbol)
+      && ['approved', 'edited', 'reviewed'].includes(candidate.review_status || 'unreviewed')
+    ));
+    if (!concept) continue;
+    contextByTarget.set(context.formulaId, { ...context, concept });
+  }
+
+  if (!contextByTarget.size) return views;
+  return (views || []).map((view) => {
+    const context = contextByTarget.get(view.defined_by_formula_id);
+    if (
+      !context
+      || view.chapter_id !== 'chapter18'
+      || symbolKey(view.defined_symbol || '') !== symbolKey(context.targetSymbol)
+    ) {
+      return view;
+    }
+    const reference = applyConceptToReference({
+      concept_id: context.concept.concept_id,
+      view_id: context.concept.concept_id,
+      name: context.concept.concept_name,
+      symbol: context.concept.symbol,
+      formula_label: context.concept.formula_label,
+      clickable: false,
+      confidence: context.concept.confidence,
+      relation: 'introduced_for',
+      concept_type: context.concept.concept_type,
+      definition: context.concept.definition,
+      definition_zh: context.concept.definition_zh,
+      source_sentence: context.concept.source_sentence,
+      review_status: context.concept.review_status,
+      review_flags: context.concept.review_flags,
+    }, context.concept, false);
+    const introduced_concepts = sortConceptReferencesForDisplay(dedupeConceptReferences([
+      ...(view.introduced_concepts || []),
+      reference,
+    ]));
+    return {
+      ...view,
+      introduced_concepts,
+      edges: rebuildConceptViewEdges({
+        ...view,
+        introduced_concepts,
+      }),
+    };
+  });
+}
+
 function bestFormulaDependencyTargetView(targetViews, prereq) {
   const viaKey = symbolKey(prereq?.via_symbol || '');
   const exact = (targetViews || []).find((view) => symbolKey(view.defined_symbol || '') === viaKey);
@@ -3036,6 +3126,8 @@ function formulaAnchorConcept(chapterId, formula, reason) {
     review_status: 'reviewed',
     review_flags: ['dependency_anchor'],
     review_notes: reason,
+    internal: true,
+    public: false,
   };
 }
 
@@ -3068,6 +3160,8 @@ function conceptViewFromDependencyAnchor(chapterId, formula, concept) {
     confidence: Math.max(Number(concept.confidence || 0), 0.78),
     review_status: concept.review_status,
     review_flags: Array.from(new Set([...(concept.review_flags || []), 'dependency_anchor'])),
+    internal: concept.internal,
+    public: concept.public,
     ...defaultCanonicalMetadata(cleanConcept),
     prerequisite_concepts: [],
     introduced_concepts: [],
@@ -3565,7 +3659,26 @@ function buildChapterConceptGraph(chapterDoc, promptMap, structuredBlocks) {
   const conceptIdCounts = new Map();
   const takenConceptIds = new Set();
   const registerConcept = (concept) => {
-    const uniqueConcept = withUniqueConceptId(concept, conceptIdCounts, takenConceptIds);
+    const validation = strictConceptNameValidation(concept);
+    const internalReasons = publicConceptAuditVerdict(concept).internalization_reasons;
+    const strictConcept = validation.valid
+      ? concept
+      : {
+          ...concept,
+          review_status: 'rejected',
+          review_flags: Array.from(new Set([...(concept.review_flags || []), ...validation.reasons])),
+          review_notes: appendReviewNote(concept.review_notes, `Strict concept-name validation rejected this generated concept: ${validation.reasons.join(', ')}.`),
+        };
+    const internalConcept = internalReasons.length
+      ? {
+          ...strictConcept,
+          internal: true,
+          public: false,
+          review_flags: Array.from(new Set([...(strictConcept.review_flags || []), ...internalReasons])),
+          review_notes: appendReviewNote(strictConcept.review_notes, `Internal-only concept used for graph coverage/connectivity: ${internalReasons.join(', ')}.`),
+        }
+      : strictConcept;
+    const uniqueConcept = withUniqueConceptId(internalConcept, conceptIdCounts, takenConceptIds);
     symbolConcepts.push(uniqueConcept);
     return uniqueConcept;
   };
@@ -4126,6 +4239,92 @@ function filterPublicReadyConceptViews(views) {
   return repairDanglingPrerequisiteReferences((views || []).filter(isPublicReadyConceptView));
 }
 
+function auditExample(value, reasons, stage) {
+  return {
+    stage,
+    concept_id: cleanPublicConceptId(value?.concept_id || value?.view_id || ''),
+    name: cleanPublicConceptText(value?.name || value?.concept_name || value?.title || ''),
+    concept_type: cleanPublicConceptText(value?.concept_type || ''),
+    review_flags: Array.isArray(value?.review_flags) ? value.review_flags : [],
+    reasons,
+  };
+}
+
+function addAuditExample(bucket, reason, example) {
+  const examples = bucket.examples_by_reason[reason] || [];
+  if (examples.length < 8) examples.push(example);
+  bucket.examples_by_reason[reason] = examples;
+}
+
+function recordPublicConceptAuditItem(audit, value, stage) {
+  const verdict = publicConceptAuditVerdict(value);
+  if (verdict.internal) {
+    audit.internalized_count += 1;
+    for (const reason of verdict.internalization_reasons) {
+      audit.internalized_by_reason[reason] = (audit.internalized_by_reason[reason] || 0) + 1;
+      addAuditExample(audit, reason, auditExample(value, verdict.internalization_reasons, stage));
+    }
+  }
+  if (verdict.validation_reasons.length) {
+    audit.filtered_count += 1;
+    for (const reason of verdict.validation_reasons) {
+      audit.filtered_by_reason[reason] = (audit.filtered_by_reason[reason] || 0) + 1;
+      addAuditExample(audit, reason, auditExample(value, verdict.validation_reasons, stage));
+    }
+  }
+  if (verdict.cleaning_reasons.length) {
+    audit.cleaning_hit_count += 1;
+    for (const reason of verdict.cleaning_reasons) {
+      audit.cleaning_hits_by_reason[reason] = (audit.cleaning_hits_by_reason[reason] || 0) + 1;
+      addAuditExample(audit, reason, auditExample(value, verdict.cleaning_reasons, stage));
+    }
+  }
+  return verdict.public;
+}
+
+function filterPublicConceptReferencesWithAudit(references, audit, stage) {
+  return (references || [])
+    .filter((reference) => recordPublicConceptAuditItem(audit, reference, stage))
+    .map((reference) => ({
+      ...reference,
+      prerequisite_concepts: filterPublicConceptReferencesWithAudit(reference.prerequisite_concepts || [], audit, `${stage}.nested_prerequisite`),
+      introduced_concepts: filterPublicConceptReferencesWithAudit(reference.introduced_concepts || [], audit, `${stage}.nested_introduced`),
+      successor_concepts: filterPublicConceptReferencesWithAudit(reference.successor_concepts || [], audit, `${stage}.nested_successor`),
+    }));
+}
+
+function auditAndFilterPublicConceptViews(views, chapterId) {
+  const audit = {
+    chapter_id: chapterId,
+    input_view_count: (views || []).length,
+    output_view_count: 0,
+    filtered_count: 0,
+    internalized_count: 0,
+    cleaning_hit_count: 0,
+    filtered_by_reason: {},
+    internalized_by_reason: {},
+    cleaning_hits_by_reason: {},
+    examples_by_reason: {},
+    validation_probe: wrightFisherValidationProbe(),
+  };
+  const filteredViews = (views || [])
+    .filter((view) => recordPublicConceptAuditItem(audit, view, 'view'))
+    .map((view) => ({
+      ...view,
+      prerequisite_concepts: filterPublicConceptReferencesWithAudit(view.prerequisite_concepts || [], audit, 'prerequisite'),
+      introduced_concepts: filterPublicConceptReferencesWithAudit(view.introduced_concepts || [], audit, 'introduced'),
+      successor_concepts: filterPublicConceptReferencesWithAudit(view.successor_concepts || [], audit, 'successor'),
+    }));
+  const validIds = new Set(filteredViews.map((view) => view.concept_id));
+  const cleanedViews = repairDanglingPrerequisiteReferences(filteredViews.map((view) => ({
+    ...view,
+    prerequisite_concepts: (view.prerequisite_concepts || []).filter((reference) => validIds.has(reference.concept_id)),
+    successor_concepts: (view.successor_concepts || []).filter((reference) => validIds.has(reference.concept_id)),
+  })));
+  audit.output_view_count = cleanedViews.length;
+  return { views: cleanedViews, audit };
+}
+
 function attachSuccessorConceptReferences(views) {
   const successorsById = new Map();
   for (const view of views || []) {
@@ -4284,12 +4483,16 @@ function applySymbolConceptsToGraph(conceptGraph, symbolConcepts) {
     conceptGraph,
   ));
   const cleanedPublicConceptViews = finalizeConceptViewStructure(mergeCanonicalConceptViews(publicConceptViews), []);
-  const curatedPublicConceptViews = addCuratedPublicConceptPrerequisites(cleanedPublicConceptViews);
+  const curatedPublicConceptViews = addChapter18PopulationContext(
+    addCuratedPublicConceptPrerequisites(cleanedPublicConceptViews),
+    symbolConcepts,
+  );
   const finalPublicViews = addFinalCuratedPublicConceptPrerequisites(
     attachSuccessorConceptReferences(attachNestedConceptReferences(curatedPublicConceptViews))
     .map(sanitizePublicConceptView)
     .map(sanitizePublicConceptGraph),
   );
+  const publicAudit = auditAndFilterPublicConceptViews(finalPublicViews, conceptGraph.chapter_id);
 
   return {
     ...conceptGraph,
@@ -4302,17 +4505,86 @@ function applySymbolConceptsToGraph(conceptGraph, symbolConcepts) {
       conceptGraph.chapter_id,
       conceptGraph.summary.formulas_processed,
       symbolConcepts,
-      finalPublicViews,
+      publicAudit.views,
     ),
+    generation_audit: publicAudit.audit,
     dependencies: undefined,
     symbol_concepts: undefined,
-    views: finalPublicViews,
+    views: publicAudit.views,
+  };
+}
+
+function mergeCountMaps(left = {}, right = {}) {
+  const merged = { ...left };
+  for (const [key, value] of Object.entries(right || {})) {
+    merged[key] = (merged[key] || 0) + Number(value || 0);
+  }
+  return merged;
+}
+
+function aggregateAuditExamples(audits) {
+  const examples = {};
+  for (const audit of audits || []) {
+    for (const [reason, items] of Object.entries(audit.examples_by_reason || {})) {
+      const current = examples[reason] || [];
+      for (const item of items || []) {
+        if (current.length >= 10) break;
+        current.push({ chapter_id: audit.chapter_id, ...item });
+      }
+      examples[reason] = current;
+    }
+  }
+  return examples;
+}
+
+function aggregateGenerationAudits(audits) {
+  return {
+    chapters: (audits || []).length,
+    input_view_count: (audits || []).reduce((sum, audit) => sum + (audit.input_view_count || 0), 0),
+    output_view_count: (audits || []).reduce((sum, audit) => sum + (audit.output_view_count || 0), 0),
+    filtered_count: (audits || []).reduce((sum, audit) => sum + (audit.filtered_count || 0), 0),
+    internalized_count: (audits || []).reduce((sum, audit) => sum + (audit.internalized_count || 0), 0),
+    cleaning_hit_count: (audits || []).reduce((sum, audit) => sum + (audit.cleaning_hit_count || 0), 0),
+    filtered_by_reason: (audits || []).reduce((merged, audit) => mergeCountMaps(merged, audit.filtered_by_reason), {}),
+    internalized_by_reason: (audits || []).reduce((merged, audit) => mergeCountMaps(merged, audit.internalized_by_reason), {}),
+    cleaning_hits_by_reason: (audits || []).reduce((merged, audit) => mergeCountMaps(merged, audit.cleaning_hits_by_reason), {}),
+    examples_by_reason: aggregateAuditExamples(audits),
+    validation_probe: wrightFisherValidationProbe(),
   };
 }
 
 
+async function writeTextWithRetry(filePath, text) {
+  let lastError = null;
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    try {
+      await writeFile(filePath, text, 'utf8');
+      return;
+    } catch (error) {
+      lastError = error;
+      await new Promise((resolveDelay) => setTimeout(resolveDelay, 120 * (attempt + 1)));
+    }
+  }
+  throw lastError;
+}
+
+async function hasStructuredBlocks() {
+  try {
+    const files = await readdir(STRUCTURED_DIR);
+    return files.some((file) => file.endsWith('.json'));
+  } catch {
+    return false;
+  }
+}
+
 async function main() {
-  await mkdir(OUTPUT_DIR, { recursive: true });
+  const reviewOnly = process.argv.includes('--review-only');
+  const forceOutput = process.argv.includes('--force');
+  const structuredAvailable = await hasStructuredBlocks();
+  const existingIndex = await readJsonIfExists(resolve(OUTPUT_DIR, 'concept_graph_index.json'));
+  const writeOutputs = !reviewOnly && (structuredAvailable || !existingIndex || forceOutput);
+
+  if (writeOutputs) await mkdir(OUTPUT_DIR, { recursive: true });
   await mkdir(REVIEW_OUTPUT_DIR, { recursive: true });
   const dependencyFiles = (await readdir(DEPENDENCY_DIR)).filter((file) => file.endsWith('_dependencies.json')).sort();
   const index = {
@@ -4320,6 +4592,7 @@ async function main() {
     generated_at: new Date().toISOString(),
     chapters: [],
   };
+  const generationAudits = [];
 
   for (const file of dependencyFiles) {
     const chapterDoc = JSON.parse(await readFile(resolve(DEPENDENCY_DIR, file), 'utf8'));
@@ -4328,7 +4601,7 @@ async function main() {
     const generatedConceptGraph = buildChapterConceptGraph(chapterDoc, promptMap, structuredBlocks);
     const symbolConceptMapPath = resolve(REVIEW_OUTPUT_DIR, `${chapterDoc.chapter_id}${SYMBOL_CONCEPT_MAP_SUFFIX}`);
     const reviewedSymbolConceptMap = await readJsonIfExists(symbolConceptMapPath);
-    const symbolConcepts = applySymbolSenseClusterCanonicalConcepts(
+    const symbolConcepts = dedupeSymbolConceptEntries(applySymbolSenseClusterCanonicalConcepts(
       applyConceptCalibrations(
         mergeReviewedSymbolConcepts(
           appendMissingCalibratedConcepts(generatedConceptGraph.symbol_concepts, chapterDoc, promptMap, structuredBlocks),
@@ -4336,7 +4609,7 @@ async function main() {
         ),
       ),
       chapterDoc,
-    );
+    ));
     const symbolConceptMap = buildSymbolConceptMapPayload(
       chapterDoc.chapter_id,
       symbolConcepts,
@@ -4344,8 +4617,11 @@ async function main() {
       generatedConceptGraph.generated_at,
     );
     const conceptGraph = applySymbolConceptsToGraph(generatedConceptGraph, symbolConceptMap.symbol_concepts);
-    await writeFile(symbolConceptMapPath, `${JSON.stringify(symbolConceptMap, null, 2)}\n`, 'utf8');
-    await writeFile(resolve(OUTPUT_DIR, `${chapterDoc.chapter_id}_concept_graph.json`), `${JSON.stringify(conceptGraph, null, 2)}\n`, 'utf8');
+    if (conceptGraph.generation_audit) generationAudits.push(conceptGraph.generation_audit);
+    await writeTextWithRetry(symbolConceptMapPath, `${JSON.stringify(symbolConceptMap, null, 2)}\n`);
+    if (writeOutputs) {
+      await writeTextWithRetry(resolve(OUTPUT_DIR, `${chapterDoc.chapter_id}_concept_graph.json`), `${JSON.stringify(conceptGraph, null, 2)}\n`);
+    }
     index.chapters.push({
       chapter_id: chapterDoc.chapter_id,
       file: `${chapterDoc.chapter_id}_concept_graph.json`,
@@ -4361,8 +4637,18 @@ async function main() {
     prerequisite_edges: index.chapters.reduce((sum, item) => sum + item.prerequisite_edges, 0),
     introduced_edges: index.chapters.reduce((sum, item) => sum + item.introduced_edges, 0),
   };
-  await writeFile(resolve(OUTPUT_DIR, 'concept_graph_index.json'), `${JSON.stringify(index, null, 2)}\n`, 'utf8');
-  console.log(`Generated concept graphs for ${index.chapters.length} chapters in ${OUTPUT_DIR}`);
+  index.generation_audit = aggregateGenerationAudits(generationAudits);
+  if (writeOutputs) {
+    await writeTextWithRetry(resolve(OUTPUT_DIR, 'concept_graph_index.json'), `${JSON.stringify(index, null, 2)}\n`);
+    await writeTextWithRetry(resolve(OUTPUT_DIR, 'concept_graph_generation_audit.json'), `${JSON.stringify({
+      generated_at: index.generated_at,
+      summary: index.generation_audit,
+      chapters: generationAudits,
+    }, null, 2)}\n`);
+    console.log(`Generated concept graphs for ${index.chapters.length} chapters in ${OUTPUT_DIR}`);
+  } else {
+    console.log(`Generated concept review maps for ${index.chapters.length} chapters in ${REVIEW_OUTPUT_DIR} (preserved existing ${OUTPUT_DIR})`);
+  }
 }
 
 main().catch((error) => {

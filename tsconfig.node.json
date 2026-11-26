@@ -5,7 +5,9 @@
     "module": "ESNext",
     "moduleResolution": "Node",
     "allowSyntheticDefaultImports": true,
-    "strict": true
+    "strict": true,
+    "outDir": "./tmp/typescript/node",
+    "tsBuildInfoFile": "./tmp/typescript/tsconfig.node.tsbuildinfo"
   },
   "include": ["vite.config.ts"]
 }

@@ -1037,13 +1037,25 @@ function GraphCanvasInner({ searchIndex, mode = 'concept', studyContext, storyli
     [openFormulaEvidence, openLinkedConcept, searchLookup, saveCurrentConceptSnapshot, toggleConceptEvidence, toggleNestedPrerequisites],
   );
 
+  const fallbackConceptId = conceptLearningNav?.current?.conceptId || conceptLearningNav?.steps[0]?.conceptId || '';
   const loadConceptScene = useCallback(
     async (conceptOrFormulaId: string, options: { syncUrl?: boolean } = {}) => {
       if (!focusChapterId || !conceptOrFormulaId) return;
       const requestId = conceptSceneRequestRef.current + 1;
       conceptSceneRequestRef.current = requestId;
       setGraphNotice(null);
-      const view = await getConceptView(focusChapterId, conceptOrFormulaId);
+      let view = await getConceptView(focusChapterId, conceptOrFormulaId);
+      if (requestId !== conceptSceneRequestRef.current) return;
+      let usedChapterFallback = false;
+      if (!view) {
+        const fallbackCandidate = fallbackConceptId
+          || (await loadConceptChapter(focusChapterId))?.views[0]?.concept_id
+          || '';
+        if (fallbackCandidate && fallbackCandidate !== conceptOrFormulaId) {
+          view = await getConceptView(focusChapterId, fallbackCandidate);
+          usedChapterFallback = Boolean(view);
+        }
+      }
       if (requestId !== conceptSceneRequestRef.current) return;
       if (!view) {
         activeConceptViewRef.current = null;
@@ -1083,8 +1095,16 @@ function GraphCanvasInner({ searchIndex, mode = 'concept', studyContext, storyli
         setConceptEvidenceOpen(nextEvidenceOpen);
       }
       activeConceptViewRef.current = enrichedView;
-      markConceptLearned(focusChapterId, enrichedView.concept_id);
+      markConceptLearned(focusChapterId, [
+        enrichedView.concept_id,
+        enrichedView.canonical_concept_id,
+        ...(enrichedView.formula_references || []).flatMap((reference) => [
+          reference.concept_id,
+          reference.view_id,
+        ]),
+      ].filter(Boolean) as string[]);
       renderConceptScene(enrichedView, revealedGroups);
+      if (usedChapterFallback) setGraphNotice(copy.fallbackConceptEntry);
       if (options.syncUrl) {
         const next = new URLSearchParams(paramsKey);
         next.set('conceptId', enrichedView.concept_id);
@@ -1106,7 +1126,7 @@ function GraphCanvasInner({ searchIndex, mode = 'concept', studyContext, storyli
         fitConceptScene(520);
       }
     },
-    [copy.missingConcept, copy.missingFormula, fitConceptScene, focusChapterId, focusFormulaId, getConceptSnapshot, getConceptView, markConceptLearned, paramsKey, reactFlow, renderConceptScene, searchLookup, setParams],
+    [copy.fallbackConceptEntry, copy.missingConcept, copy.missingFormula, fallbackConceptId, fitConceptScene, focusChapterId, focusFormulaId, getConceptSnapshot, getConceptView, loadConceptChapter, markConceptLearned, paramsKey, reactFlow, renderConceptScene, searchLookup, setParams],
   );
 
   useEffect(() => {

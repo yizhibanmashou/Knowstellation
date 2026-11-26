@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter26",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_26.1",
@@ -55,7 +55,6 @@
       "context_text": "ndence from population size is not the case for an allele under selection. For additive selection (with fitnesses of 0 : s : 2s) $$ u(p_{0})\\simeq\\frac{1-e^{-4N_{e}sp_{0}}}{1-e^{-4N_{e}s}} $$ (26.2a) $$ \\simeq p_{0}+2N_{e}sp_{0}(1-p_{0})\\quad when\\quad2N_{e}|s|\\leq1 $$ (26.2b)",
       "symbols_used": [
         "N_{e}",
-        "e",
         "h",
         "n",
         "p_{0}",
@@ -309,7 +308,6 @@
         "\\bar{\\imath}",
         "\\bar{\\imath}^{2}",
         "\\kappa",
-        "e",
         "h_{0}^{2}",
         "h_{0}^{4}"
       ],
@@ -330,8 +328,7 @@
         "G",
         "Q_{*\\tau}",
         "\\rho",
-        "\\tau",
-        "i"
+        "\\tau"
       ],
       "symbols_defined": [
         "Q_{*\\tau}"
@@ -484,13 +481,12 @@
       "position": 22,
       "source_position": 34,
       "depth": 0,
-      "context_text": "The variance (and indeed all higher moments) of the total response at the selection limit are easily computed, as, regardless of the value of $ k $, $ \\Delta_{i}(\\infty) $ takes on only two values, $$ \\begin{aligned}\\Delta_{i}(\\infty)&=2a-m_{i}(p_{0})\\quad \\text{with probability }u_{i}(p_{0})\\\\&=0-m_{i}(p_{0})\\quad \\text{with probability }1-u_{i}(p_{0})\\end{aligned} $$ (26.12)",
+      "context_text": "The variance (and indeed all higher moments) of the total response at the selection limit are easily computed, as, regardless of the value of $ k $, $ \\Delta_{i}(\\infty) $ takes on only two values, $$ \\begin{aligned}\\Delta_{i}(\\infty)&=2a-m_{i}(p_{0})\\quad with probability u_{i}(p_{0})\\\\&=\\quad0-m_{i}(p_{0})\\quad with probability1-u_{i}(p_{0})\\end{aligned} $$ (26.12)",
       "symbols_used": [
         "\\Delta_{i}",
         "a",
         "b",
         "h",
-        "i",
         "l",
         "m_{i}",
         "o",
@@ -762,7 +758,6 @@
       "depth": 0,
       "context_text": "rong, under free recombination all favored alleles will be fixed, and the total response becomes $ L_f = 2na(1 - p) $. Noting that $ a = \\sigma_A^* / \\sqrt{2np(1 - p)} $, this can also be restated as $$ L_{f}=2na(1-p)=\\sigma_{A*}\\sqrt{\\frac{2n(1-p)}{p}} $$ (26.19)",
       "symbols_used": [
-        "A",
         "L_{f}",
         "\\sigma_{A*}",
         "a",
@@ -785,9 +780,7 @@
       "depth": 0,
       "context_text": "expressed in terms of standard deviations (here $ \\sigma_{A*} $) above the mean, so that if $ x_{2N} $ is the standardized largest order statistic in a sample of 2N chromosomes, the limit is given by $$ L_{0}=(x_{2N}\\sqrt{2})\\sigma_{A*} $$ (26.20a)",
       "symbols_used": [
-        "A",
         "L_{0}",
-        "N",
         "\\sigma_{A*}",
         "x_{2N}"
       ],
@@ -843,7 +836,6 @@
       "depth": 2,
       "context_text": "hes a value independent of $n$ and $p$, namely, the infinitesimal limit, $L_f = 2N_e\\bar{\\imath}h^* \\sigma_{A^*}$. Thus, with strong selection and a large number of loci, Equation 26.20a implies that $$ L_{f}/L_{0}\\simeq\\frac{2N_{e}\\bar{\\imath}h^{*}\\sigma_{A*}}{\\left(x_{2N}\\sqrt{2}\\right)\\sigma_{A*}}=\\left(\\frac{\\sqrt{2}}{x_{2N}}\\right)N_{e}\\bar{\\imath}h^{*}\\qquad\\mathrm{w h e n}N_{e}\\bar{\\imath}h^{*}>5 $$ (26.20d)",
       "symbols_used": [
-        "A",
         "L_{0}",
         "L_{f}",
         "N_{e}",
@@ -1110,7 +1102,6 @@
       "depth": 5,
       "context_text": "Setting $ \\sigma_{A}^{2}(0)=0 $ gives the additive variance contributed entirely from mutation as $$ \\sigma_{A,m}^{2}(t)\\simeq2N_{e}\\sigma_{m}^{2}\\left[1-\\exp(-t/2N_{e})\\right] $$ (26.28a)",
       "symbols_used": [
-        "A",
         "N_{e}",
         "\\sigma_{A,m}^{2}(t)",
         "\\sigma_{m}^{2}(1-\\exp(-t/2N_{e}))",
@@ -1130,7 +1121,6 @@
       "depth": 5,
       "context_text": "Hence, the rate of response at generation t from mutational input is $$ r_{m}(t)=\\overline{\\imath}\\frac{\\sigma_{A,m}^{2}(t)}{\\sigma_{z}}\\simeq2N_{e}\\overline{\\imath}\\frac{\\sigma_{m}^{2}}{\\sigma_{z}}\\left[1-\\exp(-t/2N_{e})\\right] $$ (26.28b) where we have made the usual assumption that the phenotypic variance, $ \\sigma_z^2 $, does not significantly change over time and that any disequilibrium is ignored. For $ t \\gg 2N_e $, the per-gener",
       "symbols_used": [
-        "A",
         "N_{e}",
         "\\overline{\\imath}",
         "\\sigma_{A,m}^{2}(t)",
@@ -1253,7 +1243,6 @@
         "\\Psi",
         "\\sigma_{A}^{2}(0)",
         "\\sigma_{m}^{2}",
-        "e",
         "h",
         "r",
         "t^{*}",
@@ -1410,8 +1399,7 @@
         "\\alpha^{2}",
         "\\mu_{i}",
         "\\sigma_{m}^{2}",
-        "k",
-        "n"
+        "k"
       ],
       "symbols_defined": [
         "\\sigma_{m}^{2}"
@@ -1609,6 +1597,7 @@
       "symbols_used": [
         "I",
         "\\lambda",
+        "\\mathrm{among-family}",
         "\\mathrm{a}",
         "\\mathrm{f}",
         "\\mathrm{g}",
@@ -1619,6 +1608,7 @@
         "\\mathrm{n}",
         "\\mathrm{o}",
         "\\mathrm{t}",
+        "\\mathrm{within-family}",
         "\\mathrm{w}",
         "\\mathrm{y}",
         "\\overline{z}_{f}",
@@ -4094,46 +4084,16 @@
   ],
   "ambiguous": [
     {
-      "dependent_id": "formula_26.20a",
-      "symbol": "N",
-      "family_key": "N",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_26.5",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6a",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_26.6b",
-          "chapter_id": "chapter26",
-          "via_symbol": "N_{e}",
-          "family_key": "N",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
       "dependent_id": "formula_26.20c",
       "symbol": "N",
       "family_key": "N",
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.5",
@@ -4168,6 +4128,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.19",
@@ -4194,6 +4158,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.19",
@@ -4220,6 +4188,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.22",
@@ -4262,6 +4234,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.22",
@@ -4304,6 +4280,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.22",
@@ -4346,6 +4326,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.22",
@@ -4388,6 +4372,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.22",
@@ -4430,6 +4418,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.22",
@@ -4472,6 +4464,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_26.22",

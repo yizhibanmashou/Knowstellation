@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter21",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_21.1a",
@@ -62,9 +62,8 @@
       "depth": 0,
       "context_text": "a simplifies to $$ R_{y}=\\frac{\\sigma(x,y)}{\\sigma_{x}^{2}}S_{x} $$ (21.1b) where $ S_{x} = (S_{x_{m}} + S_{x_{f}})/2 $ is the average selection differential on the unit(s) leading to the parents and $$ \\sigma(x,y)=\\sigma(x,y\\mid\\mathcal{R}_{f})+\\sigma(x,y\\mid\\mathcal{R}_{m})=2\\sigma(x,y\\mid\\mathcal{R}) $$ (21.1c) is the covariance between the value of selection unit, x, and the offspring, y, counting the paths through both parents ( $ R_{m} $ and $ R_{f} $). When covariances are equal, this is twice the singl",
       "symbols_used": [
-        "\\mathcal{R}",
-        "f",
-        "m",
+        "\\mathcal{R}_{f}",
+        "\\mathcal{R}_{m}",
         "x",
         "y"
       ],
@@ -108,7 +107,9 @@
         "x",
         "y"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "h_{x,y}^{2}"
+      ]
     },
     {
       "id": "formula_21.3a",
@@ -241,7 +242,7 @@
       "context_text": "multiplied by this additional factor (for each inbred parent). As an example of how the coefficients of coancestry given in [[SEE_TABLE:21.2]] are used, consider family selection. Ignoring epistasis, $$ \\begin{align*}\\sigma(\\overline{z}_{i},y\\mid\\mathcal{R}_{1}=x_{ij})&=\\frac{1}{n}\\sum_{k}\\sigma(z_{ik},y\\mid\\mathcal{R}_{1}=x_{ij})=\\frac{1}{n}\\sigma(z_{ij},y)+\\left(1-\\frac{1}{n}\\right)\\sigma(z_{ik},y)\\\\&=\\sigma_{A}^{2}\\left[\\frac{1/2}{n}+\\left(1-\\frac{1}{n}\\right)2\\Theta_{z_{ik}y}\\right]\\quad;()\\end{align*} $$ (21.6a)",
       "symbols_used": [
         "\\Theta_{z_{ik}y}",
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{i}",
         "\\sigma_{A}^{2}(\\frac{1/2}{n}+(1-\\frac{1}{n})2\\Theta_{z_{ik}y})",
         "n",
@@ -264,7 +265,7 @@
       "depth": 1,
       "context_text": "Using Wright's coefficient, Equation 21.6a simplifies to $$ \\sigma(\\overline{z}_{i},y\\mid\\mathcal{R}_{1}=x_{ij})=r_{n}\\frac{\\sigma_{A}^{2}}{2}\\qquad\\mathrm{where}\\qquad r_{n}=r+\\frac{1-r}{n} $$ (21.6b)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{i}",
         "\\sigma_{A}^{2}",
         "n",
@@ -286,7 +287,7 @@
       "depth": 0,
       "context_text": "Considering the paths through both parents ( $ R_{1} $ and $ R_{2} $) of y, $$ \\sigma(\\overline{z}_{i},y)=2\\sigma(\\overline{z}_{i},y\\mid\\mathcal{R}_{1})=r_{n}\\sigma_{A}^{2} $$ (21.6c)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{i}",
         "\\sigma_{A}^{2}",
         "r_{n}",
@@ -306,7 +307,7 @@
       "depth": 0,
       "context_text": "Likewise, the covariance between an individual’s family deviation and its offspring’s phenotypic value is $$ \\begin{align*}\\sigma(z_{ij}-\\overline{z}_i,y\\mid\\mathcal{R}_1=x_{ij})=\\sigma(z_{ij},y\\mid\\mathcal{R}_1)-\\sigma(\\overline{z}_i,y\\mid\\mathcal{R}_1)=(1-r_n)\\frac{\\sigma_A^2}{2}\\end{align*} $$ (21.7a) which follows because $ \\sigma(z_{ij}, y \\mid \\mathcal{R}_1) $ is the parent-offspring covariance, $ \\sigma_A^2 / 2 $. Doubling the single-parent contribution yields a total contribution (considering",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_1",
         "\\overline{z}_i",
         "\\sigma_A^2",
         "r_n",
@@ -615,7 +616,6 @@
         "\\sigma_{G(f|m)}^{2}",
         "\\sigma_{GF(HS)}^{2}",
         "\\sigma_{Gw(FS)}^{2}",
-        "m",
         "n_{f}",
         "n_{s}"
       ],
@@ -639,11 +639,11 @@
         "\\sigma_{D}^{2}",
         "\\sigma_{G(f|m)}^{2}",
         "\\sigma_{GF(FS)}^{2}",
-        "\\sigma_{GF(HS)}^{2}",
-        "f",
-        "m"
+        "\\sigma_{GF(HS)}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\sigma_{G(f|m)}^{2}"
+      ]
     },
     {
       "id": "formula_21.13a",
@@ -825,8 +825,6 @@
         "\\bar{\\imath}",
         "\\sigma_{A}",
         "a",
-        "b",
-        "f",
         "h",
         "i",
         "l",
@@ -958,7 +956,6 @@
         "\\sigma_{GF(HS)}^{2}",
         "\\sigma_{Gw(FS)}^{2}",
         "h",
-        "m",
         "n_{f}",
         "n_{s}"
       ],
@@ -979,13 +976,12 @@
       "context_text": "on, the selection unit is the value of an individual's within-family deviation, $ z_{ij} - \\overline{z}_i $. Using the results from Tables 21.3 and 21.4, Equation 21.1a yields an expected response of $$ \\begin{aligned}R_{FD}&=\\frac{\\sigma(z_{ij}-\\overline{z}_{i},y\\mid\\mathcal{R}_{m})}{\\sigma(z_{ij}-\\overline{z}_{i})}\\overline{\\imath}_{x_{m}}+\\frac{\\sigma(z_{ij}-\\overline{z}_{i},y\\mid\\mathcal{R}_{f})}{\\sigma(z_{ij}-\\overline{z}_{i})}\\overline{\\imath}_{x_{f}}\\\\&=\\frac{1-r_{n}}{\\sqrt{1-t_{n}}}\\sigma_{A}h\\left(\\frac{\\overline{\\imath}_{x_{m}}+\\overline{\\imath}_{x_{f}}}{2}\\right)\\end{aligned} $$ (21.19) with the last equality following from $ \\sigma_{A}^{2}/\\sigma_{z}=\\sigma_{A}h $.",
       "symbols_used": [
         "R_{FD}",
-        "\\mathcal{R}",
+        "\\mathcal{R}_{f}",
+        "\\mathcal{R}_{m}",
         "\\overline{\\imath}",
         "\\overline{z}_{i}",
         "\\sigma_{A}",
-        "f",
         "h",
-        "m",
         "r_{n}",
         "t_{n}",
         "x_{f}",
@@ -1010,13 +1006,12 @@
       "context_text": "nk within each family, resulting in the observed mean, $ \\overline{z}_{i} $, being replaced by the true (and unobserved) mean, $ \\mu_{i} $ (Dempfle 1975, 1990; Hill et al. 1996). The response becomes $$ \\begin{aligned}R_{WF}&=\\frac{\\sigma\\left(z_{ij}-\\mu_{i},y\\mid\\mathcal{R}_{m}\\right)}{\\sigma\\left(z_{ij}-\\mu_{i}\\right)}\\overline{\\iota}_{x_{m}}+\\frac{\\sigma\\left(z_{ij}-\\mu_{i},y\\mid\\mathcal{R}_{f}\\right)}{\\sigma\\left(z_{ij}-\\mu_{i}\\right)}\\overline{\\iota}_{x_{f}}\\\\&=\\frac{1-r}{\\sqrt{1-t}}\\sigma_{A}h\\left(\\frac{\\overline{\\iota}_{x_{m}}+\\overline{\\iota}_{x_{f}}}{2}\\right)\\end{aligned} $$ (21.20)",
       "symbols_used": [
         "R_{WF}",
-        "\\mathcal{R}",
+        "\\mathcal{R}_{f}",
+        "\\mathcal{R}_{m}",
         "\\mu_{i}",
         "\\overline{\\iota}",
         "\\sigma_{A}",
-        "f",
         "h",
-        "m",
         "r",
         "t",
         "x_{f}",
@@ -1070,7 +1065,6 @@
         "a",
         "b",
         "c",
-        "f",
         "h",
         "i",
         "l",
@@ -1105,12 +1099,10 @@
         "a",
         "b",
         "c",
-        "f",
         "h",
         "i",
         "l",
         "r",
-        "s",
         "u",
         "x_{f}",
         "x_{m}"
@@ -1131,7 +1123,7 @@
       "depth": 3,
       "context_text": "ithin-family heritability, $ h_{w}^{2} $, is the same under both FD and WF within-family selection because $$ \\frac{1-r_{n}}{1-t_{n}}=\\frac{(1-1/n)(1-r)}{(1-1/n)(1-t)}=\\frac{(1-r)}{(1-t)} $$ yielding $$ h_{w}^{2}=\\frac{2\\sigma(z_{ij}-\\overline{z}_{i},y\\mid\\mathcal{R}_{1})}{\\sigma^{2}(z_{ij}-\\overline{z}_{i})}=\\frac{(1-r_{n})\\sigma_{A}^{2}}{(1-t_{n})\\sigma_{z}^{2}}=\\frac{(1-r)}{(1-t)}h^{2} $$ (21.23)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{i}",
         "\\sigma^{2}(z_{ij}-\\overline{z}_{i})",
         "\\sigma_{A}^{2}",
@@ -1161,10 +1153,11 @@
       "symbols_used": [
         "R_{x}",
         "S_{x}",
-        "\\widehat{h}_{r,x}^{2}",
-        "r"
+        "\\widehat{h}_{r,x}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\widehat{h}_{r,x}^{2}"
+      ]
     },
     {
       "id": "formula_21.24b",
@@ -1184,8 +1177,7 @@
         "\\sigma^{2}(R_{wf})",
         "\\sigma^{2}(\\frac{R_{wf}}{S_{wf}})",
         "\\sigma^{2}(\\widehat{h}_{r,wf}^{2})",
-        "\\widehat{h}_{r,wf}^{2}",
-        "r"
+        "\\widehat{h}_{r,wf}^{2}"
       ],
       "symbols_defined": []
     },
@@ -1204,7 +1196,6 @@
         "\\gamma",
         "\\widehat{h}_{r,b}^{2}",
         "\\widehat{h}_{r}^{2}",
-        "b",
         "t_{n}"
       ],
       "symbols_defined": [
@@ -1225,10 +1216,8 @@
       "symbols_used": [
         "\\widehat{h}_{r,wf}^{2}",
         "\\widehat{h}_{r}^{2}",
-        "f",
         "r",
-        "t",
-        "w"
+        "t"
       ],
       "symbols_defined": [
         "\\widehat{h}_{r}^{2}"
@@ -1310,12 +1299,11 @@
       "depth": 0,
       "context_text": "s expression assumed that $ \\Delta_{xy} = 0 $, meaning that terms involving dominance are not included. Using the values of $ \\Theta_{xy} $ from [[SEE_TABLE:21.2]], the parent-offspring covariance is $$ \\sigma(\\mathcal{R}_{1},y)=\\frac{\\sigma_{A}^{2}}{2}+\\frac{\\sigma_{A A}^{2}}{4}+\\frac{\\sigma_{A A A}^{2}}{8}+\\cdots=\\sum_{u=1}\\left(\\frac{1}{2^{u}}\\right)\\sigma_{A^{u}}^{2} $$ (21.27a)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\sigma_{AAA}^{2}",
         "\\sigma_{AA}^{2}",
         "\\sigma_{A^{u}}^{2}",
         "\\sigma_{A}^{2}",
-        "u",
         "y"
       ],
       "symbols_defined": []
@@ -1332,12 +1320,11 @@
       "depth": 1,
       "context_text": "Substituting Equation 21.27a and 21.27b into Equation 21.6a yields a covariance for family selection of $$ \\begin{align*}\\sigma(\\overline{z},y\\mid\\mathcal{R}_{1})&=\\frac{1}{n}\\sum_{u=1}\\left(\\frac{1}{2^{u}}\\right)\\sigma_{A^{u}}^{2}+\\left(1-\\frac{1}{n}\\right)\\sum_{u=1}\\left(\\frac{r}{2}\\right)^{u}\\sigma_{A^{u}}^{2}\\\\&=\\sum_{u=1}\\left(\\frac{1}{2^{u}}\\right)r_{n}^{u}\\sigma_{A^{u}}^{2}\\end{align*} $$ (21.28) where $ r_n^u = r^u + (1 - r^u)/n $. For a large family size, the coefficient for $ u $-fold additive epistasis approaches $ r^u/2^u $, which is the value under sib selection. Taking $ r = 1/2 $ retu",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}",
         "\\sigma_{A^{u}}^{2}",
         "n",
         "r_{n}^{u}",
-        "u",
         "y"
       ],
       "symbols_defined": []
@@ -1354,7 +1341,7 @@
       "depth": 2,
       "context_text": "ection. Taking $ r = 1/2 $ returns the coefficients for parental and $ S_1 $ seed selection. Applying Equation 21.28, the single-parent covariance for half-sib family selection ( $ r = 1/4 $) becomes $$ \\sigma(\\overline{z}_{H S},y\\left|\\mathcal{R}_{1}\\right.)=\\left(1+\\frac{3}{n}\\right)\\frac{\\sigma_{A}^{2}}{8}+\\left(1+\\frac{15}{n}\\right)\\frac{\\sigma_{A A}^{2}}{64}+\\left(1+\\frac{63}{n}\\right)\\frac{\\sigma_{A A A}^{2}}{512}+\\cdots $$ (21.29a)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{HS}",
         "\\sigma_{AAA}^{2}",
         "\\sigma_{AA}^{2}",
@@ -1376,7 +1363,7 @@
       "depth": 0,
       "context_text": "Likewise, the single-parent covariance for full-sib family selection $ (r = 1/2) $ is $$ \\sigma(\\overline{z}_{FS},y\\mid\\mathcal{R}_{1})=\\left(1+\\frac{1}{n}\\right)\\frac{\\sigma_{A}^{2}}{4}+\\left(1+\\frac{3}{n}\\right)\\frac{\\sigma_{AA}^{2}}{16}+\\left(1+\\frac{7}{n}\\right)\\frac{\\sigma_{AAA}^{2}}{64}+\\cdots $$ (21.29b)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{FS}",
         "\\sigma_{AAA}^{2}",
         "\\sigma_{AA}^{2}",
@@ -1398,13 +1385,12 @@
       "depth": 0,
       "context_text": "The covariance for within-family deviations (again considering the contribution through a single parent of y) becomes $$ \\begin{align*}\\sigma(z_{ij}-\\overline{z}_{i},y\\mid\\mathcal{R}_{1})&=\\sigma(\\mathcal{R}_{1},y)-\\sigma(\\overline{z}_{i},y\\mid\\mathcal{R}_{1})\\\\&=\\sum_{u=1}\\left(\\frac{1}{2}\\right)^{u}\\left(1-r_{n}^{u}\\right)\\sigma_{A^{u}}^{2}\\\\&=\\left(1-\\frac{1}{n}\\right)\\sum_{u=1}\\left(\\frac{1}{2}\\right)^{u}(1-r^{u})\\sigma_{A^{u}}^{2}\\end{align*} $$ (21.30) where we have used the identity $ (1-r_n)=(1-1/n)(1-r) $. Ignoring the common $ (1-1/n) $ factor found in all terms, for half-sibs we have $$ \\sigma(z_{i j}-\\overline{{z}}_{H S},y\\mid\\mathcal{R}_{1})",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{i}",
         "\\sigma_{A^{u}}^{2}",
         "n",
         "r^{u}",
         "r_{n}^{u}",
-        "u",
         "y",
         "z_{ij}"
       ],
@@ -1422,7 +1408,7 @@
       "depth": 0,
       "context_text": "right)^{u}(1-r^{u})\\sigma_{A^{u}}^{2}\\end{align*} $$ (21.30) where we have used the identity $ (1-r_n)=(1-1/n)(1-r) $. Ignoring the common $ (1-1/n) $ factor found in all terms, for half-sibs we have $$ \\sigma(z_{i j}-\\overline{{z}}_{H S},y\\mid\\mathcal{R}_{1})=\\left(\\frac{3}{8}\\right)\\sigma_{A}^{2}+\\left(\\frac{15}{64}\\right)\\sigma_{A A}^{2}+\\left(\\frac{63}{512}\\right)\\sigma_{A A A}^{2}+\\cdots $$ (21.31a) while for full-sibs $$ \\sigma(z_{i j}-\\overline{{z}}_{F S},y\\left|\\mathcal{R}_{1}\\right.)=\\left(\\frac{1}{4}\\right)\\sigma_{A}^{2}+\\left(\\frac{3}{16}\\right)\\sigma_{A A}^{2}+\\left(\\frac{7}{64}\\right)\\si",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{HS}",
         "\\sigma_{AAA}^{2}",
         "\\sigma_{AA}^{2}",
@@ -1444,7 +1430,7 @@
       "depth": 0,
       "context_text": "{z}}_{H S},y\\mid\\mathcal{R}_{1})=\\left(\\frac{3}{8}\\right)\\sigma_{A}^{2}+\\left(\\frac{15}{64}\\right)\\sigma_{A A}^{2}+\\left(\\frac{63}{512}\\right)\\sigma_{A A A}^{2}+\\cdots $$ (21.31a) while for full-sibs $$ \\sigma(z_{i j}-\\overline{{z}}_{F S},y\\left|\\mathcal{R}_{1}\\right.)=\\left(\\frac{1}{4}\\right)\\sigma_{A}^{2}+\\left(\\frac{3}{16}\\right)\\sigma_{A A}^{2}+\\left(\\frac{7}{64}\\right)\\sigma_{A A A}^{2}+\\cdots $$ (21.31b)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{FS}",
         "\\sigma_{AAA}^{2}",
         "\\sigma_{AA}^{2}",
@@ -1566,7 +1552,7 @@
       "depth": 0,
       "context_text": "selection again has two terms: a parent-offspring contribution 1/n (from the measured sib serving as a parent, R, of y), and the covariance between x and y when R is an unmeasured sib of x, yielding $$ \\begin{align*}\\sigma(\\overline{z},y\\mid\\mathcal{R}_{1})&=\\frac{1}{n}\\sigma(y\\mid\\mathcal{R}_{1})+\\left(1-\\frac{1}{n}\\right)\\sigma(x,y\\mid\\mathcal{R}_{1})\\\\&=\\frac{1}{n}\\left(\\frac{1}{2}\\sigma_{A}^{2}+\\frac{1}{6}\\sigma_{D}^{2}\\right)+\\left(1-\\frac{1}{n}\\right)\\sigma(x,y\\mid\\mathcal{R}_{1})\\end{align*} $$ (21.33a)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}",
         "\\sigma_{A}^{2}",
         "\\sigma_{D}^{2}",
@@ -1588,7 +1574,7 @@
       "depth": 0,
       "context_text": "Using the results from Example 21.7, when x and R are half-sibs, we have $$ \\begin{aligned}\\sigma(\\overline{z},y\\mid\\mathcal{R}_{1})&=\\frac{1}{n}\\left(\\frac{1}{2}\\sigma_{A}^{2}+\\frac{1}{6}\\sigma_{D}^{2}\\right)+\\left(1-\\frac{1}{n}\\right)\\left(\\frac{1}{8}\\sigma_{A}^{2}+\\frac{1}{216}\\sigma_{D}^{2}\\right)\\\\&=\\frac{1}{8}\\sigma_{A}^{2}\\left(1+\\frac{3}{n}\\right)+\\frac{1}{216}\\sigma_{D}^{2}\\left(1+\\frac{35}{n}\\right)\\end{aligned} $$ (21.33b)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}",
         "\\sigma_{A}^{2}(1+\\frac{3}{n})",
         "\\sigma_{D}^{2}(1+\\frac{35}{n})",
@@ -1609,7 +1595,7 @@
       "depth": 0,
       "context_text": "Turning to full-sibs, $$ \\begin{aligned}\\sigma(\\overline{z},y\\mid\\mathcal{R}_{1})&=\\frac{1}{n}\\left(\\frac{1}{2}\\sigma_{A}^{2}+\\frac{1}{6}\\sigma_{D}^{2}\\right)+\\left(1-\\frac{1}{n}\\right)\\left(\\frac{1}{4}\\sigma_{A}^{2}+\\frac{1}{27}\\sigma_{D}^{2}\\right)\\\\&=\\frac{1}{4}\\sigma_{A}^{2}\\left(1+\\frac{1}{n}\\right)+\\frac{1}{27}\\sigma_{D}^{2}\\left(1+\\frac{7}{n}\\right)\\end{aligned} $$ (21.33c)",
       "symbols_used": [
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}",
         "\\sigma_{A}^{2}(1+\\frac{1}{n})",
         "\\sigma_{D}^{2}(1+\\frac{7}{n})",
@@ -1843,12 +1829,11 @@
       "depth": 4,
       "context_text": "In the absence of epistasis, Equation 21.11a yields $$ t=r h^{2}+c^{2},\\quad\\mathrm{w i t h}\\quad c^{2}\\sigma_{z}^{2}=\\left\\{\\begin{aligned}&\\sigma_{E c(H S)}^{2}\\quad&\\mathrm{h a l f-s i b s}\\\\ &\\frac{1}{4}\\sigma_{D}^{2}+\\sigma_{E c(F S)}^{2}\\quad&\\mathrm{f u l l-s i b s}\\end{aligned}\\right. $$ (21.36b) where $ c^2 $ scales the residual among-family variance (upon removal of any shared additive variance). Figures 21.4 and 21.5 plot the relative accuracies and responses under among-family (family sel",
       "symbols_used": [
-        "F",
-        "H",
-        "S",
         "\\mathrm{a}",
         "\\mathrm{b}",
+        "\\mathrm{full-sibs}",
         "\\mathrm{f}",
+        "\\mathrm{half-sibs}",
         "\\mathrm{h}",
         "\\mathrm{i}",
         "\\mathrm{l}",
@@ -1992,8 +1977,7 @@
         "h_{w}^{2}",
         "n",
         "r",
-        "t",
-        "w"
+        "t"
       ],
       "symbols_defined": []
     },
@@ -2013,7 +1997,6 @@
         "e",
         "h^{2}",
         "h_{b}^{2}",
-        "n",
         "t_{n}",
         "w"
       ],
@@ -2175,9 +2158,7 @@
       "depth": 4,
       "context_text": "$ year-location combinations is replicated as $ n_p $ plots of $ n_s $ sigs each, for a total of $ N = n_\\ell n_y n_p n_s $ sigs per family. Again, Equation 21.41b holds, with a residual variance of $$ \\begin{align*}\\sigma^{2}(\\epsilon)&=\\frac{\\sigma_{GF\\times L}^{2}}{n_\\ell}+\\frac{\\sigma_{GF\\times Y}^{2}}{n_{y}}+\\frac{\\sigma_{GF\\times L\\times Y}^{2}}{n_\\ell n_{y}}+\\frac{\\sigma_{E_{p}}^{2}}{n_\\ell n_{y} n_{p}}+\\frac{\\sigma_{Gw}^{2}+\\sigma_{E_{s}}^{2}}{n_\\ell n_{y} n_{p} n_{s}}\\\\&=\\left(\\frac{1}{N}\\right)\\left[\\sigma_{Gw}^{2}+\\sigma_{E_{s}}^{2}+n_{s}\\sigma_{E_{p}}^{2}+n_{p} n_{s}\\left(n_{y}\\sigma_{GF\\times L}^{2}+n_\\ell\\sigma_{GF\\times Y}^{2}+\\sigma_{GF\\times L\\times Y}^{2}\\right)\\right]\\end{align*} $$ (21.42b) where $ \\sigma_{GF\\times L}^{2} $, $ \\sigma_{GF\\times Y}^{2} $, and $ \\sigma_{GF\\times L\\times Y}^{2} $ are the family by environment (year, location, and year-location) interactions (Lonnquist 1964;",
       "symbols_used": [
-        "L",
         "N",
-        "Y",
         "\\epsilon",
         "\\sigma^{2}(\\epsilon)",
         "\\sigma_{E_{p}}^{2}",
@@ -2203,12 +2184,10 @@
       "subsection": "Among-family Variance Under Replication",
       "position": 88,
       "source_position": 107,
-      "depth": 0,
+      "depth": 1,
       "context_text": "plication. Suppose (as before) that there are $ n_{f} $ females per male, but now that each full-sib family is replicated as $ n_{s} $ sibs over $ n_{e} $ environments. The resulting variance becomes $$ \\sigma^{2}\\big(\\overline{z}\\big)=\\sigma_{G F(H S)}^{2}+\\frac{\\sigma_{G(f|m)}^{2}}{n_{f}}+\\frac{\\sigma_{G F(H S)\\times E}^{2}}{n_{e}}+\\frac{\\sigma_{G(f|m)\\times E}^{2}}{n_{f}n_{e}}+\\frac{\\sigma_{G w(F S)}^{2}+\\sigma_{E_{s}}^{2}}{N} $$ (21.43a) where $ N = n_f n_e n_s $ is the total number of half-sibs per male (Robertson et al. 1955; Webel and Lonnquist 1967; da Silva and Lonnquist 1968). Assuming no epistasis or genotype by environment in",
       "symbols_used": [
-        "H",
         "N",
-        "S",
         "\\overline{z}",
         "\\sigma^{2}",
         "\\sigma_{E_{s}}^{2}",
@@ -2259,13 +2238,11 @@
       "depth": 8,
       "context_text": "$ rows of $ n_s $ sibs, replicated over $ n_e $ distinct environments. From Equation 21.15c, the expected response under ear-to-row selection, when choosing the top K of M families ( $ p = K/M $), is $$ R_{E R}=\\bar{\\imath}_{(p M,M)}\\frac{\\left(1+3/n\\right)\\left(\\sigma_{A}^{2}/8\\right)}{\\sigma\\left(\\overline{{z}}_{H S}\\right)}\\simeq\\bar{\\imath}_{(p M,M)}\\frac{\\sigma_{A}^{2}/8}{\\sigma\\left(\\overline{{z}}_{H S}\\right)} $$ (21.44) where $ \\sigma^{2}(\\overline{z}_{HS}) $ is calculated by Equation 21.42a. For large values of $ n $ (in the absence of epistasis), $$ R_{ER}=\\bar{\\imath}_{(pM,M)}\\frac{\\sigma_{A}^{2}/8}{\\sqrt{\\frac{\\",
       "symbols_used": [
-        "M",
         "R_{ER}",
         "\\bar{\\imath}_{(pM,M)}",
         "\\overline{z}_{HS}",
         "\\sigma_{A}^{2}",
-        "n",
-        "p"
+        "n"
       ],
       "symbols_defined": [
         "R_{ER}"
@@ -2317,7 +2294,9 @@
         "n_{s}",
         "q"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{ER(w)}"
+      ]
     },
     {
       "id": "formula_21.47",
@@ -2337,10 +2316,11 @@
         "\\sigma_{D}^{2}",
         "\\sigma_{E_{s}}^{2}",
         "n_{s}",
-        "q",
-        "w"
+        "q"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{ER(w)}"
+      ]
     },
     {
       "id": "formula_21.48a",
@@ -2361,11 +2341,12 @@
         "\\overline{z}_{HS}",
         "\\sigma_{A}^{2}",
         "\\sigma_{w(HS)}",
-        "m",
         "n_{s}",
         "q"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{ER(m)}"
+      ]
     },
     {
       "id": "formula_21.48b",
@@ -2376,7 +2357,7 @@
       "subsection": "Modified Ear-to-Row Selection",
       "position": 95,
       "source_position": 114,
-      "depth": 0,
+      "depth": 6,
       "context_text": "($n_s$ is large) and a roughly equal selection within and among rows ($\\bar{\\iota}_{(pM,M)} \\simeq \\bar{\\iota}_{(qn_s,n_s)} = \\bar{\\iota}$), the expected response to modified ear-to-row selection is $$ R_{E R(m)}=\\frac{\\bar{\\imath}\\sigma_{A}^{2}/8}{\\sqrt{\\frac{\\sigma_{A}^{2}}{2}+\\frac{\\sigma_{F\\times E}^{2}}{n_{e}}+\\frac{\\sigma_{E_{p}}^{2}}{n_{e}n_{p}}+\\frac{\\sigma_{E_{s}}^{2}}{N}}}+\\frac{\\bar{\\imath}(3/8)\\sigma_{A}^{2}}{\\sqrt{\\frac{3\\sigma_{A}^{2}}{4}+\\sigma_{D}^{2}+\\sigma_{E_{s}}^{2}}} $$ (21.48b)",
       "symbols_used": [
         "N",
@@ -2390,7 +2371,9 @@
         "n_{e}",
         "n_{p}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{ER(m)}"
+      ]
     },
     {
       "id": "formula_21.49",
@@ -2409,11 +2392,12 @@
         "\\overline{z}_{HS}",
         "\\sigma_{A}^{2}",
         "\\sigma_{W(HS)}",
-        "m",
         "n_{s}",
         "q"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "R_{ER(m)}"
+      ]
     },
     {
       "id": "formula_21.50a",
@@ -2495,7 +2479,7 @@
         "S_{I_{f}}",
         "S_{I_{m}}",
         "\\bar{\\imath}_{I}",
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\rho",
         "\\sigma_{I}^{2}",
         "\\sigma_{z}",
@@ -2518,7 +2502,7 @@
       "context_text": "value, $ I $, of a parent and the phenotype of its offspring, $ y $. The variances and covariances required for Equation 21.51 are obtained as follows. Using the covariances summarized in Table 21.3, $$ \\begin{aligned}\\sigma(I,y\\mid\\mathcal{R}_{1})&=b_{1}\\sigma(z_{ij}-\\overline{z}_{i},y\\mid\\mathcal{R}_{1}=x_{ij})+b_{2}\\sigma(\\overline{z}_{i},y\\mid\\mathcal{R}_{1}=x_{ij})\\\\&=b_{1}\\left(1-r_{n}\\right)(\\sigma_{A}^{2}/2)+b_{2}r_{n}(\\sigma_{A}^{2}/2)\\\\&=\\left[b_{1}+r_{n}(b_{2}-b_{1})\\right](\\sigma_{A}^{2}/2)\\\\ \\end{aligned} $$ (21.52a)",
       "symbols_used": [
         "I",
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\overline{z}_{i}",
         "\\sigma_{A}^{2}",
         "b_{1}",
@@ -2572,7 +2556,7 @@
       "context_text": "The resulting heritability of the index becomes $$ h_{I}^{2}=\\frac{2\\sigma(I,y\\mid\\mathcal{R}_{1})}{\\sigma^{2}(I)}=h^{2}\\left[\\frac{b_{1}+r_{n}(b_{2}-b_{1})}{b_{1}^{2}+t_{n}(b_{2}^{2}-b_{1}^{2})}\\right] $$ (21.53a)",
       "symbols_used": [
         "I",
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\sigma^{2}(I)",
         "b_{1}",
         "b_{1}^{2}",
@@ -2602,7 +2586,7 @@
       "symbols_used": [
         "A",
         "I",
-        "\\mathcal{R}",
+        "\\mathcal{R}_{1}",
         "\\rho",
         "b_{1}",
         "b_{1}^{2}",
@@ -2784,7 +2768,6 @@
       "depth": 0,
       "context_text": "Substituting into Burrow's correction gives an expected selection intensity adjusted for correlations of approximately $$ \\bar{\\imath}_{(K,M)}(t)=\\bar{\\imath}_{p}-\\frac{1-p}{2\\bar{\\imath}_{p}p[M(1-t)+m t+1]} $$ (21.57b)",
       "symbols_used": [
-        "K",
         "M",
         "\\bar{\\imath}_{(K,M)}",
         "\\bar{\\imath}_{p}",
@@ -2793,8 +2776,6 @@
         "t"
       ],
       "symbols_defined": [
-        "K",
-        "M",
         "\\bar{\\imath}_{(K,M)}"
       ]
     },
@@ -2833,7 +2814,9 @@
       "symbols_used": [
         "\\mathrm{a}",
         "\\mathrm{b}",
+        "\\mathrm{full-sibs}",
         "\\mathrm{f}",
+        "\\mathrm{half-sibs}",
         "\\mathrm{h}",
         "\\mathrm{i}",
         "\\mathrm{l}",
@@ -3641,6 +3624,23 @@
           "canonical_sense_id": "chapter21::among-family-selection::R_pt",
           "edge_weight": 1.0,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_21.12b",
+          "via_symbol": "\\sigma_{G(f|m)}^{2}",
+          "relation": "defines_symbol",
+          "reason": "\\sigma_{G(f|m)}^{2} defined by nearest upstream formula in chapter21",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\sigma_G(f|m)^2",
+          "symbol_role": "symbol",
+          "sense_id": "formula_21.12b::\\sigma_{G(f|m)}^{2}",
+          "canonical_sense_id": "chapter21::variance-of-the-selection-unit-sigma-x-2::\\sigma_G(f|m)^2",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -4038,14 +4038,14 @@
         {
           "type": "variable_definition",
           "target_id": null,
-          "via_symbol": "\\mathcal{R}",
+          "via_symbol": "\\mathcal{R}_{1}",
           "relation": "text_definition",
-          "reason": "\\mathcal{R} is explained in nearby text",
+          "reason": "\\mathcal{R}_{1} is explained in nearby text",
           "confidence": 0.55,
           "cross_chapter": false,
           "edge_status": "accepted",
           "edge_evidence": "text_definition",
-          "canonical_symbol": "\\mathcal{R}",
+          "canonical_symbol": "\\mathcal{R}_1",
           "symbol_role": "symbol",
           "sense_id": null,
           "canonical_sense_id": null,
@@ -4859,6 +4859,23 @@
           "source_chunk_id": "chapter21_033"
         },
         {
+          "type": "formula",
+          "target_id": "formula_21.12b",
+          "via_symbol": "\\sigma_{G(f|m)}^{2}",
+          "relation": "defines_symbol",
+          "reason": "\\sigma_{G(f|m)}^{2} defined by nearest upstream formula in chapter21",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\sigma_G(f|m)^2",
+          "symbol_role": "symbol",
+          "sense_id": "formula_21.12b::\\sigma_{G(f|m)}^{2}",
+          "canonical_sense_id": "chapter21::variance-of-the-selection-unit-sigma-x-2::\\sigma_G(f|m)^2",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
           "type": "variable_definition",
           "target_id": null,
           "via_symbol": "n_{e}",
@@ -4998,6 +5015,23 @@
       "prerequisites": [
         {
           "type": "formula",
+          "target_id": "formula_21.47",
+          "via_symbol": "R_{ER(w)}",
+          "relation": "defines_symbol",
+          "reason": "R_{ER(w)} defined by nearest upstream formula in chapter21",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "R_ER(w)",
+          "symbol_role": "symbol",
+          "sense_id": "formula_21.47::R_{ER(w)}",
+          "canonical_sense_id": "chapter21::modified-ear-to-row-selection::R_ER(w)",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
           "target_id": "formula_21.45",
           "via_symbol": "R_{ER}",
           "relation": "defines_symbol",
@@ -5017,7 +5051,25 @@
     },
     {
       "dependent_id": "formula_21.48b",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_21.48a",
+          "via_symbol": "R_{ER(m)}",
+          "relation": "defines_symbol",
+          "reason": "R_{ER(m)} defined by nearest upstream formula in chapter21; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "R_ER(m)",
+          "symbol_role": "symbol",
+          "sense_id": "formula_21.48a::R_{ER(m)}",
+          "canonical_sense_id": "chapter21::modified-ear-to-row-selection::R_ER(m)",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_21.49",
@@ -5600,6 +5652,12 @@
       "formula_21.4a::R_{y}",
       "formula_21.4b::R_{y}"
     ],
+    "h_{x,y}^{2}": [
+      "formula_21.2b::h_{x,y}^{2}"
+    ],
+    "canonical:h_x,y^2": [
+      "formula_21.2b::h_{x,y}^{2}"
+    ],
     "\\rho": [
       "formula_21.5::\\rho",
       "formula_21.53b::\\rho"
@@ -5682,6 +5740,12 @@
       "formula_21.26b::\\sigma_{Gw}^{2}",
       "formula_21.32c::\\sigma_{Gw}^{2}"
     ],
+    "\\sigma_{G(f|m)}^{2}": [
+      "formula_21.12b::\\sigma_{G(f|m)}^{2}"
+    ],
+    "canonical:\\sigma_G(f|m)^2": [
+      "formula_21.12b::\\sigma_{G(f|m)}^{2}"
+    ],
     "R_{b}": [
       "formula_21.13a::R_{b}",
       "formula_21.14a::R_{b}",
@@ -5742,6 +5806,12 @@
     "canonical:h_w^2": [
       "formula_21.23::h_{w}^{2}"
     ],
+    "\\widehat{h}_{r,x}^{2}": [
+      "formula_21.24a::\\widehat{h}_{r,x}^{2}"
+    ],
+    "canonical:\\hat{h}_r,x^2": [
+      "formula_21.24a::\\widehat{h}_{r,x}^{2}"
+    ],
     "\\widehat{h}_{r}^{2}": [
       "formula_21.25a::\\widehat{h}_{r}^{2}",
       "formula_21.25b::\\widehat{h}_{r}^{2}"
@@ -5796,6 +5866,24 @@
       "formula_21.44::R_{ER}",
       "formula_21.45::R_{ER}"
     ],
+    "R_{ER(w)}": [
+      "formula_21.46::R_{ER(w)}",
+      "formula_21.47::R_{ER(w)}"
+    ],
+    "canonical:R_ER(w)": [
+      "formula_21.46::R_{ER(w)}",
+      "formula_21.47::R_{ER(w)}"
+    ],
+    "R_{ER(m)}": [
+      "formula_21.48a::R_{ER(m)}",
+      "formula_21.48b::R_{ER(m)}",
+      "formula_21.49::R_{ER(m)}"
+    ],
+    "canonical:R_ER(m)": [
+      "formula_21.48a::R_{ER(m)}",
+      "formula_21.48b::R_{ER(m)}",
+      "formula_21.49::R_{ER(m)}"
+    ],
     "I_{ij}": [
       "formula_21.50a::I_{ij}",
       "formula_21.50b::I_{ij}"
@@ -5847,18 +5935,6 @@
     ],
     "canonical:M_e": [
       "formula_21.57a::M_{e}"
-    ],
-    "K": [
-      "formula_21.57b::K"
-    ],
-    "canonical:K": [
-      "formula_21.57b::K"
-    ],
-    "M": [
-      "formula_21.57b::M"
-    ],
-    "canonical:M": [
-      "formula_21.57b::M"
     ],
     "\\bar{\\imath}_{(K,M)}": [
       "formula_21.57b::\\bar{\\imath}_{(K,M)}"
@@ -5993,40 +6069,6 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter21::comparing-selection-intensities-finite-size-corrections::K",
-      "canonical_symbol": "K",
-      "symbol": "K",
-      "chapter_id": "chapter21",
-      "subsection": "Comparing Selection Intensities: Finite Size Corrections",
-      "representative_sense_id": "formula_21.57b::K",
-      "representative_formula_id": "formula_21.57b",
-      "member_sense_ids": [
-        "formula_21.57b::K"
-      ],
-      "member_formula_ids": [
-        "formula_21.57b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter21::comparing-selection-intensities-finite-size-corrections::M",
-      "canonical_symbol": "M",
-      "symbol": "M",
-      "chapter_id": "chapter21",
-      "subsection": "Comparing Selection Intensities: Finite Size Corrections",
-      "representative_sense_id": "formula_21.57b::M",
-      "representative_formula_id": "formula_21.57b",
-      "member_sense_ids": [
-        "formula_21.57b::M"
-      ],
-      "member_formula_ids": [
-        "formula_21.57b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter21::comparing-selection-intensities-finite-size-corrections::\\overline{\\imath}_(K,M)",
@@ -6213,6 +6255,63 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter21::modifications-of-the-breeder-s-equation-for-predicting-family-based-response::h_x,y^2",
+      "canonical_symbol": "h_x,y^2",
+      "symbol": "h_{x,y}^{2}",
+      "chapter_id": "chapter21",
+      "subsection": "Modifications of the Breeder's Equation for Predicting Family-based Response",
+      "representative_sense_id": "formula_21.2b::h_{x,y}^{2}",
+      "representative_formula_id": "formula_21.2b",
+      "member_sense_ids": [
+        "formula_21.2b::h_{x,y}^{2}"
+      ],
+      "member_formula_ids": [
+        "formula_21.2b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter21::modified-ear-to-row-selection::R_ER(m)",
+      "canonical_symbol": "R_ER(m)",
+      "symbol": "R_{ER(m)}",
+      "chapter_id": "chapter21",
+      "subsection": "Modified Ear-to-Row Selection",
+      "representative_sense_id": "formula_21.48a::R_{ER(m)}",
+      "representative_formula_id": "formula_21.48a",
+      "member_sense_ids": [
+        "formula_21.48a::R_{ER(m)}",
+        "formula_21.48b::R_{ER(m)}",
+        "formula_21.49::R_{ER(m)}"
+      ],
+      "member_formula_ids": [
+        "formula_21.48a",
+        "formula_21.48b",
+        "formula_21.49"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter21::modified-ear-to-row-selection::R_ER(w)",
+      "canonical_symbol": "R_ER(w)",
+      "symbol": "R_{ER(w)}",
+      "chapter_id": "chapter21",
+      "subsection": "Modified Ear-to-Row Selection",
+      "representative_sense_id": "formula_21.46::R_{ER(w)}",
+      "representative_formula_id": "formula_21.46",
+      "member_sense_ids": [
+        "formula_21.46::R_{ER(w)}",
+        "formula_21.47::R_{ER(w)}"
+      ],
+      "member_formula_ids": [
+        "formula_21.46",
+        "formula_21.47"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
+    },
+    {
       "canonical_sense_id": "chapter21::overview-of-among-and-within-family-response::R_FD",
       "canonical_symbol": "R_FD",
       "symbol": "R_{FD}",
@@ -6242,6 +6341,23 @@
       ],
       "member_formula_ids": [
         "formula_21.13a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter21::realized-heritabilities::\\hat{h}_r,x^2",
+      "canonical_symbol": "\\hat{h}_r,x^2",
+      "symbol": "\\widehat{h}_{r,x}^{2}",
+      "chapter_id": "chapter21",
+      "subsection": "Realized Heritabilities",
+      "representative_sense_id": "formula_21.24a::\\widehat{h}_{r,x}^{2}",
+      "representative_formula_id": "formula_21.24a",
+      "member_sense_ids": [
+        "formula_21.24a::\\widehat{h}_{r,x}^{2}"
+      ],
+      "member_formula_ids": [
+        "formula_21.24a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -6528,6 +6644,23 @@
       "confidence": 0.9
     },
     {
+      "canonical_sense_id": "chapter21::variance-of-the-selection-unit-sigma-x-2::\\sigma_G(f|m)^2",
+      "canonical_symbol": "\\sigma_G(f|m)^2",
+      "symbol": "\\sigma_{G(f|m)}^{2}",
+      "chapter_id": "chapter21",
+      "subsection": "Variance of the Selection Unit, $ \\sigma_{x}^{2} $",
+      "representative_sense_id": "formula_21.12b::\\sigma_{G(f|m)}^{2}",
+      "representative_formula_id": "formula_21.12b",
+      "member_sense_ids": [
+        "formula_21.12b::\\sigma_{G(f|m)}^{2}"
+      ],
+      "member_formula_ids": [
+        "formula_21.12b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter21::variance-of-the-selection-unit-sigma-x-2::\\sigma_GF^2",
       "canonical_symbol": "\\sigma_GF^2",
       "symbol": "\\sigma_{GF}^{2}",
@@ -6682,6 +6815,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6716,6 +6853,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6750,6 +6891,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6784,6 +6929,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6818,6 +6967,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6852,6 +7005,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6886,6 +7043,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6920,6 +7081,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6954,6 +7119,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -6988,6 +7157,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.40",
@@ -7006,6 +7179,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -7040,6 +7217,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.40",
@@ -7058,6 +7239,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -7092,6 +7277,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.40",
@@ -7110,6 +7299,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -7144,6 +7337,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.40",
@@ -7162,6 +7359,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -7196,6 +7397,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.40",
@@ -7214,6 +7419,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -7248,6 +7457,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.40",
@@ -7266,6 +7479,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.32a",
@@ -7295,11 +7512,37 @@
     },
     {
       "dependent_id": "formula_21.57b",
+      "symbol": "M",
+      "family_key": "M",
+      "reason": "family-only symbol match; requires semantic review before entering the main graph",
+      "edge_status": "ambiguous",
+      "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
+      "candidates": [
+        {
+          "target_id": "formula_21.57a",
+          "chapter_id": "chapter21",
+          "via_symbol": "M_{e}",
+          "family_key": "M",
+          "match_type": "family_candidate",
+          "confidence": 0.45
+        }
+      ]
+    },
+    {
+      "dependent_id": "formula_21.57b",
       "symbol": "\\bar{\\imath}_{p}",
       "family_key": "\\imath",
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_21.40",

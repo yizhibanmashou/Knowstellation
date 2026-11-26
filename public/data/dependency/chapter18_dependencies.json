@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter18",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_18.1a",
@@ -329,9 +329,7 @@
         "\\mathbf{R}",
         "\\mathbf{S}",
         "\\mathbf{S}^{T}",
-        "\\mathrm{L}",
-        "\\mathrm{O}",
-        "\\mathrm{S}",
+        "\\mathrm{OLS}",
         "\\widehat{b}_{C}",
         "i"
       ],
@@ -356,9 +354,7 @@
         "\\mathbf{S}^{T}",
         "\\mathbf{V}",
         "\\mathbf{V}^{-1}",
-        "\\mathrm{G}",
-        "\\mathrm{L}",
-        "\\mathrm{S}",
+        "\\mathrm{GLS}",
         "\\widehat{b}_{C}"
       ],
       "symbols_defined": [
@@ -426,7 +422,7 @@
       "subsection": "Standard Errors of Realized Heritability Estimates",
       "position": 18,
       "source_position": 23,
-      "depth": 5,
+      "depth": 4,
       "context_text": "ed heritability estimators. Consider first the realized heritability estimated from the unweighted (OLS) regression (Equation 18.14). Recalling LW Equation 8.33b for the variance for an OLS estimator $$ \\mathrm{Var}\\left[\\widehat{b}_{C}(\\mathrm{OLS})\\right]=\\sigma_{e}^{2}\\left(\\mathbf{X}^{T}\\mathbf{X}\\right)^{-1}=\\sigma_{e}^{2}\\left(\\mathbf{S}^{T}\\mathbf{S}\\right)^{-1}=\\sigma_{e}^{2}\\bigg/\\sum_{i=1}^{T}S_{C}^{2}(i) $$ (18.16a)",
       "symbols_used": [
         "S_{C}^{2}",
@@ -434,12 +430,7 @@
         "\\mathbf{S}^{T}",
         "\\mathbf{X}",
         "\\mathbf{X}^{T}",
-        "\\mathrm{L}",
-        "\\mathrm{O}",
-        "\\mathrm{S}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
+        "\\mathrm{OLS}",
         "\\sigma_{e}^{2}(\\mathbf{S}^{T}\\mathbf{S})",
         "\\sigma_{e}^{2}(\\mathbf{X}^{T}\\mathbf{X})",
         "\\widehat{b}_{C}",
@@ -487,12 +478,7 @@
         "\\mathbf{S}^{T}",
         "\\mathbf{V}",
         "\\mathbf{V}^{-1}",
-        "\\mathrm{G}",
-        "\\mathrm{L}",
-        "\\mathrm{S}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
+        "\\mathrm{GLS}",
         "\\widehat{b}_{C}"
       ],
       "symbols_defined": []
@@ -514,18 +500,11 @@
         "R_{C}",
         "S_{C}^{2}",
         "T",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\sigma_{z}^{2}",
         "\\widehat{b}_{T}",
         "\\widehat{h}_{r}^{2}"
       ],
-      "symbols_defined": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_18.19",
@@ -543,18 +522,11 @@
         "N",
         "T",
         "T^{2}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\overline{\\imath}",
         "\\overline{\\imath}^{2}",
         "\\widehat{h}_{r}^{2}"
       ],
-      "symbols_defined": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_18.20",
@@ -565,16 +537,13 @@
       "subsection": "Power: Estimation of $ h^{2} $ from Relatives or Selection Response?",
       "position": 23,
       "source_position": 31,
-      "depth": 2,
+      "depth": 1,
       "context_text": "This gives a ratio of sampling variances for the two estimators of $$ \\frac{\\mathrm{Var}(h_{mp}^{2})}{\\mathrm{Var}(\\widehat{h}_{r}^{2})}\\simeq\\frac{(2-h^{4})/N_{mp}}{h^{2}/(TN\\bar{\\imath}^{2})}=\\left(\\frac{TN}{N_{mp}}\\right)\\left[\\bar{\\imath}^{2}\\left(\\frac{2-h^{4}}{h^{2}}\\right)\\right] $$ (18.20)",
       "symbols_used": [
         "N_{mp}",
         "T",
         "\\bar{\\imath}",
         "\\bar{\\imath}^{2}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\widehat{h}_{r}^{2}",
         "h^{2}",
         "h^{4}",
@@ -622,11 +591,11 @@
         "\\overline{z}_{s,t}",
         "b_{s,t}",
         "e_{s,t}",
-        "g_{s,t}",
-        "s",
-        "t"
+        "g_{s,t}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\overline{z}_{s,t}"
+      ]
     },
     {
       "id": "formula_18.23b",
@@ -643,12 +612,12 @@
         "\\mu",
         "\\overline{z}_{c,t}",
         "b_{c,t}",
-        "c",
         "e_{c,t}",
-        "g_{c,t}",
-        "t"
+        "g_{c,t}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\overline{z}_{c,t}"
+      ]
     },
     {
       "id": "formula_18.24a",
@@ -665,11 +634,9 @@
         "S_{C}",
         "\\overline{z}_{c,t}",
         "\\overline{z}_{s,t}",
-        "c",
         "g_{c,t}",
         "g_{s,t}",
         "h^{2}",
-        "s",
         "t"
       ],
       "symbols_defined": []
@@ -691,9 +658,7 @@
         "\\overline{z}_{s,t}",
         "b_{c,t}",
         "b_{s,t}",
-        "c",
         "h^{2}",
-        "s",
         "t"
       ],
       "symbols_defined": []
@@ -707,14 +672,12 @@
       "subsection": "Basic Theory of Control Populations",
       "position": 29,
       "source_position": 45,
-      "depth": 0,
+      "depth": 1,
       "context_text": "d cumulative, $ R_{C}[t] $) responses and differentials are estimated by $$ R_{t}=\\left(\\overline{z}_{s,t}-\\overline{z}_{c,t}\\right)-\\left(\\overline{z}_{s,t-1}-\\overline{z}_{c,t-1}\\right) $$ (18.23a) $$ R_{C}(t)=\\overline{z}_{s,t}-\\overline{z}_{c,t} $$ (18.25b) $$ S_{t}=\\overline{z}_{s,t-1}^{*}-\\overline{z}_{s,t-1} $$ (18.25c) $$ S_{C}(t)=\\sum_{i=1}^{t}S_{i} $$ (18.25d) where $ \\overline{z}^{*} $ denotes the mean of the selected individuals. If selection di",
       "symbols_used": [
         "R_{C}",
         "\\overline{z}_{c,t}",
         "\\overline{z}_{s,t}",
-        "c",
-        "s",
         "t"
       ],
       "symbols_defined": [
@@ -735,8 +698,7 @@
       "symbols_used": [
         "S_{t}",
         "\\overline{z}_{s,t-1}",
-        "\\overline{z}_{s,t-1}^{*}",
-        "s"
+        "\\overline{z}_{s,t-1}^{*}"
       ],
       "symbols_defined": [
         "S_{t}"
@@ -778,11 +740,11 @@
         "\\overline{z}_{u,t}",
         "b_{u,t}",
         "e_{u,t}",
-        "g_{u,t}",
-        "t",
-        "u"
+        "g_{u,t}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\overline{z}_{u,t}"
+      ]
     },
     {
       "id": "formula_18.26b",
@@ -799,12 +761,12 @@
         "\\mu",
         "\\overline{z}_{d,t}",
         "b_{d,t}",
-        "d",
         "e_{d,t}",
-        "g_{d,t}",
-        "t"
+        "g_{d,t}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\overline{z}_{d,t}"
+      ]
     },
     {
       "id": "formula_18.27a",
@@ -822,9 +784,7 @@
         "\\overline{z}_{d,t-1}",
         "\\overline{z}_{d,t}",
         "\\overline{z}_{u,t-1}",
-        "\\overline{z}_{u,t}",
-        "d",
-        "u"
+        "\\overline{z}_{u,t}"
       ],
       "symbols_defined": [
         "R_{t}"
@@ -845,9 +805,7 @@
         "R_{C}",
         "\\overline{z}_{d,t}",
         "\\overline{z}_{u,t}",
-        "d",
-        "t",
-        "u"
+        "t"
       ],
       "symbols_defined": [
         "R_{C}"
@@ -869,9 +827,7 @@
         "\\overline{z}_{d,t-1}",
         "\\overline{z}_{d,t-1}^{*}",
         "\\overline{z}_{u,t-1}",
-        "\\overline{z}_{u,t-1}^{*}",
-        "d",
-        "u"
+        "\\overline{z}_{u,t-1}^{*}"
       ],
       "symbols_defined": [
         "S_{t}"
@@ -894,11 +850,8 @@
         "S_{C,u}",
         "S_{d,i}",
         "S_{u,i}",
-        "d",
         "h^{2}",
-        "i",
-        "t",
-        "u"
+        "t"
       ],
       "symbols_defined": [
         "R_{C}"
@@ -921,12 +874,10 @@
         "\\overline{z}_{c,t}",
         "\\overline{z}_{s,t}",
         "b_{t}",
-        "c",
         "e_{c,t}",
         "e_{s,t}",
         "g_{c,t}",
         "g_{s,t}",
-        "s",
         "t"
       ],
       "symbols_defined": [
@@ -948,14 +899,11 @@
         "R_{C}",
         "\\overline{z}_{sd,t}",
         "\\overline{z}_{su,t}",
-        "d",
         "e_{sd,t}",
         "e_{su,t}",
         "g_{sd,t}",
         "g_{su,t}",
-        "s",
-        "t",
-        "u"
+        "t"
       ],
       "symbols_defined": [
         "R_{C}"
@@ -1066,8 +1014,7 @@
         "N",
         "R_{C}",
         "\\bar{\\imath}",
-        "\\mathrm{C}",
-        "\\mathrm{V}",
+        "\\mathrm{CV}",
         "\\sigma_{z}",
         "h",
         "h^{2}",
@@ -1090,8 +1037,7 @@
         "N",
         "R_{C}",
         "\\bar{\\imath}",
-        "\\mathrm{C}",
-        "\\mathrm{V}",
+        "\\mathrm{CV}",
         "\\sigma_{d}",
         "\\sigma_{z}",
         "h",
@@ -1115,8 +1061,7 @@
         "N",
         "R_{C}",
         "\\bar{\\imath}",
-        "\\mathrm{C}",
-        "\\mathrm{V}",
+        "\\mathrm{CV}",
         "\\sigma_{z}",
         "h",
         "h^{2}",
@@ -1137,8 +1082,7 @@
       "context_text": "As Equation 18.31b illustrates, it is not entirely obvious which design is optimal. What in general can we say? The coefficient of variation (CV) of the selection response $$ \\mathrm{CV}\\left[R_{C}(t)\\right]=\\frac{\\sigma\\left[R_{C}(t)\\right]}{E\\left[R_{C}(t)\\right]} $$ (18.33) is especially useful in comparing efficiencies of different designs, as it is independent of $ \\sigma_{z}^{2} $. Further, it provides an appropriate measure of comparative efficiencies when the expec",
       "symbols_used": [
         "R_{C}",
-        "\\mathrm{C}",
-        "\\mathrm{V}",
+        "\\mathrm{CV}",
         "t"
       ],
       "symbols_defined": []
@@ -1152,15 +1096,13 @@
       "subsection": "Nicholas' Criterion",
       "position": 48,
       "source_position": 65,
-      "depth": 5,
+      "depth": 2,
       "context_text": "ection is normally distributed, with a mean of $ E[R_C(t)] $ and a variance of $ \\sigma^2[R_C(t)] $. Consider the probability that the observed response is at least $ \\beta $ of the expected response $$ \\begin{aligned}\\Pr\\left(R_{C}(t)>\\beta E[R_{C}(t)]\\right)&=\\Pr\\left(\\frac{R_{C}(t)-E[R_{C}(t)]}{\\sigma\\left[R_{C}(t)\\right]}>\\frac{(\\beta-1)E[R_{C}(t)]}{\\sigma\\left[R_{C}(t)\\right]}\\right)\\\\&=\\Pr\\left(U>\\frac{\\beta-1}{\\mathbf{CV}\\left[R_{C}(t)\\right]}\\right)\\end{aligned} $$ (18.34) where $U$ is a unit normal random variable. Note that the probability that the observed response exceeds the expected response ($\\beta = 1$) is one half, as $\\Pr[U > 0] = 1/2$.",
       "symbols_used": [
         "R_{C}",
         "U",
         "\\beta",
         "\\mathbf{CV}",
-        "\\mathbf{C}",
-        "\\mathbf{V}",
         "t"
       ],
       "symbols_defined": []
@@ -1179,7 +1121,6 @@
       "symbols_used": [
         "\\overline{z}_{i,t}",
         "\\overline{z}_{t}",
-        "i",
         "r"
       ],
       "symbols_defined": [
@@ -1273,7 +1214,9 @@
         "k",
         "m"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "C_{k\\timesj}"
+      ]
     },
     {
       "id": "formula_18.38a",
@@ -1344,7 +1287,9 @@
         "k",
         "m"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "C_{k\\timesj}"
+      ]
     },
     {
       "id": "formula_18.38d",
@@ -1355,7 +1300,7 @@
       "subsection": "The Hammond-Gardner Model",
       "position": 57,
       "source_position": 74,
-      "depth": 0,
+      "depth": 1,
       "context_text": "a) $$ C_{k}(s)=m+A\\cdot k+\\frac{1}{2}\\left(D_{0}+D\\cdot k+D_{q}\\cdot k^{2}\\right) $$ (18.38b) $$ C_{k\\times j}=m+\\frac{A}{2}(k+j)+D_{0}+\\frac{1}{2}\\left[D\\cdot(k+j)+2D_{q}\\cdot k j\\right] $$ (18.38c) $$ C_{k\\times j}(s)=m+\\frac{A}{2}(k+j)+\\frac{D_{0}}{2}+\\frac{1}{4}\\left[D\\cdot(k+j)+2D_{q}\\cdot k j\\right] $$ (18.38d) $$ C_{k\\times j}(rm)=C_{k\\times j}+\\frac{D_{q}}{4}(k-j)^{2} $$ (18.38e) where $ (s) $ and $ (rm) $, respectively, denote the selfed and randomly mated next generations given the cross or line. For ex",
       "symbols_used": [
         "A",
@@ -1368,8 +1313,7 @@
         "s"
       ],
       "symbols_defined": [
-        "C_{k\\timesj}",
-        "j"
+        "C_{k\\timesj}"
       ]
     },
     {
@@ -1381,7 +1325,7 @@
       "subsection": "The Hammond-Gardner Model",
       "position": 58,
       "source_position": 75,
-      "depth": 1,
+      "depth": 2,
       "context_text": "A}{2}(k+j)+D_{0}+\\frac{1}{2}\\left[D\\cdot(k+j)+2D_{q}\\cdot k j\\right] $$ (18.38c) $$ C_{k\\times j}(s)=m+\\frac{A}{2}(k+j)+\\frac{D_{0}}{2}+\\frac{1}{4}\\left[D\\cdot(k+j)+2D_{q}\\cdot k j\\right] $$ (18.38d) $$ C_{k\\times j}(rm)=C_{k\\times j}+\\frac{D_{q}}{4}(k-j)^{2} $$ (18.38e) where $ (s) $ and $ (rm) $, respectively, denote the selfed and randomly mated next generations given the cross or line. For example, $ C_4(s) $ is the mean among the selfed progeny of individuals fr",
       "symbols_used": [
         "C_{k\\timesj}",
@@ -1391,8 +1335,7 @@
         "r"
       ],
       "symbols_defined": [
-        "C_{k\\timesj}",
-        "j"
+        "C_{k\\timesj}"
       ]
     },
     {
@@ -1404,7 +1347,7 @@
       "subsection": "The Hammond-Gardner Model",
       "position": 59,
       "source_position": 76,
-      "depth": 2,
+      "depth": 3,
       "context_text": ", the dominance-related parameters, $ D_0 $, D, and $ D_q $, in Equations 18.38a–18.38e are as follows. $ D_0 $ is the contribution (to the mean) from dominance in the initial (cycle-zero) population $$ D_{0}=2\\sum p_{i}(1-p_{i})d_{i} $$ (18.39a)",
       "symbols_used": [
         "D_{0}",
@@ -1424,7 +1367,7 @@
       "subsection": "The Hammond-Gardner Model",
       "position": 60,
       "source_position": 77,
-      "depth": 2,
+      "depth": 3,
       "context_text": "The role of dominance in response in the line means enters through D and $ D_{q} $, which are the linear and quadratic regression coefficients on cycle number. D is calculated by $$ D=2\\sum\\Delta p_{i}(1-2p_{i})d_{i} $$ (18.39b) and it appears in Equations 18.38a–18.38e as terms of the form $ D \\cdot k $, namely, D times the appropriate selection cycle number, k. Recalling (LW Equation 4.10b) that the average effect, $ \\alph",
       "symbols_used": [
         "D",
@@ -1570,7 +1513,7 @@
       "subsection": "Accounting for Inbreeding Depression and Drift",
       "position": 67,
       "source_position": 85,
-      "depth": 3,
+      "depth": 4,
       "context_text": "$ (c.f. Equations 18.39a–18.39d). Using Equation 18.40 as the model for allele frequency and following the logic used in Example 18.10, the adjustment in the mean for inbreeding due to drift becomes $$ I_{k}=\\left(D_{0}+\\frac{k\\cdot D}{2}-\\frac{k^{2}\\cdot D_{q}}{2}\\right)f_{k} $$ (18.42a)",
       "symbols_used": [
         "D_{0}",
@@ -1593,7 +1536,7 @@
       "subsection": "Accounting for Inbreeding Depression and Drift",
       "position": 68,
       "source_position": 86,
-      "depth": 4,
+      "depth": 5,
       "context_text": "Assuming $ f_k = k \\Delta f $ (typically, with $ \\Delta f = 1/[2N_e] $), this simplifies to $$ I_{k}=k\\left(D_{0}+\\frac{k\\cdot D}{2}-\\frac{k^{2}\\cdot D_{q}}{2}\\right)\\Delta f $$ (18.42b)",
       "symbols_used": [
         "D_{0}",
@@ -1617,7 +1560,7 @@
       "subsection": "Accounting for Inbreeding Depression and Drift",
       "position": 69,
       "source_position": 87,
-      "depth": 5,
+      "depth": 6,
       "context_text": "The resulting line means are $$ C_{k}=C_{k}(HG)-I_{k}\\qquad and\\qquad C_{k}(s)=C_{k}(s,HG)-I_{k}/2 $$ (18.43a) while the line-cross means become $$ C_{k\\times j}=C_{k\\times j}(HG)-I_{k}\\quad for j>k $$ (18.43b) where HG denotes the value under the Hammond-Gardner model (Equations 18.38a–18.38e).",
       "symbols_used": [
         "C_{k}",
@@ -1642,7 +1585,7 @@
       "subsection": "Accounting for Inbreeding Depression and Drift",
       "position": 70,
       "source_position": 88,
-      "depth": 5,
+      "depth": 6,
       "context_text": "The resulting line means are $$ C_{k}=C_{k}(HG)-I_{k}\\qquad and\\qquad C_{k}(s)=C_{k}(s,HG)-I_{k}/2 $$ (18.43a) while the line-cross means become $$ C_{k\\times j}=C_{k\\times j}(HG)-I_{k}\\quad for j>k $$ (18.43b) where HG denotes the value under the Hammond-Gardner model (Equations 18.38a–18.38e).",
       "symbols_used": [
         "C_{k\\timesj}",
@@ -1655,7 +1598,9 @@
         "o",
         "r"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "C_{k\\timesj}"
+      ]
     },
     {
       "id": "formula_18.44",
@@ -1880,7 +1825,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.5::f_{t}",
           "canonical_sense_id": "chapter18::expected-variance-in-response-generated-by-drift::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1902,7 +1847,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1924,7 +1869,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.3::\\sigma_{\\overline{z}}^{2}",
           "canonical_sense_id": "chapter18::expected-variance-in-response-generated-by-drift::\\sigma_{\\overline{z}}^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1941,7 +1886,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.5::f_{t}",
           "canonical_sense_id": "chapter18::expected-variance-in-response-generated-by-drift::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1963,7 +1908,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1980,7 +1925,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.5::f_{t}",
           "canonical_sense_id": "chapter18::expected-variance-in-response-generated-by-drift::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2010,7 +1955,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.11::S_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::S_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2032,7 +1977,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2049,7 +1994,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.11::S_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::S_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2071,7 +2016,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.13::R_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2088,7 +2033,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.11::S_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::S_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2170,7 +2115,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.13::R_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2192,7 +2137,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2209,7 +2154,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2226,7 +2171,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2243,7 +2188,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.15b::V_{ij}",
           "canonical_sense_id": "chapter18::weighted-least-squares-estimates-of-realized-heritability::V_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2265,7 +2210,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2287,23 +2232,6 @@
         },
         {
           "type": "formula",
-          "target_id": "formula_18.15c",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter18",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_18.15c::V_{ij}",
-          "canonical_sense_id": "chapter18::weighted-least-squares-estimates-of-realized-heritability::V_ij",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        },
-        {
-          "type": "formula",
           "target_id": "formula_18.15a",
           "via_symbol": "\\widehat{b}_{C}",
           "relation": "defines_symbol",
@@ -2316,7 +2244,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.15a::\\widehat{b}_{C}",
           "canonical_sense_id": "chapter18::weighted-least-squares-estimates-of-realized-heritability::\\hat{b}_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2338,7 +2266,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.13::R_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2355,7 +2283,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.11::S_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::S_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2372,7 +2300,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.10::\\widehat{h}_{r}^{2}",
           "canonical_sense_id": "chapter18::realized-heritabilities::\\hat{h}_r^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2428,7 +2356,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.15a::\\widehat{b}_{C}",
           "canonical_sense_id": "chapter18::weighted-least-squares-estimates-of-realized-heritability::\\hat{b}_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2450,7 +2378,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.12::\\widehat{b}_{T}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::\\hat{b}_T",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2467,7 +2395,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.13::R_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2484,7 +2412,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.10::\\widehat{h}_{r}^{2}",
           "canonical_sense_id": "chapter18::realized-heritabilities::\\hat{h}_r^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2506,7 +2434,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.10::\\widehat{h}_{r}^{2}",
           "canonical_sense_id": "chapter18::realized-heritabilities::\\hat{h}_r^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2514,23 +2442,6 @@
     {
       "dependent_id": "formula_18.20",
       "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_18.19",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter18",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_18.19::\\mathrm{V}",
-          "canonical_sense_id": "chapter18::power-estimation-of-h-2-from-relatives-or-selection-response::V",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
         {
           "type": "formula",
           "target_id": "formula_18.10",
@@ -2545,7 +2456,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.10::\\widehat{h}_{r}^{2}",
           "canonical_sense_id": "chapter18::realized-heritabilities::\\hat{h}_r^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2579,7 +2490,41 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.11::S_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::S_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_18.23b",
+          "via_symbol": "\\overline{z}_{c,t}",
+          "relation": "defines_symbol",
+          "reason": "\\overline{z}_{c,t} defined by nearest upstream formula in chapter18",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\overline{z}_c,t",
+          "symbol_role": "symbol",
+          "sense_id": "formula_18.23b::\\overline{z}_{c,t}",
+          "canonical_sense_id": "chapter18::basic-theory-of-control-populations::\\overline{z}_c,t",
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_18.23a",
+          "via_symbol": "\\overline{z}_{s,t}",
+          "relation": "defines_symbol",
+          "reason": "\\overline{z}_{s,t} defined by nearest upstream formula in chapter18",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\overline{z}_s,t",
+          "symbol_role": "symbol",
+          "sense_id": "formula_18.23a::\\overline{z}_{s,t}",
+          "canonical_sense_id": "chapter18::basic-theory-of-control-populations::\\overline{z}_s,t",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2601,14 +2546,83 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.11::S_{C}",
           "canonical_sense_id": "chapter18::estimators-for-several-generations-of-selection::S_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_18.23b",
+          "via_symbol": "\\overline{z}_{c,t}",
+          "relation": "defines_symbol",
+          "reason": "\\overline{z}_{c,t} defined by nearest upstream formula in chapter18",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\overline{z}_c,t",
+          "symbol_role": "symbol",
+          "sense_id": "formula_18.23b::\\overline{z}_{c,t}",
+          "canonical_sense_id": "chapter18::basic-theory-of-control-populations::\\overline{z}_c,t",
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_18.23a",
+          "via_symbol": "\\overline{z}_{s,t}",
+          "relation": "defines_symbol",
+          "reason": "\\overline{z}_{s,t} defined by nearest upstream formula in chapter18",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\overline{z}_s,t",
+          "symbol_role": "symbol",
+          "sense_id": "formula_18.23a::\\overline{z}_{s,t}",
+          "canonical_sense_id": "chapter18::basic-theory-of-control-populations::\\overline{z}_s,t",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
     },
     {
       "dependent_id": "formula_18.25b",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_18.23b",
+          "via_symbol": "\\overline{z}_{c,t}",
+          "relation": "defines_symbol",
+          "reason": "\\overline{z}_{c,t} defined by nearest upstream formula in chapter18",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\overline{z}_c,t",
+          "symbol_role": "symbol",
+          "sense_id": "formula_18.23b::\\overline{z}_{c,t}",
+          "canonical_sense_id": "chapter18::basic-theory-of-control-populations::\\overline{z}_c,t",
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_18.23a",
+          "via_symbol": "\\overline{z}_{s,t}",
+          "relation": "defines_symbol",
+          "reason": "\\overline{z}_{s,t} defined by nearest upstream formula in chapter18",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\overline{z}_s,t",
+          "symbol_role": "symbol",
+          "sense_id": "formula_18.23a::\\overline{z}_{s,t}",
+          "canonical_sense_id": "chapter18::basic-theory-of-control-populations::\\overline{z}_s,t",
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_18.25c",
@@ -2655,7 +2669,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.27b::R_{C}",
           "canonical_sense_id": "chapter18::divergent-selection-designs::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2723,7 +2737,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2740,7 +2754,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2757,7 +2771,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.28::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2779,7 +2793,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2796,7 +2810,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.5::f_{t}",
           "canonical_sense_id": "chapter18::expected-variance-in-response-generated-by-drift::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2813,7 +2827,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2830,7 +2844,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.29::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2852,7 +2866,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.29::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2869,7 +2883,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.5::f_{t}",
           "canonical_sense_id": "chapter18::expected-variance-in-response-generated-by-drift::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2891,7 +2905,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2908,7 +2922,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.29::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2934,24 +2948,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.29::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_18.19",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter18",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_18.19::\\mathrm{V}",
-          "canonical_sense_id": "chapter18::power-estimation-of-h-2-from-relatives-or-selection-response::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2973,24 +2970,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.29::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_18.19",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter18",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_18.19::\\mathrm{V}",
-          "canonical_sense_id": "chapter18::power-estimation-of-h-2-from-relatives-or-selection-response::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3012,24 +2992,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.29::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_18.19",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter18",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_18.19::\\mathrm{V}",
-          "canonical_sense_id": "chapter18::power-estimation-of-h-2-from-relatives-or-selection-response::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3051,7 +3014,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3068,24 +3031,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.29::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_18.19",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter18",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_18.19::\\mathrm{V}",
-          "canonical_sense_id": "chapter18::power-estimation-of-h-2-from-relatives-or-selection-response::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3107,7 +3053,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.29::R_{C}",
           "canonical_sense_id": "chapter18::variance-in-response::R_C",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3130,23 +3076,6 @@
           "meaning": "a unit normal random variable",
           "source_excerpt": "a unit normal random variable",
           "source_chunk_id": "chapter18_025"
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_18.15c",
-          "via_symbol": "\\mathbf{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{V} defined by nearest upstream formula in chapter18",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_18.15c::V_{ij}",
-          "canonical_sense_id": "chapter18::weighted-least-squares-estimates-of-realized-heritability::V_ij",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         }
       ]
     },
@@ -3183,7 +3112,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3209,7 +3138,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.38a::C_{k}",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::C_k",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3220,7 +3149,25 @@
     },
     {
       "dependent_id": "formula_18.38d",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_18.38c",
+          "via_symbol": "C_{k\\timesj}",
+          "relation": "defines_symbol",
+          "reason": "C_{k\\timesj} defined by nearest upstream formula in chapter18; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "C_k\\timesj",
+          "symbol_role": "symbol",
+          "sense_id": "formula_18.38c::C_{k\\timesj}",
+          "canonical_sense_id": "chapter18::the-hammond-gardner-model::C_k\\timesj",
+          "edge_weight": 1,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_18.38e",
@@ -3239,7 +3186,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.38d::C_{k\\timesj}",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::C_k\\timesj",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3261,7 +3208,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3278,7 +3225,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3321,7 +3268,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3338,7 +3285,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3398,7 +3345,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3424,7 +3371,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.39a::D_{0}",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::D_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3441,7 +3388,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.39d::D_{q}",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::D_q",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3463,7 +3410,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.42a::I_{k}",
           "canonical_sense_id": "chapter18::accounting-for-inbreeding-depression-and-drift::I_k",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3480,7 +3427,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.39a::D_{0}",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::D_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3497,7 +3444,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.39d::D_{q}",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::D_q",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3519,7 +3466,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3536,7 +3483,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3553,7 +3500,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_18.39e::H",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3570,7 +3517,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.42b::I_{k}",
           "canonical_sense_id": "chapter18::accounting-for-inbreeding-depression-and-drift::I_k",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3592,7 +3539,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3609,7 +3556,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_18.38e::C_{k\\timesj}",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::C_k\\timesj",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3626,7 +3573,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_18.39e::H",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3643,7 +3590,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_18.42b::I_{k}",
           "canonical_sense_id": "chapter18::accounting-for-inbreeding-depression-and-drift::I_k",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3665,7 +3612,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3682,7 +3629,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_18.39e::H",
           "canonical_sense_id": "chapter18::the-hammond-gardner-model::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3801,29 +3748,17 @@
     "canonical:\\hat{\\sigma}_e^2": [
       "formula_18.16b::\\widehat{\\sigma}_{e}^{2}"
     ],
-    "\\mathrm{V}": [
-      "formula_18.18::\\mathrm{V}",
-      "formula_18.19::\\mathrm{V}"
+    "\\overline{z}_{s,t}": [
+      "formula_18.23a::\\overline{z}_{s,t}"
     ],
-    "canonical:V": [
-      "formula_18.18::\\mathrm{V}",
-      "formula_18.19::\\mathrm{V}"
+    "canonical:\\overline{z}_s,t": [
+      "formula_18.23a::\\overline{z}_{s,t}"
     ],
-    "\\mathrm{a}": [
-      "formula_18.18::\\mathrm{a}",
-      "formula_18.19::\\mathrm{a}"
+    "\\overline{z}_{c,t}": [
+      "formula_18.23b::\\overline{z}_{c,t}"
     ],
-    "canonical:a": [
-      "formula_18.18::\\mathrm{a}",
-      "formula_18.19::\\mathrm{a}"
-    ],
-    "\\mathrm{r}": [
-      "formula_18.18::\\mathrm{r}",
-      "formula_18.19::\\mathrm{r}"
-    ],
-    "canonical:r": [
-      "formula_18.18::\\mathrm{r}",
-      "formula_18.19::\\mathrm{r}"
+    "canonical:\\overline{z}_c,t": [
+      "formula_18.23b::\\overline{z}_{c,t}"
     ],
     "S_{t}": [
       "formula_18.25c::S_{t}",
@@ -3832,6 +3767,18 @@
     "canonical:S_t": [
       "formula_18.25c::S_{t}",
       "formula_18.27c::S_{t}"
+    ],
+    "\\overline{z}_{u,t}": [
+      "formula_18.26a::\\overline{z}_{u,t}"
+    ],
+    "canonical:\\overline{z}_u,t": [
+      "formula_18.26a::\\overline{z}_{u,t}"
+    ],
+    "\\overline{z}_{d,t}": [
+      "formula_18.26b::\\overline{z}_{d,t}"
+    ],
+    "canonical:\\overline{z}_d,t": [
+      "formula_18.26b::\\overline{z}_{d,t}"
     ],
     "R_{t}": [
       "formula_18.27a::R_{t}"
@@ -3860,20 +3807,18 @@
       "formula_18.44::C_{k}"
     ],
     "C_{k\\timesj}": [
+      "formula_18.37b::C_{k\\timesj}",
+      "formula_18.38c::C_{k\\timesj}",
       "formula_18.38d::C_{k\\timesj}",
-      "formula_18.38e::C_{k\\timesj}"
+      "formula_18.38e::C_{k\\timesj}",
+      "formula_18.43b::C_{k\\timesj}"
     ],
     "canonical:C_k\\timesj": [
+      "formula_18.37b::C_{k\\timesj}",
+      "formula_18.38c::C_{k\\timesj}",
       "formula_18.38d::C_{k\\timesj}",
-      "formula_18.38e::C_{k\\timesj}"
-    ],
-    "j": [
-      "formula_18.38d::j",
-      "formula_18.38e::j"
-    ],
-    "canonical:j": [
-      "formula_18.38d::j",
-      "formula_18.38e::j"
+      "formula_18.38e::C_{k\\timesj}",
+      "formula_18.43b::C_{k\\timesj}"
     ],
     "D_{0}": [
       "formula_18.39a::D_{0}"
@@ -3933,6 +3878,23 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter18::accounting-for-inbreeding-depression-and-drift::C_k\\timesj",
+      "canonical_symbol": "C_k\\timesj",
+      "symbol": "C_{k\\timesj}",
+      "chapter_id": "chapter18",
+      "subsection": "Accounting for Inbreeding Depression and Drift",
+      "representative_sense_id": "formula_18.43b::C_{k\\timesj}",
+      "representative_formula_id": "formula_18.43b",
+      "member_sense_ids": [
+        "formula_18.43b::C_{k\\timesj}"
+      ],
+      "member_formula_ids": [
+        "formula_18.43b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter18::accounting-for-inbreeding-depression-and-drift::I_k",
@@ -4022,6 +3984,40 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter18::basic-theory-of-control-populations::\\overline{z}_c,t",
+      "canonical_symbol": "\\overline{z}_c,t",
+      "symbol": "\\overline{z}_{c,t}",
+      "chapter_id": "chapter18",
+      "subsection": "Basic Theory of Control Populations",
+      "representative_sense_id": "formula_18.23b::\\overline{z}_{c,t}",
+      "representative_formula_id": "formula_18.23b",
+      "member_sense_ids": [
+        "formula_18.23b::\\overline{z}_{c,t}"
+      ],
+      "member_formula_ids": [
+        "formula_18.23b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter18::basic-theory-of-control-populations::\\overline{z}_s,t",
+      "canonical_symbol": "\\overline{z}_s,t",
+      "symbol": "\\overline{z}_{s,t}",
+      "chapter_id": "chapter18",
+      "subsection": "Basic Theory of Control Populations",
+      "representative_sense_id": "formula_18.23a::\\overline{z}_{s,t}",
+      "representative_formula_id": "formula_18.23a",
+      "member_sense_ids": [
+        "formula_18.23a::\\overline{z}_{s,t}"
+      ],
+      "member_formula_ids": [
+        "formula_18.23a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter18::divergent-selection-designs::R_C",
       "canonical_symbol": "R_C",
       "symbol": "R_{C}",
@@ -4070,6 +4066,40 @@
       ],
       "member_formula_ids": [
         "formula_18.27c"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter18::divergent-selection-designs::\\overline{z}_d,t",
+      "canonical_symbol": "\\overline{z}_d,t",
+      "symbol": "\\overline{z}_{d,t}",
+      "chapter_id": "chapter18",
+      "subsection": "Divergent Selection Designs",
+      "representative_sense_id": "formula_18.26b::\\overline{z}_{d,t}",
+      "representative_formula_id": "formula_18.26b",
+      "member_sense_ids": [
+        "formula_18.26b::\\overline{z}_{d,t}"
+      ],
+      "member_formula_ids": [
+        "formula_18.26b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter18::divergent-selection-designs::\\overline{z}_u,t",
+      "canonical_symbol": "\\overline{z}_u,t",
+      "symbol": "\\overline{z}_{u,t}",
+      "chapter_id": "chapter18",
+      "subsection": "Divergent Selection Designs",
+      "representative_sense_id": "formula_18.26a::\\overline{z}_{u,t}",
+      "representative_formula_id": "formula_18.26a",
+      "member_sense_ids": [
+        "formula_18.26a::\\overline{z}_{u,t}"
+      ],
+      "member_formula_ids": [
+        "formula_18.26a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4232,57 +4262,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter18::power-estimation-of-h-2-from-relatives-or-selection-response::V",
-      "canonical_symbol": "V",
-      "symbol": "\\mathrm{V}",
-      "chapter_id": "chapter18",
-      "subsection": "Power: Estimation of $ h^{2} $ from Relatives or Selection Response?",
-      "representative_sense_id": "formula_18.19::\\mathrm{V}",
-      "representative_formula_id": "formula_18.19",
-      "member_sense_ids": [
-        "formula_18.19::\\mathrm{V}"
-      ],
-      "member_formula_ids": [
-        "formula_18.19"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter18::power-estimation-of-h-2-from-relatives-or-selection-response::a",
-      "canonical_symbol": "a",
-      "symbol": "\\mathrm{a}",
-      "chapter_id": "chapter18",
-      "subsection": "Power: Estimation of $ h^{2} $ from Relatives or Selection Response?",
-      "representative_sense_id": "formula_18.19::\\mathrm{a}",
-      "representative_formula_id": "formula_18.19",
-      "member_sense_ids": [
-        "formula_18.19::\\mathrm{a}"
-      ],
-      "member_formula_ids": [
-        "formula_18.19"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter18::power-estimation-of-h-2-from-relatives-or-selection-response::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "chapter18",
-      "subsection": "Power: Estimation of $ h^{2} $ from Relatives or Selection Response?",
-      "representative_sense_id": "formula_18.19::\\mathrm{r}",
-      "representative_formula_id": "formula_18.19",
-      "member_sense_ids": [
-        "formula_18.19::\\mathrm{r}"
-      ],
-      "member_formula_ids": [
-        "formula_18.19"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "chapter18::realized-heritabilities::\\hat{h}_r^2",
       "canonical_symbol": "\\hat{h}_r^2",
       "symbol": "\\widehat{h}_{r}^{2}",
@@ -4334,23 +4313,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter18::standard-errors-of-realized-heritability-estimates::V",
-      "canonical_symbol": "V",
-      "symbol": "\\mathrm{V}",
-      "chapter_id": "chapter18",
-      "subsection": "Standard Errors of Realized Heritability Estimates",
-      "representative_sense_id": "formula_18.18::\\mathrm{V}",
-      "representative_formula_id": "formula_18.18",
-      "member_sense_ids": [
-        "formula_18.18::\\mathrm{V}"
-      ],
-      "member_formula_ids": [
-        "formula_18.18"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "chapter18::standard-errors-of-realized-heritability-estimates::\\hat{\\sigma}_e^2",
       "canonical_symbol": "\\hat{\\sigma}_e^2",
       "symbol": "\\widehat{\\sigma}_{e}^{2}",
@@ -4363,40 +4325,6 @@
       ],
       "member_formula_ids": [
         "formula_18.16b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter18::standard-errors-of-realized-heritability-estimates::a",
-      "canonical_symbol": "a",
-      "symbol": "\\mathrm{a}",
-      "chapter_id": "chapter18",
-      "subsection": "Standard Errors of Realized Heritability Estimates",
-      "representative_sense_id": "formula_18.18::\\mathrm{a}",
-      "representative_formula_id": "formula_18.18",
-      "member_sense_ids": [
-        "formula_18.18::\\mathrm{a}"
-      ],
-      "member_formula_ids": [
-        "formula_18.18"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter18::standard-errors-of-realized-heritability-estimates::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "chapter18",
-      "subsection": "Standard Errors of Realized Heritability Estimates",
-      "representative_sense_id": "formula_18.18::\\mathrm{r}",
-      "representative_formula_id": "formula_18.18",
-      "member_sense_ids": [
-        "formula_18.18::\\mathrm{r}"
-      ],
-      "member_formula_ids": [
-        "formula_18.18"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4426,13 +4354,15 @@
       "symbol": "C_{k\\timesj}",
       "chapter_id": "chapter18",
       "subsection": "The Hammond-Gardner Model",
-      "representative_sense_id": "formula_18.38d::C_{k\\timesj}",
-      "representative_formula_id": "formula_18.38d",
+      "representative_sense_id": "formula_18.38c::C_{k\\timesj}",
+      "representative_formula_id": "formula_18.38c",
       "member_sense_ids": [
+        "formula_18.38c::C_{k\\timesj}",
         "formula_18.38d::C_{k\\timesj}",
         "formula_18.38e::C_{k\\timesj}"
       ],
       "member_formula_ids": [
+        "formula_18.38c",
         "formula_18.38d",
         "formula_18.38e"
       ],
@@ -4508,25 +4438,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter18::the-hammond-gardner-model::j",
-      "canonical_symbol": "j",
-      "symbol": "j",
-      "chapter_id": "chapter18",
-      "subsection": "The Hammond-Gardner Model",
-      "representative_sense_id": "formula_18.38d::j",
-      "representative_formula_id": "formula_18.38d",
-      "member_sense_ids": [
-        "formula_18.38d::j",
-        "formula_18.38e::j"
-      ],
-      "member_formula_ids": [
-        "formula_18.38d",
-        "formula_18.38e"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
       "canonical_sense_id": "chapter18::the-simple-additive-model::C_k",
       "canonical_symbol": "C_k",
       "symbol": "C_{k}",
@@ -4539,6 +4450,23 @@
       ],
       "member_formula_ids": [
         "formula_18.37a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter18::the-simple-additive-model::C_k\\timesj",
+      "canonical_symbol": "C_k\\timesj",
+      "symbol": "C_{k\\timesj}",
+      "chapter_id": "chapter18",
+      "subsection": "The Simple Additive Model",
+      "representative_sense_id": "formula_18.37b::C_{k\\timesj}",
+      "representative_formula_id": "formula_18.37b",
+      "member_sense_ids": [
+        "formula_18.37b::C_{k\\timesj}"
+      ],
+      "member_formula_ids": [
+        "formula_18.37b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4616,86 +4544,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_18.32a",
-      "symbol": "\\sigma_{z}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_18.16b",
-          "chapter_id": "chapter18",
-          "via_symbol": "\\widehat{\\sigma}_{e}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_18.32b",
-      "symbol": "\\sigma_{d}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_18.16b",
-          "chapter_id": "chapter18",
-          "via_symbol": "\\widehat{\\sigma}_{e}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_18.32c",
-      "symbol": "\\sigma_{z}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_18.16b",
-          "chapter_id": "chapter18",
-          "via_symbol": "\\widehat{\\sigma}_{e}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_18.35b",
-      "symbol": "\\sigma_{\\overline{z}_{1}}^{2}",
-      "family_key": "\\sigma_z",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_18.3",
-          "chapter_id": "chapter18",
-          "via_symbol": "\\sigma_{\\overline{z}}^{2}",
-          "family_key": "\\sigma_z",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_18.8",
-          "chapter_id": "chapter18",
-          "via_symbol": "\\sigma_{\\overline{z}}^{2}",
-          "family_key": "\\sigma_z",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

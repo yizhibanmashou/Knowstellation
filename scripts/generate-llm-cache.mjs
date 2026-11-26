@@ -13,17 +13,16 @@ import {
   storylineNarrativeCacheKey,
   variableDetailsBatchCacheKey,
   variableDetailsCacheKey,
-} from '../src/services/llmClient.ts';
-import { buildCompoundFocusAnnotations } from '../src/utils/focusAnnotations.ts';
+} from '../src/shared/services/llmClient.ts';
+import { buildCompoundFocusAnnotations } from '../src/features/graph/focusAnnotations.ts';
 import {
   buildFormulaSymbolPrerequisites,
   buildReadableFormulaCopy,
-} from '../src/utils/formulaInfo.ts';
-import { formatChapterLabel } from '../src/utils/uiCopy.ts';
+} from '../src/features/graph/formulaInfo.ts';
+import { formatChapterLabel } from '../src/shared/utils/uiCopy.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DEFAULT_OUTPUT = path.join(ROOT, 'public', 'data', 'llm_cache.json');
-const MIRROR_OUTPUT = path.join(ROOT, 'data', 'frontend', 'llm_cache.json');
+const DEFAULT_OUTPUT = path.join(ROOT, 'data', 'frontend', 'llm_cache.json');
 const MODEL = 'deepseek-chat';
 const API_URL = 'https://api.deepseek.com/chat/completions';
 const CACHE_VERSION = 1;
@@ -449,7 +448,6 @@ async function main() {
   const flush = async () => {
     cache.generated_at = new Date().toISOString();
     await writeJsonWithRetry(options.output, cache);
-    if (path.resolve(options.output) === path.resolve(DEFAULT_OUTPUT)) await writeJsonWithRetry(MIRROR_OUTPUT, cache);
   };
 
   await runWithConcurrency(tasks, options.concurrency, async (task) => {

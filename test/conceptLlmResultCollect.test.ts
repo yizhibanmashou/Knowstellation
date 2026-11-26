@@ -124,6 +124,41 @@ test('collect-concept-llm-results expands cohort outputs through a manifest', as
   }
 });
 
+test('collect-concept-llm-results removes stale chapter results when a manifest run has no valid output', async () => {
+  const tempDir = await mkdtemp(path.join(tmpdir(), 'concept-llm-stale-collect-'));
+  const inputPath = path.join(tempDir, 'batch-output.jsonl');
+  const manifestPath = path.join(tempDir, 'manifest.json');
+  const outputDir = path.join(tempDir, 'output');
+  await mkdir(outputDir, { recursive: true });
+  await writeFile(path.join(outputDir, 'chapter_test_llm_results.jsonl'), '{"stale":true}\n', 'utf8');
+  await writeFile(manifestPath, JSON.stringify({
+    cohorts: [{
+      cohort_id: 'cohort_00001',
+      members: [{ stable_key: 'chapter_test::formula_1::defined::P', chapter_id: 'chapter_test' }],
+    }],
+  }), 'utf8');
+  await writeFile(inputPath, JSON.stringify({
+    custom_id: 'cohort_00001',
+    error: { type: 'request_error', message: 'fetch failed' },
+  }) + '\n', 'utf8');
+
+  try {
+    await execFileAsync(process.execPath, [
+      path.resolve('scripts/collect-concept-llm-results.mjs'),
+      '--input', inputPath,
+      '--manifest', manifestPath,
+      '--output-dir', outputDir,
+    ]);
+
+    await assert.rejects(readFile(path.join(outputDir, 'chapter_test_llm_results.jsonl'), 'utf8'), { code: 'ENOENT' });
+    const summary = JSON.parse(await readFile(path.join(outputDir, 'llm_result_collect_summary.json'), 'utf8'));
+    assert.equal(summary.counts.parsed_results, 0);
+    assert.equal(summary.counts.parse_errors, 1);
+  } finally {
+    await rm(tempDir, { recursive: true, force: true });
+  }
+});
+
 test('collect-concept-llm-results normalizes wrapped DeepSeek repair payloads', async () => {
   const tempDir = await mkdtemp(path.join(tmpdir(), 'concept-llm-deepseek-collect-'));
   const inputPath = path.join(tempDir, 'batch-output.jsonl');

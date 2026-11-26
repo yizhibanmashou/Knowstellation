@@ -669,6 +669,8 @@
             "formula_7.32",
             "formula_7.33",
             "formula_7.34",
+            "formula_7.38",
+            "formula_7.39",
             "formula_7.42a",
             "formula_7.42b",
             "formula_7.44",
@@ -686,13 +688,13 @@
             "formula_7.7",
             "formula_7.8",
             "formula_7.9",
-            "formula_7.23",
             "formula_7.18a",
             "formula_7.25",
             "formula_7.6d",
             "formula_7.31a",
             "formula_7.6a",
-            "formula_7.50"
+            "formula_7.50",
+            "formula_7.10b"
           ],
           "full_formula_ids": [
             "formula_7.1",
@@ -954,6 +956,7 @@
             "formula_9.11",
             "formula_9.12",
             "formula_9.13a",
+            "formula_9.13b",
             "formula_9.14",
             "formula_9.15a",
             "formula_9.15b",
@@ -993,7 +996,9 @@
             "formula_9.36a",
             "formula_9.39a",
             "formula_9.39b",
+            "formula_9.40",
             "formula_9.41a",
+            "formula_9.41b",
             "formula_9.42",
             "formula_9.43",
             "formula_9.44"
@@ -1006,9 +1011,9 @@
             "formula_9.5a",
             "formula_9.5d",
             "formula_9.7a",
-            "formula_9.13a",
             "formula_9.22a",
             "formula_9.30b",
+            "formula_9.13a",
             "formula_9.23c",
             "formula_9.5b",
             "formula_9.36a",
@@ -1142,6 +1147,7 @@
             "formula_10.2b",
             "formula_10.3a",
             "formula_10.3b",
+            "formula_10.3d",
             "formula_10.4a",
             "formula_10.4b",
             "formula_10.4c",
@@ -1172,7 +1178,9 @@
             "formula_10.15",
             "formula_10.16a",
             "formula_10.16b",
+            "formula_10.17a",
             "formula_10.18",
+            "formula_10.20",
             "formula_10.22b",
             "formula_10.24a",
             "formula_10.24b",
@@ -1186,14 +1194,14 @@
             "formula_10.2b",
             "formula_10.3a",
             "formula_10.3b",
-            "formula_10.4a",
+            "formula_10.3d",
             "formula_10.16a",
             "formula_10.5a",
             "formula_10.5b",
             "formula_10.16b",
             "formula_10.18",
             "formula_10.25a",
-            "formula_10.3d"
+            "formula_10.14b"
           ],
           "full_formula_ids": [
             "formula_10.1a",
@@ -1408,7 +1416,6 @@
             "formula_12.14a",
             "formula_12.16a",
             "formula_12.18b",
-            "formula_12.19a",
             "formula_12.19b",
             "formula_12.21a",
             "formula_12.21b",
@@ -1771,6 +1778,7 @@
             "formula_15.20a",
             "formula_15.22a",
             "formula_15.22b",
+            "formula_15.23a",
             "formula_15.27b",
             "formula_15.29b",
             "formula_15.34a",
@@ -1792,11 +1800,11 @@
             "formula_15.9",
             "formula_15.4b",
             "formula_15.11a",
+            "formula_15.25",
             "formula_15.16a",
             "formula_15.19a",
             "formula_15.20a",
-            "formula_15.22b",
-            "formula_15.36b"
+            "formula_15.22b"
           ],
           "full_formula_ids": [
             "formula_15.1a",
@@ -2103,7 +2111,6 @@
             "formula_18.21",
             "formula_18.23a",
             "formula_18.23b",
-            "formula_18.25b",
             "formula_18.25c",
             "formula_18.25d",
             "formula_18.26a",
@@ -2119,7 +2126,6 @@
             "formula_18.37a",
             "formula_18.38a",
             "formula_18.38c",
-            "formula_18.38d",
             "formula_18.39c",
             "formula_18.39d",
             "formula_18.39e",
@@ -2141,10 +2147,10 @@
             "formula_18.11",
             "formula_18.29",
             "formula_18.38a",
-            "formula_18.19",
             "formula_18.13",
             "formula_18.38e",
-            "formula_18.39e"
+            "formula_18.39e",
+            "formula_18.23a"
           ],
           "full_formula_ids": [
             "formula_18.1a",
@@ -2245,14 +2251,18 @@
             "formula_19.1",
             "formula_19.2a",
             "formula_19.5b",
+            "formula_19.5c",
+            "formula_19.5d",
+            "formula_19.5f",
             "formula_19.7a",
             "formula_19.7d",
             "formula_19.8a",
+            "formula_19.8b",
             "formula_19.9",
             "formula_19.10",
             "formula_19.11",
             "formula_19.12a",
-            "formula_19.12b",
+            "formula_19.13",
             "formula_19.14",
             "formula_19.15a",
             "formula_19.15b",
@@ -2273,16 +2283,16 @@
             "formula_19.1",
             "formula_19.2a",
             "formula_19.5b",
+            "formula_19.5c",
+            "formula_19.5d",
+            "formula_19.5f",
             "formula_19.7a",
-            "formula_19.7d",
-            "formula_19.8a",
-            "formula_19.9",
-            "formula_19.5e",
-            "formula_19.18c",
-            "formula_19.20c",
-            "formula_19.4",
-            "formula_19.25a",
             "formula_19.17a",
+            "formula_19.18c",
+            "formula_19.25b",
+            "formula_19.25a",
+            "formula_19.2b",
+            "formula_19.4",
             "formula_19.20a"
           ],
           "full_formula_ids": [
@@ -2359,8 +2369,8 @@
             "formula_19.1",
             "formula_19.2a",
             "formula_19.5b",
-            "formula_19.7a",
-            "formula_19.7d"
+            "formula_19.5c",
+            "formula_19.5d"
           ],
           "difficulty": "advanced"
         },
@@ -2399,7 +2409,8 @@
             "formula_20.27a",
             "formula_20.27b",
             "formula_20.27c",
-            "formula_20.27d"
+            "formula_20.27d",
+            "formula_20.29b"
           ],
           "backbone_formula_ids": [
             "formula_20.1a",
@@ -2549,10 +2560,8 @@
             "formula_21.38a",
             "formula_21.38b",
             "formula_21.40",
-            "formula_21.43a",
             "formula_21.43b",
             "formula_21.46",
-            "formula_21.48b",
             "formula_21.49",
             "formula_21.50a",
             "formula_21.54",
@@ -2766,7 +2775,6 @@
             "formula_22.58a",
             "formula_22.58b",
             "formula_22.60a",
-            "formula_22.63c",
             "formula_22.63d"
           ],
           "backbone_formula_ids": [
@@ -3032,7 +3040,10 @@
             "formula_23.60a",
             "formula_23.60b",
             "formula_23.61",
+            "formula_23.64a",
+            "formula_23.67d",
             "formula_23.67e",
+            "formula_23.68b",
             "formula_23.69a",
             "formula_23.70a",
             "formula_23.70b"
@@ -3049,9 +3060,9 @@
             "formula_23.8c",
             "formula_23.23",
             "formula_23.44",
+            "formula_23.1b",
             "formula_23.45",
-            "formula_23.15",
-            "formula_23.56b"
+            "formula_23.15"
           ],
           "full_formula_ids": [
             "formula_23.1a",
@@ -3218,6 +3229,7 @@
             "formula_24.18b",
             "formula_24.18c",
             "formula_24.18d",
+            "formula_24.19c",
             "formula_24.20",
             "formula_24.21b",
             "formula_24.22a",
@@ -3225,7 +3237,6 @@
             "formula_24.23a",
             "formula_24.23b",
             "formula_24.24a",
-            "formula_24.24b",
             "formula_24.26c",
             "formula_24.31a",
             "formula_24.31b",
@@ -3243,11 +3254,11 @@
             "formula_24.8b",
             "formula_24.10",
             "formula_24.14b",
-            "formula_24.16",
             "formula_24.5b",
             "formula_24.2c",
             "formula_24.3",
             "formula_24.4",
+            "formula_24.19c",
             "formula_24.31d"
           ],
           "full_formula_ids": [
@@ -3612,7 +3623,6 @@
             "formula_27.1b",
             "formula_27.2a",
             "formula_27.4a",
-            "formula_27.4c",
             "formula_27.5",
             "formula_27.6a",
             "formula_27.6b",
@@ -3620,7 +3630,6 @@
             "formula_27.8a",
             "formula_27.8b",
             "formula_27.9b",
-            "formula_27.9c",
             "formula_27.10a",
             "formula_27.10b",
             "formula_27.11a",
@@ -3631,16 +3640,16 @@
             "formula_27.1b",
             "formula_27.2a",
             "formula_27.4a",
-            "formula_27.4c",
             "formula_27.5",
             "formula_27.6a",
+            "formula_27.6b",
+            "formula_27.9b",
             "formula_27.3",
             "formula_27.8a",
-            "formula_27.9b",
-            "formula_27.6b",
+            "formula_27.4b",
             "formula_27.7",
             "formula_27.8b",
-            "formula_27.9c"
+            "formula_27.10a"
           ],
           "full_formula_ids": [
             "formula_27.1a",
@@ -3672,7 +3681,7 @@
             "formula_27.1b",
             "formula_27.2a",
             "formula_27.4a",
-            "formula_27.4c"
+            "formula_27.5"
           ],
           "difficulty": "advanced"
         },
@@ -3728,11 +3737,11 @@
             "formula_28.3d",
             "formula_28.3f",
             "formula_28.32a",
-            "formula_28.4b",
             "formula_28.45b",
             "formula_28.46b",
-            "formula_28.3i",
-            "formula_28.14a"
+            "formula_28.14a",
+            "formula_28.30d",
+            "formula_28.3i"
           ],
           "full_formula_ids": [
             "formula_28.1",
@@ -3935,6 +3944,7 @@
             "formula_29.11b",
             "formula_29.11c",
             "formula_29.12",
+            "formula_29.13a",
             "formula_29.13b",
             "formula_29.13c",
             "formula_29.14c",
@@ -4443,6 +4453,8 @@
             "formula_A2.68",
             "formula_A2.69",
             "formula_A2.70",
+            "formula_A2.72",
+            "formula_A2.73",
             "formula_A2.74",
             "formula_A2.75",
             "formula_A2.78",
@@ -4616,6 +4628,7 @@
             "formula_A3.35",
             "formula_A3.36",
             "formula_A3.37",
+            "formula_A3.38",
             "formula_A3.39",
             "formula_A3.40",
             "formula_A3.44",
@@ -4644,9 +4657,9 @@
             "formula_A3.44",
             "formula_A3.41",
             "formula_A3.58",
-            "formula_A3.5",
             "formula_A3.12",
-            "formula_A3.9"
+            "formula_A3.9",
+            "formula_A3.40"
           ],
           "full_formula_ids": [
             "formula_A3.1",
@@ -4751,6 +4764,7 @@
             "formula_A4.40",
             "formula_A4.43",
             "formula_A4.44",
+            "formula_A4.46",
             "formula_A4.49",
             "formula_A4.50",
             "formula_A4.51",
@@ -4761,6 +4775,7 @@
             "formula_A4.59",
             "formula_A4.62",
             "formula_A4.63",
+            "formula_A4.65",
             "formula_A4.66"
           ],
           "backbone_formula_ids": [
@@ -4867,6 +4882,7 @@
           "formula_root_ids": [
             "formula_A5.1",
             "formula_A5.4",
+            "formula_A5.8",
             "formula_A5.9",
             "formula_A5.10",
             "formula_A5.11",
@@ -4882,29 +4898,29 @@
             "formula_A5.24",
             "formula_A5.34",
             "formula_A5.37",
+            "formula_A5.41",
             "formula_A5.47",
+            "formula_A5.56",
             "formula_A5.61",
             "formula_A5.62",
             "formula_A5.63",
-            "formula_A5.64",
-            "formula_A5.65",
-            "formula_A5.66"
+            "formula_A5.64"
           ],
           "backbone_formula_ids": [
             "formula_A5.1",
             "formula_A5.4",
+            "formula_A5.8",
             "formula_A5.9",
             "formula_A5.10",
             "formula_A5.11",
             "formula_A5.12",
-            "formula_A5.14",
             "formula_A5.24",
-            "formula_A5.8",
             "formula_A5.25",
             "formula_A5.36",
-            "formula_A5.6",
             "formula_A5.35",
-            "formula_A5.54"
+            "formula_A5.54",
+            "formula_A5.18",
+            "formula_A5.57"
           ],
           "full_formula_ids": [
             "formula_A5.1",
@@ -4977,9 +4993,9 @@
           "representative_formula_ids": [
             "formula_A5.1",
             "formula_A5.4",
+            "formula_A5.8",
             "formula_A5.9",
-            "formula_A5.10",
-            "formula_A5.11"
+            "formula_A5.10"
           ],
           "difficulty": "advanced"
         },

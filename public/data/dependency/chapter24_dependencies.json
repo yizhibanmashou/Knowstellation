@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter24",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_24.1a",
@@ -257,6 +257,7 @@
         "\\mathrm{m}",
         "\\mathrm{n}",
         "\\mathrm{t}",
+        "\\mathrm{within-family}",
         "\\mathrm{w}",
         "\\mathrm{y}",
         "\\sigma_{A}^{2}(\\mathrm{within-family})",
@@ -307,7 +308,6 @@
         "\\delta",
         "\\sigma_{z(t)}^{2}",
         "h^{4}",
-        "n",
         "t"
       ],
       "symbols_defined": []
@@ -460,11 +460,11 @@
       "symbols_used": [
         "C_{i,j}",
         "a_{fa}^{(i)}",
-        "a_{mo}^{(j)}",
-        "i",
-        "j"
+        "a_{mo}^{(j)}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "C_{i,j}"
+      ]
     },
     {
       "id": "formula_24.11b",
@@ -574,7 +574,6 @@
         "\\sigma_{z}^{2}",
         "a",
         "d",
-        "n",
         "t"
       ],
       "symbols_defined": []
@@ -603,9 +602,7 @@
       ],
       "symbols_defined": [
         "C_{i,j}",
-        "\\delta",
-        "i",
-        "j"
+        "\\delta"
       ]
     },
     {
@@ -675,10 +672,11 @@
         "\\mu_{4,G}",
         "\\mu_{4,z}",
         "\\sigma_{E}^{2}",
-        "\\sigma_{G}^{2}",
-        "z"
+        "\\sigma_{G}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mu_{4,z}"
+      ]
     },
     {
       "id": "formula_24.16",
@@ -694,9 +692,7 @@
       "symbols_used": [
         "G",
         "X_{fa,i}",
-        "X_{mo,i}",
-        "i",
-        "n"
+        "X_{mo,i}"
       ],
       "symbols_defined": [
         "G"
@@ -721,10 +717,11 @@
         "\\mu_{G}",
         "\\mu_{k,G}",
         "k",
-        "n",
         "r"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mu_{k,G}"
+      ]
     },
     {
       "id": "formula_24.18a",
@@ -739,9 +736,7 @@
       "context_text": "X_i) = m_i$ denote the average value of an allele at locus $i$, and define the $k$th moment for this locus by $\\mu_{k,i} = E([X_i - m_i]^k)$ for $k \\geq 2$. After summing over all $n$ loci, we define $$ M_{1}=2\\sum_{i=1}^{n}\\mu_{1,i} $$ (24.18a) $$ M_{2}=2\\sum_{i=1}^{n}\\mu_{2,i} $$ (24.18b) $$ M_{3}=2\\sum_{i=1}^{n}\\mu_{3,i} $$ (24.18c) as the mean, variance, and skewness, respectively, of the genotypic distribution in terms of the mean, vari",
       "symbols_used": [
         "M_{1}",
-        "\\mu_{1,i}",
-        "i",
-        "n"
+        "\\mu_{1,i}"
       ],
       "symbols_defined": [
         "M_{1}"
@@ -760,9 +755,7 @@
       "context_text": "ele at locus $i$, and define the $k$th moment for this locus by $\\mu_{k,i} = E([X_i - m_i]^k)$ for $k \\geq 2$. After summing over all $n$ loci, we define $$ M_{1}=2\\sum_{i=1}^{n}\\mu_{1,i} $$ (24.18a) $$ M_{2}=2\\sum_{i=1}^{n}\\mu_{2,i} $$ (24.18b) $$ M_{3}=2\\sum_{i=1}^{n}\\mu_{3,i} $$ (24.18c) as the mean, variance, and skewness, respectively, of the genotypic distribution in terms of the mean, variance, and skew at individual loci (the within-",
       "symbols_used": [
         "M_{2}",
-        "\\mu_{2,i}",
-        "i",
-        "n"
+        "\\mu_{2,i}"
       ],
       "symbols_defined": [
         "M_{2}"
@@ -781,9 +774,7 @@
       "context_text": "for this locus by $\\mu_{k,i} = E([X_i - m_i]^k)$ for $k \\geq 2$. After summing over all $n$ loci, we define $$ M_{1}=2\\sum_{i=1}^{n}\\mu_{1,i} $$ (24.18a) $$ M_{2}=2\\sum_{i=1}^{n}\\mu_{2,i} $$ (24.18b) $$ M_{3}=2\\sum_{i=1}^{n}\\mu_{3,i} $$ (24.18c) as the mean, variance, and skewness, respectively, of the genotypic distribution in terms of the mean, variance, and skew at individual loci (the within-locus moments). Finally, we define the within-",
       "symbols_used": [
         "M_{3}",
-        "\\mu_{3,i}",
-        "i",
-        "n"
+        "\\mu_{3,i}"
       ],
       "symbols_defined": [
         "M_{3}"
@@ -803,9 +794,7 @@
       "symbols_used": [
         "M_{4}",
         "\\mu_{2,i}^{2}",
-        "\\mu_{4,i}",
-        "i",
-        "n"
+        "\\mu_{4,i}"
       ],
       "symbols_defined": [
         "M_{4}"
@@ -825,9 +814,7 @@
       "symbols_used": [
         "M_{1}",
         "\\mu_{1,i}",
-        "\\mu_{G}",
-        "i",
-        "n"
+        "\\mu_{G}"
       ],
       "symbols_defined": [
         "\\mu_{G}"
@@ -863,15 +850,16 @@
       "subsection": "Describing the Genotypic Distribution: Moments",
       "position": 37,
       "source_position": 56,
-      "depth": 1,
+      "depth": 0,
       "context_text": "where $ M_2 = 2 \\sum C_{ii} $ corresponds to the genic variance $ \\sigma_a^2 $, and the double sum corresponds to the disequilibrium, $ d $ (Equation 16.1b). Similarly, the skew can be partitioned as $$ \\mu_{3,G}=2\\sum_{i,j,k=1}^{n}C_{ijk}=M_{3}+2\\sum_{i=1}^{n}\\sum_{j,k\\neq i}^{n}C_{ijk} $$ (24.19c)",
       "symbols_used": [
         "C_{ijk}",
-        "G",
         "M_{3}",
         "\\mu_{3,G}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mu_{3,G}"
+      ]
     },
     {
       "id": "formula_24.19d",
@@ -892,12 +880,13 @@
         "C_{j\\ell}",
         "C_{jk}",
         "C_{k\\ell}",
-        "G",
         "M_{4}",
         "\\mu_{4,G}",
         "\\sigma_{A}^{4}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mu_{4,G}"
+      ]
     },
     {
       "id": "formula_24.20",
@@ -989,7 +978,9 @@
         "\\sigma_{z}^{3}",
         "z_{p}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "K_{3,z}^{*}"
+      ]
     },
     {
       "id": "formula_24.22b",
@@ -1009,7 +1000,9 @@
         "z_{p}",
         "z_{p}^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "K_{4,z}^{*}"
+      ]
     },
     {
       "id": "formula_24.23a",
@@ -1051,7 +1044,9 @@
         "h^{2}",
         "z_{p}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\sigma_{A*}^{2}"
+      ]
     },
     {
       "id": "formula_24.24a",
@@ -1065,17 +1060,17 @@
       "depth": 0,
       "context_text": "Bulmer (1980) showed that when the joint distribution of breeding values and phenotypes is multivariate normal before selection, all higher cumulants follow a very simple relationship $$ K_{i,A}^{*}=\\left(h^{2}\\right)^{i}K_{i,z}^{*}\\qquad for\\quad i\\geq3 $$ (24.24a)",
       "symbols_used": [
-        "A",
         "K_{i,A}^{*}",
         "K_{i,z}^{*}",
         "f",
         "h^{2}",
         "i",
         "o",
-        "r",
-        "z"
+        "r"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "K_{i,A}^{*}"
+      ]
     },
     {
       "id": "formula_24.24b",
@@ -1086,19 +1081,15 @@
       "subsection": "Application: Departure from Normality Under Truncation Selection",
       "position": 47,
       "source_position": 67,
-      "depth": 0,
+      "depth": 1,
       "context_text": "Assuming unlinked loci, the cumulants for the distribution of breeding values in the next generation become $$ K_{i,A}(t+1)=\\left(\\frac{1}{2}\\right)^{i-1}K_{i,A}^{*}(t) $$ (24.24b)",
       "symbols_used": [
-        "A",
         "K_{i,A}",
         "K_{i,A}^{*}",
-        "i",
         "t"
       ],
       "symbols_defined": [
-        "A",
-        "K_{i,A}",
-        "i"
+        "K_{i,A}"
       ]
     },
     {
@@ -1110,21 +1101,16 @@
       "subsection": "Application: Departure from Normality Under Truncation Selection",
       "position": 48,
       "source_position": 68,
-      "depth": 1,
+      "depth": 2,
       "context_text": "Hence, the cumulants for the distribution of breeding values at the start of the next generation are related to the cumulants of the postselection phenotypic distribution by $$ K_{i,A}(t+1)=2\\left(\\frac{h^{2}}{2}\\right)^{i}K_{i,z}^{*}(t) $$ (24.24c)",
       "symbols_used": [
-        "A",
         "K_{i,A}",
         "K_{i,z}^{*}",
         "h^{2}",
-        "i",
-        "t",
-        "z"
+        "t"
       ],
       "symbols_defined": [
-        "A",
-        "K_{i,A}",
-        "i"
+        "K_{i,A}"
       ]
     },
     {
@@ -1142,7 +1128,6 @@
         "G_{ij}",
         "\\Delta",
         "\\overline{w}",
-        "k",
         "p_{i}",
         "p_{j}"
       ],
@@ -1163,7 +1148,6 @@
         "\\Delta",
         "\\partial^{2}",
         "f",
-        "k",
         "p_{i}",
         "p_{j}"
       ],
@@ -1185,7 +1169,6 @@
         "\\Delta",
         "\\overline{w}",
         "f",
-        "k",
         "p_{i}",
         "p_{j}"
       ],
@@ -1207,7 +1190,6 @@
         "\\Delta",
         "\\overline{w}",
         "f",
-        "k",
         "p_{i}",
         "p_{j}"
       ],
@@ -1266,8 +1248,7 @@
         "s",
         "t",
         "v",
-        "w",
-        "z"
+        "w"
       ],
       "symbols_defined": []
     },
@@ -1290,9 +1271,7 @@
         "\\mu_{3,i}^{2}",
         "\\mu_{4,i}",
         "\\mu_{5,i}",
-        "\\mu_{6,i}",
-        "i",
-        "n"
+        "\\mu_{6,i}"
       ],
       "symbols_defined": [
         "\\mathbf{M}"
@@ -1310,7 +1289,6 @@
       "depth": 5,
       "context_text": "In cases where the first three phenotypic moments account for the majority of selection, the expected single-generation change in mean becomes $$ \\Delta\\mu_{z}\\simeq\\sigma_{A}^{2}\\frac{\\partial\\ln\\overline{w}}{\\partial\\mu_{z}}+\\mu_{3,G}\\frac{\\partial\\ln\\overline{w}}{\\partial\\mu_{2,z}}+\\kappa_{4}\\sigma_{A}^{4}\\frac{\\partial\\ln\\overline{w}}{\\partial\\mu_{3,z}} $$ (24.27) where $ \\kappa_4 = (\\mu_4, G - 3\\sigma_A^4)/\\sigma_A^4 $ is the scaled coefficient of kurtosis (Frank and Slaktin 1990 obtained the same result, for the special case of stabilizing selection using th",
       "symbols_used": [
-        "G",
         "\\Delta",
         "\\kappa_{4}",
         "\\mu_{2,z}",
@@ -1383,7 +1361,6 @@
       "depth": 3,
       "context_text": "_{z}^{2})+S^{2}}{2\\sigma_{z}^{4}}\\right)M_{3} $$ (24.28a) $$ \\Delta\\sigma_{A}^{2}\\simeq\\frac{S}{\\sigma_{z}^{2}}M_{3}+\\left(\\frac{\\delta(\\sigma_{z}^{2})+S^{2}}{2\\sigma_{z}^{4}}\\right)M_{4} $$ (24.28b) $$ \\Delta\\mu_{3,G}\\simeq\\frac{S}{\\sigma_{z}^{2}}M_{4}+\\left(\\frac{\\delta\\left(\\sigma_{z}^{2}\\right)+S^{2}}{\\sigma_{z}^{4}}\\right)\\sum_{i=1}^{n}\\left(\\mu_{5,i}-4\\mu_{3,i}\\mu_{2,i}\\right) $$ (24.28c) where $ M_3 $ and $ M_4 $ are as defined by Equations 24.18c and 24.18d. As is discussed in Chapters 29 and 30, when selection acts only on the mean ( $ \\partial \\ln \\overline{w} / \\partial \\mu_{k,z}",
       "symbols_used": [
-        "G",
         "M_{4}",
         "S",
         "S^{2}",
@@ -1394,9 +1371,7 @@
         "\\mu_{3,i}",
         "\\mu_{5,i}",
         "\\sigma_{z}^{2}",
-        "\\sigma_{z}^{4}",
-        "i",
-        "n"
+        "\\sigma_{z}^{4}"
       ],
       "symbols_defined": []
     },
@@ -1417,7 +1392,6 @@
         "\\mu_{2,i}^{2}",
         "\\sigma_{A}^{2}",
         "\\sigma_{A}^{4}",
-        "i",
         "n_{e}"
       ],
       "symbols_defined": [
@@ -1438,7 +1412,6 @@
       "symbols_used": [
         "\\mu_{2,i}^{2}",
         "\\sigma_{A}^{4}",
-        "i",
         "n_{e}"
       ],
       "symbols_defined": [
@@ -1568,8 +1541,7 @@
       "symbols_used": [
         "\\mu_{2,i}",
         "\\sigma^{2}(2\\mu_{2,i})",
-        "c_{v}^{2}",
-        "i"
+        "c_{v}^{2}"
       ],
       "symbols_defined": []
     },
@@ -1587,7 +1559,6 @@
       "symbols_used": [
         "\\mu_{2,i}",
         "\\sigma^{2}(2\\mu_{2,i})",
-        "i",
         "n"
       ],
       "symbols_defined": [
@@ -1608,7 +1579,6 @@
       "symbols_used": [
         "\\mu_{2,i}",
         "\\sigma^{2}(2\\mu_{2,i})",
-        "i",
         "n"
       ],
       "symbols_defined": []
@@ -1630,7 +1600,6 @@
         "\\sigma_{A}^{4}",
         "a",
         "h",
-        "i",
         "n",
         "n^{2}",
         "o",
@@ -1657,10 +1626,11 @@
         "\\mu_{2k,i}",
         "a_{i}",
         "a_{i}^{2k}",
-        "k",
         "p_{i}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\mu_{2k,i}"
+      ]
     },
     {
       "id": "formula_24.32b",
@@ -1675,7 +1645,6 @@
       "context_text": "[\\alpha_i] = 0 $). Assuming $ n $ equivalent loci (hence, $ \\xi = \\xi_i $), under the rare-alleles or house-of-cards assumption, the moments matrix, $ \\mathbf{M} $, from Equation 24.26c simplifies to $$ \\begin{pmatrix}\\Delta\\mu\\\\\\Delta\\sigma_{A}^{2}\\\\\\Delta\\mu_{3,G}\\end{pmatrix}\\simeq\\begin{pmatrix}\\sigma_{A}^{2}&M_{3}&\\xi\\sigma_{A}^{2}\\\\M_{3}&\\xi\\sigma_{A}^{2}&\\xi M_{3}\\\\\\xi\\sigma_{A}^{2}&\\xi M_{3}&\\xi^{2}\\sigma_{A}^{2}\\end{pmatrix}\\begin{pmatrix}\\frac{\\partial\\ln\\overline{w}}{\\partial\\mu}\\\\\\frac{\\partial\\ln\\overline{w}}{\\partial\\sigma_{z}^{2}}\\\\\\frac{\\partial\\ln\\overline{w}}{\\partial\\mu_{3,z}}\\end{pmatrix} $$ (24.32b)",
       "symbols_used": [
         "D",
-        "G",
         "M_{3}",
         "\\Delta",
         "\\mu_{3,G}",
@@ -1732,8 +1701,7 @@
       "symbols_used": [
         "K_{z,i}",
         "L_{i}",
-        "\\overline{W}",
-        "z"
+        "\\overline{W}"
       ],
       "symbols_defined": [
         "L_{i}"
@@ -1751,7 +1719,6 @@
       "depth": 3,
       "context_text": "tribution. In particular, for a large number of loci, they show that if the majority of selection is on the first four cumulants of the distribution, the changes in the mean and variance are given by $$ \\Delta\\mu=\\sigma_{A}^{2}L_{1}+K_{G,3}L_{2}+K_{G,4}L_{3}+K_{G,5}L_{4} $$ (24.33b) $$ \\begin{aligned}\\Delta\\sigma_{A}^{2}&=\\frac{\\sigma_{a}^{2}-\\sigma_{A}^{2}}{2}-\\frac{\\left(\\Delta\\mu\\right)^{2}}{2}+\\frac{K_{G,3}}{2}L_{1}+\\left(\\sigma_{A}^{4}+\\frac{K_{G,4}}{2}\\right)L_{2}\\\\&\\quad+",
       "symbols_used": [
-        "G",
         "K_{G,3}",
         "K_{G,4}",
         "K_{G,5}",
@@ -1777,7 +1744,6 @@
       "depth": 4,
       "context_text": "of selection is on the first four cumulants of the distribution, the changes in the mean and variance are given by $$ \\Delta\\mu=\\sigma_{A}^{2}L_{1}+K_{G,3}L_{2}+K_{G,4}L_{3}+K_{G,5}L_{4} $$ (24.33b) $$ \\begin{aligned}\\Delta\\sigma_{A}^{2}&=\\frac{\\sigma_{a}^{2}-\\sigma_{A}^{2}}{2}-\\frac{\\left(\\Delta\\mu\\right)^{2}}{2}+\\frac{K_{G,3}}{2}L_{1}+\\left(\\sigma_{A}^{4}+\\frac{K_{G,4}}{2}\\right)L_{2}\\\\&\\quad+\\left(3\\sigma_{A}^{2}K_{G,3}+\\frac{K_{G,5}}{2}\\right)L_{3}+\\left(3K_{G,3}^{2}+4\\sigma_{A}^{2}K_{G,4}+\\frac{K_{G,6}}{2}\\right)L_{4}\\end{aligned} $$ (24.33c) where $ K_{G,i} $ denotes the ith cumulant of the genotypic distribution. Note that for Equation 24.33b if some cumulants of order three or higher are nonzero, selection on higher-order cumulants of",
       "symbols_used": [
-        "G",
         "K_{G,3}",
         "K_{G,3}^{2}",
         "K_{G,4}",
@@ -1871,7 +1837,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.1a::\\Delta",
           "canonical_sense_id": "chapter24::drift::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1893,7 +1859,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.1a::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter24::drift::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1919,7 +1885,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.2a::\\Delta",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1941,7 +1907,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.2a::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1958,7 +1924,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.2b::\\Delta",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1980,7 +1946,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1997,7 +1963,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.2c::\\Delta",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2019,7 +1985,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2036,7 +2002,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2058,7 +2024,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.3::n_{e}",
           "canonical_sense_id": "chapter24::the-effective-number-of-loci-n-e::n_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2080,7 +2046,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2097,7 +2063,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.3::n_{e}",
           "canonical_sense_id": "chapter24::the-effective-number-of-loci-n-e::n_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2119,7 +2085,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2153,7 +2119,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.2c::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2175,7 +2141,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.4::d",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2209,7 +2175,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2226,7 +2192,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2316,7 +2282,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.8b::r_{H}",
           "canonical_sense_id": "chapter24::an-approximate-treatment::r_H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2346,8 +2312,25 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.11b::C_{ij}",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::C_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_24.10",
+          "via_symbol": "C_{i,j}",
+          "relation": "defines_symbol",
+          "reason": "C_{i,j} defined by nearest upstream formula in chapter24",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "C_i,j",
+          "symbol_role": "symbol",
+          "sense_id": "formula_24.10::C_{i,j}",
+          "canonical_sense_id": "chapter24::a-more-careful-treatment::C_i,j",
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -2364,6 +2347,23 @@
       "prerequisites": [
         {
           "type": "formula",
+          "target_id": "formula_24.10",
+          "via_symbol": "C_{i,j}",
+          "relation": "defines_symbol",
+          "reason": "C_{i,j} defined by nearest upstream formula in chapter24",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "C_i,j",
+          "symbol_role": "symbol",
+          "sense_id": "formula_24.10::C_{i,j}",
+          "canonical_sense_id": "chapter24::a-more-careful-treatment::C_i,j",
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
           "target_id": "formula_24.11c",
           "via_symbol": "C_{ij}",
           "relation": "defines_symbol",
@@ -2376,7 +2376,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.11c::C_{ij}",
           "canonical_sense_id": "chapter24::an-approximate-treatment::C_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2393,7 +2393,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.4::d",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2415,7 +2415,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.11c::C_{ij}",
           "canonical_sense_id": "chapter24::an-approximate-treatment::C_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2432,7 +2432,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2454,7 +2454,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.11c::C_{ij}",
           "canonical_sense_id": "chapter24::an-approximate-treatment::C_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2476,7 +2476,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2493,7 +2493,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.14b::C_{ij}",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::C_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2523,7 +2523,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.16::G",
           "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::G",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2561,7 +2561,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2583,7 +2583,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2600,7 +2600,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.14b::C_{ij}",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::C_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2617,32 +2617,14 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.5b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
     },
     {
       "dependent_id": "formula_24.19c",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_24.16",
-          "via_symbol": "G",
-          "relation": "defines_symbol",
-          "reason": "G defined by nearest upstream formula in chapter24",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "G",
-          "symbol_role": "variable",
-          "sense_id": "formula_24.16::G",
-          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::G",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_24.19d",
@@ -2661,24 +2643,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.14b::C_{ij}",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::C_ij",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_24.16",
-          "via_symbol": "G",
-          "relation": "defines_symbol",
-          "reason": "G defined by nearest upstream formula in chapter24",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "G",
-          "symbol_role": "variable",
-          "sense_id": "formula_24.16::G",
-          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::G",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2704,7 +2669,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.20::K_{4}",
           "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-cumulants-and-gram-charlier-series::K_4",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2735,7 +2700,25 @@
     },
     {
       "dependent_id": "formula_24.24b",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_24.24a",
+          "via_symbol": "K_{i,A}^{*}",
+          "relation": "defines_symbol",
+          "reason": "K_{i,A}^{*} defined by nearest upstream formula in chapter24; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "K_i,A^*",
+          "symbol_role": "symbol",
+          "sense_id": "formula_24.24a::K_{i,A}^{*}",
+          "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::K_i,A^*",
+          "edge_weight": 1,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_24.24c",
@@ -2754,7 +2737,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_24.24b::K_{i,A}",
           "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::K_i,A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2776,7 +2759,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2798,7 +2781,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2815,7 +2798,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2837,7 +2820,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2854,7 +2837,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2876,7 +2859,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2898,7 +2881,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_24.19a::\\mu_{G}",
           "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_G",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2906,6 +2889,23 @@
     {
       "dependent_id": "formula_24.26b",
       "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_24.19c",
+          "via_symbol": "\\mu_{3,G}",
+          "relation": "defines_symbol",
+          "reason": "\\mu_{3,G} defined by nearest upstream formula in chapter24",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\mu_3,G",
+          "symbol_role": "symbol",
+          "sense_id": "formula_24.19c::\\mu_{3,G}",
+          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_3,G",
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
         {
           "type": "formula",
           "target_id": "formula_24.19a",
@@ -2920,7 +2920,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_24.19a::\\mu_{G}",
           "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_G",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2937,7 +2937,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.4::d",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2949,23 +2949,6 @@
     {
       "dependent_id": "formula_24.27",
       "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_24.16",
-          "via_symbol": "G",
-          "relation": "defines_symbol",
-          "reason": "G defined by nearest upstream formula in chapter24",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "G",
-          "symbol_role": "variable",
-          "sense_id": "formula_24.16::G",
-          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::G",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
         {
           "type": "formula",
           "target_id": "formula_24.14b",
@@ -2980,7 +2963,24 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_24.19c",
+          "via_symbol": "\\mu_{3,G}",
+          "relation": "defines_symbol",
+          "reason": "\\mu_{3,G} defined by nearest upstream formula in chapter24",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\mu_3,G",
+          "symbol_role": "symbol",
+          "sense_id": "formula_24.19c::\\mu_{3,G}",
+          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_3,G",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2997,7 +2997,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.5b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3019,7 +3019,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3036,7 +3036,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_24.19a::\\mu_{G}",
           "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_G",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3058,7 +3058,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3075,7 +3075,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.5b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3097,7 +3097,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3114,25 +3114,8 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_24.16",
-          "via_symbol": "G",
-          "relation": "defines_symbol",
-          "reason": "G defined by nearest upstream formula in chapter24",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "G",
-          "symbol_role": "variable",
-          "sense_id": "formula_24.16::G",
-          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::G",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -3148,7 +3131,24 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_24.19c",
+          "via_symbol": "\\mu_{3,G}",
+          "relation": "defines_symbol",
+          "reason": "\\mu_{3,G} defined by nearest upstream formula in chapter24",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\mu_3,G",
+          "symbol_role": "symbol",
+          "sense_id": "formula_24.19c::\\mu_{3,G}",
+          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_3,G",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3170,7 +3170,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.3::n_{e}",
           "canonical_sense_id": "chapter24::the-effective-number-of-loci-n-e::n_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3187,7 +3187,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_24.26c::\\mathbf{M}",
           "canonical_sense_id": "chapter24::short-term-response-ignoring-linkage-disequilibrium::M",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3204,7 +3204,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.5b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3226,7 +3226,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.3::n_{e}",
           "canonical_sense_id": "chapter24::the-effective-number-of-loci-n-e::n_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3248,7 +3248,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3265,7 +3265,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3282,7 +3282,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.5b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3299,7 +3299,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.29b::n_{e}",
           "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::n_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3321,7 +3321,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3338,7 +3338,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3355,7 +3355,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3377,7 +3377,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3394,7 +3394,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3411,7 +3411,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3428,7 +3428,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.5b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3445,7 +3445,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.29b::n_{e}",
           "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::n_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3467,7 +3467,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3484,7 +3484,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3501,7 +3501,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.5b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3518,7 +3518,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.2c::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3535,7 +3535,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.29b::n_{e}",
           "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::n_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3557,7 +3557,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3574,7 +3574,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3591,7 +3591,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.5b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::dynamics-sigma-a-2-and-d-change-on-different-time-scales::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3608,7 +3608,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.2c::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3625,7 +3625,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_24.29b::n_{e}",
           "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::n_e",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3667,25 +3667,8 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_24.16",
-          "via_symbol": "G",
-          "relation": "defines_symbol",
-          "reason": "G defined by nearest upstream formula in chapter24",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "G",
-          "symbol_role": "variable",
-          "sense_id": "formula_24.16::G",
-          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::G",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -3701,7 +3684,24 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_24.19c",
+          "via_symbol": "\\mu_{3,G}",
+          "relation": "defines_symbol",
+          "reason": "\\mu_{3,G} defined by nearest upstream formula in chapter24",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "\\mu_3,G",
+          "symbol_role": "symbol",
+          "sense_id": "formula_24.19c::\\mu_{3,G}",
+          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_3,G",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3718,7 +3718,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.31d::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3740,7 +3740,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3757,7 +3757,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3774,7 +3774,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.31d::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3786,23 +3786,6 @@
     {
       "dependent_id": "formula_24.33b",
       "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_24.16",
-          "via_symbol": "G",
-          "relation": "defines_symbol",
-          "reason": "G defined by nearest upstream formula in chapter24",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "G",
-          "symbol_role": "variable",
-          "sense_id": "formula_24.16::G",
-          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::G",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
         {
           "type": "formula",
           "target_id": "formula_24.14b",
@@ -3817,7 +3800,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3834,7 +3817,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.31d::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3856,25 +3839,8 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_24.16",
-          "via_symbol": "G",
-          "relation": "defines_symbol",
-          "reason": "G defined by nearest upstream formula in chapter24",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "G",
-          "symbol_role": "variable",
-          "sense_id": "formula_24.16::G",
-          "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::G",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -3890,7 +3856,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3907,7 +3873,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.31d::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3924,7 +3890,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.2c::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3946,7 +3912,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4010,7 +3976,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_24.14b::\\Delta",
           "canonical_sense_id": "chapter24::a-more-careful-treatment::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4027,7 +3993,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_24.2c::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter24::drift-and-a-finite-number-of-loci::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4139,9 +4105,11 @@
       "formula_24.9::\\gamma"
     ],
     "C_{i,j}": [
+      "formula_24.10::C_{i,j}",
       "formula_24.14a::C_{i,j}"
     ],
     "canonical:C_i,j": [
+      "formula_24.10::C_{i,j}",
       "formula_24.14a::C_{i,j}"
     ],
     "\\delta": [
@@ -4150,27 +4118,23 @@
     "canonical:\\delta": [
       "formula_24.14a::\\delta"
     ],
-    "i": [
-      "formula_24.14a::i",
-      "formula_24.24b::i",
-      "formula_24.24c::i"
+    "\\mu_{4,z}": [
+      "formula_24.15::\\mu_{4,z}"
     ],
-    "canonical:i": [
-      "formula_24.14a::i",
-      "formula_24.24b::i",
-      "formula_24.24c::i"
-    ],
-    "j": [
-      "formula_24.14a::j"
-    ],
-    "canonical:j": [
-      "formula_24.14a::j"
+    "canonical:\\mu_4,z": [
+      "formula_24.15::\\mu_{4,z}"
     ],
     "G": [
       "formula_24.16::G"
     ],
     "canonical:G": [
       "formula_24.16::G"
+    ],
+    "\\mu_{k,G}": [
+      "formula_24.17::\\mu_{k,G}"
+    ],
+    "canonical:\\mu_k,G": [
+      "formula_24.17::\\mu_{k,G}"
     ],
     "M_{1}": [
       "formula_24.18a::M_{1}"
@@ -4208,6 +4172,18 @@
     "canonical:\\sigma_G^2": [
       "formula_24.19b::\\sigma_{G}^{2}"
     ],
+    "\\mu_{3,G}": [
+      "formula_24.19c::\\mu_{3,G}"
+    ],
+    "canonical:\\mu_3,G": [
+      "formula_24.19c::\\mu_{3,G}"
+    ],
+    "\\mu_{4,G}": [
+      "formula_24.19d::\\mu_{4,G}"
+    ],
+    "canonical:\\mu_4,G": [
+      "formula_24.19d::\\mu_{4,G}"
+    ],
     "K_{4}": [
       "formula_24.20::K_{4}"
     ],
@@ -4220,19 +4196,35 @@
     "canonical:H_3": [
       "formula_24.21b::H_{3}"
     ],
+    "K_{3,z}^{*}": [
+      "formula_24.22a::K_{3,z}^{*}"
+    ],
+    "canonical:K_3,z^*": [
+      "formula_24.22a::K_{3,z}^{*}"
+    ],
+    "K_{4,z}^{*}": [
+      "formula_24.22b::K_{4,z}^{*}"
+    ],
+    "canonical:K_4,z^*": [
+      "formula_24.22b::K_{4,z}^{*}"
+    ],
     "\\mu_{A}^{*}": [
       "formula_24.23a::\\mu_{A}^{*}"
     ],
     "canonical:\\mu_A^*": [
       "formula_24.23a::\\mu_{A}^{*}"
     ],
-    "A": [
-      "formula_24.24b::A",
-      "formula_24.24c::A"
+    "\\sigma_{A*}^{2}": [
+      "formula_24.23b::\\sigma_{A*}^{2}"
     ],
-    "canonical:A": [
-      "formula_24.24b::A",
-      "formula_24.24c::A"
+    "canonical:\\sigma_A*^2": [
+      "formula_24.23b::\\sigma_{A*}^{2}"
+    ],
+    "K_{i,A}^{*}": [
+      "formula_24.24a::K_{i,A}^{*}"
+    ],
+    "canonical:K_i,A^*": [
+      "formula_24.24a::K_{i,A}^{*}"
     ],
     "K_{i,A}": [
       "formula_24.24b::K_{i,A}",
@@ -4250,6 +4242,12 @@
       "formula_24.26c::\\mathbf{M}",
       "formula_24.29a::\\mathbf{M}"
     ],
+    "\\mu_{2k,i}": [
+      "formula_24.32a::\\mu_{2k,i}"
+    ],
+    "canonical:\\mu_2k,i": [
+      "formula_24.32a::\\mu_{2k,i}"
+    ],
     "L_{i}": [
       "formula_24.33a::L_{i}"
     ],
@@ -4264,16 +4262,18 @@
       "symbol": "C_{i,j}",
       "chapter_id": "chapter24",
       "subsection": "A More Careful Treatment",
-      "representative_sense_id": "formula_24.14a::C_{i,j}",
-      "representative_formula_id": "formula_24.14a",
+      "representative_sense_id": "formula_24.10::C_{i,j}",
+      "representative_formula_id": "formula_24.10",
       "member_sense_ids": [
+        "formula_24.10::C_{i,j}",
         "formula_24.14a::C_{i,j}"
       ],
       "member_formula_ids": [
+        "formula_24.10",
         "formula_24.14a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
+      "confidence": 0.9
     },
     {
       "canonical_sense_id": "chapter24::a-more-careful-treatment::C_ij",
@@ -4321,40 +4321,6 @@
       "representative_formula_id": "formula_24.14a",
       "member_sense_ids": [
         "formula_24.14a::\\delta"
-      ],
-      "member_formula_ids": [
-        "formula_24.14a"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter24::a-more-careful-treatment::i",
-      "canonical_symbol": "i",
-      "symbol": "i",
-      "chapter_id": "chapter24",
-      "subsection": "A More Careful Treatment",
-      "representative_sense_id": "formula_24.14a::i",
-      "representative_formula_id": "formula_24.14a",
-      "member_sense_ids": [
-        "formula_24.14a::i"
-      ],
-      "member_formula_ids": [
-        "formula_24.14a"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter24::a-more-careful-treatment::j",
-      "canonical_symbol": "j",
-      "symbol": "j",
-      "chapter_id": "chapter24",
-      "subsection": "A More Careful Treatment",
-      "representative_sense_id": "formula_24.14a::j",
-      "representative_formula_id": "formula_24.14a",
-      "member_sense_ids": [
-        "formula_24.14a::j"
       ],
       "member_formula_ids": [
         "formula_24.14a"
@@ -4450,23 +4416,38 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::A",
-      "canonical_symbol": "A",
-      "symbol": "A",
+      "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::K_3,z^*",
+      "canonical_symbol": "K_3,z^*",
+      "symbol": "K_{3,z}^{*}",
       "chapter_id": "chapter24",
       "subsection": "Application: Departure from Normality Under Truncation Selection",
-      "representative_sense_id": "formula_24.24b::A",
-      "representative_formula_id": "formula_24.24b",
+      "representative_sense_id": "formula_24.22a::K_{3,z}^{*}",
+      "representative_formula_id": "formula_24.22a",
       "member_sense_ids": [
-        "formula_24.24b::A",
-        "formula_24.24c::A"
+        "formula_24.22a::K_{3,z}^{*}"
       ],
       "member_formula_ids": [
-        "formula_24.24b",
-        "formula_24.24c"
+        "formula_24.22a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::K_4,z^*",
+      "canonical_symbol": "K_4,z^*",
+      "symbol": "K_{4,z}^{*}",
+      "chapter_id": "chapter24",
+      "subsection": "Application: Departure from Normality Under Truncation Selection",
+      "representative_sense_id": "formula_24.22b::K_{4,z}^{*}",
+      "representative_formula_id": "formula_24.22b",
+      "member_sense_ids": [
+        "formula_24.22b::K_{4,z}^{*}"
+      ],
+      "member_formula_ids": [
+        "formula_24.22b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::K_i,A",
@@ -4488,6 +4469,23 @@
       "confidence": 0.9
     },
     {
+      "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::K_i,A^*",
+      "canonical_symbol": "K_i,A^*",
+      "symbol": "K_{i,A}^{*}",
+      "chapter_id": "chapter24",
+      "subsection": "Application: Departure from Normality Under Truncation Selection",
+      "representative_sense_id": "formula_24.24a::K_{i,A}^{*}",
+      "representative_formula_id": "formula_24.24a",
+      "member_sense_ids": [
+        "formula_24.24a::K_{i,A}^{*}"
+      ],
+      "member_formula_ids": [
+        "formula_24.24a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::\\mu_A^*",
       "canonical_symbol": "\\mu_A^*",
       "symbol": "\\mu_{A}^{*}",
@@ -4505,23 +4503,21 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::i",
-      "canonical_symbol": "i",
-      "symbol": "i",
+      "canonical_sense_id": "chapter24::application-departure-from-normality-under-truncation-selection::\\sigma_A*^2",
+      "canonical_symbol": "\\sigma_A*^2",
+      "symbol": "\\sigma_{A*}^{2}",
       "chapter_id": "chapter24",
       "subsection": "Application: Departure from Normality Under Truncation Selection",
-      "representative_sense_id": "formula_24.24b::i",
-      "representative_formula_id": "formula_24.24b",
+      "representative_sense_id": "formula_24.23b::\\sigma_{A*}^{2}",
+      "representative_formula_id": "formula_24.23b",
       "member_sense_ids": [
-        "formula_24.24b::i",
-        "formula_24.24c::i"
+        "formula_24.23b::\\sigma_{A*}^{2}"
       ],
       "member_formula_ids": [
-        "formula_24.24b",
-        "formula_24.24c"
+        "formula_24.23b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-cumulants-and-gram-charlier-series::H_3",
@@ -4643,6 +4639,57 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_3,G",
+      "canonical_symbol": "\\mu_3,G",
+      "symbol": "\\mu_{3,G}",
+      "chapter_id": "chapter24",
+      "subsection": "Describing the Genotypic Distribution: Moments",
+      "representative_sense_id": "formula_24.19c::\\mu_{3,G}",
+      "representative_formula_id": "formula_24.19c",
+      "member_sense_ids": [
+        "formula_24.19c::\\mu_{3,G}"
+      ],
+      "member_formula_ids": [
+        "formula_24.19c"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_4,G",
+      "canonical_symbol": "\\mu_4,G",
+      "symbol": "\\mu_{4,G}",
+      "chapter_id": "chapter24",
+      "subsection": "Describing the Genotypic Distribution: Moments",
+      "representative_sense_id": "formula_24.19d::\\mu_{4,G}",
+      "representative_formula_id": "formula_24.19d",
+      "member_sense_ids": [
+        "formula_24.19d::\\mu_{4,G}"
+      ],
+      "member_formula_ids": [
+        "formula_24.19d"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_4,z",
+      "canonical_symbol": "\\mu_4,z",
+      "symbol": "\\mu_{4,z}",
+      "chapter_id": "chapter24",
+      "subsection": "Describing the Genotypic Distribution: Moments",
+      "representative_sense_id": "formula_24.15::\\mu_{4,z}",
+      "representative_formula_id": "formula_24.15",
+      "member_sense_ids": [
+        "formula_24.15::\\mu_{4,z}"
+      ],
+      "member_formula_ids": [
+        "formula_24.15"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_G",
       "canonical_symbol": "\\mu_G",
       "symbol": "\\mu_{G}",
@@ -4655,6 +4702,23 @@
       ],
       "member_formula_ids": [
         "formula_24.19a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter24::describing-the-genotypic-distribution-moments::\\mu_k,G",
+      "canonical_symbol": "\\mu_k,G",
+      "symbol": "\\mu_{k,G}",
+      "chapter_id": "chapter24",
+      "subsection": "Describing the Genotypic Distribution: Moments",
+      "representative_sense_id": "formula_24.17::\\mu_{k,G}",
+      "representative_formula_id": "formula_24.17",
+      "member_sense_ids": [
+        "formula_24.17::\\mu_{k,G}"
+      ],
+      "member_formula_ids": [
+        "formula_24.17"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4857,6 +4921,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::\\mu_2k,i",
+      "canonical_symbol": "\\mu_2k,i",
+      "symbol": "\\mu_{2k,i}",
+      "chapter_id": "chapter24",
+      "subsection": "Gaussian Versus Rare-alleles Approximations",
+      "representative_sense_id": "formula_24.32a::\\mu_{2k,i}",
+      "representative_formula_id": "formula_24.32a",
+      "member_sense_ids": [
+        "formula_24.32a::\\mu_{2k,i}"
+      ],
+      "member_formula_ids": [
+        "formula_24.32a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter24::gaussian-versus-rare-alleles-approximations::\\sigma^2",
       "canonical_symbol": "\\sigma^2",
       "symbol": "\\sigma^{2}",
@@ -4976,814 +5057,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_24.1c",
-      "symbol": "\\sigma_{a}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.1a",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.2a",
-      "symbol": "\\sigma_{a}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.1a",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.1c",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.2c",
-      "symbol": "\\sigma_{a}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.1a",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.1c",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.2a",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.13a",
-      "symbol": "C_{ih}",
-      "family_key": "C",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.11b",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.11c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7d",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\tilde{C}_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.14a",
-      "symbol": "C_{i}",
-      "family_key": "C",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.11b",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.11c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7d",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\tilde{C}_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.14b",
-      "symbol": "C_{i}",
-      "family_key": "C",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.11b",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.11c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7d",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\tilde{C}_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.19a",
-      "symbol": "M_{1}",
-      "family_key": "M",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18b",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{2}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18c",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{3}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18d",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{4}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.19b",
-      "symbol": "M_{2}",
-      "family_key": "M",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18a",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{1}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18c",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{3}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18d",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{4}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.19c",
-      "symbol": "C_{ijk}",
-      "family_key": "C",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.11b",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.11c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.14b",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7d",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\tilde{C}_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.19c",
-      "symbol": "M_{3}",
-      "family_key": "M",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18a",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{1}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18b",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{2}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18d",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{4}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.19d",
-      "symbol": "C_{ik}",
-      "family_key": "C",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.11b",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.11c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.14b",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7c",
-          "chapter_id": "chapter24",
-          "via_symbol": "C_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.7d",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\tilde{C}_{ij}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.19d",
-      "symbol": "M_{4}",
-      "family_key": "M",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18a",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{1}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18b",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{2}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18c",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{3}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.21a",
-      "symbol": "K_{3}",
-      "family_key": "K",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.20",
-          "chapter_id": "chapter24",
-          "via_symbol": "K_{4}",
-          "family_key": "K",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.25a",
-      "symbol": "G_{ij}",
-      "family_key": "G",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.16",
-          "chapter_id": "chapter24",
-          "via_symbol": "G",
-          "family_key": "G",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.25c",
-      "symbol": "G_{ij}",
-      "family_key": "G",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.16",
-          "chapter_id": "chapter24",
-          "via_symbol": "G",
-          "family_key": "G",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.25d",
-      "symbol": "G_{ij}",
-      "family_key": "G",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.16",
-          "chapter_id": "chapter24",
-          "via_symbol": "G",
-          "family_key": "G",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.26a",
-      "symbol": "\\mathbf{M}",
-      "family_key": "M",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18a",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{1}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18b",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{2}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18c",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{3}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18d",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{4}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.28a",
-      "symbol": "M_{3}",
-      "family_key": "M",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18a",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{1}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18b",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{2}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18d",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{4}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.26c",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\mathbf{M}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.28b",
-      "symbol": "M_{3}",
-      "family_key": "M",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18a",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{1}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18b",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{2}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18d",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{4}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.26c",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\mathbf{M}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.28c",
-      "symbol": "M_{4}",
-      "family_key": "M",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18a",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{1}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18b",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{2}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18c",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{3}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.26c",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\mathbf{M}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.32b",
-      "symbol": "M_{3}",
-      "family_key": "M",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.18a",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{1}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18b",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{2}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.18d",
-          "chapter_id": "chapter24",
-          "via_symbol": "M_{4}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.26c",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\mathbf{M}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.29a",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\mathbf{M}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.33b",
-      "symbol": "L_{1}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.33a",
-          "chapter_id": "chapter24",
-          "via_symbol": "L_{i}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.33c",
-      "symbol": "L_{1}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.33a",
-          "chapter_id": "chapter24",
-          "via_symbol": "L_{i}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_24.34",
-      "symbol": "\\sigma_{a}^{2}(\\frac{\\partial\\ln\\overline{W}}{\\partial\\mu_{z}})",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_24.1a",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.1c",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.2a",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_24.2c",
-          "chapter_id": "chapter24",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

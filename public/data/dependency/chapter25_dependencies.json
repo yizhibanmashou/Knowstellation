@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter25",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_25.1a",
@@ -287,7 +287,6 @@
         "\\sigma_{z}",
         "a_{i}",
         "c_{i}",
-        "n",
         "p_{m}"
       ],
       "symbols_defined": []
@@ -563,7 +562,7 @@
       "position": 25,
       "source_position": 36,
       "depth": 1,
-      "context_text": "primarily polygenic, even if B is fixed. For weak exponential selection (Equation 25.9c), the resulting initial frequencies above which the major gene exceeds the polygenic response are approximately $$ p_{0}>\\begin{cases}2/b&\\text{recessive}\\\\e^{-b/4}&\\text{additive}\\\\e^{-b/2}&\\text{dominant}\\end{cases}\\qquad \\text{where }b=\\left(1-\\frac{s}{\\beta\\alpha}\\right)\\frac{\\alpha^{2}}{\\sigma_{A}^{2}} $$ (25.9d) where, before, $ \\beta $ is the strength of directional selection on the trait.",
+      "context_text": "primarily polygenic, even if B is fixed. For weak exponential selection (Equation 25.9c), the resulting initial frequencies above which the major gene exceeds the polygenic response are approximately $$ p_{0}>\\begin{cases}2/b&recessive\\\\e^{-b/4}&additive\\\\e^{-b/2}&dominant\\end{cases}\\qquad where\\quad b=\\left(1-\\frac{s}{\\beta\\alpha}\\right)\\frac{\\alpha^{2}}{\\sigma_{A}^{2}} $$ (25.9d) where, before, $ \\beta $ is the strength of directional selection on the trait.",
       "symbols_used": [
         "\\alpha",
         "\\alpha^{2}",
@@ -576,7 +575,6 @@
         "e",
         "e^{-b/2}",
         "e^{-b/4}",
-        "h",
         "i",
         "m",
         "n",
@@ -585,8 +583,7 @@
         "r",
         "s",
         "t",
-        "v",
-        "w"
+        "v"
       ],
       "symbols_defined": []
     },
@@ -750,10 +747,7 @@
       "context_text": "Following the loss of lethal homozygotes in the surviving offspring, $ \\hat{p} $ decreases to $$ \\widetilde{p}=\\frac{(1/2)\\mathrm{freq}(Bb)}{\\mathrm{freq}(Bb)+\\mathrm{freq}(bb)}=\\frac{\\widehat{p}(1-\\widehat{p})}{2\\widehat{p}(1-\\widehat{p})+(1-\\widehat{p})^{2}}=\\frac{\\widehat{p}}{1+\\widehat{p}} $$ (25.12b)",
       "symbols_used": [
         "B",
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{q}",
-        "\\mathrm{r}",
+        "\\mathrm{freq}",
         "\\widehat{p}",
         "\\widetilde{p}",
         "b"
@@ -799,6 +793,7 @@
         "B",
         "T^{*}",
         "U",
+        "\\operatorname{freq}^{\\prime\\prime}",
         "a",
         "b",
         "e",
@@ -846,10 +841,7 @@
       "context_text": "Likewise, the equilibrium frequency, $ \\tilde{p} $, following the removal of lethals (BB homozygotes) is $$ \\widetilde{p}=\\frac{(1/2)\\mathrm{freq}(Bb)}{1-\\mathrm{freq}(BB)}=\\frac{\\widehat{p}\\left(1-\\widehat{p}\\right)}{1-\\widehat{p}^{2}}=\\frac{\\widehat{p}}{1+\\widehat{p}} $$ (25.15b)",
       "symbols_used": [
         "B",
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{q}",
-        "\\mathrm{r}",
+        "\\mathrm{freq}",
         "\\widehat{p}",
         "\\widehat{p}^{2}",
         "\\widetilde{p}",
@@ -1101,7 +1093,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_25.1c::\\widehat{p}",
           "canonical_sense_id": "chapter25::expected-contribution-from-a-single-locus::\\hat{p}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1131,7 +1123,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1157,7 +1149,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1191,7 +1183,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1213,7 +1205,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1280,7 +1272,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1297,7 +1289,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1335,7 +1327,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1361,7 +1353,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_25.10a::R_{c}",
           "canonical_sense_id": "chapter25::estimating-selection-limits-and-half-lives::R_c",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1383,7 +1375,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1405,7 +1397,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_25.10b::R_{c}",
           "canonical_sense_id": "chapter25::estimating-selection-limits-and-half-lives::R_c",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1431,7 +1423,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_25.11a::R_{c}",
           "canonical_sense_id": "chapter25::estimating-selection-limits-and-half-lives::R_c",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1457,7 +1449,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_25.12a::\\widehat{p}",
           "canonical_sense_id": "chapter25::accumulation-of-lethals-in-selected-lines::\\hat{p}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1483,7 +1475,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_25.13::q",
           "canonical_sense_id": "chapter25::accumulation-of-lethals-in-selected-lines::q",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1509,7 +1501,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_25.15a::\\widehat{p}",
           "canonical_sense_id": "chapter25::accumulation-of-lethals-in-selected-lines::\\hat{p}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1547,7 +1539,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_25.17a::S_{st}",
           "canonical_sense_id": "chapter25::artificial-selection-countered-by-natural-stabilizing-selection::S_st",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1564,7 +1556,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_25.17c::S_{a}",
           "canonical_sense_id": "chapter25::artificial-selection-countered-by-natural-stabilizing-selection::S_a",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1586,7 +1578,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1608,7 +1600,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_25.17d::S",
           "canonical_sense_id": "chapter25::artificial-selection-countered-by-natural-stabilizing-selection::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1630,7 +1622,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_25.18b::R_{1}",
           "canonical_sense_id": "chapter25::artificial-selection-countered-by-natural-stabilizing-selection::R_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1647,7 +1639,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_25.11b::R_{c}",
           "canonical_sense_id": "chapter25::estimating-selection-limits-and-half-lives::R_c",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2206,78 +2198,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_25.17c",
-      "symbol": "\\sigma_{z^{*}}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_25.17b",
-          "chapter_id": "chapter25",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_25.17d",
-      "symbol": "\\sigma_{z}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_25.17b",
-          "chapter_id": "chapter25",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_25.18a",
-      "symbol": "\\sigma_{z}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_25.17b",
-          "chapter_id": "chapter25",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_25.18b",
-      "symbol": "\\sigma_{z}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_25.17b",
-          "chapter_id": "chapter25",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

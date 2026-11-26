@@ -169,7 +169,8 @@ GLUED_SYMBOL_BOUNDARY_RE = re.compile(
     r"(?=(?:\\[A-Za-z]+|[A-Za-z])(?:_\{[^{}]*\}|_[A-Za-z0-9]+)?)"
 )
 STYLE_SYMBOL_TOKEN_RE = re.compile(
-    r"\\(?:bar|overline|hat|widehat|tilde|widetilde|dot|vec|mathbf|boldsymbol)"
+    r"\\(?:bar|overline|hat|widehat|tilde|widetilde|dot|vec|mathbf|boldsymbol|bm|"
+    r"mathbb|mathcal|mathscr|mathrm|mathit|mathsf|operatorname)"
     r"\{[^{}]+\}(?:_\{[^{}]*\}|_[A-Za-z0-9]+|\^\{[^{}]*\}|\^[A-Za-z0-9]+)*"
 )
 BARE_STYLE_SYMBOLS = {f"\\{macro}" for macro in STYLE_MACROS}
@@ -197,6 +198,24 @@ TYPESET_TEXT_WORDS = {
 }
 SCRIPT_MACROS = {"bar", "overline", "hat", "widehat", "tilde", "widetilde", "dot", "vec"}
 FUNCTION_LIKE_NAMES = {"E", "P", "Pr", "Var", "Cov", "F"}
+NON_DEPENDENCY_FUNCTION_NAMES = {
+    "E",
+    "P",
+    "Pr",
+    "Var",
+    "Cov",
+    "cov",
+    "corr",
+    "det",
+    "exp",
+    "log",
+    "ln",
+    "max",
+    "min",
+    "Proj",
+    "SE",
+    "ave",
+}
 ROLE_OPERATOR = "operator"
 ROLE_VARIABLE = "variable"
 ROLE_FUNCTION = "function"
@@ -380,6 +399,19 @@ def is_operator_symbol(symbol: str) -> bool:
     value = canonical_symbol(symbol)
     if is_sigma_covariance_call(value):
         return True
+    styled = re.match(
+        r"^\\(?P<style>mathbf|boldsymbol|bm|mathbb|mathrm|mathit|mathsf|operatorname)"
+        r"\{(?P<name>[A-Za-z]+)\}(?:[_^].*)?$",
+        value,
+    )
+    if styled:
+        style = styled.group("style")
+        name = styled.group("name")
+        if name in NON_DEPENDENCY_FUNCTION_NAMES:
+            # A single bold capital such as \mathbf{P} is commonly a matrix,
+            # while roman/operator text and multi-letter bold words are
+            # function labels rather than dependency-bearing variables.
+            return style not in {"mathbf", "boldsymbol", "bm"} or len(name) > 1
     if value.startswith("\\"):
         return value[1:] in OPERATOR_MACROS or value[1:] in NON_SYMBOL_MACROS
     return value in {"E", "P", "Pr", "Var", "Cov"}
@@ -726,7 +758,7 @@ def _alphabetic_script_letter_fragments(latex: str) -> set[str]:
     fragments: set[str] = set()
     for match in re.finditer(r"[_^]\{([^{}]+)\}|[_^]([A-Za-z]{2,})", latex):
         script = match.group(1) or match.group(2) or ""
-        for word in re.findall(r"[A-Za-z]{2,}", script):
+        for word in re.findall(r"[A-Za-z]+", script):
             fragments.update(word)
     return fragments
 
@@ -818,6 +850,14 @@ def _extract_from_nodes(nodes: Iterable[LatexNode]) -> set[str]:
 
             if macro in STYLE_MACROS:
                 arg_text = "".join(_macro_arg_sources(node))
+                compact_word = re.sub(r"\s+", "", arg_text)
+                if (
+                    macro in NON_SEMANTIC_STYLE_MACROS
+                    and re.fullmatch(r"[A-Za-z]{2,}", compact_word)
+                ):
+                    tail = src[len(macro) + 1 + len(arg_text) + 2 :]
+                    symbols.add(_append_scripts(f"\\{macro}{{{compact_word}}}", tail))
+                    continue
                 inner_symbols = _extract_symbols_from_latex(arg_text)
                 if inner_symbols:
                     for inner in inner_symbols:

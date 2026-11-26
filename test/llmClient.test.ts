@@ -407,6 +407,7 @@ test('chat-completions request surfaces proxy JSON errors', async () => {
 test('public LLM methods dedupe repeated requests by formula and language', async () => {
   __llmClientTestUtils.requestCache.clear();
   __llmClientTestUtils.setStaticCacheForTest(null);
+  __llmClientTestUtils.setStaticOnlyForTest(false);
   const originalFetch = globalThis.fetch;
   let calls = 0;
   globalThis.fetch = (async () => {
@@ -434,6 +435,7 @@ test('public LLM methods dedupe repeated requests by formula and language', asyn
     globalThis.fetch = originalFetch;
     __llmClientTestUtils.requestCache.clear();
     __llmClientTestUtils.resetStaticCache();
+    __llmClientTestUtils.resetStaticOnly();
   }
 });
 
@@ -472,4 +474,60 @@ test('public LLM methods prefer static cache before realtime fetch', async () =>
     __llmClientTestUtils.requestCache.clear();
     __llmClientTestUtils.resetStaticCache();
   }
+});
+
+test('static LLM cache routes requests to chapter-sized shards', () => {
+  assert.equal(__llmClientTestUtils.staticCacheShardName('formula-notes:formula_22.4:zh'), 'chapter22');
+  assert.equal(__llmClientTestUtils.staticCacheShardName('variable-details:formula_A3.2:x:zh'), 'appendix3');
+  assert.equal(__llmClientTestUtils.staticCacheShardName('chapter-overview:chapter6:zh'), 'chapter6');
+});
+
+test('public LLM methods default to static-only when cache data is missing', async () => {
+  __llmClientTestUtils.requestCache.clear();
+  __llmClientTestUtils.setStaticCacheForTest(null);
+  let calls = 0;
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = (async () => {
+    calls += 1;
+    throw new Error('realtime fetch should stay disabled');
+  }) as typeof fetch;
+
+  try {
+    await assert.rejects(generateFormulaNotes({
+      formulaId: 'formula_missing',
+      latex: 'x',
+      context: '',
+      language: 'zh',
+    }), /Static LLM cache missing entry/);
+    assert.equal(calls, 0);
+  } finally {
+    globalThis.fetch = originalFetch;
+    __llmClientTestUtils.requestCache.clear();
+    __llmClientTestUtils.resetStaticCache();
+    __llmClientTestUtils.resetStaticOnly();
+  }
+});
+
+test('persisted LLM cache pruning removes malformed and oldest excess entries', () => {
+  const values = new Map<string, string>();
+  const prefix = 'litgraph:llm:v1:';
+  for (let index = 0; index < 205; index += 1) {
+    values.set(`${prefix}${index}`, JSON.stringify({ storedAt: Date.now() - index, value: index }));
+  }
+  values.set(`${prefix}broken`, '{');
+  values.set('unrelated', 'keep');
+  const storage = {
+    get length() { return values.size; },
+    key: (index: number) => [...values.keys()][index] ?? null,
+    getItem: (key: string) => values.get(key) ?? null,
+    removeItem: (key: string) => { values.delete(key); },
+  } as Pick<Storage, 'length' | 'key' | 'getItem' | 'removeItem'> as Storage;
+
+  __llmClientTestUtils.prunePersistedCache(storage, 1);
+
+  assert.equal([...values.keys()].filter((key) => key.startsWith(prefix)).length, 199);
+  assert.equal(values.has(`${prefix}broken`), false);
+  assert.equal(values.has(`${prefix}0`), true);
+  assert.equal(values.has(`${prefix}204`), false);
+  assert.equal(values.get('unrelated'), 'keep');
 });

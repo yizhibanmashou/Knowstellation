@@ -15,6 +15,7 @@ const DEFAULT_CHAT_API_KEY_ENV = 'DEEPSEEK_API_KEY';
 const DEFAULT_CHAT_MODEL = 'deepseek-chat';
 const DEFAULT_RETRIES = 2;
 const DEFAULT_RETRY_DELAY_MS = 750;
+const DEFAULT_REQUEST_TIMEOUT_MS = 30_000;
 
 async function main() {
   loadEnvFile('.env.local');
@@ -72,6 +73,7 @@ async function main() {
         model: options.model,
         retries: positiveInteger(options.retries, DEFAULT_RETRIES, '--retries'),
         retryDelayMs: positiveInteger(options.retryDelayMs, DEFAULT_RETRY_DELAY_MS, '--retry-delay-ms'),
+        requestTimeoutMs: positiveInteger(options.requestTimeoutMs, DEFAULT_REQUEST_TIMEOUT_MS, '--request-timeout-ms'),
       });
       if (result.error) failed += 1;
       else succeeded += 1;
@@ -95,6 +97,7 @@ async function main() {
       api_format: apiFormat,
       api_key_env: apiKeyEnv,
       concurrency,
+      request_timeout_ms: positiveInteger(options.requestTimeoutMs, DEFAULT_REQUEST_TIMEOUT_MS, '--request-timeout-ms'),
     },
     counts: {
       tasks: tasks.length,
@@ -151,15 +154,24 @@ function validateTask(task, filePath) {
 async function runTask(task, options) {
   for (let attempt = 0; attempt <= options.retries; attempt += 1) {
     try {
-      const response = await fetch(options.apiUrl, {
-        method: 'POST',
-        headers: {
-          'content-type': 'application/json',
-          authorization: `Bearer ${options.apiKey}`,
-        },
-        body: JSON.stringify(requestBodyForTask(task, options)),
-      });
-      const body = await parseResponseBody(response);
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), options.requestTimeoutMs);
+      let response;
+      let body;
+      try {
+        response = await fetch(options.apiUrl, {
+          method: 'POST',
+          headers: {
+            'content-type': 'application/json',
+            authorization: `Bearer ${options.apiKey}`,
+          },
+          body: JSON.stringify(requestBodyForTask(task, options)),
+          signal: controller.signal,
+        });
+        body = await parseResponseBody(response);
+      } finally {
+        clearTimeout(timeoutId);
+      }
       if (response.ok) {
         return {
           custom_id: task.custom_id,
@@ -281,6 +293,7 @@ function parseArgs(args) {
     else if (arg === '--max-items') options.maxItems = positiveInteger(args[++index], undefined, '--max-items');
     else if (arg === '--retries') options.retries = args[++index];
     else if (arg === '--retry-delay-ms') options.retryDelayMs = args[++index];
+    else if (arg === '--request-timeout-ms') options.requestTimeoutMs = args[++index];
     else if (arg === '--concurrency') options.concurrency = args[++index];
     else if (arg === '--progress') options.progress = positiveInteger(args[++index], undefined, '--progress');
     else if (arg === '--dry-run') options.dryRun = true;
@@ -330,7 +343,7 @@ function defaultApiUrl(apiFormat) {
 
 function loadEnvFile(fileName) {
   const filePath = path.join(ROOT, fileName);
-  let text = '';
+  let text;
   try {
     text = readFileSync(filePath, 'utf8');
   } catch {
@@ -377,7 +390,8 @@ Environment:
   OPENAI_API_KEY for responses; DEEPSEEK_API_KEY for chat-completions, or pass --api-key-env <ENV_NAME>
 
 Options:
-  --concurrency N   Number of requests to run in parallel (default: 1)
+  --concurrency N          Number of requests to run in parallel (default: 1)
+  --request-timeout-ms N   Abort and retry a stalled request (default: 30000)
 
 Output:
   tmp/concept-review/auto_fix/llm_batch_output.jsonl

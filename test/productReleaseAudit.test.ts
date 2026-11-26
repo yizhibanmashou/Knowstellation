@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
-import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { access, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
@@ -31,9 +31,7 @@ test('audit-product-release passes clean product data and fails review leakage',
     assert.deepEqual(passedReport.release_gate.blockers, []);
     assert.equal(passedReport.concept_graph.concept_views, 1);
     assert.equal(passedReport.concept_graph.concept_search_occurrences, 1);
-    const mirroredReport = JSON.parse(await readFile(path.join(publicDir, 'product_release_audit.json'), 'utf8'));
-    assert.equal(mirroredReport.release_gate.passed, true);
-    assert.equal(mirroredReport.concept_graph.concept_views, 1);
+    await assert.rejects(access(path.join(publicDir, 'product_release_audit.json')));
 
     await execFileAsync(process.execPath, [
       path.resolve('scripts/audit-product-release.mjs'),
@@ -47,6 +45,29 @@ test('audit-product-release passes clean product data and fails review leakage',
     const noInternalReviewReport = JSON.parse(await readFile(outputPath, 'utf8'));
     assert.equal(noInternalReviewReport.release_gate.passed, true);
     assert.equal(noInternalReviewReport.internal_review, undefined);
+
+    const conceptGraphPath = path.join(publicDir, 'concept_graph/chapter_test_concept_graph.json');
+    const conceptIndexPath = path.join(publicDir, 'concept_graph/concept_graph_index.json');
+    const sparseGraph = JSON.parse(await readFile(conceptGraphPath, 'utf8'));
+    const sparseIndex = JSON.parse(await readFile(conceptIndexPath, 'utf8'));
+    sparseGraph.summary.formulas_processed = 3;
+    sparseIndex.chapters[0].formulas_processed = 3;
+    sparseIndex.summary.formulas_processed = 3;
+    await writeJson(conceptGraphPath, sparseGraph);
+    await writeJson(conceptIndexPath, sparseIndex);
+    await assert.rejects(execFileAsync(process.execPath, [
+      path.resolve('scripts/audit-product-release.mjs'),
+      '--public-dir', publicDir,
+      '--internal-dir', internalDir,
+      '--output', outputPath,
+    ]), (error: { code?: number }) => error.code === 1);
+    const sparseReport = JSON.parse(await readFile(outputPath, 'utf8'));
+    assert.ok(sparseReport.release_gate.blockers.some((item: string) => item.includes('Public concept view coverage is too low')));
+    sparseGraph.summary.formulas_processed = 1;
+    sparseIndex.chapters[0].formulas_processed = 1;
+    sparseIndex.summary.formulas_processed = 1;
+    await writeJson(conceptGraphPath, sparseGraph);
+    await writeJson(conceptIndexPath, sparseIndex);
 
     const symbolSensePromptDir = path.join(publicDir, 'symbol_sense', 'prompts');
     await mkdir(symbolSensePromptDir, { recursive: true });
@@ -111,11 +132,12 @@ async function seedPublicData(
     'formula_learning_copy.json',
     'formula_search_index.json',
     'learning_paths.json',
-    'llm_cache.json',
     'storylines.json',
   ]) {
     await writeJson(path.join(publicDir, file), {});
   }
+  await mkdir(path.join(publicDir, 'llm_cache'), { recursive: true });
+  await writeJson(path.join(publicDir, 'llm_cache/index.json'), { version: 1, shards: {} });
 
   const conceptView = {
     chapter_id: 'chapter_test',

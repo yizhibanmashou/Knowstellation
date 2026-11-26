@@ -21,6 +21,8 @@
   <a href="#verification"><strong>Verification</strong></a>
   |
   <a href="#deployment-notes"><strong>Deploy</strong></a>
+  |
+  <a href="#project-background--team"><strong>Project Background</strong></a>
 </p>
 
 <p align="center">
@@ -35,6 +37,8 @@
 Knowstellation turns dense source material into an explorable knowledge constellation. It starts with math-heavy textbooks today and is designed around the broader goal of converting books and papers into navigable structures: learners can search a formula, inspect its symbols, unfold prerequisites step by step, read concept definitions in layers, and follow storyline paths through the source instead of getting lost in a linear page sequence.
 
 Live demo: [https://knowstellation.13260051624.workers.dev/](https://knowstellation.13260051624.workers.dev/)
+
+> **Research Project**: Developed at the **School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)** (北京雁栖湖应用数学研究院 数学与人工智能学院). See [Project Background & Team](#project-background--team) for advisors, contributors, and citation details.
 
 ## Why Knowstellation
 
@@ -134,7 +138,8 @@ Install dependencies:
 
 ```powershell
 npm install
-pip install -r requirements.txt
+pip install -r requirements.lock
+npm run test:e2e:install
 ```
 
 Run the local app:
@@ -163,9 +168,9 @@ npm run preview
 
 ## LLM Configuration
 
-LLM features are optional. The frontend calls `/api/llm`; secrets stay on the server.
+The deployed application and default production build (`VITE_LLM_STATIC_ONLY=true`) run as a **100% static frontend + pre-generated JSON data** bundle (`public/data/`, including sharded static explanation caches under `public/data/llm_cache/` and local rule-based textbook fallbacks). Forking and hosting `dist/` on any static web server (Nginx, Cloudflare Workers/Pages, GitHub Pages, etc.) works directly with **zero backend required**.
 
-Create `.env.local` from `.env.example`:
+Realtime LLM generation via `/api/llm` is **optional and disabled by default** (`LLM_PROXY_ENABLED=false`). If you self-host on a platform with serverless/Node support (such as Vercel) and want live generation on cache misses, create `.env.local` from `.env.example`:
 
 ```powershell
 Copy-Item .env.example .env.local
@@ -176,9 +181,12 @@ Then fill in `.env.local`:
 ```dotenv
 DEEPSEEK_API_KEY=
 DEEPSEEK_API_BASE=https://api.deepseek.com
+DEEPSEEK_MODEL=deepseek-chat
+LLM_PROXY_ENABLED=false
+VITE_LLM_STATIC_ONLY=true
 ```
 
-Do not expose provider keys through `VITE_*` variables. When the proxy is unavailable, the app falls back to local textbook explanations.
+Do not expose provider keys through `VITE_*` variables. Realtime LLM access is disabled by default; set `LLM_PROXY_ENABLED=true` and `VITE_LLM_STATIC_ONLY=false` together only when the deployment also has durable edge or platform-level rate limiting and budget alerts. The repository proxy additionally enforces a fixed model, JSON-only request contract, request and token limits, a short upstream timeout, and best-effort per-instance rate limiting. When the proxy is unavailable, the app falls back to static or local textbook explanations.
 
 ## Data Pipeline
 
@@ -245,7 +253,10 @@ test/                    Node and Python tests
 | `npm run preview` | Preview the production build locally. |
 | `npm run test:node` | Run TypeScript/Node tests. |
 | `npm run test:python` | Run Python pipeline tests. |
+| `npm run test:e2e:install` | Install the Chromium runtime required by Playwright. |
 | `npm run test:e2e` | Run Playwright browser interaction tests. |
+| `npm run security:audit` | Audit production dependencies with reviewed applicability exceptions. |
+| `npm run lint` | Run the TypeScript, React Hooks, API, and focused script lint gate. |
 | `npm run sync:data` | Copy generated data into `public/data`. |
 | `npm run audit:graph` | Audit dependency graph quality. |
 | `npm run symbol-sense` | Export/import/convert Symbol Sense review data. |
@@ -276,13 +287,39 @@ For frontend checks, manually verify:
 
 ## Deployment Notes
 
-- Deploy the Vite frontend as static assets.
-- Deploy `api/llm.js` or an equivalent server-side route at `/api/llm`.
-- Configure `DEEPSEEK_API_KEY` and `DEEPSEEK_API_BASE` only in the server environment.
+- **Static-first hosting (default)**: Run `npm run build` and deploy `dist/` as pure static assets (for example on Nginx, Cloudflare Workers/Pages, or GitHub Pages). With the default `VITE_LLM_STATIC_ONLY=true`, the browser never calls `/api/llm` and serves explanations directly from `public/data/llm_cache/` and local textbook fallbacks.
+- **SPA fallback**: Keep `vercel.json` (or an equivalent host rewrite to `index.html` for non-asset routes) so direct links such as `/chapter/chapter2` or `/graph/formula_2.1` resolve cleanly.
+- **Optional realtime LLM proxy**: Only if you intentionally want live generation beyond the pre-generated cache, deploy `api/llm.js` at `/api/llm`, configure `DEEPSEEK_API_KEY` / `DEEPSEEK_API_BASE` in the server environment, and set `LLM_PROXY_ENABLED=true` together with `VITE_LLM_STATIC_ONLY=false` alongside platform-level rate limiting and spend controls.
 - Keep `public/data` in sync with the latest generated data.
 - Run `npm run audit:graph` before publishing a new textbook or chapter batch.
 - Keep the generated screenshots under `public/assets/readme` current when the visual design changes.
 - The UI includes user-readable fallbacks for data loading, LLM proxy failure, and WebGL initialization failure; check those paths before a public deployment.
+
+## Project Background & Team
+
+Knowstellation is a research project developed at the **School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)** (北京雁栖湖应用数学研究院 数学与人工智能学院). It explores how dense mathematical textbooks and research papers can be transformed into source-backed, navigable knowledge constellations combining 3D starfield navigation, conservative formula/concept dependency graphs, inline symbol annotations, and narrative storylines.
+
+The current open-source release is built on a 35-chapter population and quantitative genetics textbook dataset (2,601 formulas across Chapters 2–30 and Appendices 1–6) and ships as a self-contained static web application with pre-computed dependency graphs, concept graphs, and sharded explanation caches.
+
+### Advisors (指导老师)
+
+All advisors are faculty members / researchers at the **Beijing Institute of Mathematical Sciences and Applications (BIMSA)**:
+
+- **Prof. Mingming Sun (孙明明)** — Researcher (研究员), Artificial Intelligence and Machine Learning Research Group, BIMSA
+- **Prof. Qi Wu (吴琦)** — Associate Researcher (副研究员), Probability, Applied Statistics and Data Science Research Group, BIMSA
+- **Dr. Miao He (何苗)** — Assistant Researcher (助理研究员), Artificial Intelligence and Machine Learning Research Group, BIMSA
+
+### Collaborators (合作完成)
+
+Completed collaboratively by students from the **School of Mathematics and Artificial Intelligence, BIMSA** (北京雁栖湖应用数学研究院 数学与人工智能学院):
+
+- **Yixian Yang (杨逸贤)** — [@yizhibanmashou](https://github.com/yizhibanmashou)
+- **Shichang Cheng (程仕畅)**
+- **Jiarui Wang (王佳睿)**
+
+### Citation
+
+If you use Knowstellation in your research or teaching, please cite this repository via GitHub's **"Cite this repository"** button or [`CITATION.cff`](CITATION.cff).
 
 ## Roadmap
 

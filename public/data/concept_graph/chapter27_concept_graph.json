@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter27",
   "version": 1,
-  "generated_at": "2026-06-20T05:36:19.825Z",
+  "generated_at": "2026-11-26T02:47:27.536Z",
   "source": {
     "formula_dependency_graph": "data/frontend/dependency/chapter27_dependencies.json",
     "symbol_sense_prompts": "data/frontend/symbol_sense/prompts/chapter27.jsonl",
@@ -11,97 +11,96 @@
   "summary": {
     "chapter_id": "chapter27",
     "formulas_processed": 23,
-    "unique_concepts": 143,
-    "concept_views": 18,
-    "prerequisite_edges": 19,
-    "introduced_edges": 25,
-    "formula_edges_used": 19
+    "unique_concepts": 140,
+    "concept_views": 11,
+    "prerequisite_edges": 9,
+    "introduced_edges": 21,
+    "formula_edges_used": 9
   },
   "chapter_storyline": [],
   "views": [
     {
       "chapter_id": "chapter27",
-      "concept_id": "concept_chapter27_formula_27_1a_defined_x",
-      "name": "phenotypic effect size",
-      "definition": "The magnitude of the phenotypic effect of a mutation, measured in units of the phenotypic standard deviation.",
-      "definition_zh": "突变表型效应的大小，以表型标准差为单位。",
-      "concept_type": "quantity_concept",
+      "concept_id": "canonical_selection_response",
+      "name": "Selection Response",
+      "definition": "A parameter describing how quickly a process occurs.",
+      "definition_zh": "描述某个过程发生快慢的参数。",
+      "concept_type": "domain_concept",
       "defined_by_formula_id": "formula_27.1a",
-      "defined_symbol": "x",
+      "defined_symbol": "r",
       "supporting_formula_label": "Formula 27.1a",
       "supporting_formula_latex": "x=\\frac{r\\sqrt{n}}{2d}",
       "formula_position": 0,
       "formula_section": "Long-term Response: Introduction",
       "formula_subsection": "FISHER'S MODEL: THE ADAPTIVE GEOMETRY OF NEW MUTATIONS",
-      "confidence": 0.85,
+      "confidence": 0.78,
+      "canonical_concept_id": "canonical_selection_response",
+      "canonical_concept_name": "Selection Response",
       "prerequisite_concepts": [],
-      "introduced_concepts": [
+      "introduced_concepts": [],
+      "edges": [],
+      "view_id": "canonical_selection_response",
+      "formula_references": [
         {
-          "concept_id": "concept_chapter27_formula_27_1a_used_r",
-          "name": "Selection Response",
-          "symbol": "r",
-          "defined_by_formula_id": null,
+          "formula_id": "formula_27.1a",
           "formula_label": "Formula 27.1a",
-          "clickable": false,
-          "confidence": 0.82,
-          "concept_type": "domain_concept",
-          "definition": "A parameter describing how quickly a process occurs.",
-          "definition_zh": "描述某个过程发生快慢的参数。",
-          "canonical_concept_name": "Selection Response",
-          "canonical_concept_id": "canonical_selection_response",
-          "view_id": "concept_chapter27_formula_27_1a_used_r",
-          "source_sentence": "}$.",
-          "review_status": "edited",
-          "review_flags": [],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
-      "edges": [
-        {
-          "from": "concept_chapter27_formula_27_1a_used_r",
-          "to": "concept_chapter27_formula_27_1a_defined_x",
-          "relation": "introduced_for",
+          "formula_latex": "x=\\frac{r\\sqrt{n}}{2d}",
+          "formula_position": 0,
+          "formula_section": "Long-term Response: Introduction",
+          "formula_subsection": "FISHER'S MODEL: THE ADAPTIVE GEOMETRY OF NEW MUTATIONS",
           "symbol": "r",
-          "clickable": false,
-          "confidence": 0.82
+          "concept_id": "concept_chapter27_formula_27_1a_dependency_anchor_r",
+          "view_id": "concept_chapter27_formula_27_1a_dependency_anchor_r",
+          "source_sentence": "}$.",
+          "review_status": "unreviewed"
+        },
+        {
+          "formula_id": "formula_27.9b",
+          "formula_label": "Formula 27.9b",
+          "formula_latex": "\\begin{align*}\\pi_{j,i}=\\frac{1}{i-1}\\sum\\limits_{k=j}^{i-1}\\frac{1}{k}\\quad{\\rm for}\\quad j<i\\end{align*}",
+          "formula_position": 16,
+          "formula_section": "WALKS IN SEQUENCE SPACE: MAYNARD-SMITH-GILLESPIE-ORR ADAPTIVE WALKS",
+          "formula_subsection": "Structure of Adaptive Walks Under the SSWM Model",
+          "symbol": "r",
+          "concept_id": "concept_chapter27_formula_27_9b_dependency_anchor_r",
+          "view_id": "concept_chapter27_formula_27_9b_dependency_anchor_r",
+          "source_sentence": "rm in the numerator and denominator terms cancels, gives the transition probability (starting with an allele with a fitness rank of $ i $) that the next allele to be fixed has a rank of $ j < i $, as...",
+          "review_status": "unreviewed"
         }
       ],
-      "canonical_concept_id": "canonical_chapter27_phenotypic_effect_size",
-      "canonical_concept_name": "phenotypic effect size",
-      "view_id": "concept_chapter27_formula_27_1a_defined_x",
       "successor_concepts": [
         {
           "concept_id": "concept_chapter27_formula_27_1b_defined_p_b",
           "view_id": "concept_chapter27_formula_27_1b_defined_p_b",
-          "name": "Probability That a New Mutation Is Beneficial",
-          "canonical_concept_id": "canonical_probability_that_a_new_mutation_is_beneficial",
-          "canonical_concept_name": "Probability That a New Mutation Is Beneficial",
+          "name": "Fisher Beneficial Mutation Probability",
+          "canonical_concept_id": "canonical_fisher_beneficial_mutation_probability",
+          "canonical_concept_name": "Fisher Beneficial Mutation Probability",
           "defined_by_formula_id": "formula_27.1b",
           "from_formula_id": "formula_27.1b",
           "formula_label": "Formula 27.1b",
           "symbol": "p_b",
           "via_symbol": "p_b",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "successor_for",
           "concept_type": "quantity_concept",
-          "definition": "The probability that a new mutation is beneficial, computed as the tail probability of a standard normal distribution beyond the scaled effect size x.",
-          "definition_zh": "新突变有益的的概率，计算为标准正态分布超过缩放效应大小 x 的尾部概率。",
+          "definition": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, that such a new mutation is beneficial, with",
+          "definition_zh": "在 n 维表型几何空间中，各向同性随机突变矢量使个体更接近最适表型的有益突变概率。",
           "source_sentence": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, , that such a new mutation is beneficial, with",
           "review_status": "edited",
           "review_flags": [
             "llm_validated"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "}$.",
-      "review_status": "edited",
+      "review_status": "unreviewed",
       "review_flags": [
-        "edited",
-        "llm_validated"
+        "weak_evidence",
+        "dependency_anchor"
       ],
       "evidence": [
         {
@@ -109,15 +108,21 @@
           "block_index": 0,
           "block_type": "derivation",
           "sentence": "}$."
+        },
+        {
+          "chunk_id": "formula_27.9b",
+          "block_index": 16,
+          "block_type": "derivation",
+          "sentence": "rm in the numerator and denominator terms cancels, gives the transition probability (starting with an allele with a fitness rank of $ i $) that the next allele to be fixed has a rank of $ j < i $, as..."
         }
       ]
     },
     {
       "chapter_id": "chapter27",
       "concept_id": "concept_chapter27_formula_27_1b_defined_p_b",
-      "name": "Probability That a New Mutation Is Beneficial",
-      "definition": "The probability that a new mutation is beneficial, computed as the tail probability of a standard normal distribution beyond the scaled effect size x.",
-      "definition_zh": "新突变有益的的概率，计算为标准正态分布超过缩放效应大小 x 的尾部概率。",
+      "name": "Fisher Beneficial Mutation Probability",
+      "definition": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, that such a new mutation is beneficial, with",
+      "definition_zh": "在 n 维表型几何空间中，各向同性随机突变矢量使个体更接近最适表型的有益突变概率。",
       "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_27.1b",
       "defined_symbol": "p_b",
@@ -126,54 +131,34 @@
       "formula_position": 1,
       "formula_section": "Long-term Response: Introduction",
       "formula_subsection": "FISHER'S MODEL: THE ADAPTIVE GEOMETRY OF NEW MUTATIONS",
-      "confidence": 0.95,
+      "confidence": 0.92,
       "prerequisite_concepts": [
         {
-          "concept_id": "concept_chapter27_formula_27_1a_defined_x",
-          "view_id": "concept_chapter27_formula_27_1a_defined_x",
-          "name": "phenotypic effect size",
-          "canonical_concept_id": "canonical_phenotypic_effect_size",
-          "canonical_concept_name": "phenotypic effect size",
+          "concept_id": "canonical_selection_response",
+          "view_id": "canonical_selection_response",
+          "name": "Selection Response",
+          "canonical_concept_id": "canonical_selection_response",
+          "canonical_concept_name": "Selection Response",
           "defined_by_formula_id": "formula_27.1a",
           "from_formula_id": "formula_27.1a",
           "formula_label": "Formula 27.1a",
-          "symbol": "x",
-          "via_symbol": "x",
+          "symbol": "r",
+          "via_symbol": "r",
           "clickable": true,
-          "confidence": 0.85,
+          "confidence": 0.78,
           "relation": "context_prerequisite",
-          "concept_type": "quantity_concept",
-          "definition": "The magnitude of the phenotypic effect of a mutation, measured in units of the phenotypic standard deviation.",
-          "definition_zh": "突变表型效应的大小，以表型标准差为单位。",
+          "concept_type": "domain_concept",
+          "definition": "A parameter describing how quickly a process occurs.",
+          "definition_zh": "描述某个过程发生快慢的参数。",
           "prerequisite_concepts": [],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_1a_used_r",
-              "name": "Selection Response",
-              "symbol": "r",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.1a",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "domain_concept",
-              "definition": "A parameter describing how quickly a process occurs.",
-              "definition_zh": "描述某个过程发生快慢的参数。",
-              "canonical_concept_name": "Selection Response",
-              "canonical_concept_id": "canonical_selection_response",
-              "view_id": "concept_chapter27_formula_27_1a_used_r",
-              "source_sentence": "}$.",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
+          "introduced_concepts": [],
           "source_sentence": "}$.",
-          "review_status": "edited",
+          "review_status": "unreviewed",
           "review_flags": [
-            "edited",
-            "llm_validated"
-          ]
+            "weak_evidence",
+            "dependency_anchor"
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -195,7 +180,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_1b_used_pi",
@@ -217,21 +203,22 @@
             "weak_evidence"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
         {
-          "from": "concept_chapter27_formula_27_1a_defined_x",
+          "from": "canonical_selection_response",
           "to": "concept_chapter27_formula_27_1b_defined_p_b",
           "relation": "context_prerequisite",
           "derived_from_formula_edge": {
             "from": "formula_27.1a",
             "to": "formula_27.1b",
-            "via_symbol": "x"
+            "via_symbol": "r"
           },
           "clickable": true,
-          "confidence": 0.85
+          "confidence": 0.78
         },
         {
           "from": "concept_chapter27_formula_27_1b_used_y",
@@ -250,8 +237,8 @@
           "confidence": 0.81
         }
       ],
-      "canonical_concept_id": "canonical_chapter27_probability_that_a_new_mutation_is_beneficial",
-      "canonical_concept_name": "Probability That a New Mutation Is Beneficial",
+      "canonical_concept_id": "canonical_chapter27_fisher_beneficial_mutation_probability",
+      "canonical_concept_name": "Fisher Beneficial Mutation Probability",
       "view_id": "concept_chapter27_formula_27_1b_defined_p_b",
       "successor_concepts": [
         {
@@ -266,18 +253,19 @@
           "symbol": "E[x_{1}]",
           "via_symbol": "E[x_{1}]",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "successor_for",
           "concept_type": "quantity_concept",
-          "definition": "For example, for, while for.",
-          "definition_zh": "期望算子内部数量在模型下的期望值。",
+          "definition": "Expected scaled step toward the optimum achieved by the first fixed beneficial mutation in Fisher-Kimura-Orr walks.",
+          "definition_zh": "Fisher-Kimura-Orr 适应行走中首个被固定的有益突变跨越的标准化距离期望值。",
           "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-          "review_status": "unreviewed",
+          "review_status": "edited",
           "review_flags": [
-            "weak_evidence"
+            "llm_validated"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, , that such a new mutation is beneficial, with",
@@ -304,8 +292,8 @@
       "chapter_id": "chapter27",
       "concept_id": "concept_chapter27_formula_27_2a_defined_e_x_1",
       "name": "Expected Quantity",
-      "definition": "For example, for, while for.",
-      "definition_zh": "期望算子内部数量在模型下的期望值。",
+      "definition": "Expected scaled step toward the optimum achieved by the first fixed beneficial mutation in Fisher-Kimura-Orr walks.",
+      "definition_zh": "Fisher-Kimura-Orr 适应行走中首个被固定的有益突变跨越的标准化距离期望值。",
       "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_27.2a",
       "defined_symbol": "E[x_{1}]",
@@ -314,51 +302,52 @@
       "formula_position": 2,
       "formula_section": "FISHER'S MODEL: THE ADAPTIVE GEOMETRY OF NEW MUTATIONS",
       "formula_subsection": "Fisher-Kimura-Orr Adaptive Walks",
-      "confidence": 0.9,
+      "confidence": 0.92,
       "prerequisite_concepts": [
         {
           "concept_id": "concept_chapter27_formula_27_1b_defined_p_b",
           "view_id": "concept_chapter27_formula_27_1b_defined_p_b",
-          "name": "Probability That a New Mutation Is Beneficial",
-          "canonical_concept_id": "canonical_probability_that_a_new_mutation_is_beneficial",
-          "canonical_concept_name": "Probability That a New Mutation Is Beneficial",
+          "name": "Fisher Beneficial Mutation Probability",
+          "canonical_concept_id": "canonical_fisher_beneficial_mutation_probability",
+          "canonical_concept_name": "Fisher Beneficial Mutation Probability",
           "defined_by_formula_id": "formula_27.1b",
           "from_formula_id": "formula_27.1b",
           "formula_label": "Formula 27.1b",
           "symbol": "p_b",
           "via_symbol": "p_b",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "context_prerequisite",
           "concept_type": "quantity_concept",
-          "definition": "The probability that a new mutation is beneficial, computed as the tail probability of a standard normal distribution beyond the scaled effect size x.",
-          "definition_zh": "新突变有益的的概率，计算为标准正态分布超过缩放效应大小 x 的尾部概率。",
+          "definition": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, that such a new mutation is beneficial, with",
+          "definition_zh": "在 n 维表型几何空间中，各向同性随机突变矢量使个体更接近最适表型的有益突变概率。",
           "prerequisite_concepts": [
             {
-              "concept_id": "concept_chapter27_formula_27_1a_defined_x",
-              "view_id": "concept_chapter27_formula_27_1a_defined_x",
-              "name": "phenotypic effect size",
-              "canonical_concept_id": "canonical_phenotypic_effect_size",
-              "canonical_concept_name": "phenotypic effect size",
+              "concept_id": "canonical_selection_response",
+              "view_id": "canonical_selection_response",
+              "name": "Selection Response",
+              "canonical_concept_id": "canonical_selection_response",
+              "canonical_concept_name": "Selection Response",
               "defined_by_formula_id": "formula_27.1a",
               "from_formula_id": "formula_27.1a",
               "formula_label": "Formula 27.1a",
-              "symbol": "x",
-              "via_symbol": "x",
+              "symbol": "r",
+              "via_symbol": "r",
               "clickable": true,
-              "confidence": 0.85,
+              "confidence": 0.78,
               "relation": "context_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "The magnitude of the phenotypic effect of a mutation, measured in units of the phenotypic standard deviation.",
-              "definition_zh": "突变表型效应的大小，以表型标准差为单位。",
+              "concept_type": "domain_concept",
+              "definition": "A parameter describing how quickly a process occurs.",
+              "definition_zh": "描述某个过程发生快慢的参数。",
               "source_sentence": "}$.",
-              "review_status": "edited",
+              "review_status": "unreviewed",
               "review_flags": [
-                "edited",
-                "llm_validated"
+                "weak_evidence",
+                "dependency_anchor"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
@@ -380,7 +369,8 @@
               "review_status": "edited",
               "review_flags": [],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter27_formula_27_1b_used_pi",
@@ -402,14 +392,16 @@
                 "weak_evidence"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, , that such a new mutation is beneficial, with",
           "review_status": "edited",
           "review_flags": [
             "llm_validated"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -420,7 +412,7 @@
           "defined_by_formula_id": null,
           "formula_label": "Formula 27.2a",
           "clickable": false,
-          "confidence": 0.82,
+          "confidence": 0.81,
           "concept_type": "domain_concept",
           "definition": "A parameter describing how quickly a process occurs.",
           "definition_zh": "描述某个过程发生快慢的参数。",
@@ -428,10 +420,13 @@
           "canonical_concept_id": "canonical_indexed_response",
           "view_id": "concept_chapter27_formula_27_2a_used_r_1",
           "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-          "review_status": "edited",
-          "review_flags": [],
+          "review_status": "unreviewed",
+          "review_flags": [
+            "weak_evidence"
+          ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -445,7 +440,7 @@
             "via_symbol": "p_b"
           },
           "clickable": true,
-          "confidence": 0.95
+          "confidence": 0.92
         },
         {
           "from": "concept_chapter27_formula_27_2a_used_r_1",
@@ -453,7 +448,7 @@
           "relation": "introduced_for",
           "symbol": "r_{1}",
           "clickable": false,
-          "confidence": 0.82
+          "confidence": 0.81
         }
       ],
       "canonical_concept_id": "canonical_expected_quantity",
@@ -483,64 +478,14 @@
             "weak_evidence"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "concept_chapter27_formula_27_2b_used_p",
-          "view_id": "concept_chapter27_formula_27_2b_used_p",
-          "name": "Probability Operator",
-          "canonical_concept_id": "canonical_probability_operator",
-          "canonical_concept_name": "Probability Operator",
-          "defined_by_formula_id": "formula_27.2b",
-          "from_formula_id": "formula_27.2b",
-          "formula_label": "Formula 27.2b",
-          "symbol": "p",
-          "via_symbol": "p",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "successor_for",
-          "concept_type": "quantity_concept",
-          "definition": "A quantity measuring how likely an event or state transition is.",
-          "definition_zh": "衡量某个事件或状态转移发生可能性的数量。",
-          "source_sentence": "$ E[x_1] $, we need to consider the length, $ E[x_p,1] $, of the expected projection (Appendix 5) in the direction of the optimum.",
-          "review_status": "flagged",
-          "review_flags": [
-            "generic_defined_concept_name"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "concept_chapter27_formula_27_2c_used_n",
-          "view_id": "concept_chapter27_formula_27_2c_used_n",
-          "name": "Number of jumps",
-          "canonical_concept_id": "canonical_number_of_jumps",
-          "canonical_concept_name": "Number of jumps",
-          "defined_by_formula_id": "formula_27.2c",
-          "from_formula_id": "formula_27.2c",
-          "formula_label": "Formula 27.2c",
-          "symbol": "n",
-          "via_symbol": "n",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "successor_for",
-          "concept_type": "domain_concept",
-          "definition": "The number of jumps taken in the evolutionary process.",
-          "definition_zh": "进化过程中跳跃的次数。",
-          "source_sentence": "scale) of [formula] which implies that the new distance to the optimum (on the x scale) following the first jump is a fraction, [formula] (27.2c) of the initial starting distance.",
-          "review_status": "edited",
-          "review_flags": [
-            "llm_validated",
-            "auto_canonical_merge"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-      "review_status": "unreviewed",
+      "review_status": "edited",
       "review_flags": [
-        "weak_evidence"
+        "llm_validated"
       ],
       "evidence": [
         {
@@ -548,251 +493,6 @@
           "block_index": 2,
           "block_type": "derivation",
           "sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation."
-        }
-      ]
-    },
-    {
-      "chapter_id": "chapter27",
-      "concept_id": "concept_chapter27_formula_27_2b_used_p",
-      "name": "Probability Operator",
-      "definition": "A quantity measuring how likely an event or state transition is.",
-      "definition_zh": "衡量某个事件或状态转移发生可能性的数量。",
-      "concept_type": "quantity_concept",
-      "defined_by_formula_id": "formula_27.2b",
-      "defined_symbol": "p",
-      "supporting_formula_label": "Formula 27.2b",
-      "supporting_formula_latex": "E[x_{p,1}]\\simeq\\frac{E[x_{1}]}{\\sqrt{n}}",
-      "formula_position": 3,
-      "formula_section": "FISHER'S MODEL: THE ADAPTIVE GEOMETRY OF NEW MUTATIONS",
-      "formula_subsection": "Fisher-Kimura-Orr Adaptive Walks",
-      "confidence": 0.82,
-      "prerequisite_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_2a_defined_e_x_1",
-          "name": "Expected Quantity",
-          "defined_by_formula_id": "formula_27.2a",
-          "from_formula_id": "formula_27.2a",
-          "formula_label": "Formula 27.2a",
-          "symbol": "E[x_{1}]",
-          "via_symbol": "x_{1}",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "defines_symbol",
-          "concept_type": "quantity_concept",
-          "definition": "For example, for, while for.",
-          "definition_zh": "期望算子内部数量在模型下的期望值。",
-          "canonical_concept_name": "Expected Quantity",
-          "canonical_concept_id": "canonical_expected_quantity",
-          "view_id": "concept_chapter27_formula_27_2a_defined_e_x_1",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_1b_defined_p_b",
-              "view_id": "concept_chapter27_formula_27_1b_defined_p_b",
-              "name": "Probability That a New Mutation Is Beneficial",
-              "canonical_concept_id": "canonical_probability_that_a_new_mutation_is_beneficial",
-              "canonical_concept_name": "Probability That a New Mutation Is Beneficial",
-              "defined_by_formula_id": "formula_27.1b",
-              "from_formula_id": "formula_27.1b",
-              "formula_label": "Formula 27.1b",
-              "symbol": "p_b",
-              "via_symbol": "p_b",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "The probability that a new mutation is beneficial, computed as the tail probability of a standard normal distribution beyond the scaled effect size x.",
-              "definition_zh": "新突变有益的的概率，计算为标准正态分布超过缩放效应大小 x 的尾部概率。",
-              "source_sentence": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, , that such a new mutation is beneficial, with",
-              "review_status": "edited",
-              "review_flags": [
-                "llm_validated"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_2a_used_r_1",
-              "name": "Indexed Response",
-              "symbol": "r_{1}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.2a",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "domain_concept",
-              "definition": "A parameter describing how quickly a process occurs.",
-              "definition_zh": "描述某个过程发生快慢的参数。",
-              "canonical_concept_name": "Indexed Response",
-              "canonical_concept_id": "canonical_indexed_response",
-              "view_id": "concept_chapter27_formula_27_2a_used_r_1",
-              "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-          "review_status": "unreviewed",
-          "review_flags": [
-            "weak_evidence"
-          ]
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "concept_chapter27_formula_27_2a_defined_e_x_1",
-          "to": "concept_chapter27_formula_27_2b_used_p",
-          "relation": "defines_symbol",
-          "derived_from_formula_edge": {
-            "from": "formula_27.2a",
-            "to": "formula_27.2b",
-            "via_symbol": "x_{1}"
-          },
-          "clickable": true,
-          "confidence": 0.9
-        }
-      ],
-      "canonical_concept_id": "canonical_chapter27_probability_operator",
-      "canonical_concept_name": "Probability Operator",
-      "view_id": "concept_chapter27_formula_27_2b_used_p",
-      "successor_concepts": [],
-      "source_sentence": "$ E[x_1] $, we need to consider the length, $ E[x_p,1] $, of the expected projection (Appendix 5) in the direction of the optimum.",
-      "review_status": "flagged",
-      "review_flags": [
-        "generic_defined_concept_name"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_27.2b",
-          "block_index": 3,
-          "block_type": "derivation",
-          "sentence": "$ E[x_1] $, we need to consider the length, $ E[x_p,1] $, of the expected projection (Appendix 5) in the direction of the optimum."
-        }
-      ]
-    },
-    {
-      "chapter_id": "chapter27",
-      "concept_id": "concept_chapter27_formula_27_2c_used_n",
-      "name": "Number of jumps",
-      "definition": "The number of jumps taken in the evolutionary process.",
-      "definition_zh": "进化过程中跳跃的次数。",
-      "concept_type": "domain_concept",
-      "defined_by_formula_id": "formula_27.2c",
-      "defined_symbol": "n",
-      "supporting_formula_label": "Formula 27.2c",
-      "supporting_formula_latex": "\\frac{\\sqrt{n}/2-E[x_{1}]/\\sqrt{n}}{\\sqrt{n}/2}=1-2E[x_{1}]/n",
-      "formula_position": 4,
-      "formula_section": "FISHER'S MODEL: THE ADAPTIVE GEOMETRY OF NEW MUTATIONS",
-      "formula_subsection": "Fisher-Kimura-Orr Adaptive Walks",
-      "confidence": 0.85,
-      "prerequisite_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_2a_defined_e_x_1",
-          "name": "Expected Quantity",
-          "defined_by_formula_id": "formula_27.2a",
-          "from_formula_id": "formula_27.2a",
-          "formula_label": "Formula 27.2a",
-          "symbol": "E[x_{1}]",
-          "via_symbol": "x_{1}",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "defines_symbol",
-          "concept_type": "quantity_concept",
-          "definition": "For example, for, while for.",
-          "definition_zh": "期望算子内部数量在模型下的期望值。",
-          "canonical_concept_name": "Expected Quantity",
-          "canonical_concept_id": "canonical_expected_quantity",
-          "view_id": "concept_chapter27_formula_27_2a_defined_e_x_1",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_1b_defined_p_b",
-              "view_id": "concept_chapter27_formula_27_1b_defined_p_b",
-              "name": "Probability That a New Mutation Is Beneficial",
-              "canonical_concept_id": "canonical_probability_that_a_new_mutation_is_beneficial",
-              "canonical_concept_name": "Probability That a New Mutation Is Beneficial",
-              "defined_by_formula_id": "formula_27.1b",
-              "from_formula_id": "formula_27.1b",
-              "formula_label": "Formula 27.1b",
-              "symbol": "p_b",
-              "via_symbol": "p_b",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "The probability that a new mutation is beneficial, computed as the tail probability of a standard normal distribution beyond the scaled effect size x.",
-              "definition_zh": "新突变有益的的概率，计算为标准正态分布超过缩放效应大小 x 的尾部概率。",
-              "source_sentence": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, , that such a new mutation is beneficial, with",
-              "review_status": "edited",
-              "review_flags": [
-                "llm_validated"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_2a_used_r_1",
-              "name": "Indexed Response",
-              "symbol": "r_{1}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.2a",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "domain_concept",
-              "definition": "A parameter describing how quickly a process occurs.",
-              "definition_zh": "描述某个过程发生快慢的参数。",
-              "canonical_concept_name": "Indexed Response",
-              "canonical_concept_id": "canonical_indexed_response",
-              "view_id": "concept_chapter27_formula_27_2a_used_r_1",
-              "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-          "review_status": "unreviewed",
-          "review_flags": [
-            "weak_evidence"
-          ]
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "concept_chapter27_formula_27_2a_defined_e_x_1",
-          "to": "concept_chapter27_formula_27_2c_used_n",
-          "relation": "defines_symbol",
-          "derived_from_formula_edge": {
-            "from": "formula_27.2a",
-            "to": "formula_27.2c",
-            "via_symbol": "x_{1}"
-          },
-          "clickable": true,
-          "confidence": 0.9
-        }
-      ],
-      "canonical_concept_id": "canonical_chapter27_number_of_jumps",
-      "canonical_concept_name": "Number of jumps",
-      "view_id": "concept_chapter27_formula_27_2c_used_n",
-      "successor_concepts": [],
-      "source_sentence": "scale) of [formula] which implies that the new distance to the optimum (on the x scale) following the first jump is a fraction, [formula] (27.2c) of the initial starting distance.",
-      "review_status": "edited",
-      "review_flags": [
-        "llm_validated",
-        "auto_canonical_merge"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_27.2c",
-          "block_index": 4,
-          "block_type": "derivation",
-          "sentence": "scale) of [formula] which implies that the new distance to the optimum (on the x scale) following the first jump is a fraction, [formula] (27.2c) of the initial starting distance."
         }
       ]
     },
@@ -821,11 +521,11 @@
           "symbol": "E[x_{1}]",
           "via_symbol": "x_1",
           "clickable": true,
-          "confidence": 0.9,
+          "confidence": 0.92,
           "relation": "defines_symbol",
           "concept_type": "quantity_concept",
-          "definition": "For example, for, while for.",
-          "definition_zh": "期望算子内部数量在模型下的期望值。",
+          "definition": "Expected scaled step toward the optimum achieved by the first fixed beneficial mutation in Fisher-Kimura-Orr walks.",
+          "definition_zh": "Fisher-Kimura-Orr 适应行走中首个被固定的有益突变跨越的标准化距离期望值。",
           "canonical_concept_name": "Expected Quantity",
           "canonical_concept_id": "canonical_expected_quantity",
           "view_id": "concept_chapter27_formula_27_2a_defined_e_x_1",
@@ -833,27 +533,28 @@
             {
               "concept_id": "concept_chapter27_formula_27_1b_defined_p_b",
               "view_id": "concept_chapter27_formula_27_1b_defined_p_b",
-              "name": "Probability That a New Mutation Is Beneficial",
-              "canonical_concept_id": "canonical_probability_that_a_new_mutation_is_beneficial",
-              "canonical_concept_name": "Probability That a New Mutation Is Beneficial",
+              "name": "Fisher Beneficial Mutation Probability",
+              "canonical_concept_id": "canonical_fisher_beneficial_mutation_probability",
+              "canonical_concept_name": "Fisher Beneficial Mutation Probability",
               "defined_by_formula_id": "formula_27.1b",
               "from_formula_id": "formula_27.1b",
               "formula_label": "Formula 27.1b",
               "symbol": "p_b",
               "via_symbol": "p_b",
               "clickable": true,
-              "confidence": 0.95,
+              "confidence": 0.92,
               "relation": "context_prerequisite",
               "concept_type": "quantity_concept",
-              "definition": "The probability that a new mutation is beneficial, computed as the tail probability of a standard normal distribution beyond the scaled effect size x.",
-              "definition_zh": "新突变有益的的概率，计算为标准正态分布超过缩放效应大小 x 的尾部概率。",
+              "definition": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, that such a new mutation is beneficial, with",
+              "definition_zh": "在 n 维表型几何空间中，各向同性随机突变矢量使个体更接近最适表型的有益突变概率。",
               "source_sentence": "Fisher's insight was that a single parameter, the Fisher scaling parameter, is sufficient to compute the probability, , that such a new mutation is beneficial, with",
               "review_status": "edited",
               "review_flags": [
                 "llm_validated"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
@@ -864,7 +565,7 @@
               "defined_by_formula_id": null,
               "formula_label": "Formula 27.2a",
               "clickable": false,
-              "confidence": 0.82,
+              "confidence": 0.81,
               "concept_type": "domain_concept",
               "definition": "A parameter describing how quickly a process occurs.",
               "definition_zh": "描述某个过程发生快慢的参数。",
@@ -872,17 +573,21 @@
               "canonical_concept_id": "canonical_indexed_response",
               "view_id": "concept_chapter27_formula_27_2a_used_r_1",
               "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-              "review_status": "edited",
-              "review_flags": [],
+              "review_status": "unreviewed",
+              "review_flags": [
+                "weak_evidence"
+              ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-          "review_status": "unreviewed",
+          "review_status": "edited",
           "review_flags": [
-            "weak_evidence"
-          ]
+            "llm_validated"
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -904,27 +609,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "concept_chapter27_formula_27_3_used_r",
-          "name": "Selection Response",
-          "symbol": "r",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 27.3",
-          "clickable": false,
-          "confidence": 0.82,
-          "concept_type": "domain_concept",
-          "definition": "A parameter describing how quickly a process occurs.",
-          "definition_zh": "描述某个过程发生快慢的参数。",
-          "canonical_concept_name": "Selection Response",
-          "canonical_concept_id": "canonical_selection_response",
-          "view_id": "concept_chapter27_formula_27_3_used_r",
-          "source_sentence": "Orr (1998b) obtained the distribution for the Fisher-scaled effect size ( $ x = r \\sqrt{n}/2 $, taking $ d = d_0 = 1 $) of the new mutation (Equation 27.1a) during step $ k $ of the walk as [formula] (27.3)...",
-          "review_status": "edited",
-          "review_flags": [],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_3_used_w",
@@ -944,29 +630,31 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
-          "concept_id": "concept_chapter27_formula_27_3_used_c_k_2",
-          "name": "C_k^2",
-          "symbol": "c_k^2",
+          "concept_id": "concept_chapter27_formula_27_3_used_r",
+          "name": "Selection Response",
+          "symbol": "r",
           "defined_by_formula_id": null,
           "formula_label": "Formula 27.3",
           "clickable": false,
-          "confidence": 0.76,
+          "confidence": 0.73,
           "concept_type": "domain_concept",
-          "definition": "This expression is for a uniform distribution of mutation effects (the values).",
-          "definition_zh": "C_k^2 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
-          "canonical_concept_name": "C_k^2",
-          "canonical_concept_id": "canonical_c_k_2",
-          "view_id": "concept_chapter27_formula_27_3_used_c_k_2",
+          "definition": "A parameter describing how quickly a process occurs.",
+          "definition_zh": "描述某个过程发生快慢的参数。",
+          "canonical_concept_name": "Selection Response",
+          "canonical_concept_id": "canonical_selection_response",
+          "view_id": "concept_chapter27_formula_27_3_used_r",
           "source_sentence": "Orr (1998b) obtained the distribution for the Fisher-scaled effect size ( $ x = r \\sqrt{n}/2 $, taking $ d = d_0 = 1 $) of the new mutation (Equation 27.1a) during step $ k $ of the walk as [formula] (27.3)...",
           "review_status": "unreviewed",
           "review_flags": [
             "weak_evidence"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -980,21 +668,13 @@
             "via_symbol": "x_1"
           },
           "clickable": true,
-          "confidence": 0.9
+          "confidence": 0.92
         },
         {
           "from": "concept_chapter27_formula_27_3_used_c",
           "to": "concept_chapter27_formula_27_3_defined_psi",
           "relation": "introduced_for",
           "symbol": "C",
-          "clickable": false,
-          "confidence": 0.82
-        },
-        {
-          "from": "concept_chapter27_formula_27_3_used_r",
-          "to": "concept_chapter27_formula_27_3_defined_psi",
-          "relation": "introduced_for",
-          "symbol": "r",
           "clickable": false,
           "confidence": 0.82
         },
@@ -1007,12 +687,12 @@
           "confidence": 0.82
         },
         {
-          "from": "concept_chapter27_formula_27_3_used_c_k_2",
+          "from": "concept_chapter27_formula_27_3_used_r",
           "to": "concept_chapter27_formula_27_3_defined_psi",
           "relation": "introduced_for",
-          "symbol": "c_k^2",
+          "symbol": "r",
           "clickable": false,
-          "confidence": 0.76
+          "confidence": 0.73
         }
       ],
       "canonical_concept_id": "canonical_chapter27_walk",
@@ -1034,16 +714,18 @@
           "confidence": 0.95,
           "relation": "successor_for",
           "concept_type": "quantity_concept",
-          "definition": "The expected value of the largest jump is approximately (27.4a) Long-term Response: Introduction Fisher-Kimura-Orr Adaptive Walks",
-          "definition_zh": "Expected Order Statistic 表示一组取值的中心水平，用来把个体差异汇总成可比较的总体量。",
+          "definition": "Expected mutational step size of the largest beneficial substitution drawn from an extreme-value distribution.",
+          "definition_zh": "基于极值理论（EVT）预测适应行走过程中首个（最大）有益突变跨越的期望步长 E[x_{[1]}]。",
           "source_sentence": "tions), does not necessarily correspond to the first jump, $ x_{1} $ (the scaled length of the vector of effects for the first fixed mutation).",
           "review_status": "flagged",
           "review_flags": [
+            "llm_validated",
             "weak_evidence",
             "template_definition"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "Orr (1998b) obtained the distribution for the Fisher-scaled effect size ( $ x = r \\sqrt{n}/2 $, taking $ d = d_0 = 1 $) of the new mutation (Equation 27.1a) during step $ k $ of the walk as [formula] (27.3)...",
@@ -1064,8 +746,8 @@
       "chapter_id": "chapter27",
       "concept_id": "canonical_expected_order_statistic",
       "name": "Expected Order Statistic",
-      "definition": "The expected value of the largest jump is approximately (27.4a) Long-term Response: Introduction Fisher-Kimura-Orr Adaptive Walks",
-      "definition_zh": "Expected Order Statistic 表示一组取值的中心水平，用来把个体差异汇总成可比较的总体量。",
+      "definition": "Expected mutational step size of the largest beneficial substitution drawn from an extreme-value distribution.",
+      "definition_zh": "基于极值理论（EVT）预测适应行走过程中首个（最大）有益突变跨越的期望步长 E[x_{[1]}]。",
       "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_27.4a",
       "defined_symbol": "E[x_{[1]}]",
@@ -1074,7 +756,7 @@
       "formula_position": 6,
       "formula_section": "Long-term Response: Introduction",
       "formula_subsection": "Fisher-Kimura-Orr Adaptive Walks",
-      "confidence": 0.9,
+      "confidence": 0.92,
       "prerequisite_concepts": [
         {
           "concept_id": "concept_chapter27_formula_27_3_defined_psi",
@@ -1103,21 +785,22 @@
               "symbol": "E[x_{1}]",
               "via_symbol": "x_1",
               "clickable": true,
-              "confidence": 0.9,
+              "confidence": 0.92,
               "relation": "defines_symbol",
               "concept_type": "quantity_concept",
-              "definition": "For example, for, while for.",
-              "definition_zh": "期望算子内部数量在模型下的期望值。",
+              "definition": "Expected scaled step toward the optimum achieved by the first fixed beneficial mutation in Fisher-Kimura-Orr walks.",
+              "definition_zh": "Fisher-Kimura-Orr 适应行走中首个被固定的有益突变跨越的标准化距离期望值。",
               "canonical_concept_name": "Expected Quantity",
               "canonical_concept_id": "canonical_expected_quantity",
               "view_id": "concept_chapter27_formula_27_2a_defined_e_x_1",
               "source_sentence": "Hence, [formula] (27.2a) where $ E[r_1] $ is the expected value of $ r $ for the first-fixed mutation.",
-              "review_status": "unreviewed",
+              "review_status": "edited",
               "review_flags": [
-                "weak_evidence"
+                "llm_validated"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
@@ -1139,27 +822,8 @@
               "review_status": "edited",
               "review_flags": [],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_3_used_r",
-              "name": "Selection Response",
-              "symbol": "r",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.3",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "domain_concept",
-              "definition": "A parameter describing how quickly a process occurs.",
-              "definition_zh": "描述某个过程发生快慢的参数。",
-              "canonical_concept_name": "Selection Response",
-              "canonical_concept_id": "canonical_selection_response",
-              "view_id": "concept_chapter27_formula_27_3_used_r",
-              "source_sentence": "Orr (1998b) obtained the distribution for the Fisher-scaled effect size ( $ x = r \\sqrt{n}/2 $, taking $ d = d_0 = 1 $) of the new mutation (Equation 27.1a) during step $ k $ of the walk as [formula] (27.3)...",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter27_formula_27_3_used_w",
@@ -1179,36 +843,39 @@
               "review_status": "edited",
               "review_flags": [],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
-              "concept_id": "concept_chapter27_formula_27_3_used_c_k_2",
-              "name": "C_k^2",
-              "symbol": "c_k^2",
+              "concept_id": "concept_chapter27_formula_27_3_used_r",
+              "name": "Selection Response",
+              "symbol": "r",
               "defined_by_formula_id": null,
               "formula_label": "Formula 27.3",
               "clickable": false,
-              "confidence": 0.76,
+              "confidence": 0.73,
               "concept_type": "domain_concept",
-              "definition": "This expression is for a uniform distribution of mutation effects (the values).",
-              "definition_zh": "C_k^2 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
-              "canonical_concept_name": "C_k^2",
-              "canonical_concept_id": "canonical_c_k_2",
-              "view_id": "concept_chapter27_formula_27_3_used_c_k_2",
+              "definition": "A parameter describing how quickly a process occurs.",
+              "definition_zh": "描述某个过程发生快慢的参数。",
+              "canonical_concept_name": "Selection Response",
+              "canonical_concept_id": "canonical_selection_response",
+              "view_id": "concept_chapter27_formula_27_3_used_r",
               "source_sentence": "Orr (1998b) obtained the distribution for the Fisher-scaled effect size ( $ x = r \\sqrt{n}/2 $, taking $ d = d_0 = 1 $) of the new mutation (Equation 27.1a) during step $ k $ of the walk as [formula] (27.3)...",
               "review_status": "unreviewed",
               "review_flags": [
                 "weak_evidence"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "Orr (1998b) obtained the distribution for the Fisher-scaled effect size ( $ x = r \\sqrt{n}/2 $, taking $ d = d_0 = 1 $) of the new mutation (Equation 27.1a) during step $ k $ of the walk as [formula] (27.3)...",
           "review_status": "unreviewed",
           "review_flags": [
             "weak_evidence"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -1222,18 +889,20 @@
           "confidence": 0.76,
           "concept_type": "domain_concept",
           "definition": "Tions), does not necessarily correspond to the first jump, (the scaled length of the vector of effects for the first fixed mutation).",
-          "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+          "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
           "canonical_concept_name": "Lambda Parameter",
           "canonical_concept_id": "canonical_lambda_parameter",
           "view_id": "concept_chapter27_formula_27_4a_used_lambda",
           "source_sentence": "tions), does not necessarily correspond to the first jump, $ x_{1} $ (the scaled length of the vector of effects for the first fixed mutation).",
-          "review_status": "edited",
+          "review_status": "flagged",
           "review_flags": [
             "weak_evidence",
-            "auto_canonical_merge"
+            "generic_defined_concept_name",
+            "name_equals_symbol"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -1273,7 +942,7 @@
           "concept_id": "concept_chapter27_formula_27_4a_defined_e_x_1",
           "view_id": "concept_chapter27_formula_27_4a_defined_e_x_1",
           "source_sentence": "tions), does not necessarily correspond to the first jump, $ x_{1} $ (the scaled length of the vector of effects for the first fixed mutation).",
-          "review_status": "unreviewed"
+          "review_status": "edited"
         },
         {
           "formula_id": "formula_27.4b",
@@ -1291,34 +960,34 @@
       ],
       "successor_concepts": [
         {
-          "concept_id": "concept_chapter27_formula_27_4c_coverage",
-          "view_id": "concept_chapter27_formula_27_4c_coverage",
-          "name": "Expected Value Relation",
-          "canonical_concept_id": "canonical_expected_value_relation",
-          "canonical_concept_name": "Expected Value Relation",
+          "concept_id": "concept_chapter27_formula_27_4c_used_delta_k",
+          "view_id": "concept_chapter27_formula_27_4c_used_delta_k",
+          "name": "[k] Change",
+          "canonical_concept_id": "canonical_k_change",
+          "canonical_concept_name": "[k] Change",
           "defined_by_formula_id": "formula_27.4c",
           "from_formula_id": "formula_27.4c",
           "formula_label": "Formula 27.4c",
-          "symbol": "\\mathcal{R}_{27_4c}",
-          "via_symbol": "\\mathcal{R}_{27_4c}",
+          "symbol": "\\Delta_{[k]}",
+          "via_symbol": "\\Delta_{[k]}",
           "clickable": true,
-          "confidence": 0.9,
+          "confidence": 0.86,
           "relation": "successor_for",
-          "concept_type": "quantity_relation",
-          "definition": "Expected Value Relation keeps Formula 27.4c connected to the Fisher-Kimura-Orr Adaptive Walks derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 27.4c 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields $$ E[x_{[k]}]-E[x_{[k+1]}]=E[\\Delta_{[k]}]\\simeq\\frac{1}{\\lambda}\\left[\\sum_{i=1}^{k}\\frac{1}{i}-\\sum_{i=1}^{k-1}\\frac{1}{i}\\right]=\\frac{1}{\\lambda k}=\\frac{0.349}{k} $$ (27.4c) for $ \\lambda \\simeq 2.9 $. For example, rearranging yields $ E[x_{[2]}] = E[x_{[1]}] - 0.349 = 1.33 $, and so on. This form of spacing will reappear in our discussion of walks modeled by extreme-val",
+          "concept_type": "domain_concept",
+          "definition": "A difference or increment showing how the modeled quantity shifts between states, generations, or parameter values.",
+          "definition_zh": "Change 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
+          "source_sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields...",
           "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ],
+          "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "tions), does not necessarily correspond to the first jump, $ x_{1} $ (the scaled length of the vector of effects for the first fixed mutation).",
       "review_status": "flagged",
       "review_flags": [
+        "llm_validated",
         "weak_evidence",
         "template_definition"
       ],
@@ -1339,22 +1008,19 @@
     },
     {
       "chapter_id": "chapter27",
-      "concept_id": "concept_chapter27_formula_27_4c_coverage",
-      "view_id": "concept_chapter27_formula_27_4c_coverage",
-      "name": "Expected Value Relation",
-      "definition": "Expected Value Relation keeps Formula 27.4c connected to the Fisher-Kimura-Orr Adaptive Walks derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-      "definition_zh": "Formula 27.4c 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-      "concept_type": "quantity_relation",
+      "concept_id": "concept_chapter27_formula_27_4c_used_delta_k",
+      "name": "[k] Change",
+      "definition": "A difference or increment showing how the modeled quantity shifts between states, generations, or parameter values.",
+      "definition_zh": "Change 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
+      "concept_type": "domain_concept",
       "defined_by_formula_id": "formula_27.4c",
-      "defined_symbol": "\\mathcal{R}_{27_4c}",
+      "defined_symbol": "\\Delta_{[k]}",
       "supporting_formula_label": "Formula 27.4c",
       "supporting_formula_latex": "E[x_{[k]}]-E[x_{[k+1]}]=E[\\Delta_{[k]}]\\simeq\\frac{1}{\\lambda}\\left[\\sum_{i=1}^{k}\\frac{1}{i}-\\sum_{i=1}^{k-1}\\frac{1}{i}\\right]=\\frac{1}{\\lambda k}=\\frac{0.349}{k}",
       "formula_position": 8,
       "formula_section": "Long-term Response: Introduction",
       "formula_subsection": "Fisher-Kimura-Orr Adaptive Walks",
       "confidence": 0.82,
-      "canonical_concept_id": "canonical_chapter27_expected_value_relation",
-      "canonical_concept_name": "Expected Value Relation",
       "prerequisite_concepts": [
         {
           "concept_id": "canonical_expected_order_statistic",
@@ -1363,16 +1029,22 @@
           "canonical_concept_id": "canonical_expected_order_statistic",
           "canonical_concept_name": "Expected Order Statistic",
           "defined_by_formula_id": "formula_27.4a",
-          "from_formula_id": "formula_27.4a",
+          "from_formula_id": "formula_27.4b",
           "formula_label": "Formula 27.4a",
           "symbol": "E[x_{[1]}]",
-          "via_symbol": "E[x_{[1]}]",
+          "via_symbol": "x_{[k]}",
           "clickable": true,
-          "confidence": 0.9,
-          "relation": "context_prerequisite",
+          "confidence": 0.86,
+          "relation": "formula_prerequisite_concept",
           "concept_type": "quantity_concept",
-          "definition": "The expected value of the largest jump is approximately (27.4a) Long-term Response: Introduction Fisher-Kimura-Orr Adaptive Walks",
-          "definition_zh": "Expected Order Statistic 表示一组取值的中心水平，用来把个体差异汇总成可比较的总体量。",
+          "definition": "Expected mutational step size of the largest beneficial substitution drawn from an extreme-value distribution.",
+          "definition_zh": "基于极值理论（EVT）预测适应行走过程中首个（最大）有益突变跨越的期望步长 E[x_{[1]}]。",
+          "formula_dependency_anchor": true,
+          "derived_from_formula_edge": {
+            "from": "formula_27.4b",
+            "to": "formula_27.4c",
+            "via_symbol": "x_{[k]}"
+          },
           "prerequisite_concepts": [
             {
               "concept_id": "concept_chapter27_formula_27_3_defined_psi",
@@ -1397,7 +1069,8 @@
                 "weak_evidence"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
@@ -1411,91 +1084,96 @@
               "confidence": 0.76,
               "concept_type": "domain_concept",
               "definition": "Tions), does not necessarily correspond to the first jump, (the scaled length of the vector of effects for the first fixed mutation).",
-              "definition_zh": "Lambda Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+              "definition_zh": "Lambda 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
               "canonical_concept_name": "Lambda Parameter",
               "canonical_concept_id": "canonical_lambda_parameter",
               "view_id": "concept_chapter27_formula_27_4a_used_lambda",
               "source_sentence": "tions), does not necessarily correspond to the first jump, $ x_{1} $ (the scaled length of the vector of effects for the first fixed mutation).",
-              "review_status": "edited",
+              "review_status": "flagged",
               "review_flags": [
                 "weak_evidence",
-                "auto_canonical_merge"
+                "generic_defined_concept_name",
+                "name_equals_symbol"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
-          "source_sentence": "tions), does not necessarily correspond to the first jump, $ x_{1} $ (the scaled length of the vector of effects for the first fixed mutation).",
+          "source_sentence": "\\simeq 1.06 $, or a mutation with $ E[r_{[1]}] = 2.12d_0/\\sqrt{n} $, which is $ \\sim 60% $ of the expected size of the largest jump.",
           "review_status": "flagged",
           "review_flags": [
+            "llm_validated",
             "weak_evidence",
             "template_definition"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [],
       "edges": [
         {
           "from": "canonical_expected_order_statistic",
-          "to": "concept_chapter27_formula_27_4c_coverage",
-          "relation": "context_prerequisite",
+          "to": "concept_chapter27_formula_27_4c_used_delta_k",
+          "relation": "formula_prerequisite_concept",
           "derived_from_formula_edge": {
-            "from": "formula_27.4a",
+            "from": "formula_27.4b",
             "to": "formula_27.4c",
-            "via_symbol": "E[x_{[1]}]"
+            "via_symbol": "x_{[k]}"
           },
           "clickable": true,
-          "confidence": 0.9
+          "confidence": 0.86
         }
       ],
+      "canonical_concept_id": "canonical_chapter27_k_change",
+      "canonical_concept_name": "[k] Change",
+      "view_id": "concept_chapter27_formula_27_4c_used_delta_k",
       "successor_concepts": [
         {
           "concept_id": "concept_chapter27_formula_27_5_defined_e_z_j",
           "view_id": "concept_chapter27_formula_27_5_defined_e_z_j",
-          "name": "Expected Absolute Value of Projection Onto Trait J",
-          "canonical_concept_id": "canonical_expected_absolute_value_of_projection_onto_trait_j",
-          "canonical_concept_name": "Expected Absolute Value of Projection Onto Trait J",
+          "name": "Expected Per-Trait Mutational Displacement",
+          "canonical_concept_id": "canonical_expected_per_trait_mutational_displacement",
+          "canonical_concept_name": "Expected Per-Trait Mutational Displacement",
           "defined_by_formula_id": "formula_27.5",
           "from_formula_id": "formula_27.5",
           "formula_label": "Formula 27.5",
           "symbol": "E[|z_{j}|]",
           "via_symbol": "E[|z_{j}|]",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "successor_for",
           "concept_type": "quantity_concept",
-          "definition": "The expected absolute value of the projection of a random favorable vector of length r onto a particular trait j, which is approximately normally distributed.",
-          "definition_zh": "长度为 r 的随机有利向量在特定性状 j 上的投影的期望绝对值，近似正态分布。",
+          "definition": "Average absolute displacement along a single orthogonal phenotypic coordinate during an isotropic adaptive step of radius r.",
+          "definition_zh": "在 n 维表型空间发生半径为 r 的各向同性突变步长时，单个性状坐标上的平均绝对位移量。",
           "source_sentence": "ojection of a favorable (but otherwise random with respect to direction) vector of length r onto any particular trait (say trait j) is roughly normally distributed, with an expected absolute value of...",
           "review_status": "edited",
           "review_flags": [
             "llm_validated"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
-      "source_sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields $$ E[x_{[k]}]-E[x_{[k+1]}]=E[\\Delta_{[k]}]\\simeq\\frac{1}{\\lambda}\\left[\\sum_{i=1}^{k}\\frac{1}{i}-\\sum_{i=1}^{k-1}\\frac{1}{i}\\right]=\\frac{1}{\\lambda k}=\\frac{0.349}{k} $$ (27.4c) for $ \\lambda \\simeq 2.9 $. For example, rearranging yields $ E[x_{[2]}] = E[x_{[1]}] - 0.349 = 1.33 $, and so on. This form of spacing will reappear in our discussion of walks modeled by extreme-val",
+      "source_sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields...",
       "review_status": "edited",
-      "review_flags": [
-        "coverage_backfill"
-      ],
+      "review_flags": [],
       "evidence": [
         {
-          "chunk_id": "formula_27.4c:coverage",
-          "formula_id": "formula_27.4c",
-          "symbol": "\\mathcal{R}_{27_4c}",
-          "role": "defined",
-          "sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields $$ E[x_{[k]}]-E[x_{[k+1]}]=E[\\Delta_{[k]}]\\simeq\\frac{1}{\\lambda}\\left[\\sum_{i=1}^{k}\\frac{1}{i}-\\sum_{i=1}^{k-1}\\frac{1}{i}\\right]=\\frac{1}{\\lambda k}=\\frac{0.349}{k} $$ (27.4c) for $ \\lambda \\simeq 2.9 $. For example, rearranging yields $ E[x_{[2]}] = E[x_{[1]}] - 0.349 = 1.33 $, and so on. This form of spacing will reappear in our discussion of walks modeled by extreme-val"
+          "chunk_id": "formula_27.4c",
+          "block_index": 8,
+          "block_type": "derivation",
+          "sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields..."
         }
       ]
     },
     {
       "chapter_id": "chapter27",
       "concept_id": "concept_chapter27_formula_27_5_defined_e_z_j",
-      "name": "Expected Absolute Value of Projection Onto Trait J",
-      "definition": "The expected absolute value of the projection of a random favorable vector of length r onto a particular trait j, which is approximately normally distributed.",
-      "definition_zh": "长度为 r 的随机有利向量在特定性状 j 上的投影的期望绝对值，近似正态分布。",
+      "name": "Expected Per-Trait Mutational Displacement",
+      "definition": "Average absolute displacement along a single orthogonal phenotypic coordinate during an isotropic adaptive step of radius r.",
+      "definition_zh": "在 n 维表型空间发生半径为 r 的各向同性突变步长时，单个性状坐标上的平均绝对位移量。",
       "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_27.5",
       "defined_symbol": "E[|z_{j}|]",
@@ -1504,25 +1182,25 @@
       "formula_position": 9,
       "formula_section": "Long-term Response: Introduction",
       "formula_subsection": "Fisher-Kimura-Orr Adaptive Walks",
-      "confidence": 0.95,
+      "confidence": 0.92,
       "prerequisite_concepts": [
         {
-          "concept_id": "concept_chapter27_formula_27_4c_coverage",
-          "view_id": "concept_chapter27_formula_27_4c_coverage",
-          "name": "Expected Value Relation",
-          "canonical_concept_id": "canonical_expected_value_relation",
-          "canonical_concept_name": "Expected Value Relation",
+          "concept_id": "concept_chapter27_formula_27_4c_used_delta_k",
+          "view_id": "concept_chapter27_formula_27_4c_used_delta_k",
+          "name": "[k] Change",
+          "canonical_concept_id": "canonical_k_change",
+          "canonical_concept_name": "[k] Change",
           "defined_by_formula_id": "formula_27.4c",
           "from_formula_id": "formula_27.4c",
           "formula_label": "Formula 27.4c",
-          "symbol": "\\mathcal{R}_{27_4c}",
-          "via_symbol": "\\mathcal{R}_{27_4c}",
+          "symbol": "\\Delta_{[k]}",
+          "via_symbol": "\\Delta_{[k]}",
           "clickable": true,
           "confidence": 0.82,
           "relation": "context_prerequisite",
-          "concept_type": "quantity_relation",
-          "definition": "Expected Value Relation keeps Formula 27.4c connected to the Fisher-Kimura-Orr Adaptive Walks derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 27.4c 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
+          "concept_type": "domain_concept",
+          "definition": "A difference or increment showing how the modeled quantity shifts between states, generations, or parameter values.",
+          "definition_zh": "Change 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
           "prerequisite_concepts": [
             {
               "concept_id": "canonical_expected_order_statistic",
@@ -1531,32 +1209,39 @@
               "canonical_concept_id": "canonical_expected_order_statistic",
               "canonical_concept_name": "Expected Order Statistic",
               "defined_by_formula_id": "formula_27.4a",
-              "from_formula_id": "formula_27.4a",
+              "from_formula_id": "formula_27.4b",
               "formula_label": "Formula 27.4a",
               "symbol": "E[x_{[1]}]",
-              "via_symbol": "E[x_{[1]}]",
+              "via_symbol": "x_{[k]}",
               "clickable": true,
-              "confidence": 0.9,
-              "relation": "context_prerequisite",
+              "confidence": 0.86,
+              "relation": "formula_prerequisite_concept",
               "concept_type": "quantity_concept",
-              "definition": "The expected value of the largest jump is approximately (27.4a) Long-term Response: Introduction Fisher-Kimura-Orr Adaptive Walks",
-              "definition_zh": "Expected Order Statistic 表示一组取值的中心水平，用来把个体差异汇总成可比较的总体量。",
-              "source_sentence": "tions), does not necessarily correspond to the first jump, $ x_{1} $ (the scaled length of the vector of effects for the first fixed mutation).",
+              "definition": "Expected mutational step size of the largest beneficial substitution drawn from an extreme-value distribution.",
+              "definition_zh": "基于极值理论（EVT）预测适应行走过程中首个（最大）有益突变跨越的期望步长 E[x_{[1]}]。",
+              "formula_dependency_anchor": true,
+              "derived_from_formula_edge": {
+                "from": "formula_27.4b",
+                "to": "formula_27.4c",
+                "via_symbol": "x_{[k]}"
+              },
+              "source_sentence": "\\simeq 1.06 $, or a mutation with $ E[r_{[1]}] = 2.12d_0/\\sqrt{n} $, which is $ \\sim 60% $ of the expected size of the largest jump.",
               "review_status": "flagged",
               "review_flags": [
+                "llm_validated",
                 "weak_evidence",
                 "template_definition"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [],
-          "source_sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields $$ E[x_{[k]}]-E[x_{[k+1]}]=E[\\Delta_{[k]}]\\simeq\\frac{1}{\\lambda}\\left[\\sum_{i=1}^{k}\\frac{1}{i}-\\sum_{i=1}^{k-1}\\frac{1}{i}\\right]=\\frac{1}{\\lambda k}=\\frac{0.349}{k} $$ (27.4c) for $ \\lambda \\simeq 2.9 $. For example, rearranging yields $ E[x_{[2]}] = E[x_{[1]}] - 0.349 = 1.33 $, and so on. This form of spacing will reappear in our discussion of walks modeled by extreme-val",
+          "source_sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields...",
           "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ]
+          "review_flags": [],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -1578,27 +1263,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "concept_chapter27_formula_27_5_used_r",
-          "name": "Selection Response",
-          "symbol": "r",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 27.5",
-          "clickable": false,
-          "confidence": 0.82,
-          "concept_type": "domain_concept",
-          "definition": "A parameter describing how quickly a process occurs.",
-          "definition_zh": "描述某个过程发生快慢的参数。",
-          "canonical_concept_name": "Selection Response",
-          "canonical_concept_id": "canonical_selection_response",
-          "view_id": "concept_chapter27_formula_27_5_used_r",
-          "source_sentence": "ojection of a favorable (but otherwise random with respect to direction) vector of length r onto any particular trait (say trait j) is roughly normally distributed, with an expected absolute value of...",
-          "review_status": "edited",
-          "review_flags": [],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_5_used_z_j",
@@ -1618,18 +1284,42 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
+        },
+        {
+          "concept_id": "concept_chapter27_formula_27_5_used_r",
+          "name": "Selection Response",
+          "symbol": "r",
+          "defined_by_formula_id": null,
+          "formula_label": "Formula 27.5",
+          "clickable": false,
+          "confidence": 0.73,
+          "concept_type": "domain_concept",
+          "definition": "A parameter describing how quickly a process occurs.",
+          "definition_zh": "描述某个过程发生快慢的参数。",
+          "canonical_concept_name": "Selection Response",
+          "canonical_concept_id": "canonical_selection_response",
+          "view_id": "concept_chapter27_formula_27_5_used_r",
+          "source_sentence": "ojection of a favorable (but otherwise random with respect to direction) vector of length r onto any particular trait (say trait j) is roughly normally distributed, with an expected absolute value of...",
+          "review_status": "unreviewed",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "prerequisite_concepts": [],
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
         {
-          "from": "concept_chapter27_formula_27_4c_coverage",
+          "from": "concept_chapter27_formula_27_4c_used_delta_k",
           "to": "concept_chapter27_formula_27_5_defined_e_z_j",
           "relation": "context_prerequisite",
           "derived_from_formula_edge": {
             "from": "formula_27.4c",
             "to": "formula_27.5",
-            "via_symbol": "\\mathcal{R}_{27_4c}"
+            "via_symbol": "\\Delta_{[k]}"
           },
           "clickable": true,
           "confidence": 0.82
@@ -1643,29 +1333,29 @@
           "confidence": 0.82
         },
         {
-          "from": "concept_chapter27_formula_27_5_used_r",
-          "to": "concept_chapter27_formula_27_5_defined_e_z_j",
-          "relation": "introduced_for",
-          "symbol": "r",
-          "clickable": false,
-          "confidence": 0.82
-        },
-        {
           "from": "concept_chapter27_formula_27_5_used_z_j",
           "to": "concept_chapter27_formula_27_5_defined_e_z_j",
           "relation": "introduced_for",
           "symbol": "z_{j}",
           "clickable": false,
           "confidence": 0.82
+        },
+        {
+          "from": "concept_chapter27_formula_27_5_used_r",
+          "to": "concept_chapter27_formula_27_5_defined_e_z_j",
+          "relation": "introduced_for",
+          "symbol": "r",
+          "clickable": false,
+          "confidence": 0.73
         }
       ],
-      "canonical_concept_id": "canonical_chapter27_expected_absolute_value_of_projection_onto_trait_j",
-      "canonical_concept_name": "Expected Absolute Value of Projection Onto Trait J",
+      "canonical_concept_id": "canonical_chapter27_expected_per_trait_mutational_displacement",
+      "canonical_concept_name": "Expected Per-Trait Mutational Displacement",
       "view_id": "concept_chapter27_formula_27_5_defined_e_z_j",
       "successor_concepts": [
         {
-          "concept_id": "canonical_chapter27_gamma_parameter",
-          "view_id": "canonical_chapter27_gamma_parameter",
+          "concept_id": "canonical_gamma",
+          "view_id": "canonical_gamma",
           "name": "Gamma Parameter",
           "canonical_concept_id": "canonical_gamma_parameter",
           "canonical_concept_name": "Gamma Parameter",
@@ -1675,19 +1365,20 @@
           "symbol": "\\gamma",
           "via_symbol": "\\gamma",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "successor_for",
           "concept_type": "quantity_concept",
-          "definition": "Ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-          "definition_zh": "Gamma Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+          "definition": "Dimensionless ratio measuring phenotypic lag relative to optimum velocity and mutation-selection tracking speed.",
+          "definition_zh": "刻画移动最适表型环境下群体均值追赶滞后幅度与突变-选择追踪速率对比的无量纲参数 gamma。",
           "source_sentence": "ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-          "review_status": "edited",
+          "review_status": "flagged",
           "review_flags": [
-            "weak_evidence",
-            "auto_canonical_merge"
+            "llm_validated",
+            "generic_defined_concept_name"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "ojection of a favorable (but otherwise random with respect to direction) vector of length r onto any particular trait (say trait j) is roughly normally distributed, with an expected absolute value of...",
@@ -1706,10 +1397,10 @@
     },
     {
       "chapter_id": "chapter27",
-      "concept_id": "canonical_chapter27_gamma_parameter",
+      "concept_id": "canonical_gamma",
       "name": "Gamma Parameter",
-      "definition": "Ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-      "definition_zh": "Gamma Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
+      "definition": "Dimensionless ratio measuring phenotypic lag relative to optimum velocity and mutation-selection tracking speed.",
+      "definition_zh": "刻画移动最适表型环境下群体均值追赶滞后幅度与突变-选择追踪速率对比的无量纲参数 gamma。",
       "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_27.6a",
       "defined_symbol": "\\gamma",
@@ -1718,50 +1409,49 @@
       "formula_position": 10,
       "formula_section": "FISHER'S MODEL: THE ADAPTIVE GEOMETRY OF NEW MUTATIONS",
       "formula_subsection": "Adaptive Walks Under a Moving Optimum",
-      "confidence": 0.95,
+      "confidence": 0.92,
       "prerequisite_concepts": [
         {
           "concept_id": "concept_chapter27_formula_27_5_defined_e_z_j",
           "view_id": "concept_chapter27_formula_27_5_defined_e_z_j",
-          "name": "Expected Absolute Value of Projection Onto Trait J",
-          "canonical_concept_id": "canonical_expected_absolute_value_of_projection_onto_trait_j",
-          "canonical_concept_name": "Expected Absolute Value of Projection Onto Trait J",
+          "name": "Expected Per-Trait Mutational Displacement",
+          "canonical_concept_id": "canonical_expected_per_trait_mutational_displacement",
+          "canonical_concept_name": "Expected Per-Trait Mutational Displacement",
           "defined_by_formula_id": "formula_27.5",
           "from_formula_id": "formula_27.5",
           "formula_label": "Formula 27.5",
           "symbol": "E[|z_{j}|]",
           "via_symbol": "E[|z_{j}|]",
           "clickable": true,
-          "confidence": 0.95,
+          "confidence": 0.92,
           "relation": "context_prerequisite",
           "concept_type": "quantity_concept",
-          "definition": "The expected absolute value of the projection of a random favorable vector of length r onto a particular trait j, which is approximately normally distributed.",
-          "definition_zh": "长度为 r 的随机有利向量在特定性状 j 上的投影的期望绝对值，近似正态分布。",
+          "definition": "Average absolute displacement along a single orthogonal phenotypic coordinate during an isotropic adaptive step of radius r.",
+          "definition_zh": "在 n 维表型空间发生半径为 r 的各向同性突变步长时，单个性状坐标上的平均绝对位移量。",
           "prerequisite_concepts": [
             {
-              "concept_id": "concept_chapter27_formula_27_4c_coverage",
-              "view_id": "concept_chapter27_formula_27_4c_coverage",
-              "name": "Expected Value Relation",
-              "canonical_concept_id": "canonical_expected_value_relation",
-              "canonical_concept_name": "Expected Value Relation",
+              "concept_id": "concept_chapter27_formula_27_4c_used_delta_k",
+              "view_id": "concept_chapter27_formula_27_4c_used_delta_k",
+              "name": "[k] Change",
+              "canonical_concept_id": "canonical_k_change",
+              "canonical_concept_name": "[k] Change",
               "defined_by_formula_id": "formula_27.4c",
               "from_formula_id": "formula_27.4c",
               "formula_label": "Formula 27.4c",
-              "symbol": "\\mathcal{R}_{27_4c}",
-              "via_symbol": "\\mathcal{R}_{27_4c}",
+              "symbol": "\\Delta_{[k]}",
+              "via_symbol": "\\Delta_{[k]}",
               "clickable": true,
               "confidence": 0.82,
               "relation": "context_prerequisite",
-              "concept_type": "quantity_relation",
-              "definition": "Expected Value Relation keeps Formula 27.4c connected to the Fisher-Kimura-Orr Adaptive Walks derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-              "definition_zh": "Formula 27.4c 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-              "source_sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields $$ E[x_{[k]}]-E[x_{[k+1]}]=E[\\Delta_{[k]}]\\simeq\\frac{1}{\\lambda}\\left[\\sum_{i=1}^{k}\\frac{1}{i}-\\sum_{i=1}^{k-1}\\frac{1}{i}\\right]=\\frac{1}{\\lambda k}=\\frac{0.349}{k} $$ (27.4c) for $ \\lambda \\simeq 2.9 $. For example, rearranging yields $ E[x_{[2]}] = E[x_{[1]}] - 0.349 = 1.33 $, and so on. This form of spacing will reappear in our discussion of walks modeled by extreme-val",
+              "concept_type": "domain_concept",
+              "definition": "A difference or increment showing how the modeled quantity shifts between states, generations, or parameter values.",
+              "definition_zh": "Change 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
+              "source_sentence": "sing this result to consider the quantity $ (E[x_{[k]}] - E[x_{[k+1]}]) $ provides the expected difference in the scaled $ r $ values for the $ k $ and $ k + 1 $ largest fixed mutations, which yields...",
               "review_status": "edited",
-              "review_flags": [
-                "coverage_backfill"
-              ],
+              "review_flags": [],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
@@ -1783,27 +1473,8 @@
               "review_status": "edited",
               "review_flags": [],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_5_used_r",
-              "name": "Selection Response",
-              "symbol": "r",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.5",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "domain_concept",
-              "definition": "A parameter describing how quickly a process occurs.",
-              "definition_zh": "描述某个过程发生快慢的参数。",
-              "canonical_concept_name": "Selection Response",
-              "canonical_concept_id": "canonical_selection_response",
-              "view_id": "concept_chapter27_formula_27_5_used_r",
-              "source_sentence": "ojection of a favorable (but otherwise random with respect to direction) vector of length r onto any particular trait (say trait j) is roughly normally distributed, with an expected absolute value of...",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             },
             {
               "concept_id": "concept_chapter27_formula_27_5_used_z_j",
@@ -1823,14 +1494,39 @@
               "review_status": "edited",
               "review_flags": [],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
+            },
+            {
+              "concept_id": "concept_chapter27_formula_27_5_used_r",
+              "name": "Selection Response",
+              "symbol": "r",
+              "defined_by_formula_id": null,
+              "formula_label": "Formula 27.5",
+              "clickable": false,
+              "confidence": 0.73,
+              "concept_type": "domain_concept",
+              "definition": "A parameter describing how quickly a process occurs.",
+              "definition_zh": "描述某个过程发生快慢的参数。",
+              "canonical_concept_name": "Selection Response",
+              "canonical_concept_id": "canonical_selection_response",
+              "view_id": "concept_chapter27_formula_27_5_used_r",
+              "source_sentence": "ojection of a favorable (but otherwise random with respect to direction) vector of length r onto any particular trait (say trait j) is roughly normally distributed, with an expected absolute value of...",
+              "review_status": "unreviewed",
+              "review_flags": [
+                "weak_evidence"
+              ],
+              "prerequisite_concepts": [],
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "ojection of a favorable (but otherwise random with respect to direction) vector of length r onto any particular trait (say trait j) is roughly normally distributed, with an expected absolute value of...",
           "review_status": "edited",
           "review_flags": [
             "llm_validated"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -1854,7 +1550,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_6a_used_sigma_alpha_2",
@@ -1874,7 +1571,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_6a_used_n",
@@ -1896,7 +1594,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_6a_used_nu",
@@ -1918,7 +1617,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_6a_used_s",
@@ -1938,7 +1638,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_6b_used_mathbf_s",
@@ -1960,7 +1661,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_6b_used_mathbf_m",
@@ -1982,7 +1684,8 @@
             "auto_canonical_merge"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         },
         {
           "concept_id": "concept_chapter27_formula_27_6b_used_t",
@@ -1991,7 +1694,7 @@
           "defined_by_formula_id": null,
           "formula_label": "Formula 27.6b",
           "clickable": false,
-          "confidence": 0.74,
+          "confidence": 0.82,
           "concept_type": "domain_concept",
           "definition": "A quantity indexing the stage, generation, or interval of the process.",
           "definition_zh": "表示过程所处阶段、世代或时间间隔的量。",
@@ -2001,17 +1704,17 @@
           "source_sentence": "The basic results from the univariate optimum analysis hold, where the composite parameter determining which domain a population resides in (genetically or environmentally limited) is given by [formula]...",
           "review_status": "flagged",
           "review_flags": [
-            "weak_evidence",
             "generic_defined_concept_name"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
         {
           "from": "concept_chapter27_formula_27_5_defined_e_z_j",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "context_prerequisite",
           "derived_from_formula_edge": {
             "from": "formula_27.5",
@@ -2019,11 +1722,11 @@
             "via_symbol": "E[|z_{j}|]"
           },
           "clickable": true,
-          "confidence": 0.95
+          "confidence": 0.92
         },
         {
           "from": "concept_chapter27_formula_27_6a_used_omega",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "\\omega",
           "clickable": false,
@@ -2031,7 +1734,7 @@
         },
         {
           "from": "concept_chapter27_formula_27_6a_used_sigma_alpha_2",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "\\sigma_{\\alpha}^{2}",
           "clickable": false,
@@ -2039,7 +1742,7 @@
         },
         {
           "from": "concept_chapter27_formula_27_6a_used_n",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "N",
           "clickable": false,
@@ -2047,7 +1750,7 @@
         },
         {
           "from": "concept_chapter27_formula_27_6a_used_nu",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "\\nu",
           "clickable": false,
@@ -2055,7 +1758,7 @@
         },
         {
           "from": "concept_chapter27_formula_27_6a_used_s",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "s",
           "clickable": false,
@@ -2063,7 +1766,7 @@
         },
         {
           "from": "concept_chapter27_formula_27_6b_used_mathbf_s",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "\\mathbf{S}",
           "clickable": false,
@@ -2071,7 +1774,7 @@
         },
         {
           "from": "concept_chapter27_formula_27_6b_used_mathbf_m",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "\\mathbf{M}",
           "clickable": false,
@@ -2079,7 +1782,7 @@
         },
         {
           "from": "concept_chapter27_formula_27_6b_used_n",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "N",
           "clickable": false,
@@ -2087,7 +1790,7 @@
         },
         {
           "from": "concept_chapter27_formula_27_6b_used_nu",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "\\nu",
           "clickable": false,
@@ -2095,16 +1798,16 @@
         },
         {
           "from": "concept_chapter27_formula_27_6b_used_t",
-          "to": "canonical_chapter27_gamma_parameter",
+          "to": "canonical_gamma",
           "relation": "introduced_for",
           "symbol": "t",
           "clickable": false,
-          "confidence": 0.74
+          "confidence": 0.82
         }
       ],
       "canonical_concept_id": "canonical_chapter27_gamma_parameter",
       "canonical_concept_name": "Gamma Parameter",
-      "view_id": "canonical_chapter27_gamma_parameter",
+      "view_id": "canonical_gamma",
       "formula_references": [
         {
           "formula_id": "formula_27.6a",
@@ -2133,38 +1836,12 @@
           "review_status": "edited"
         }
       ],
-      "successor_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_7_coverage",
-          "view_id": "concept_chapter27_formula_27_7_coverage",
-          "name": "Probability Relation",
-          "canonical_concept_id": "canonical_probability_relation",
-          "canonical_concept_name": "Probability Relation",
-          "defined_by_formula_id": "formula_27.7",
-          "from_formula_id": "formula_27.7",
-          "formula_label": "Formula 27.7",
-          "symbol": "\\mathcal{P}_{27_7}",
-          "via_symbol": "\\mathcal{P}_{27_7}",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "quantity_relation",
-          "definition": "Probability Relation keeps Formula 27.7 connected to the Extreme-Value Theory (EVT) derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 27.7 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "itness increase, X, is drawn from the tail of the underlying distribution to the right of zero. Following Beisel et al. (2007), the families of extreme-value distributions for such draws are given by $$ \\begin{align*}\\Pr(X\\leq x\\mid\\tau,\\kappa)=\\begin{cases}1-(1+\\kappa x/\\tau)^{1/\\kappa},x\\geq0\\qquad\\textrm{if}\\kappa>0\\quad\\textrm{(Fréchet)}\\\\1-(1+\\kappa x/\\tau)^{1/\\kappa},0\\leq x<-\\tau/\\kappa\\quad\\textrm{if}\\kappa<0\\quad\\textrm{(Weibull)}\\\\1-\\exp(-x/\\tau),x\\geq0\\qquad\\textrm{if}\\kappa=0\\quad\\textrm{(Gumbel)}\\end{cases}\\end{align*} $$ (27.7)",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
+      "successor_concepts": [],
       "source_sentence": "ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-      "review_status": "edited",
+      "review_status": "flagged",
       "review_flags": [
-        "weak_evidence",
-        "auto_canonical_merge"
+        "llm_validated",
+        "generic_defined_concept_name"
       ],
       "evidence": [
         {
@@ -2183,226 +1860,10 @@
     },
     {
       "chapter_id": "chapter27",
-      "concept_id": "concept_chapter27_formula_27_7_coverage",
-      "view_id": "concept_chapter27_formula_27_7_coverage",
-      "name": "Probability Relation",
-      "definition": "Probability Relation keeps Formula 27.7 connected to the Extreme-Value Theory (EVT) derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-      "definition_zh": "Formula 27.7 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-      "concept_type": "quantity_relation",
-      "defined_by_formula_id": "formula_27.7",
-      "defined_symbol": "\\mathcal{P}_{27_7}",
-      "supporting_formula_label": "Formula 27.7",
-      "supporting_formula_latex": "\\begin{align*}\\Pr(X\\leq x\\mid\\tau,\\kappa)=\\begin{cases}1-(1+\\kappa x/\\tau)^{1/\\kappa},&x\\geq0\\qquad\\textrm{if}\\kappa>0\\quad\\textrm{(Fréchet)}\\\\1-(1+\\kappa x/\\tau)^{1/\\kappa},&0\\leq x<-\\tau/\\kappa\\quad\\textrm{if}\\kappa<0\\quad\\textrm{(Weibull)}\\\\1-\\exp(-x/\\tau),&x\\geq0\\qquad\\textrm{if}\\kappa=0\\quad\\textrm{(Gumbel)}\\end{cases}\\end{align*}",
-      "formula_position": 12,
-      "formula_section": "WALKS IN SEQUENCE SPACE: MAYNARD-SMITH-GILLESPIE-ORR ADAPTIVE WALKS",
-      "formula_subsection": "Extreme-Value Theory (EVT)",
-      "confidence": 0.82,
-      "canonical_concept_id": "canonical_chapter27_probability_relation",
-      "canonical_concept_name": "Probability Relation",
-      "prerequisite_concepts": [
-        {
-          "concept_id": "canonical_chapter27_gamma_parameter",
-          "view_id": "canonical_chapter27_gamma_parameter",
-          "name": "Gamma Parameter",
-          "canonical_concept_id": "canonical_gamma_parameter",
-          "canonical_concept_name": "Gamma Parameter",
-          "defined_by_formula_id": "formula_27.6a",
-          "from_formula_id": "formula_27.6a",
-          "formula_label": "Formula 27.6a",
-          "symbol": "\\gamma",
-          "via_symbol": "\\gamma",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "context_prerequisite",
-          "concept_type": "quantity_concept",
-          "definition": "Ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-          "definition_zh": "Gamma Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_5_defined_e_z_j",
-              "view_id": "concept_chapter27_formula_27_5_defined_e_z_j",
-              "name": "Expected Absolute Value of Projection Onto Trait J",
-              "canonical_concept_id": "canonical_expected_absolute_value_of_projection_onto_trait_j",
-              "canonical_concept_name": "Expected Absolute Value of Projection Onto Trait J",
-              "defined_by_formula_id": "formula_27.5",
-              "from_formula_id": "formula_27.5",
-              "formula_label": "Formula 27.5",
-              "symbol": "E[|z_{j}|]",
-              "via_symbol": "E[|z_{j}|]",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "The expected absolute value of the projection of a random favorable vector of length r onto a particular trait j, which is approximately normally distributed.",
-              "definition_zh": "长度为 r 的随机有利向量在特定性状 j 上的投影的期望绝对值，近似正态分布。",
-              "source_sentence": "ojection of a favorable (but otherwise random with respect to direction) vector of length r onto any particular trait (say trait j) is roughly normally distributed, with an expected absolute value of...",
-              "review_status": "edited",
-              "review_flags": [
-                "llm_validated"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_6a_used_omega",
-              "name": "Fitness Width",
-              "symbol": "\\omega",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.6a",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "A scale parameter controlling how quickly fitness declines away from the optimum.",
-              "definition_zh": "控制性状偏离最优值时适合度下降速度的尺度参数。",
-              "view_id": "concept_chapter27_formula_27_6a_used_omega",
-              "canonical_concept_id": "canonical_fitness_width",
-              "canonical_concept_name": "Fitness Width",
-              "source_sentence": "ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_6a_used_sigma_alpha_2",
-              "name": "Alpha Variance",
-              "symbol": "\\sigma_{\\alpha}^{2}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.6a",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "A measure of spread around the mean.",
-              "definition_zh": "衡量一个量围绕平均值分散程度的指标。",
-              "canonical_concept_name": "Alpha Variance",
-              "canonical_concept_id": "canonical_alpha_variance",
-              "view_id": "concept_chapter27_formula_27_6a_used_sigma_alpha_2",
-              "source_sentence": "ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_6a_used_n",
-              "name": "Population Size",
-              "symbol": "N",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.6a",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "domain_concept",
-              "definition": "The number of individuals or gene copies represented by the population model.",
-              "definition_zh": "模型中表示的个体数或基因拷贝数。",
-              "canonical_concept_name": "Population Size",
-              "canonical_concept_id": "canonical_population_size",
-              "view_id": "concept_chapter27_formula_27_6a_used_n",
-              "source_sentence": "ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_6a_used_nu",
-              "name": "Degrees of Freedom",
-              "symbol": "\\nu",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.6a",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "domain_concept",
-              "definition": "A parameter controlling the shape of a t or chi-square related distribution.",
-              "definition_zh": "控制 t 分布或卡方相关分布形状的参数。",
-              "canonical_concept_name": "Degrees of Freedom",
-              "canonical_concept_id": "canonical_degrees_of_freedom",
-              "view_id": "concept_chapter27_formula_27_6a_used_nu",
-              "source_sentence": "ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-              "review_status": "edited",
-              "review_flags": [
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "source_sentence": "ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-          "review_status": "edited",
-          "review_flags": [
-            "weak_evidence",
-            "auto_canonical_merge"
-          ]
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "canonical_chapter27_gamma_parameter",
-          "to": "concept_chapter27_formula_27_7_coverage",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_27.6a",
-            "to": "formula_27.7",
-            "via_symbol": "\\gamma"
-          },
-          "clickable": true,
-          "confidence": 0.95
-        }
-      ],
-      "successor_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-          "view_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-          "name": "Probability of Allele J Being the Next Fixed Allele",
-          "canonical_concept_id": "canonical_probability_of_allele_j_being_the_next_fixed_allele",
-          "canonical_concept_name": "Probability of Allele J Being the Next Fixed Allele",
-          "defined_by_formula_id": "formula_27.8a",
-          "from_formula_id": "formula_27.8a",
-          "formula_label": "Formula 27.8a",
-          "symbol": "\\pi_{j}",
-          "via_symbol": "\\pi_{j}",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "successor_for",
-          "concept_type": "quantity_concept",
-          "definition": "Under strong selection and weak mutation (SSWM), the probability that allele j is the next one to become fixed during the adaptive walk, given by the ratio of its selection coefficient to the sum of selection coefficients of all k alleles.",
-          "definition_zh": "在强选择弱突变（SSWM）下，等位基因 j 在适应步中下一个被固定的概率，等于其选择系数与所有 k 个等位基因选择系数之和的比值。",
-          "source_sentence": "Gillespie (1984b) showed that under strong selection and weak mutation (SSWM), the probability of allele j being the next one to be fixed during the walk is [formula] (27.8a) where there are $ k $ alleles...",
-          "review_status": "edited",
-          "review_flags": [
-            "llm_validated"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
-      "source_sentence": "itness increase, X, is drawn from the tail of the underlying distribution to the right of zero. Following Beisel et al. (2007), the families of extreme-value distributions for such draws are given by $$ \\begin{align*}\\Pr(X\\leq x\\mid\\tau,\\kappa)=\\begin{cases}1-(1+\\kappa x/\\tau)^{1/\\kappa},x\\geq0\\qquad\\textrm{if}\\kappa>0\\quad\\textrm{(Fréchet)}\\\\1-(1+\\kappa x/\\tau)^{1/\\kappa},0\\leq x<-\\tau/\\kappa\\quad\\textrm{if}\\kappa<0\\quad\\textrm{(Weibull)}\\\\1-\\exp(-x/\\tau),x\\geq0\\qquad\\textrm{if}\\kappa=0\\quad\\textrm{(Gumbel)}\\end{cases}\\end{align*} $$ (27.7)",
-      "review_status": "edited",
-      "review_flags": [
-        "coverage_backfill"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_27.7:coverage",
-          "formula_id": "formula_27.7",
-          "symbol": "\\mathcal{P}_{27_7}",
-          "role": "defined",
-          "sentence": "itness increase, X, is drawn from the tail of the underlying distribution to the right of zero. Following Beisel et al. (2007), the families of extreme-value distributions for such draws are given by $$ \\begin{align*}\\Pr(X\\leq x\\mid\\tau,\\kappa)=\\begin{cases}1-(1+\\kappa x/\\tau)^{1/\\kappa},x\\geq0\\qquad\\textrm{if}\\kappa>0\\quad\\textrm{(Fréchet)}\\\\1-(1+\\kappa x/\\tau)^{1/\\kappa},0\\leq x<-\\tau/\\kappa\\quad\\textrm{if}\\kappa<0\\quad\\textrm{(Weibull)}\\\\1-\\exp(-x/\\tau),x\\geq0\\qquad\\textrm{if}\\kappa=0\\quad\\textrm{(Gumbel)}\\end{cases}\\end{align*} $$ (27.7)"
-        }
-      ]
-    },
-    {
-      "chapter_id": "chapter27",
       "concept_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-      "name": "Probability of Allele J Being the Next Fixed Allele",
-      "definition": "Under strong selection and weak mutation (SSWM), the probability that allele j is the next one to become fixed during the adaptive walk, given by the ratio of its selection coefficient to the sum of selection coefficients of all k alleles.",
-      "definition_zh": "在强选择弱突变（SSWM）下，等位基因 j 在适应步中下一个被固定的概率，等于其选择系数与所有 k 个等位基因选择系数之和的比值。",
+      "name": "SSWM Fixation Probability",
+      "definition": "The probability of transition to allele j under strong-selection weak-mutation (SSWM) adaptive walks.",
+      "definition_zh": "强选择弱突变（SSWM）适应行走模型下向状态 j 转移固定的概率。",
       "concept_type": "quantity_concept",
       "defined_by_formula_id": "formula_27.8a",
       "defined_symbol": "\\pi_{j}",
@@ -2411,61 +1872,8 @@
       "formula_position": 13,
       "formula_section": "WALKS IN SEQUENCE SPACE: MAYNARD-SMITH-GILLESPIE-ORR ADAPTIVE WALKS",
       "formula_subsection": "Structure of Adaptive Walks Under the SSWM Model",
-      "confidence": 0.9,
-      "prerequisite_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_7_coverage",
-          "view_id": "concept_chapter27_formula_27_7_coverage",
-          "name": "Probability Relation",
-          "canonical_concept_id": "canonical_probability_relation",
-          "canonical_concept_name": "Probability Relation",
-          "defined_by_formula_id": "formula_27.7",
-          "from_formula_id": "formula_27.7",
-          "formula_label": "Formula 27.7",
-          "symbol": "\\mathcal{P}_{27_7}",
-          "via_symbol": "\\mathcal{P}_{27_7}",
-          "clickable": true,
-          "confidence": 0.82,
-          "relation": "context_prerequisite",
-          "concept_type": "quantity_relation",
-          "definition": "Probability Relation keeps Formula 27.7 connected to the Extreme-Value Theory (EVT) derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 27.7 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "canonical_chapter27_gamma_parameter",
-              "view_id": "canonical_chapter27_gamma_parameter",
-              "name": "Gamma Parameter",
-              "canonical_concept_id": "canonical_gamma_parameter",
-              "canonical_concept_name": "Gamma Parameter",
-              "defined_by_formula_id": "formula_27.6a",
-              "from_formula_id": "formula_27.6a",
-              "formula_label": "Formula 27.6a",
-              "symbol": "\\gamma",
-              "via_symbol": "\\gamma",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "Ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-              "definition_zh": "Gamma Parameter 表示调节关系强弱、方向或尺度的参数，用来比较条件变化带来的影响。",
-              "source_sentence": "ffect mutations tend to be fixed (and the population is said to be environmentally limited).",
-              "review_status": "edited",
-              "review_flags": [
-                "weak_evidence",
-                "auto_canonical_merge"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [],
-          "source_sentence": "itness increase, X, is drawn from the tail of the underlying distribution to the right of zero. Following Beisel et al. (2007), the families of extreme-value distributions for such draws are given by $$ \\begin{align*}\\Pr(X\\leq x\\mid\\tau,\\kappa)=\\begin{cases}1-(1+\\kappa x/\\tau)^{1/\\kappa},x\\geq0\\qquad\\textrm{if}\\kappa>0\\quad\\textrm{(Fréchet)}\\\\1-(1+\\kappa x/\\tau)^{1/\\kappa},0\\leq x<-\\tau/\\kappa\\quad\\textrm{if}\\kappa<0\\quad\\textrm{(Weibull)}\\\\1-\\exp(-x/\\tau),x\\geq0\\qquad\\textrm{if}\\kappa=0\\quad\\textrm{(Gumbel)}\\end{cases}\\end{align*} $$ (27.7)",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ]
-        }
-      ],
+      "confidence": 0.92,
+      "prerequisite_concepts": [],
       "introduced_concepts": [
         {
           "concept_id": "concept_chapter27_formula_27_8a_used_s_ell",
@@ -2485,22 +1893,11 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
-        {
-          "from": "concept_chapter27_formula_27_7_coverage",
-          "to": "concept_chapter27_formula_27_8a_defined_pi_j",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_27.7",
-            "to": "formula_27.8a",
-            "via_symbol": "\\mathcal{P}_{27_7}"
-          },
-          "clickable": true,
-          "confidence": 0.82
-        },
         {
           "from": "concept_chapter27_formula_27_8a_used_s_ell",
           "to": "concept_chapter27_formula_27_8a_defined_pi_j",
@@ -2510,8 +1907,8 @@
           "confidence": 0.82
         }
       ],
-      "canonical_concept_id": "canonical_chapter27_probability_of_allele_j_being_the_next_fixed_allele",
-      "canonical_concept_name": "Probability of Allele J Being the Next Fixed Allele",
+      "canonical_concept_id": "canonical_sswm_fixation_probability",
+      "canonical_concept_name": "SSWM Fixation Probability",
       "view_id": "concept_chapter27_formula_27_8a_defined_pi_j",
       "successor_concepts": [
         {
@@ -2535,32 +1932,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "canonical_chapter27_summation_identity",
-          "view_id": "canonical_chapter27_summation_identity",
-          "name": "Summation Identity",
-          "canonical_concept_id": "canonical_summation_identity",
-          "canonical_concept_name": "Summation Identity",
-          "defined_by_formula_id": "formula_27.8b",
-          "from_formula_id": "formula_27.8b",
-          "formula_label": "Formula 27.8b",
-          "symbol": "\\mathcal{R}_{27_8b}",
-          "via_symbol": "\\mathcal{R}_{27_8b}",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "successor_for",
-          "concept_type": "math_relation",
-          "definition": "Summation Identity keeps Formula 27.8b connected to the Structure of Adaptive Walks Under the SSWM Model derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 27.8b 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "83) also showed that the mean number of substitutions during a walk is small, with the mean number of steps until the most favorable allele is fixed, given the walk starts with the kth fittest, being $$ \\frac{1}{2}\\left(1+\\sum_{j=1}^{k-1}\\frac{1}{j}\\right) $$ (27.8b)",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "Gillespie (1984b) showed that under strong selection and weak mutation (SSWM), the probability of allele j being the next one to be fixed during the walk is [formula] (27.8a) where there are $ k $ alleles...",
@@ -2574,223 +1947,6 @@
           "block_index": 13,
           "block_type": "derivation",
           "sentence": "Gillespie (1984b) showed that under strong selection and weak mutation (SSWM), the probability of allele j being the next one to be fixed during the walk is [formula] (27.8a) where there are $ k $ alleles..."
-        }
-      ]
-    },
-    {
-      "chapter_id": "chapter27",
-      "concept_id": "canonical_chapter27_summation_identity",
-      "view_id": "canonical_chapter27_summation_identity",
-      "name": "Summation Identity",
-      "definition": "Summation Identity keeps Formula 27.8b connected to the Structure of Adaptive Walks Under the SSWM Model derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-      "definition_zh": "Formula 27.8b 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-      "concept_type": "math_relation",
-      "defined_by_formula_id": "formula_27.8b",
-      "defined_symbol": "\\mathcal{R}_{27_8b}",
-      "supporting_formula_label": "Formula 27.8b",
-      "supporting_formula_latex": "\\frac{1}{2}\\left(1+\\sum_{j=1}^{k-1}\\frac{1}{j}\\right)",
-      "formula_position": 14,
-      "formula_section": "WALKS IN SEQUENCE SPACE: MAYNARD-SMITH-GILLESPIE-ORR ADAPTIVE WALKS",
-      "formula_subsection": "Structure of Adaptive Walks Under the SSWM Model",
-      "confidence": 0.82,
-      "canonical_concept_id": "canonical_chapter27_summation_identity",
-      "canonical_concept_name": "Summation Identity",
-      "prerequisite_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-          "view_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-          "name": "Probability of Allele J Being the Next Fixed Allele",
-          "canonical_concept_id": "canonical_probability_of_allele_j_being_the_next_fixed_allele",
-          "canonical_concept_name": "Probability of Allele J Being the Next Fixed Allele",
-          "defined_by_formula_id": "formula_27.8a",
-          "from_formula_id": "formula_27.8a",
-          "formula_label": "Formula 27.8a",
-          "symbol": "\\pi_{j}",
-          "via_symbol": "\\pi_{j}",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "context_prerequisite",
-          "concept_type": "quantity_concept",
-          "definition": "Under strong selection and weak mutation (SSWM), the probability that allele j is the next one to become fixed during the adaptive walk, given by the ratio of its selection coefficient to the sum of selection coefficients of all k alleles.",
-          "definition_zh": "在强选择弱突变（SSWM）下，等位基因 j 在适应步中下一个被固定的概率，等于其选择系数与所有 k 个等位基因选择系数之和的比值。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_7_coverage",
-              "view_id": "concept_chapter27_formula_27_7_coverage",
-              "name": "Probability Relation",
-              "canonical_concept_id": "canonical_probability_relation",
-              "canonical_concept_name": "Probability Relation",
-              "defined_by_formula_id": "formula_27.7",
-              "from_formula_id": "formula_27.7",
-              "formula_label": "Formula 27.7",
-              "symbol": "\\mathcal{P}_{27_7}",
-              "via_symbol": "\\mathcal{P}_{27_7}",
-              "clickable": true,
-              "confidence": 0.82,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_relation",
-              "definition": "Probability Relation keeps Formula 27.7 connected to the Extreme-Value Theory (EVT) derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-              "definition_zh": "Formula 27.7 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-              "source_sentence": "itness increase, X, is drawn from the tail of the underlying distribution to the right of zero. Following Beisel et al. (2007), the families of extreme-value distributions for such draws are given by $$ \\begin{align*}\\Pr(X\\leq x\\mid\\tau,\\kappa)=\\begin{cases}1-(1+\\kappa x/\\tau)^{1/\\kappa},x\\geq0\\qquad\\textrm{if}\\kappa>0\\quad\\textrm{(Fréchet)}\\\\1-(1+\\kappa x/\\tau)^{1/\\kappa},0\\leq x<-\\tau/\\kappa\\quad\\textrm{if}\\kappa<0\\quad\\textrm{(Weibull)}\\\\1-\\exp(-x/\\tau),x\\geq0\\qquad\\textrm{if}\\kappa=0\\quad\\textrm{(Gumbel)}\\end{cases}\\end{align*} $$ (27.7)",
-              "review_status": "edited",
-              "review_flags": [
-                "coverage_backfill"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_8a_used_s_ell",
-              "name": "Class Selection Coefficient",
-              "symbol": "s_{\\ell}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.8a",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "quantity_concept",
-              "definition": "A selection coefficient assigned to one class or genotype.",
-              "definition_zh": "分配给某一类别或基因型的选择系数。",
-              "view_id": "concept_chapter27_formula_27_8a_used_s_ell",
-              "canonical_concept_id": "canonical_class_selection_coefficient",
-              "canonical_concept_name": "Class Selection Coefficient",
-              "source_sentence": "Gillespie (1984b) showed that under strong selection and weak mutation (SSWM), the probability of allele j being the next one to be fixed during the walk is [formula] (27.8a) where there are $ k $ alleles...",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "source_sentence": "Gillespie (1984b) showed that under strong selection and weak mutation (SSWM), the probability of allele j being the next one to be fixed during the walk is [formula] (27.8a) where there are $ k $ alleles...",
-          "review_status": "edited",
-          "review_flags": [
-            "llm_validated"
-          ]
-        },
-        {
-          "concept_id": "concept_chapter27_formula_27_9b_used_r",
-          "view_id": "concept_chapter27_formula_27_9b_used_r",
-          "name": "Selection Response",
-          "canonical_concept_id": "canonical_selection_response",
-          "canonical_concept_name": "Selection Response",
-          "defined_by_formula_id": "formula_27.9b",
-          "from_formula_id": "formula_27.9b",
-          "formula_label": "Formula 27.9b",
-          "symbol": "r",
-          "via_symbol": "r",
-          "clickable": true,
-          "confidence": 0.82,
-          "relation": "context_prerequisite",
-          "concept_type": "domain_concept",
-          "definition": "A parameter describing how quickly a process occurs.",
-          "definition_zh": "描述某个过程发生快慢的参数。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_9a_defined_s_j",
-              "view_id": "concept_chapter27_formula_27_9a_defined_s_j",
-              "name": "Class Selection Coefficient",
-              "canonical_concept_id": "canonical_class_selection_coefficient",
-              "canonical_concept_name": "Class Selection Coefficient",
-              "defined_by_formula_id": "formula_27.9a",
-              "from_formula_id": "formula_27.9a",
-              "formula_label": "Formula 27.9a",
-              "symbol": "s_j",
-              "via_symbol": "s_j",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "A selection coefficient assigned to one class or genotype.",
-              "definition_zh": "分配给某一类别或基因型的选择系数。",
-              "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [],
-          "source_sentence": "rm in the numerator and denominator terms cancels, gives the transition probability (starting with an allele with a fitness rank of $ i $) that the next allele to be fixed has a rank of $ j < i $, as...",
-          "review_status": "edited",
-          "review_flags": []
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "concept_chapter27_formula_27_8a_defined_pi_j",
-          "to": "canonical_chapter27_summation_identity",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_27.8a",
-            "to": "formula_27.8b",
-            "via_symbol": "\\pi_{j}"
-          },
-          "clickable": true,
-          "confidence": 0.9
-        },
-        {
-          "from": "concept_chapter27_formula_27_9b_used_r",
-          "to": "canonical_chapter27_summation_identity",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_27.9b",
-            "to": "formula_27.8b",
-            "via_symbol": "r"
-          },
-          "clickable": true,
-          "confidence": 0.82
-        }
-      ],
-      "formula_references": [
-        {
-          "formula_id": "formula_27.8b",
-          "formula_label": "Formula 27.8b",
-          "formula_latex": "\\frac{1}{2}\\left(1+\\sum_{j=1}^{k-1}\\frac{1}{j}\\right)",
-          "formula_position": 14,
-          "formula_section": "WALKS IN SEQUENCE SPACE: MAYNARD-SMITH-GILLESPIE-ORR ADAPTIVE WALKS",
-          "formula_subsection": "Structure of Adaptive Walks Under the SSWM Model",
-          "symbol": "\\mathcal{R}_{27_8b}",
-          "concept_id": "concept_chapter27_formula_27_8b_coverage",
-          "view_id": "concept_chapter27_formula_27_8b_coverage",
-          "source_sentence": "83) also showed that the mean number of substitutions during a walk is small, with the mean number of steps until the most favorable allele is fixed, given the walk starts with the kth fittest, being $$ \\frac{1}{2}\\left(1+\\sum_{j=1}^{k-1}\\frac{1}{j}\\right) $$ (27.8b)",
-          "review_status": "edited"
-        },
-        {
-          "formula_id": "formula_27.9c",
-          "formula_label": "Formula 27.9c",
-          "formula_latex": "\\begin{align*}\\sum_{j=1}^{i-1}j\\cdot\\pi_{j,i}=\\sum_{j=1}^{i-1}j\\left(\\frac{1}{i-1}\\sum_{k=j}^{i-1}\\frac{1}{k}\\right)=\\frac{i+2}{4}\\end{align*}",
-          "formula_position": 17,
-          "formula_section": "WALKS IN SEQUENCE SPACE: MAYNARD-SMITH-GILLESPIE-ORR ADAPTIVE WALKS",
-          "formula_subsection": "Structure of Adaptive Walks Under the SSWM Model",
-          "symbol": "\\mathcal{R}_{27_9c}",
-          "concept_id": "concept_chapter27_formula_27_9c_coverage",
-          "view_id": "concept_chapter27_formula_27_9c_coverage",
-          "source_sentence": "Using this expression, if the current sequence is the ith-fittest local allele, the mean fitness rank of the next fixed allele is $$ \\begin{align*}\\sum_{j=1}^{i-1}j\\cdot\\pi_{j,i}=\\sum_{j=1}^{i-1}j\\left(\\frac{1}{i-1}\\sum_{k=j}^{i-1}\\frac{1}{k}\\right)=\\frac{i+2}{4}\\end{align*} $$ (27.9c)",
-          "review_status": "edited"
-        }
-      ],
-      "successor_concepts": [],
-      "source_sentence": "83) also showed that the mean number of substitutions during a walk is small, with the mean number of steps until the most favorable allele is fixed, given the walk starts with the kth fittest, being $$ \\frac{1}{2}\\left(1+\\sum_{j=1}^{k-1}\\frac{1}{j}\\right) $$ (27.8b)",
-      "review_status": "edited",
-      "review_flags": [
-        "coverage_backfill"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_27.8b:coverage",
-          "formula_id": "formula_27.8b",
-          "symbol": "\\mathcal{R}_{27_8b}",
-          "role": "defined",
-          "sentence": "83) also showed that the mean number of substitutions during a walk is small, with the mean number of steps until the most favorable allele is fixed, given the walk starts with the kth fittest, being $$ \\frac{1}{2}\\left(1+\\sum_{j=1}^{k-1}\\frac{1}{j}\\right) $$ (27.8b)"
-        },
-        {
-          "chunk_id": "formula_27.9c:coverage",
-          "formula_id": "formula_27.9c",
-          "symbol": "\\mathcal{R}_{27_9c}",
-          "role": "defined",
-          "sentence": "Using this expression, if the current sequence is the ith-fittest local allele, the mean fitness rank of the next fixed allele is $$ \\begin{align*}\\sum_{j=1}^{i-1}j\\cdot\\pi_{j,i}=\\sum_{j=1}^{i-1}j\\left(\\frac{1}{i-1}\\sum_{k=j}^{i-1}\\frac{1}{k}\\right)=\\frac{i+2}{4}\\end{align*} $$ (27.9c)"
         }
       ]
     },
@@ -2813,9 +1969,9 @@
         {
           "concept_id": "concept_chapter27_formula_27_8a_defined_pi_j",
           "view_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-          "name": "Probability of Allele J Being the Next Fixed Allele",
-          "canonical_concept_id": "canonical_probability_of_allele_j_being_the_next_fixed_allele",
-          "canonical_concept_name": "Probability of Allele J Being the Next Fixed Allele",
+          "name": "SSWM Fixation Probability",
+          "canonical_concept_id": "canonical_sswm_fixation_probability",
+          "canonical_concept_name": "SSWM Fixation Probability",
           "defined_by_formula_id": "formula_27.8a",
           "from_formula_id": "formula_27.8a",
           "formula_label": "Formula 27.8a",
@@ -2825,41 +1981,15 @@
           "confidence": 0.98,
           "relation": "formula_prerequisite_concept",
           "concept_type": "quantity_concept",
-          "definition": "Under strong selection and weak mutation (SSWM), the probability that allele j is the next one to become fixed during the adaptive walk, given by the ratio of its selection coefficient to the sum of selection coefficients of all k alleles.",
-          "definition_zh": "在强选择弱突变（SSWM）下，等位基因 j 在适应步中下一个被固定的概率，等于其选择系数与所有 k 个等位基因选择系数之和的比值。",
+          "definition": "The probability of transition to allele j under strong-selection weak-mutation (SSWM) adaptive walks.",
+          "definition_zh": "强选择弱突变（SSWM）适应行走模型下向状态 j 转移固定的概率。",
           "formula_dependency_anchor": true,
           "derived_from_formula_edge": {
             "from": "formula_27.8a",
             "to": "formula_27.9a",
             "via_symbol": "\\pi_{j}"
           },
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_7_coverage",
-              "view_id": "concept_chapter27_formula_27_7_coverage",
-              "name": "Probability Relation",
-              "canonical_concept_id": "canonical_probability_relation",
-              "canonical_concept_name": "Probability Relation",
-              "defined_by_formula_id": "formula_27.7",
-              "from_formula_id": "formula_27.7",
-              "formula_label": "Formula 27.7",
-              "symbol": "\\mathcal{P}_{27_7}",
-              "via_symbol": "\\mathcal{P}_{27_7}",
-              "clickable": true,
-              "confidence": 0.82,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_relation",
-              "definition": "Probability Relation keeps Formula 27.7 connected to the Extreme-Value Theory (EVT) derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-              "definition_zh": "Formula 27.7 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-              "source_sentence": "itness increase, X, is drawn from the tail of the underlying distribution to the right of zero. Following Beisel et al. (2007), the families of extreme-value distributions for such draws are given by $$ \\begin{align*}\\Pr(X\\leq x\\mid\\tau,\\kappa)=\\begin{cases}1-(1+\\kappa x/\\tau)^{1/\\kappa},x\\geq0\\qquad\\textrm{if}\\kappa>0\\quad\\textrm{(Fréchet)}\\\\1-(1+\\kappa x/\\tau)^{1/\\kappa},0\\leq x<-\\tau/\\kappa\\quad\\textrm{if}\\kappa<0\\quad\\textrm{(Weibull)}\\\\1-\\exp(-x/\\tau),x\\geq0\\qquad\\textrm{if}\\kappa=0\\quad\\textrm{(Gumbel)}\\end{cases}\\end{align*} $$ (27.7)",
-              "review_status": "edited",
-              "review_flags": [
-                "coverage_backfill"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
+          "prerequisite_concepts": [],
           "introduced_concepts": [
             {
               "concept_id": "concept_chapter27_formula_27_8a_used_s_ell",
@@ -2879,39 +2009,19 @@
               "review_status": "edited",
               "review_flags": [],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "Gillespie (1984b) showed that under strong selection and weak mutation (SSWM), the probability of allele j being the next one to be fixed during the walk is [formula] (27.8a) where there are $ k $ alleles...",
           "review_status": "edited",
           "review_flags": [
             "llm_validated"
-          ]
+          ],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_9a_used_delta_1",
-          "name": "Expected Change in Fitness Due to a Single Beneficial Mutation",
-          "symbol": "\\Delta_1",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 27.9a",
-          "clickable": false,
-          "confidence": 0.85,
-          "concept_type": "domain_concept",
-          "definition": "The expected value of the fitness increment Δ₁ for a single beneficial mutation, used in the context of adaptive walks under the SSWM model.",
-          "definition_zh": "单个有利突变适应度增量Δ₁的期望值，用于SSWM模型下的适应性行走。",
-          "canonical_concept_name": "Expected Change in Fitness Due to a Single Beneficial Mutation",
-          "canonical_concept_id": "canonical_expected_change_in_fitness_due_to_a_single_beneficial_mutation",
-          "view_id": "concept_chapter27_formula_27_9a_used_delta_1",
-          "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-          "review_status": "edited",
-          "review_flags": [
-            "llm_validated"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
         {
           "concept_id": "concept_chapter27_formula_27_9a_used_w_i",
           "name": "Class Fitness",
@@ -2930,29 +2040,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "concept_chapter27_formula_27_9a_used_delta_j",
-          "name": "Class Change",
-          "symbol": "\\Delta_j",
-          "defined_by_formula_id": null,
-          "formula_label": "Formula 27.9a",
-          "clickable": false,
-          "confidence": 0.76,
-          "concept_type": "domain_concept",
-          "definition": "This result leads to a dramatic simplification of Equation 27.8a.",
-          "definition_zh": "Change_j 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
-          "canonical_concept_name": "Class Change",
-          "canonical_concept_id": "canonical_class_change",
-          "view_id": "concept_chapter27_formula_27_9a_used_delta_j",
-          "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-          "review_status": "unreviewed",
-          "review_flags": [
-            "weak_evidence"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -2969,57 +2058,18 @@
           "confidence": 0.98
         },
         {
-          "from": "concept_chapter27_formula_27_9a_used_delta_1",
-          "to": "concept_chapter27_formula_27_9a_defined_s_j",
-          "relation": "introduced_for",
-          "symbol": "\\Delta_1",
-          "clickable": false,
-          "confidence": 0.85
-        },
-        {
           "from": "concept_chapter27_formula_27_9a_used_w_i",
           "to": "concept_chapter27_formula_27_9a_defined_s_j",
           "relation": "introduced_for",
           "symbol": "W_i",
           "clickable": false,
           "confidence": 0.84
-        },
-        {
-          "from": "concept_chapter27_formula_27_9a_used_delta_j",
-          "to": "concept_chapter27_formula_27_9a_defined_s_j",
-          "relation": "introduced_for",
-          "symbol": "\\Delta_j",
-          "clickable": false,
-          "confidence": 0.76
         }
       ],
       "canonical_concept_id": "canonical_class_selection_coefficient",
       "canonical_concept_name": "Class Selection Coefficient",
       "view_id": "concept_chapter27_formula_27_9a_defined_s_j",
       "successor_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_9b_used_r",
-          "view_id": "concept_chapter27_formula_27_9b_used_r",
-          "name": "Selection Response",
-          "canonical_concept_id": "canonical_selection_response",
-          "canonical_concept_name": "Selection Response",
-          "defined_by_formula_id": "formula_27.9b",
-          "from_formula_id": "formula_27.9b",
-          "formula_label": "Formula 27.9b",
-          "symbol": "r",
-          "via_symbol": "r",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "successor_for",
-          "concept_type": "domain_concept",
-          "definition": "A parameter describing how quickly a process occurs.",
-          "definition_zh": "描述某个过程发生快慢的参数。",
-          "source_sentence": "rm in the numerator and denominator terms cancels, gives the transition probability (starting with an allele with a fitness rank of $ i $) that the next allele to be fixed has a rank of $ j < i $, as...",
-          "review_status": "edited",
-          "review_flags": [],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
         {
           "concept_id": "canonical_chapter27_expectation_operator",
           "view_id": "canonical_chapter27_expectation_operator",
@@ -3038,12 +2088,14 @@
           "definition": "The average value predicted by a probability distribution.",
           "definition_zh": "由概率分布预测出的平均值。",
           "source_sentence": "Applying Equation A2.38b (the mean value for a beta distribution) yields a mean fitness value of all newly arising beneficial mutations of [formula] (27.10b) Long-term Response: Introduction FISHER'S...",
-          "review_status": "edited",
+          "review_status": "flagged",
           "review_flags": [
-            "llm_validated"
+            "weak_evidence",
+            "generic_defined_concept_name"
           ],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
@@ -3052,600 +2104,9 @@
       "evidence": [
         {
           "chunk_id": "formula_27.9a",
-          "block_index": 16,
+          "block_index": 15,
           "block_type": "derivation",
           "sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $."
-        }
-      ]
-    },
-    {
-      "chapter_id": "chapter27",
-      "concept_id": "concept_chapter27_formula_27_9b_used_r",
-      "name": "Selection Response",
-      "definition": "A parameter describing how quickly a process occurs.",
-      "definition_zh": "描述某个过程发生快慢的参数。",
-      "concept_type": "domain_concept",
-      "defined_by_formula_id": "formula_27.9b",
-      "defined_symbol": "r",
-      "supporting_formula_label": "Formula 27.9b",
-      "supporting_formula_latex": "\\begin{align*}\\pi_{j,i}=\\frac{1}{i-1}\\sum\\limits_{k=j}^{i-1}\\frac{1}{k}\\quad{\\rm for}\\quad j<i\\end{align*}",
-      "formula_position": 16,
-      "formula_section": "WALKS IN SEQUENCE SPACE: MAYNARD-SMITH-GILLESPIE-ORR ADAPTIVE WALKS",
-      "formula_subsection": "Structure of Adaptive Walks Under the SSWM Model",
-      "confidence": 0.82,
-      "prerequisite_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_9a_defined_s_j",
-          "view_id": "concept_chapter27_formula_27_9a_defined_s_j",
-          "name": "Class Selection Coefficient",
-          "canonical_concept_id": "canonical_class_selection_coefficient",
-          "canonical_concept_name": "Class Selection Coefficient",
-          "defined_by_formula_id": "formula_27.9a",
-          "from_formula_id": "formula_27.9a",
-          "formula_label": "Formula 27.9a",
-          "symbol": "s_j",
-          "via_symbol": "s_j",
-          "clickable": true,
-          "confidence": 0.95,
-          "relation": "context_prerequisite",
-          "concept_type": "quantity_concept",
-          "definition": "A selection coefficient assigned to one class or genotype.",
-          "definition_zh": "分配给某一类别或基因型的选择系数。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-              "view_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-              "name": "Probability of Allele J Being the Next Fixed Allele",
-              "canonical_concept_id": "canonical_probability_of_allele_j_being_the_next_fixed_allele",
-              "canonical_concept_name": "Probability of Allele J Being the Next Fixed Allele",
-              "defined_by_formula_id": "formula_27.8a",
-              "from_formula_id": "formula_27.8a",
-              "formula_label": "Formula 27.8a",
-              "symbol": "\\pi_{j}",
-              "via_symbol": "\\pi_{j}",
-              "clickable": true,
-              "confidence": 0.98,
-              "relation": "formula_prerequisite_concept",
-              "concept_type": "quantity_concept",
-              "definition": "Under strong selection and weak mutation (SSWM), the probability that allele j is the next one to become fixed during the adaptive walk, given by the ratio of its selection coefficient to the sum of selection coefficients of all k alleles.",
-              "definition_zh": "在强选择弱突变（SSWM）下，等位基因 j 在适应步中下一个被固定的概率，等于其选择系数与所有 k 个等位基因选择系数之和的比值。",
-              "formula_dependency_anchor": true,
-              "derived_from_formula_edge": {
-                "from": "formula_27.8a",
-                "to": "formula_27.9a",
-                "via_symbol": "\\pi_{j}"
-              },
-              "source_sentence": "Gillespie (1984b) showed that under strong selection and weak mutation (SSWM), the probability of allele j being the next one to be fixed during the walk is [formula] (27.8a) where there are $ k $ alleles...",
-              "review_status": "edited",
-              "review_flags": [
-                "llm_validated"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_9a_used_delta_1",
-              "name": "Expected Change in Fitness Due to a Single Beneficial Mutation",
-              "symbol": "\\Delta_1",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.9a",
-              "clickable": false,
-              "confidence": 0.85,
-              "concept_type": "domain_concept",
-              "definition": "The expected value of the fitness increment Δ₁ for a single beneficial mutation, used in the context of adaptive walks under the SSWM model.",
-              "definition_zh": "单个有利突变适应度增量Δ₁的期望值，用于SSWM模型下的适应性行走。",
-              "canonical_concept_name": "Expected Change in Fitness Due to a Single Beneficial Mutation",
-              "canonical_concept_id": "canonical_expected_change_in_fitness_due_to_a_single_beneficial_mutation",
-              "view_id": "concept_chapter27_formula_27_9a_used_delta_1",
-              "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-              "review_status": "edited",
-              "review_flags": [
-                "llm_validated"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_9a_used_w_i",
-              "name": "Class Fitness",
-              "symbol": "W_i",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.9a",
-              "clickable": false,
-              "confidence": 0.84,
-              "concept_type": "quantity_concept",
-              "definition": "The fitness assigned to one class, genotype, or category in a population sum.",
-              "definition_zh": "Class Fitness 用来区分类别、状态位置或计数对象，帮助定位模型中的不同项。",
-              "canonical_concept_name": "Class Fitness",
-              "canonical_concept_id": "canonical_class_fitness",
-              "view_id": "concept_chapter27_formula_27_9a_used_w_i",
-              "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_9a_used_delta_j",
-              "name": "Class Change",
-              "symbol": "\\Delta_j",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.9a",
-              "clickable": false,
-              "confidence": 0.76,
-              "concept_type": "domain_concept",
-              "definition": "This result leads to a dramatic simplification of Equation 27.8a.",
-              "definition_zh": "Change_j 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
-              "canonical_concept_name": "Class Change",
-              "canonical_concept_id": "canonical_class_change",
-              "view_id": "concept_chapter27_formula_27_9a_used_delta_j",
-              "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-              "review_status": "unreviewed",
-              "review_flags": [
-                "weak_evidence"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-          "review_status": "edited",
-          "review_flags": []
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "concept_chapter27_formula_27_9a_defined_s_j",
-          "to": "concept_chapter27_formula_27_9b_used_r",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_27.9a",
-            "to": "formula_27.9b",
-            "via_symbol": "s_j"
-          },
-          "clickable": true,
-          "confidence": 0.95
-        }
-      ],
-      "canonical_concept_id": "canonical_selection_response",
-      "canonical_concept_name": "Selection Response",
-      "view_id": "concept_chapter27_formula_27_9b_used_r",
-      "successor_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_9d_used_i",
-          "view_id": "concept_chapter27_formula_27_9d_used_i",
-          "name": "Index over alleles",
-          "canonical_concept_id": "canonical_index_over_alleles",
-          "canonical_concept_name": "Index over alleles",
-          "defined_by_formula_id": "formula_27.9d",
-          "from_formula_id": "formula_27.9d",
-          "formula_label": "Formula 27.9d",
-          "symbol": "i",
-          "via_symbol": "i",
-          "clickable": true,
-          "confidence": 0.85,
-          "relation": "successor_for",
-          "concept_type": "domain_concept",
-          "definition": "A position marker used to identify a specific allele in a set of alleles.",
-          "definition_zh": "用于标记一组等位基因中特定等位基因的位置下标。",
-          "source_sentence": "Using Equation 27.9b, the corresponding variance in the fitness rank of this next fixed allele was obtained by Rokyta et al.",
-          "review_status": "edited",
-          "review_flags": [
-            "llm_validated"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        },
-        {
-          "concept_id": "canonical_chapter27_summation_identity",
-          "view_id": "canonical_chapter27_summation_identity",
-          "name": "Summation Identity",
-          "canonical_concept_id": "canonical_summation_identity",
-          "canonical_concept_name": "Summation Identity",
-          "defined_by_formula_id": "formula_27.8b",
-          "from_formula_id": "formula_27.8b",
-          "formula_label": "Formula 27.8b",
-          "symbol": "\\mathcal{R}_{27_8b}",
-          "via_symbol": "\\mathcal{R}_{27_8b}",
-          "clickable": true,
-          "confidence": 0.82,
-          "relation": "successor_for",
-          "concept_type": "math_relation",
-          "definition": "Summation Identity keeps Formula 27.8b connected to the Structure of Adaptive Walks Under the SSWM Model derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 27.8b 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "83) also showed that the mean number of substitutions during a walk is small, with the mean number of steps until the most favorable allele is fixed, given the walk starts with the kth fittest, being $$ \\frac{1}{2}\\left(1+\\sum_{j=1}^{k-1}\\frac{1}{j}\\right) $$ (27.8b)",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
-      "source_sentence": "rm in the numerator and denominator terms cancels, gives the transition probability (starting with an allele with a fitness rank of $ i $) that the next allele to be fixed has a rank of $ j < i $, as...",
-      "review_status": "edited",
-      "review_flags": [],
-      "evidence": [
-        {
-          "chunk_id": "formula_27.9b",
-          "block_index": 17,
-          "block_type": "derivation",
-          "sentence": "rm in the numerator and denominator terms cancels, gives the transition probability (starting with an allele with a fitness rank of $ i $) that the next allele to be fixed has a rank of $ j < i $, as..."
-        }
-      ]
-    },
-    {
-      "chapter_id": "chapter27",
-      "concept_id": "concept_chapter27_formula_27_9d_used_i",
-      "name": "Index over alleles",
-      "definition": "A position marker used to identify a specific allele in a set of alleles.",
-      "definition_zh": "用于标记一组等位基因中特定等位基因的位置下标。",
-      "concept_type": "domain_concept",
-      "defined_by_formula_id": "formula_27.9d",
-      "defined_symbol": "i",
-      "supporting_formula_label": "Formula 27.9d",
-      "supporting_formula_latex": "\\frac{(i+2)(7i+6)}{144}",
-      "formula_position": 18,
-      "formula_section": "WALKS IN SEQUENCE SPACE: MAYNARD-SMITH-GILLESPIE-ORR ADAPTIVE WALKS",
-      "formula_subsection": "Structure of Adaptive Walks Under the SSWM Model",
-      "confidence": 0.85,
-      "prerequisite_concepts": [
-        {
-          "concept_id": "concept_chapter27_formula_27_9b_used_r",
-          "view_id": "concept_chapter27_formula_27_9b_used_r",
-          "name": "Selection Response",
-          "canonical_concept_id": "canonical_selection_response",
-          "canonical_concept_name": "Selection Response",
-          "defined_by_formula_id": "formula_27.9b",
-          "from_formula_id": "formula_27.9b",
-          "formula_label": "Formula 27.9b",
-          "symbol": "r",
-          "via_symbol": "r",
-          "clickable": true,
-          "confidence": 0.82,
-          "relation": "formula_prerequisite_concept",
-          "concept_type": "domain_concept",
-          "definition": "A parameter describing how quickly a process occurs.",
-          "definition_zh": "描述某个过程发生快慢的参数。",
-          "formula_dependency_anchor": true,
-          "derived_from_formula_edge": {
-            "from": "formula_27.9b",
-            "to": "formula_27.9d",
-            "via_symbol": "r"
-          },
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_9a_defined_s_j",
-              "view_id": "concept_chapter27_formula_27_9a_defined_s_j",
-              "name": "Class Selection Coefficient",
-              "canonical_concept_id": "canonical_class_selection_coefficient",
-              "canonical_concept_name": "Class Selection Coefficient",
-              "defined_by_formula_id": "formula_27.9a",
-              "from_formula_id": "formula_27.9a",
-              "formula_label": "Formula 27.9a",
-              "symbol": "s_j",
-              "via_symbol": "s_j",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "context_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "A selection coefficient assigned to one class or genotype.",
-              "definition_zh": "分配给某一类别或基因型的选择系数。",
-              "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [],
-          "source_sentence": "rm in the numerator and denominator terms cancels, gives the transition probability (starting with an allele with a fitness rank of $ i $) that the next allele to be fixed has a rank of $ j < i $, as...",
-          "review_status": "edited",
-          "review_flags": []
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "concept_chapter27_formula_27_9b_used_r",
-          "to": "concept_chapter27_formula_27_9d_used_i",
-          "relation": "formula_prerequisite_concept",
-          "derived_from_formula_edge": {
-            "from": "formula_27.9b",
-            "to": "formula_27.9d",
-            "via_symbol": "r"
-          },
-          "clickable": true,
-          "confidence": 0.82
-        }
-      ],
-      "canonical_concept_id": "canonical_chapter27_index_over_alleles",
-      "canonical_concept_name": "Index over alleles",
-      "view_id": "concept_chapter27_formula_27_9d_used_i",
-      "successor_concepts": [
-        {
-          "concept_id": "canonical_chapter27_distribution_relation",
-          "view_id": "canonical_chapter27_distribution_relation",
-          "name": "Distribution Relation",
-          "canonical_concept_id": "canonical_distribution_relation",
-          "canonical_concept_name": "Distribution Relation",
-          "defined_by_formula_id": "formula_27.10a",
-          "from_formula_id": "formula_27.10a",
-          "formula_label": "Formula 27.10a",
-          "symbol": "\\mathcal{R}_{27_10a}",
-          "via_symbol": "\\mathcal{R}_{27_10a}",
-          "clickable": true,
-          "confidence": 0.85,
-          "relation": "successor_for",
-          "concept_type": "quantity_relation",
-          "definition": "Distribution Relation keeps Formula 27.10a connected to the FISHER'S GEOMETRY OR EVT? derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 27.10a 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "2008) showed that when $ s_0 \\ll 1 $ (the population is near an optimum), the distribution of fitness effects of all beneficial mutations is in the Weibull domain and is a beta (Equation A2.38), with $$ \\begin{align*}\\frac{s}{s_0}\\sim\\mathrm{Beta}(1,m/2)\\quad\\mathrm{for}\\quad0<s<s_0\\end{align*} $$ (27.10a) where m is a measure of pleiotropy (m is the rank of the product of the mutational covariance matrix, M, and the stabilizing selection matrix, S). Figure 27.6A plots this distribution and shows that",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
-      "source_sentence": "Using Equation 27.9b, the corresponding variance in the fitness rank of this next fixed allele was obtained by Rokyta et al.",
-      "review_status": "edited",
-      "review_flags": [
-        "llm_validated"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_27.9d",
-          "block_index": 19,
-          "block_type": "derivation",
-          "sentence": "Using Equation 27.9b, the corresponding variance in the fitness rank of this next fixed allele was obtained by Rokyta et al."
-        }
-      ]
-    },
-    {
-      "chapter_id": "chapter27",
-      "concept_id": "canonical_chapter27_distribution_relation",
-      "view_id": "canonical_chapter27_distribution_relation",
-      "name": "Distribution Relation",
-      "definition": "Distribution Relation keeps Formula 27.10a connected to the FISHER'S GEOMETRY OR EVT? derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-      "definition_zh": "Formula 27.10a 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-      "concept_type": "quantity_relation",
-      "defined_by_formula_id": "formula_27.10a",
-      "defined_symbol": "\\mathcal{R}_{27_10a}",
-      "supporting_formula_label": "Formula 27.10a",
-      "supporting_formula_latex": "\\begin{align*}\\frac{s}{s_0}\\sim\\mathrm{Beta}(1,m/2)\\quad\\mathrm{for}\\quad0<s<s_0\\end{align*}",
-      "formula_position": 19,
-      "formula_section": "Long-term Response: Introduction",
-      "formula_subsection": "FISHER'S GEOMETRY OR EVT?",
-      "confidence": 0.82,
-      "canonical_concept_id": "canonical_chapter27_distribution_relation",
-      "canonical_concept_name": "Distribution Relation",
-      "prerequisite_concepts": [
-        {
-          "concept_id": "canonical_chapter27_expectation_operator",
-          "view_id": "canonical_chapter27_expectation_operator",
-          "name": "Expectation Operator",
-          "canonical_concept_id": "canonical_expectation_operator",
-          "canonical_concept_name": "Expectation Operator",
-          "defined_by_formula_id": "formula_27.10b",
-          "from_formula_id": "formula_27.10b",
-          "formula_label": "Formula 27.10b",
-          "symbol": "E",
-          "via_symbol": "E",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "context_prerequisite",
-          "concept_type": "operator_or_function",
-          "definition": "The average value predicted by a probability distribution.",
-          "definition_zh": "由概率分布预测出的平均值。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_9a_defined_s_j",
-              "view_id": "concept_chapter27_formula_27_9a_defined_s_j",
-              "name": "Class Selection Coefficient",
-              "canonical_concept_id": "canonical_class_selection_coefficient",
-              "canonical_concept_name": "Class Selection Coefficient",
-              "defined_by_formula_id": "formula_27.9a",
-              "from_formula_id": "formula_27.9a",
-              "formula_label": "Formula 27.9a",
-              "symbol": "s_j",
-              "via_symbol": "s_j",
-              "clickable": true,
-              "confidence": 0.95,
-              "relation": "concept_prerequisite",
-              "concept_type": "quantity_concept",
-              "definition": "A selection coefficient assigned to one class or genotype.",
-              "definition_zh": "分配给某一类别或基因型的选择系数。",
-              "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_10b_used_s_0",
-              "name": "Class Selection Coefficient",
-              "symbol": "s_{0}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.10b",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "quantity_concept",
-              "definition": "A selection coefficient assigned to one class or genotype.",
-              "definition_zh": "分配给某一类别或基因型的选择系数。",
-              "view_id": "concept_chapter27_formula_27_10b_used_s_0",
-              "canonical_concept_id": "canonical_class_selection_coefficient",
-              "canonical_concept_name": "Class Selection Coefficient",
-              "source_sentence": "Applying Equation A2.38b (the mean value for a beta distribution) yields a mean fitness value of all newly arising beneficial mutations of [formula] (27.10b) Long-term Response: Introduction FISHER'S...",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_11b_used_s_0",
-              "name": "Class Selection Coefficient",
-              "symbol": "s_{0}",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.11b",
-              "clickable": false,
-              "confidence": 0.82,
-              "concept_type": "quantity_concept",
-              "definition": "A selection coefficient assigned to one class or genotype.",
-              "definition_zh": "分配给某一类别或基因型的选择系数。",
-              "view_id": "concept_chapter27_formula_27_11b_used_s_0",
-              "canonical_concept_id": "canonical_class_selection_coefficient",
-              "canonical_concept_name": "Class Selection Coefficient",
-              "source_sentence": "unimodal distribution (see Figure 27.6B), with [formula] (27.11a) From Equation A2.38b, the mean fitness value of fixed beneficial mutations becomes [formula] (27.11b) which shows both a cost of pleiotropy...",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "source_sentence": "Applying Equation A2.38b (the mean value for a beta distribution) yields a mean fitness value of all newly arising beneficial mutations of [formula] (27.10b) Long-term Response: Introduction FISHER'S...",
-          "review_status": "edited",
-          "review_flags": [
-            "llm_validated"
-          ]
-        },
-        {
-          "concept_id": "concept_chapter27_formula_27_9d_used_i",
-          "view_id": "concept_chapter27_formula_27_9d_used_i",
-          "name": "Index over alleles",
-          "canonical_concept_id": "canonical_index_over_alleles",
-          "canonical_concept_name": "Index over alleles",
-          "defined_by_formula_id": "formula_27.9d",
-          "from_formula_id": "formula_27.9d",
-          "formula_label": "Formula 27.9d",
-          "symbol": "i",
-          "via_symbol": "i",
-          "clickable": true,
-          "confidence": 0.85,
-          "relation": "context_prerequisite",
-          "concept_type": "domain_concept",
-          "definition": "A position marker used to identify a specific allele in a set of alleles.",
-          "definition_zh": "用于标记一组等位基因中特定等位基因的位置下标。",
-          "prerequisite_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_9b_used_r",
-              "view_id": "concept_chapter27_formula_27_9b_used_r",
-              "name": "Selection Response",
-              "canonical_concept_id": "canonical_selection_response",
-              "canonical_concept_name": "Selection Response",
-              "defined_by_formula_id": "formula_27.9b",
-              "from_formula_id": "formula_27.9b",
-              "formula_label": "Formula 27.9b",
-              "symbol": "r",
-              "via_symbol": "r",
-              "clickable": true,
-              "confidence": 0.82,
-              "relation": "formula_prerequisite_concept",
-              "concept_type": "domain_concept",
-              "definition": "A parameter describing how quickly a process occurs.",
-              "definition_zh": "描述某个过程发生快慢的参数。",
-              "formula_dependency_anchor": true,
-              "derived_from_formula_edge": {
-                "from": "formula_27.9b",
-                "to": "formula_27.9d",
-                "via_symbol": "r"
-              },
-              "source_sentence": "rm in the numerator and denominator terms cancels, gives the transition probability (starting with an allele with a fitness rank of $ i $) that the next allele to be fixed has a rank of $ j < i $, as...",
-              "review_status": "edited",
-              "review_flags": [],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            }
-          ],
-          "introduced_concepts": [],
-          "source_sentence": "Using Equation 27.9b, the corresponding variance in the fitness rank of this next fixed allele was obtained by Rokyta et al.",
-          "review_status": "edited",
-          "review_flags": [
-            "llm_validated"
-          ]
-        }
-      ],
-      "introduced_concepts": [],
-      "edges": [
-        {
-          "from": "canonical_chapter27_expectation_operator",
-          "to": "canonical_chapter27_distribution_relation",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_27.10b",
-            "to": "formula_27.10a",
-            "via_symbol": "E"
-          },
-          "clickable": true,
-          "confidence": 0.9
-        },
-        {
-          "from": "concept_chapter27_formula_27_9d_used_i",
-          "to": "canonical_chapter27_distribution_relation",
-          "relation": "context_prerequisite",
-          "derived_from_formula_edge": {
-            "from": "formula_27.9d",
-            "to": "formula_27.10a",
-            "via_symbol": "i"
-          },
-          "clickable": true,
-          "confidence": 0.85
-        }
-      ],
-      "formula_references": [
-        {
-          "formula_id": "formula_27.10a",
-          "formula_label": "Formula 27.10a",
-          "formula_latex": "\\begin{align*}\\frac{s}{s_0}\\sim\\mathrm{Beta}(1,m/2)\\quad\\mathrm{for}\\quad0<s<s_0\\end{align*}",
-          "formula_position": 19,
-          "formula_section": "Long-term Response: Introduction",
-          "formula_subsection": "FISHER'S GEOMETRY OR EVT?",
-          "symbol": "\\mathcal{R}_{27_10a}",
-          "concept_id": "concept_chapter27_formula_27_10a_coverage",
-          "view_id": "concept_chapter27_formula_27_10a_coverage",
-          "source_sentence": "2008) showed that when $ s_0 \\ll 1 $ (the population is near an optimum), the distribution of fitness effects of all beneficial mutations is in the Weibull domain and is a beta (Equation A2.38), with $$ \\begin{align*}\\frac{s}{s_0}\\sim\\mathrm{Beta}(1,m/2)\\quad\\mathrm{for}\\quad0<s<s_0\\end{align*} $$ (27.10a) where m is a measure of pleiotropy (m is the rank of the product of the mutational covariance matrix, M, and the stabilizing selection matrix, S). Figure 27.6A plots this distribution and shows that",
-          "review_status": "edited"
-        },
-        {
-          "formula_id": "formula_27.11a",
-          "formula_label": "Formula 27.11a",
-          "formula_latex": "\\frac{s}{s_{0}}\\sim Beta(2,m/2)\\quad for\\quad0<s<s_{0}",
-          "formula_position": 21,
-          "formula_section": "Long-term Response: Introduction",
-          "formula_subsection": "FISHER'S GEOMETRY OR EVT?",
-          "symbol": "\\mathcal{R}_{27_11a}",
-          "concept_id": "concept_chapter27_formula_27_11a_coverage",
-          "view_id": "concept_chapter27_formula_27_11a_coverage",
-          "source_sentence": "rmand found that the distribution of selection coefficients for fixed beneficial alleles is also a beta, but now with a shape parameter that generates a unimodal distribution (see Figure 27.6B), with $$ \\frac{s}{s_{0}}\\sim Beta(2,m/2)\\quad for\\quad0<s<s_{0} $$ (27.11a) From Equation A2.38b, the mean fitness value of fixed beneficial mutations becomes $$ E(s_{b})=\\frac{4s_{0}}{4+m} $$ (27.11b) which shows both a cost of pleiotropy among fixed mutations, as $ E(s_b)",
-          "review_status": "edited"
-        }
-      ],
-      "successor_concepts": [],
-      "source_sentence": "2008) showed that when $ s_0 \\ll 1 $ (the population is near an optimum), the distribution of fitness effects of all beneficial mutations is in the Weibull domain and is a beta (Equation A2.38), with $$ \\begin{align*}\\frac{s}{s_0}\\sim\\mathrm{Beta}(1,m/2)\\quad\\mathrm{for}\\quad0<s<s_0\\end{align*} $$ (27.10a) where m is a measure of pleiotropy (m is the rank of the product of the mutational covariance matrix, M, and the stabilizing selection matrix, S). Figure 27.6A plots this distribution and shows that",
-      "review_status": "edited",
-      "review_flags": [
-        "coverage_backfill"
-      ],
-      "evidence": [
-        {
-          "chunk_id": "formula_27.10a:coverage",
-          "formula_id": "formula_27.10a",
-          "symbol": "\\mathcal{R}_{27_10a}",
-          "role": "defined",
-          "sentence": "2008) showed that when $ s_0 \\ll 1 $ (the population is near an optimum), the distribution of fitness effects of all beneficial mutations is in the Weibull domain and is a beta (Equation A2.38), with $$ \\begin{align*}\\frac{s}{s_0}\\sim\\mathrm{Beta}(1,m/2)\\quad\\mathrm{for}\\quad0<s<s_0\\end{align*} $$ (27.10a) where m is a measure of pleiotropy (m is the rank of the product of the mutational covariance matrix, M, and the stabilizing selection matrix, S). Figure 27.6A plots this distribution and shows that"
-        },
-        {
-          "chunk_id": "formula_27.11a:coverage",
-          "formula_id": "formula_27.11a",
-          "symbol": "\\mathcal{R}_{27_11a}",
-          "role": "defined",
-          "sentence": "rmand found that the distribution of selection coefficients for fixed beneficial alleles is also a beta, but now with a shape parameter that generates a unimodal distribution (see Figure 27.6B), with $$ \\frac{s}{s_{0}}\\sim Beta(2,m/2)\\quad for\\quad0<s<s_{0} $$ (27.11a) From Equation A2.38b, the mean fitness value of fixed beneficial mutations becomes $$ E(s_{b})=\\frac{4s_{0}}{4+m} $$ (27.11b) which shows both a cost of pleiotropy among fixed mutations, as $ E(s_b)"
         }
       ]
     },
@@ -3663,7 +2124,7 @@
       "formula_position": 20,
       "formula_section": "Long-term Response: Introduction",
       "formula_subsection": "FISHER'S GEOMETRY OR EVT?",
-      "confidence": 0.9,
+      "confidence": 0.87,
       "prerequisite_concepts": [
         {
           "concept_id": "concept_chapter27_formula_27_9a_defined_s_j",
@@ -3686,9 +2147,9 @@
             {
               "concept_id": "concept_chapter27_formula_27_8a_defined_pi_j",
               "view_id": "concept_chapter27_formula_27_8a_defined_pi_j",
-              "name": "Probability of Allele J Being the Next Fixed Allele",
-              "canonical_concept_id": "canonical_probability_of_allele_j_being_the_next_fixed_allele",
-              "canonical_concept_name": "Probability of Allele J Being the Next Fixed Allele",
+              "name": "SSWM Fixation Probability",
+              "canonical_concept_id": "canonical_sswm_fixation_probability",
+              "canonical_concept_name": "SSWM Fixation Probability",
               "defined_by_formula_id": "formula_27.8a",
               "from_formula_id": "formula_27.8a",
               "formula_label": "Formula 27.8a",
@@ -3698,8 +2159,8 @@
               "confidence": 0.98,
               "relation": "formula_prerequisite_concept",
               "concept_type": "quantity_concept",
-              "definition": "Under strong selection and weak mutation (SSWM), the probability that allele j is the next one to become fixed during the adaptive walk, given by the ratio of its selection coefficient to the sum of selection coefficients of all k alleles.",
-              "definition_zh": "在强选择弱突变（SSWM）下，等位基因 j 在适应步中下一个被固定的概率，等于其选择系数与所有 k 个等位基因选择系数之和的比值。",
+              "definition": "The probability of transition to allele j under strong-selection weak-mutation (SSWM) adaptive walks.",
+              "definition_zh": "强选择弱突变（SSWM）适应行走模型下向状态 j 转移固定的概率。",
               "formula_dependency_anchor": true,
               "derived_from_formula_edge": {
                 "from": "formula_27.8a",
@@ -3712,32 +2173,11 @@
                 "llm_validated"
               ],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "introduced_concepts": [
-            {
-              "concept_id": "concept_chapter27_formula_27_9a_used_delta_1",
-              "name": "Expected Change in Fitness Due to a Single Beneficial Mutation",
-              "symbol": "\\Delta_1",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.9a",
-              "clickable": false,
-              "confidence": 0.85,
-              "concept_type": "domain_concept",
-              "definition": "The expected value of the fitness increment Δ₁ for a single beneficial mutation, used in the context of adaptive walks under the SSWM model.",
-              "definition_zh": "单个有利突变适应度增量Δ₁的期望值，用于SSWM模型下的适应性行走。",
-              "canonical_concept_name": "Expected Change in Fitness Due to a Single Beneficial Mutation",
-              "canonical_concept_id": "canonical_expected_change_in_fitness_due_to_a_single_beneficial_mutation",
-              "view_id": "concept_chapter27_formula_27_9a_used_delta_1",
-              "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-              "review_status": "edited",
-              "review_flags": [
-                "llm_validated"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
             {
               "concept_id": "concept_chapter27_formula_27_9a_used_w_i",
               "name": "Class Fitness",
@@ -3756,34 +2196,14 @@
               "review_status": "edited",
               "review_flags": [],
               "prerequisite_concepts": [],
-              "introduced_concepts": []
-            },
-            {
-              "concept_id": "concept_chapter27_formula_27_9a_used_delta_j",
-              "name": "Class Change",
-              "symbol": "\\Delta_j",
-              "defined_by_formula_id": null,
-              "formula_label": "Formula 27.9a",
-              "clickable": false,
-              "confidence": 0.76,
-              "concept_type": "domain_concept",
-              "definition": "This result leads to a dramatic simplification of Equation 27.8a.",
-              "definition_zh": "Change_j 表示相关的生物学对象或模型条件，需要结合局部上下文确定其对应的群体、性状或过程。",
-              "canonical_concept_name": "Class Change",
-              "canonical_concept_id": "canonical_class_change",
-              "view_id": "concept_chapter27_formula_27_9a_used_delta_j",
-              "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
-              "review_status": "unreviewed",
-              "review_flags": [
-                "weak_evidence"
-              ],
-              "prerequisite_concepts": [],
-              "introduced_concepts": []
+              "introduced_concepts": [],
+              "successor_concepts": []
             }
           ],
           "source_sentence": "$, more fit) allele is [formula] (27.9a) where $ C_i = E[\\Delta_1]/W_i $.",
           "review_status": "edited",
-          "review_flags": []
+          "review_flags": [],
+          "successor_concepts": []
         }
       ],
       "introduced_concepts": [
@@ -3805,7 +2225,8 @@
           "review_status": "edited",
           "review_flags": [],
           "prerequisite_concepts": [],
-          "introduced_concepts": []
+          "introduced_concepts": [],
+          "successor_concepts": []
         }
       ],
       "edges": [
@@ -3853,7 +2274,7 @@
           "concept_id": "concept_chapter27_formula_27_10b_defined_e",
           "view_id": "concept_chapter27_formula_27_10b_defined_e",
           "source_sentence": "Applying Equation A2.38b (the mean value for a beta distribution) yields a mean fitness value of all newly arising beneficial mutations of [formula] (27.10b) Long-term Response: Introduction FISHER'S...",
-          "review_status": "edited"
+          "review_status": "flagged"
         },
         {
           "formula_id": "formula_27.11b",
@@ -3866,40 +2287,15 @@
           "concept_id": "concept_chapter27_formula_27_11b_defined_e",
           "view_id": "concept_chapter27_formula_27_11b_defined_e",
           "source_sentence": "unimodal distribution (see Figure 27.6B), with [formula] (27.11a) From Equation A2.38b, the mean fitness value of fixed beneficial mutations becomes [formula] (27.11b) which shows both a cost of pleiotropy...",
-          "review_status": "edited"
+          "review_status": "flagged"
         }
       ],
-      "successor_concepts": [
-        {
-          "concept_id": "canonical_chapter27_distribution_relation",
-          "view_id": "canonical_chapter27_distribution_relation",
-          "name": "Distribution Relation",
-          "canonical_concept_id": "canonical_distribution_relation",
-          "canonical_concept_name": "Distribution Relation",
-          "defined_by_formula_id": "formula_27.10a",
-          "from_formula_id": "formula_27.10a",
-          "formula_label": "Formula 27.10a",
-          "symbol": "\\mathcal{R}_{27_10a}",
-          "via_symbol": "\\mathcal{R}_{27_10a}",
-          "clickable": true,
-          "confidence": 0.9,
-          "relation": "successor_for",
-          "concept_type": "quantity_relation",
-          "definition": "Distribution Relation keeps Formula 27.10a connected to the FISHER'S GEOMETRY OR EVT? derivation path by recording the relation, constraint, or transformation expressed by the displayed equation.",
-          "definition_zh": "Formula 27.10a 的这个关系节点把概率、约束或变换接入同一小节的概念路径，帮助读者沿着推导顺序理解它的作用。",
-          "source_sentence": "2008) showed that when $ s_0 \\ll 1 $ (the population is near an optimum), the distribution of fitness effects of all beneficial mutations is in the Weibull domain and is a beta (Equation A2.38), with $$ \\begin{align*}\\frac{s}{s_0}\\sim\\mathrm{Beta}(1,m/2)\\quad\\mathrm{for}\\quad0<s<s_0\\end{align*} $$ (27.10a) where m is a measure of pleiotropy (m is the rank of the product of the mutational covariance matrix, M, and the stabilizing selection matrix, S). Figure 27.6A plots this distribution and shows that",
-          "review_status": "edited",
-          "review_flags": [
-            "coverage_backfill"
-          ],
-          "prerequisite_concepts": [],
-          "introduced_concepts": []
-        }
-      ],
+      "successor_concepts": [],
       "source_sentence": "Applying Equation A2.38b (the mean value for a beta distribution) yields a mean fitness value of all newly arising beneficial mutations of [formula] (27.10b) Long-term Response: Introduction FISHER'S...",
-      "review_status": "edited",
+      "review_status": "flagged",
       "review_flags": [
-        "llm_validated"
+        "weak_evidence",
+        "generic_defined_concept_name"
       ],
       "evidence": [
         {
@@ -3916,5 +2312,374 @@
         }
       ]
     }
-  ]
+  ],
+  "generation_audit": {
+    "chapter_id": "chapter27",
+    "input_view_count": 15,
+    "output_view_count": 11,
+    "filtered_count": 3,
+    "internalized_count": 10,
+    "cleaning_hit_count": 11,
+    "filtered_by_reason": {
+      "generic_placeholder_concept_name": 3
+    },
+    "internalized_by_reason": {
+      "already_internal": 4,
+      "provenance_coverage_backfill": 9
+    },
+    "cleaning_hits_by_reason": {
+      "template_definition": 4,
+      "generic_defined_concept_name": 7
+    },
+    "examples_by_reason": {
+      "already_internal": [
+        {
+          "stage": "view",
+          "concept_id": "canonical_chapter27_mathematical_relation",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor"
+          ],
+          "reasons": [
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "concept_chapter27_formula_27_7_coverage",
+          "name": "Probability Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "concept_chapter27_formula_27_8b_coverage",
+          "name": "Summation Identity",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "canonical_chapter27_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        }
+      ],
+      "generic_placeholder_concept_name": [
+        {
+          "stage": "view",
+          "concept_id": "canonical_chapter27_mathematical_relation",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "canonical_chapter27_mathematical_relation",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "canonical_chapter27_mathematical_relation",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        }
+      ],
+      "template_definition": [
+        {
+          "stage": "view",
+          "concept_id": "canonical_expected_order_statistic",
+          "name": "Expected Order Statistic",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "weak_evidence",
+            "template_definition"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "canonical_expected_order_statistic",
+          "name": "Expected Order Statistic",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "weak_evidence",
+            "template_definition"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "stage": "prerequisite",
+          "concept_id": "canonical_expected_order_statistic",
+          "name": "Expected Order Statistic",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "weak_evidence",
+            "template_definition"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "canonical_expected_order_statistic",
+          "name": "Expected Order Statistic",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "weak_evidence",
+            "template_definition"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        }
+      ],
+      "generic_defined_concept_name": [
+        {
+          "stage": "view",
+          "concept_id": "canonical_gamma",
+          "name": "Gamma Parameter",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "canonical_chapter27_expectation_operator",
+          "name": "Expectation Operator",
+          "concept_type": "operator_or_function",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "introduced",
+          "concept_id": "concept_chapter27_formula_27_4a_used_lambda",
+          "name": "Lambda Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_chapter27_formula_27_4a_used_lambda",
+          "name": "Lambda Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "canonical_gamma",
+          "name": "Gamma Parameter",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "introduced",
+          "concept_id": "concept_chapter27_formula_27_6b_used_t",
+          "name": "Process Time",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "canonical_chapter27_expectation_operator",
+          "name": "Expectation Operator",
+          "concept_type": "operator_or_function",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        }
+      ],
+      "provenance_coverage_backfill": [
+        {
+          "stage": "view",
+          "concept_id": "concept_chapter27_formula_27_7_coverage",
+          "name": "Probability Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "concept_chapter27_formula_27_8b_coverage",
+          "name": "Summation Identity",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "view",
+          "concept_id": "canonical_chapter27_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "concept_chapter27_formula_27_7_coverage",
+          "name": "Probability Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        },
+        {
+          "stage": "prerequisite",
+          "concept_id": "concept_chapter27_formula_27_7_coverage",
+          "name": "Probability Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "concept_chapter27_formula_27_8b_coverage",
+          "name": "Summation Identity",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        },
+        {
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_chapter27_formula_27_7_coverage",
+          "name": "Probability Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        },
+        {
+          "stage": "successor",
+          "concept_id": "canonical_chapter27_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        }
+      ]
+    },
+    "validation_probe": {
+      "right_rejected": true,
+      "wright_fisher_preserved": true
+    }
+  }
 }

@@ -7,6 +7,7 @@ from collections import Counter
 from datetime import datetime, timezone
 import json
 from pathlib import Path
+import re
 from typing import Any
 
 
@@ -31,6 +32,10 @@ OPERATOR_SYMBOLS = {
     "\\prod",
     "\\int",
 }
+STYLE_WRAPPED_OPERATOR_RE = re.compile(
+    r"^\\(?P<style>mathrm|mathit|mathsf|operatorname|mathbf|boldsymbol|bm)"
+    r"\{?(?P<name>E|P|Pr|Var|Cov)\}?(?:[_^].*)?$"
+)
 DEFAULT_REVIEW_LIMIT = 24
 CHAPTER_REVIEW_IDS = {
     "chapter2": [
@@ -54,6 +59,22 @@ def read_json(path: Path) -> Any:
         return json.load(fh)
 
 
+def is_operator_pollution_symbol(symbol: Any) -> bool:
+    value = re.sub(r"\s+", "", str(symbol or ""))
+    if not value:
+        return False
+    if value in OPERATOR_SYMBOLS:
+        return value != "P"
+    match = STYLE_WRAPPED_OPERATOR_RE.match(value)
+    if not match:
+        return False
+    style = match.group("style")
+    name = match.group("name")
+    if style in {"mathbf", "boldsymbol", "bm"} and len(name) == 1:
+        return False
+    return True
+
+
 def write_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as fh:
@@ -75,11 +96,11 @@ def audit_chapter(path: Path) -> dict[str, Any]:
         symbol_fields.extend(formula.get("symbols_used") or [])
         symbol_fields.extend(formula.get("symbols_defined") or [])
     for prereq in prerequisites:
-        symbol_fields.extend(
-            value
-            for value in (prereq.get("via_symbol"), prereq.get("symbol"), prereq.get("canonical_symbol"))
-            if value
-        )
+        raw_symbol = prereq.get("via_symbol") or prereq.get("symbol")
+        if raw_symbol:
+            symbol_fields.append(raw_symbol)
+        elif prereq.get("canonical_symbol"):
+            symbol_fields.append(prereq["canonical_symbol"])
 
     edge_status_counts = Counter(str(prereq.get("edge_status") or "legacy") for prereq in prerequisites)
     edge_evidence_counts = Counter(str(prereq.get("edge_evidence") or "legacy") for prereq in prerequisites)
@@ -106,7 +127,7 @@ def audit_chapter(path: Path) -> dict[str, Any]:
         for prereq in dep.get("prerequisites") or []
         if prereq.get("edge_status") not in (None, "accepted")
     ]
-    operator_pollution = sorted({symbol for symbol in symbol_fields if symbol in OPERATOR_SYMBOLS})
+    operator_pollution = sorted({symbol for symbol in symbol_fields if is_operator_pollution_symbol(symbol)})
     fallback_definitions = [
         {
             "dependent_id": dep.get("dependent_id"),
@@ -123,13 +144,18 @@ def audit_chapter(path: Path) -> dict[str, Any]:
         )
     ]
 
+    ambiguous = payload.get("ambiguous") or []
+    reviewed_unresolved = [item for item in ambiguous if item.get("review_status") == "reviewed_unresolved"]
+    open_ambiguous = [item for item in ambiguous if item.get("review_status") != "reviewed_unresolved"]
     return {
         "chapter_id": payload.get("chapter_id"),
         "formula_count": len(formulas),
         "dependency_count": len(dependencies),
         "prerequisite_count": len(prerequisites),
-        "ambiguous_count": len(payload.get("ambiguous") or []),
-        "ambiguous_family_count": sum(1 for item in payload.get("ambiguous") or [] if item.get("edge_evidence") == "family_candidate"),
+        "ambiguous_count": len(ambiguous),
+        "reviewed_unresolved_ambiguous_count": len(reviewed_unresolved),
+        "open_ambiguous_count": len(open_ambiguous),
+        "ambiguous_family_count": sum(1 for item in ambiguous if item.get("edge_evidence") == "family_candidate"),
         "edge_status_counts": dict(sorted(edge_status_counts.items())),
         "edge_evidence_counts": dict(sorted(edge_evidence_counts.items())),
         "family_candidate_prerequisite_count": len(family_in_prereqs),
@@ -274,6 +300,8 @@ def main() -> None:
         "dependencies": sum(item["dependency_count"] for item in chapters),
         "prerequisites": sum(item["prerequisite_count"] for item in chapters),
         "ambiguous": sum(item["ambiguous_count"] for item in chapters),
+        "reviewed_unresolved_ambiguous": sum(item["reviewed_unresolved_ambiguous_count"] for item in chapters),
+        "open_ambiguous": sum(item["open_ambiguous_count"] for item in chapters),
         "family_candidate_prerequisites": sum(item["family_candidate_prerequisite_count"] for item in chapters),
         "nonaccepted_prerequisites": sum(item["nonaccepted_prerequisite_count"] for item in chapters),
         "fallback_definitions": sum(item["fallback_definition_count"] for item in chapters),
@@ -293,6 +321,17 @@ def main() -> None:
     print(f"wrote {args.output}")
     print(f"wrote {bundle_output}")
     print(json.dumps(totals, ensure_ascii=False, indent=2))
+    failed_invariants = {
+        "family_candidate_prerequisites": totals["family_candidate_prerequisites"],
+        "nonaccepted_prerequisites": totals["nonaccepted_prerequisites"],
+        "fallback_definitions": totals["fallback_definitions"],
+        "operator_pollution_chapters": totals["operator_pollution_chapters"],
+    }
+    if any(failed_invariants.values()):
+        raise SystemExit(
+            "Dependency graph audit failed documented invariants: "
+            + json.dumps(failed_invariants, ensure_ascii=False)
+        )
 
 
 if __name__ == "__main__":

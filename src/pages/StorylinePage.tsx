@@ -304,7 +304,7 @@ export function StorylinePage({ data }: StorylinePageProps) {
         </div>
 
         {selectedStep ? (
-          <div className="storyline-reader" aria-label="故事线阅读进度">
+          <div className="storyline-reader" role="progressbar" aria-label="故事线阅读进度" aria-valuemin={0} aria-valuemax={100} aria-valuenow={selectedProgress}>
             <div className="storyline-reader__topline">
               <span>第 {selectedIndex + 1} / {storyline.steps.length} 站</span>
               <strong>{selectedStep.display_name_zh || selectedSearch?.label || selectedStep.title}</strong>
@@ -316,7 +316,7 @@ export function StorylinePage({ data }: StorylinePageProps) {
           </div>
         ) : null}
 
-        <div ref={timelineRef} className="storyline-timeline" role="list" aria-label={`${storyline.title_zh || storyline.title_en} 叙事步骤`}>
+        <div ref={timelineRef} className="storyline-timeline" role="group" aria-label={`${storyline.title_zh || storyline.title_en} 叙事步骤`}>
           {storyline.steps.map((step, index) => {
             const formula = searchLookup.get(step.formula_id);
             const isSelected = step.formula_id === selectedStep?.formula_id;
@@ -325,7 +325,7 @@ export function StorylinePage({ data }: StorylinePageProps) {
             return (
               <article
                 key={step.formula_id}
-                role="listitem"
+                role="button"
                 className={`storyline-step ${isSelected ? 'storyline-step--selected' : ''} animate-[fadeSlideUp_0.6s_ease_both]`}
                 style={{ animationDelay: `${0.1 + index * 0.08}s` } as any}
                 onClick={() => setSelectedId(step.formula_id)}
@@ -336,6 +336,9 @@ export function StorylinePage({ data }: StorylinePageProps) {
                   setSelectedId(step.formula_id);
                 }}
                 tabIndex={0}
+                aria-label={`第 ${index + 1} 站：${step.display_name_zh || formula?.label || step.title}`}
+                aria-posinset={index + 1}
+                aria-setsize={storyline.steps.length}
                 aria-current={isSelected ? 'step' : undefined}
               >
                 <div className="storyline-step__header">
@@ -344,7 +347,7 @@ export function StorylinePage({ data }: StorylinePageProps) {
                     <strong>{step.display_name_zh || rawFormulaNumber(step.formula_id)}</strong>
                     <span>第 {index + 1} 站</span>
                   </div>
-                  <ArrowRight className="storyline-step__arrow" size={16} />
+                  <ArrowRight className="storyline-step__arrow" size={16} aria-hidden="true" />
                 </div>
                 {stepLatex ? (
                   <div className="storyline-step__formula-main" aria-label="公式本体">

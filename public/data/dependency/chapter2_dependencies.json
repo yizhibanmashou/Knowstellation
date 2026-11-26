@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter2",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_2.1",
@@ -153,8 +153,7 @@
       "symbols_used": [
         "H_{0}",
         "H_{t}",
-        "N",
-        "t"
+        "N"
       ],
       "symbols_defined": [
         "H_{t}"
@@ -174,7 +173,6 @@
       "symbols_used": [
         "H_{0}",
         "H_{t}",
-        "N",
         "e^{-t/(2N)}"
       ],
       "symbols_defined": []
@@ -232,7 +230,6 @@
       "depth": 0,
       "context_text": "s developed by Kimura (1955b), who used diffusion theory (Appendix 1) to obtain an analytical expression for the probability density of allele frequency at time t, given the starting value $ p_{0} $, $$ \\begin{align*}\\varphi(p_{t}|p_{0})&=p_{0}(1-p_{0})\\sum_{i=1}^{\\infty}i(2i+1)(i+1)\\cdot\\\\&F(1-i,i+2,2,p_{0})\\cdot F(1-i,i+2,2,p_{t})\\cdot e^{-i(i+1)t/(4N)}\\end{align*} $$ (2.8) where $ F(1-i, i+2, 2, p_0) $ and $ F(1-i, i+2, 2, p_t) $ are specific variants of the hypergeometric function (Equation 15.1.1 in Abramowitz and Stegun 1972). When we use this expression, $ [\\varphi",
       "symbols_used": [
-        "N",
         "\\varphi",
         "e^{-i(i+1)t/(4N)}",
         "i",
@@ -255,7 +252,6 @@
       "depth": 1,
       "context_text": "Because Equation 2.8 denotes the probability density of allele frequency p given that the population is still polymorphic, $$ \\Omega(p_{0},t)=\\int_{1/(2N)}^{1-1/(2N)}\\varphi(p_{t}|p_{0})d p_{t} $$ (2.9a) is the probability that both alleles are still present in generation t. The probability that an allele with initial frequency $ p_{0} $ has been fixed by generation t is $$ \\begin{align*}p_{f}(p_{0},",
       "symbols_used": [
-        "N",
         "\\Omega",
         "\\varphi",
         "d",
@@ -279,7 +275,6 @@
       "depth": 0,
       "context_text": "p_{t}|p_{0})d p_{t} $$ (2.9a) is the probability that both alleles are still present in generation t. The probability that an allele with initial frequency $ p_{0} $ has been fixed by generation t is $$ \\begin{align*}p_{f}(p_{0},t)=p_{0}+p_{0}(1-p_{0})\\sum_{i=1}^{\\infty}(2i+1)(-1)^{i}\\\\ \\cdot F(1-i,i+2,2,p_{0})\\cdot e^{-i(i+1)t/4N}\\end{align*} $$ (2.9b) whereas the probability of loss of the allele, $ p_l(p_0, t) $, is given by Equation 2.9b with $ (1 - p_0) $ exchanged for $ p_0 $ (Kimura 1955b). Summing up, $$ \\Omega(p_{0},t)+p_{f}(p_{0},t)+p_{l}(",
       "symbols_used": [
-        "N",
         "e^{-i(i+1)t/4N}",
         "i",
         "p_{0}",
@@ -522,8 +517,7 @@
         "\\lambda_{1}^{t}",
         "\\lambda_{2}",
         "p_{0}",
-        "p_{t}^{3}",
-        "t"
+        "p_{t}^{3}"
       ],
       "symbols_defined": [
         "p_{t}^{3}"
@@ -547,8 +541,7 @@
         "\\lambda_{2}",
         "\\lambda_{3}",
         "p_{0}",
-        "p_{t}^{4}",
-        "t"
+        "p_{t}^{4}"
       ],
       "symbols_defined": [
         "p_{t}^{4}"
@@ -570,7 +563,6 @@
         "H_0e",
         "H_0e^{-t/N}",
         "H_t",
-        "N",
         "\\sigma^2(H_t)",
         "e^{-3t/N}",
         "e^{-t/2N}"
@@ -613,8 +605,7 @@
         "D_{t}",
         "\\lambda_{1}",
         "c",
-        "e^{-(2Nc+1)t/(2N)}",
-        "t"
+        "e^{-(2Nc+1)t/(2N)}"
       ],
       "symbols_defined": [
         "D_{t}"
@@ -644,8 +635,7 @@
         "f",
         "l",
         "p",
-        "q",
-        "t"
+        "q"
       ],
       "symbols_defined": []
     },
@@ -709,7 +699,9 @@
         "k",
         "u"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "H_{t+1}"
+      ]
     },
     {
       "id": "formula_2.24a",
@@ -1059,8 +1051,7 @@
         "\\sigma^2(k)",
         "\\theta_L",
         "j",
-        "k",
-        "n"
+        "k"
       ],
       "symbols_defined": [
         "k"
@@ -1273,7 +1264,6 @@
       "depth": 2,
       "context_text": "The probability of seeing k derived nucleotides at a random site in a sample is the average of Equation 2.36a over the possible x values, $$ \\Pr(k\\mid n)=\\binom{n}{k}\\int_{1/(2N)}^{1-1/(2N)}x^{k}(1-x)^{n-k}\\phi(x)dx $$ (2.36c) where $ \\phi(x) $ is defined by Equation 2.34a. This formula, which forms the null model for several of the likelihood-based tests for a selective sweep (Chapters 8 and 9), is the infinite-sites anal",
       "symbols_used": [
-        "N",
         "\\phi",
         "d",
         "k",
@@ -1606,7 +1596,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_2.2a::\\mathbf{x}",
           "canonical_sense_id": "chapter2::the-wright-fisher-model::x",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1715,7 +1705,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1737,7 +1727,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.5::H_{t}",
           "canonical_sense_id": "chapter2::loss-of-heterozygosity-by-random-genetic-drift::H_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1759,7 +1749,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.5::H_{t}",
           "canonical_sense_id": "chapter2::loss-of-heterozygosity-by-random-genetic-drift::H_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1781,7 +1771,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1828,7 +1818,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.8::\\varphi",
           "canonical_sense_id": "chapter2::loss-of-heterozygosity-by-random-genetic-drift::\\varphi",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1854,7 +1844,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.9b::p_{f}",
           "canonical_sense_id": "chapter2::probabilities-and-times-to-fixation-or-loss::p_f",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1900,7 +1890,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1930,7 +1920,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.15::p_{t}",
           "canonical_sense_id": "chapter2::higher-order-allele-frequency-moments::p_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2024,7 +2014,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.7::H_{t}",
           "canonical_sense_id": "chapter2::loss-of-heterozygosity-by-random-genetic-drift::H_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2050,7 +2040,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.24a::H",
           "canonical_sense_id": "chapter2::mutation-drift-equilibrium::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2072,7 +2062,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.24a::H",
           "canonical_sense_id": "chapter2::mutation-drift-equilibrium::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2098,7 +2088,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2120,7 +2110,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2142,7 +2132,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.26a::p",
           "canonical_sense_id": "chapter2::mutation-drift-equilibrium::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2164,7 +2154,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.24c::H",
           "canonical_sense_id": "chapter2::mutation-drift-equilibrium::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2186,7 +2176,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_2.27a::\\sigma^{2}",
           "canonical_sense_id": "chapter2::mutation-drift-equilibrium::\\sigma^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2203,7 +2193,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.24c::H",
           "canonical_sense_id": "chapter2::mutation-drift-equilibrium::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2267,7 +2257,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.26a::p",
           "canonical_sense_id": "chapter2::mutation-drift-equilibrium::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2297,7 +2287,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_2.29a::r^{2}",
           "canonical_sense_id": "chapter2::mutation-drift-equilibrium::r^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2327,7 +2317,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2357,7 +2347,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.30b::S_{n}",
           "canonical_sense_id": "chapter2::the-infinite-alleles-model-and-the-associated-allele-frequency-spectrum::S_n",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2379,7 +2369,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2396,7 +2386,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2413,7 +2403,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2439,7 +2429,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.34a::\\phi",
           "canonical_sense_id": "chapter2::the-infinite-sites-model-and-the-associated-site-frequency-spectrum::\\phi",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2465,7 +2455,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.35a::s_{i}",
           "canonical_sense_id": "chapter2::the-infinite-sites-model-and-the-associated-site-frequency-spectrum::s_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2495,7 +2485,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2512,7 +2502,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2529,7 +2519,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_2.34b::\\phi",
           "canonical_sense_id": "chapter2::the-infinite-sites-model-and-the-associated-site-frequency-spectrum::\\phi",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2555,7 +2545,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.37::P_{c}",
           "canonical_sense_id": "chapter2::the-genealogical-structure-of-a-population::P_c",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2609,7 +2599,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.44::F_{ST}",
           "canonical_sense_id": "chapter2::quantifying-population-structure-f-st::F_ST",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2626,7 +2616,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2643,7 +2633,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2665,7 +2655,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.46::F_{ST}",
           "canonical_sense_id": "chapter2::mutation-migration-drift-equilibrium-values-of-f-st::F_ST",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2682,7 +2672,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_2.45a::\\bar{t}_{0}",
           "canonical_sense_id": "chapter2::mutation-migration-drift-equilibrium-values-of-f-st::\\overline{t}_0",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2704,7 +2694,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_2.46::F_{ST}",
           "canonical_sense_id": "chapter2::mutation-migration-drift-equilibrium-values-of-f-st::F_ST",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2834,6 +2824,12 @@
     "canonical:r^2": [
       "formula_2.22::r^{2}",
       "formula_2.29a::r^{2}"
+    ],
+    "H_{t+1}": [
+      "formula_2.23::H_{t+1}"
+    ],
+    "canonical:H_t+1": [
+      "formula_2.23::H_{t+1}"
     ],
     "H": [
       "formula_2.24a::H",
@@ -3188,6 +3184,23 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter2::mutation-drift-equilibrium::H_t+1",
+      "canonical_symbol": "H_t+1",
+      "symbol": "H_{t+1}",
+      "chapter_id": "chapter2",
+      "subsection": "MUTATION-DRIFT EQUILIBRIUM",
+      "representative_sense_id": "formula_2.23::H_{t+1}",
+      "representative_formula_id": "formula_2.23",
+      "member_sense_ids": [
+        "formula_2.23::H_{t+1}"
+      ],
+      "member_formula_ids": [
+        "formula_2.23"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter2::mutation-drift-equilibrium::M",
@@ -3618,206 +3631,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_2.6a",
-      "symbol": "H_{0}",
-      "family_key": "H",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_2.5",
-          "chapter_id": "chapter2",
-          "via_symbol": "H_{t}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_2.6b",
-      "symbol": "H_{0}",
-      "family_key": "H",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_2.5",
-          "chapter_id": "chapter2",
-          "via_symbol": "H_{t}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_2.7",
-      "symbol": "H_{0}",
-      "family_key": "H",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_2.5",
-          "chapter_id": "chapter2",
-          "via_symbol": "H_{t}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_2.17",
-      "symbol": "H_0",
-      "family_key": "H",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_2.5",
-          "chapter_id": "chapter2",
-          "via_symbol": "H_{t}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_2.7",
-          "chapter_id": "chapter2",
-          "via_symbol": "H_{t}",
-          "family_key": "H",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_2.26b",
-      "symbol": "\\sigma^{2}(p)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_2.14a",
-          "chapter_id": "chapter2",
-          "via_symbol": "\\sigma_{p}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_2.42",
-      "symbol": "\\sigma^{2}(p)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_2.14a",
-          "chapter_id": "chapter2",
-          "via_symbol": "\\sigma_{p}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_2.47a",
-      "symbol": "F_{GT}",
-      "family_key": "F",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_2.42",
-          "chapter_id": "chapter2",
-          "via_symbol": "F_{ST}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_2.43",
-          "chapter_id": "chapter2",
-          "via_symbol": "F_{ST}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_2.44",
-          "chapter_id": "chapter2",
-          "via_symbol": "F_{ST}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_2.46",
-          "chapter_id": "chapter2",
-          "via_symbol": "F_{ST}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_2.47b",
-      "symbol": "F_{DG}",
-      "family_key": "F",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_2.42",
-          "chapter_id": "chapter2",
-          "via_symbol": "F_{ST}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_2.43",
-          "chapter_id": "chapter2",
-          "via_symbol": "F_{ST}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_2.44",
-          "chapter_id": "chapter2",
-          "via_symbol": "F_{ST}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_2.46",
-          "chapter_id": "chapter2",
-          "via_symbol": "F_{ST}",
-          "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

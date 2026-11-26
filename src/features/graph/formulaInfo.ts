@@ -684,17 +684,20 @@ function formulaTakeawayText(input: BuildFormulaLearningCopyInput, plainMeaning:
 }
 
 export function polishFormulaLearningCopy(copy: FormulaLearningCopy, input: BuildFormulaLearningCopyInput = {}): ReadableFormulaCopy {
+  const language = input.language || 'zh';
   const chapterText = formulaLocation(input);
   const plainMeaning = trimLearningSentence(
     copy.plainMeaning || structuralFormulaSummary(input),
     170,
   );
+  const fallbackInChapter = language === 'en'
+    ? `In ${chapterText}, this formula captures a core relationship needed in the chapter argument.`
+    : `在${chapterText}中，它概括${formulaTopicPhrase(input)}里需要计算的核心关系。`;
   const inThisChapter = trimLearningSentence(
-    copy.inThisChapter ||
-      `在${chapterText}中，它概括${formulaTopicPhrase(input)}里需要计算的核心关系。`,
+    copy.inThisChapter || fallbackInChapter,
     170,
   );
-  const cachedTakeaway = input.takeawayCache?.[input.formulaId || ''];
+  const cachedTakeaway = language === 'en' ? undefined : input.takeawayCache?.[input.formulaId || ''];
   const takeaway = formulaTakeawayText(input, plainMeaning);
   return {
     plainMeaning: cachedTakeaway || plainMeaning,

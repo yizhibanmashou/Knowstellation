@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter6",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_6.1",
@@ -15,7 +15,6 @@
       "depth": 0,
       "context_text": "the value of a trait, taking $z = (x - \\mu_x)^2$ or $z = (x - \\mu_x)^4$ gives the response in the variance and the fourth moment, respectively. Averaging over all categories, the mean trait value is $$ \\overline{z}=\\sum_{i=1}^{N}q_{i}z_{i} $$ (6.1)",
       "symbols_used": [
-        "N",
         "\\overline{z}",
         "q_{i}",
         "z_{i}"
@@ -36,7 +35,6 @@
       "depth": 0,
       "context_text": "ose that the members of category i leave a total of $ n_{i} $ descendants (the absolute fitness, $ W_{i} $, for that category). The average number of descendants over categories (the mean fitness) is $$ \\overline{W}=\\sum_{i=1}^{N}q_{i}W_{i} $$ (6.2a)",
       "symbols_used": [
-        "N",
         "W_{i}",
         "\\overline{W}",
         "q_{i}"
@@ -471,7 +469,6 @@
       "symbols_used": [
         "b_{j}",
         "e_{i}",
-        "k",
         "x_{ij}",
         "z_{i}"
       ],
@@ -1839,7 +1836,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.3a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1856,7 +1853,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2b::q_{i}^{\\prime}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::q_i^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1878,7 +1875,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1895,7 +1892,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2b::q_{i}^{\\prime}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::q_i^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1912,7 +1909,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.3a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1938,7 +1935,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2b::q_{i}^{\\prime}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::q_i^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1960,7 +1957,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.4::R_{z}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::R_z",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1977,7 +1974,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1994,7 +1991,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2011,7 +2008,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.1::\\overline{z}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2033,7 +2030,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2055,7 +2052,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.6::R_{z}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::R_z",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2077,7 +2074,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.3a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2094,7 +2091,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.7b::R_{z}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::R_z",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2116,7 +2113,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.3a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2133,7 +2130,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2b::q_{i}^{\\prime}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::q_i^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2155,7 +2152,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.3a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2177,7 +2174,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2194,7 +2191,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.9a::\\overline{\\delta}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{\\delta}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2216,7 +2213,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2238,7 +2235,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.3a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2260,7 +2257,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2277,7 +2274,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.10::S",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2303,7 +2300,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.13a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2325,7 +2322,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2342,7 +2339,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2359,7 +2356,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.13a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2376,7 +2373,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.10::S",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2402,7 +2399,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2428,7 +2425,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2445,7 +2442,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2462,7 +2459,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15b::p_{j}^{\\prime}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::p_j^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2484,7 +2481,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2501,7 +2498,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2518,7 +2515,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15b::p_{j}^{\\prime}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::p_j^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2544,7 +2541,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.16a::p^{\\prime}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::p^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2570,7 +2567,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2596,7 +2593,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.16b::R_{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::R_z",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2613,7 +2610,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.16c::h^{2}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2630,7 +2627,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.16e::S",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2652,7 +2649,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2669,7 +2666,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2712,7 +2709,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.17a::S_W",
           "canonical_sense_id": "chapter6::the-classical-interpretation-of-fisher-s-fundamental-theorem-r-w-sigma-a-2-w::S_W",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2729,7 +2726,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2768,7 +2765,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2790,7 +2787,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2812,7 +2809,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2834,7 +2831,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.18a::R_{W}",
           "canonical_sense_id": "chapter6::the-classical-interpretation-of-fisher-s-fundamental-theorem-r-w-sigma-a-2-w::R_W",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2851,7 +2848,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2877,7 +2874,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2899,7 +2896,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2916,7 +2913,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2933,7 +2930,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2955,7 +2952,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.18c::R_{W}",
           "canonical_sense_id": "chapter6::the-classical-interpretation-of-fisher-s-fundamental-theorem-r-w-sigma-a-2-w::R_W",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2972,7 +2969,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2989,7 +2986,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3011,7 +3008,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3054,7 +3051,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.9a::\\overline{\\delta}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{\\delta}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3076,7 +3073,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3110,7 +3107,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3132,7 +3129,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3149,7 +3146,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3187,7 +3184,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15b::p_{j}^{\\prime}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::p_j^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3209,7 +3206,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3226,7 +3223,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.21a::R_{w}",
           "canonical_sense_id": "chapter6::what-did-fisher-really-mean::R_w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3264,7 +3261,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15b::p_{j}^{\\prime}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::p_j^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3286,7 +3283,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.21b::R_{w}",
           "canonical_sense_id": "chapter6::what-did-fisher-really-mean::R_w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3308,7 +3305,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3330,7 +3327,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.22a::R_{W}",
           "canonical_sense_id": "chapter6::what-did-fisher-really-mean::R_W",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3347,7 +3344,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.2a::\\overline{W}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3377,7 +3374,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.24a::R_{z}",
           "canonical_sense_id": "chapter6::1968-version-r-z-sigma-a-w-z::R_z",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3407,7 +3404,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.25a::R_{z}",
           "canonical_sense_id": "chapter6::1966-version-r-z-sigma-w-a-z::R_z",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3424,7 +3421,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.16e::S",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3441,7 +3438,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.16c::h^{2}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3463,7 +3460,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3480,7 +3477,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3497,7 +3494,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.25b::R_{z}",
           "canonical_sense_id": "chapter6::1966-version-r-z-sigma-w-a-z::R_z",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3527,7 +3524,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3549,7 +3546,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3566,7 +3563,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3588,7 +3585,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3605,7 +3602,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.9a::\\overline{\\delta}_{i}",
           "canonical_sense_id": "chapter6::the-life-and-times-of-george-price::\\overline{\\delta}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3622,7 +3619,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.20a::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::the-classical-interpretation-of-fisher-s-fundamental-theorem-r-w-sigma-a-2-w::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3644,7 +3641,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.14::z_{i}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::z_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3666,7 +3663,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.16e::S",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3683,7 +3680,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.14::z_{i}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::z_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3705,7 +3702,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3727,7 +3724,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.16e::S",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3744,7 +3741,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3783,7 +3780,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.16e::S",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3800,7 +3797,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3873,7 +3870,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3899,7 +3896,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3916,7 +3913,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3938,7 +3935,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3955,7 +3952,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.16e::S",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3972,7 +3969,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3994,7 +3991,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.30b::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::partial-covariance-and-the-spurious-response-to-selection::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4011,7 +4008,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.14::z_{i}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::z_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4033,7 +4030,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4055,7 +4052,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -4077,7 +4074,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.15a::\\overline{z}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::\\overline{z}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4099,7 +4096,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_6.30b::\\overline{z}_{i}",
           "canonical_sense_id": "chapter6::partial-covariance-and-the-spurious-response-to-selection::\\overline{z}_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4116,7 +4113,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.14::z_{i}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::z_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4138,7 +4135,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_6.14::z_{i}",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::z_i",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4160,7 +4157,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4177,7 +4174,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4194,7 +4191,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4211,7 +4208,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.16e::S",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4233,7 +4230,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_6.16e::S",
           "canonical_sense_id": "chapter6::the-breeder-s-equation-r-h-2-s::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4255,7 +4252,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4272,7 +4269,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -5153,42 +5150,5 @@
       "confidence": 0.9
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_6.36a",
-      "symbol": "\\beta_{\\overline{z}^{\\circ}|z}",
-      "family_key": "\\beta_z|z",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_6.35",
-          "chapter_id": "chapter6",
-          "via_symbol": "\\beta_{\\overline{z}|z}",
-          "family_key": "\\beta_z|z",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_6.39",
-      "symbol": "\\beta_{\\overline{z}^{\\circ}|z}",
-      "family_key": "\\beta_z|z",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_6.35",
-          "chapter_id": "chapter6",
-          "via_symbol": "\\beta_{\\overline{z}|z}",
-          "family_key": "\\beta_z|z",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

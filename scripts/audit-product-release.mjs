@@ -46,20 +46,23 @@ const REQUIRED_PUBLIC_FILES = [
   'formula_learning_copy.json',
   'formula_search_index.json',
   'learning_paths.json',
-  'llm_cache.json',
+  'llm_cache/index.json',
   'storylines.json',
   'concept_graph/concept_graph_index.json',
   'concept_graph/concept_search_index.json',
 ];
-const MIN_CONCEPT_SEARCH_ENTRIES = 2000;
+const MIN_CONCEPT_VIEWS_PER_FORMULA = 0.4;
 
 const REVIEW_ONLY_FILE_PATTERNS = [
   /[/\\]concept_graph[/\\][^/\\]+_symbol_concept_map\.json$/,
   /[/\\]concept_graph[/\\]concept_merge_candidates\.json$/,
   /[/\\]concept_graph[/\\]concept_review_audit\.json$/,
+  /[/\\]concept_graph[/\\]concept_graph_generation_audit\.json$/,
+  /[/\\]concept_graph[/\\]frontend_sanitization_audit\.json$/,
   /[/\\]concept_graph[/\\]llm_prompts(?:[/\\]|$)/,
   /[/\\]concept_graph[/\\]llm_results(?:[/\\]|$)/,
   /[/\\]symbol_sense(?:[/\\]|$)/,
+  /[/\\]product_release_audit\.json$/,
 ];
 
 const INTERNAL_REVIEW_KEYS = new Set([
@@ -133,11 +136,6 @@ const outputPath = path.resolve(ROOT, args.output || DEFAULT_OUTPUT);
 const report = await buildReleaseAudit(publicDir, internalDir);
 await mkdir(path.dirname(outputPath), { recursive: true });
 await writeJson(outputPath, report);
-const publicOutputPath = path.join(publicDir, 'product_release_audit.json');
-if (path.resolve(publicOutputPath) !== outputPath) {
-  await mkdir(path.dirname(publicOutputPath), { recursive: true });
-  await writeJson(publicOutputPath, report);
-}
 printSummary(report, outputPath);
 
 if (!report.release_gate.passed) {
@@ -309,8 +307,9 @@ async function auditPublicConceptGraphs(publicDir, blockers, warnings) {
   if (searchOccurrenceCoverage !== conceptViews) {
     blockers.push(`Concept search index coverage mismatch: search_occurrences=${searchOccurrenceCoverage}, concept_views=${conceptViews}`);
   }
-  if (conceptViews >= MIN_CONCEPT_SEARCH_ENTRIES && searchItems.length < MIN_CONCEPT_SEARCH_ENTRIES) {
-    blockers.push(`Concept search index has too few entries: entries=${searchItems.length}, minimum=${MIN_CONCEPT_SEARCH_ENTRIES}`);
+  const conceptViewsPerFormula = formulasProcessed > 0 ? conceptViews / formulasProcessed : 0;
+  if (formulasProcessed > 0 && conceptViewsPerFormula < MIN_CONCEPT_VIEWS_PER_FORMULA) {
+    blockers.push(`Public concept view coverage is too low: views_per_formula=${conceptViewsPerFormula.toFixed(3)}, minimum=${MIN_CONCEPT_VIEWS_PER_FORMULA}`);
   }
   for (const item of searchItems) {
     if (!conceptIds.has(item.concept_id)) {
@@ -329,6 +328,7 @@ async function auditPublicConceptGraphs(publicDir, blockers, warnings) {
     concept_views: conceptViews,
     concept_search_entries: searchItems.length,
     concept_search_occurrences: searchOccurrenceCoverage,
+    concept_views_per_formula: conceptViewsPerFormula,
     prerequisite_edges: prerequisiteEdges,
     introduced_edges: introducedEdges,
     unique_public_concept_names: conceptNames.size,

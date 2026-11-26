@@ -27,4 +27,7 @@ tmp-serve-dist.mjs
 data/book/
 data/book_ocr/
 data/storyline-image-sources/
+data/故事线背景资料/
 docs/
+exp/
+logs/

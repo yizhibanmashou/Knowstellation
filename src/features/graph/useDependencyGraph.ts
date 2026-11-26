@@ -1,14 +1,15 @@
 import { useCallback, useState } from 'react';
 import type { ChapterDependencies, ChapterFormula, FormulaDependency } from '../../shared/types/formula';
 import { formulaChapter } from '../../shared/utils/constants';
+import { LruCache } from '../../shared/utils/lruCache';
 import { loadJSON } from '../../shared/utils/loadJSON';
 
 interface ChapterCache {
-  chapters: Map<string, ChapterDependencies>;
+  chapters: LruCache<string, ChapterDependencies>;
   pending: Map<string, Promise<ChapterDependencies>>;
 }
 
-const chapterCache: ChapterCache = { chapters: new Map(), pending: new Map() };
+const chapterCache: ChapterCache = { chapters: new LruCache(8), pending: new Map() };
 
 export interface DependencyGraphApi {
   getFormula: (formulaId: string) => Promise<ChapterFormula | null>;
@@ -25,9 +26,10 @@ export function useDependencyGraph(): DependencyGraphApi {
   const resolveFormulaChapter = useCallback((formulaId: string) => formulaChapter(formulaId), []);
 
   const loadChapter = useCallback(async (chapterId: string) => {
-    if (chapterCache.chapters.has(chapterId)) {
+    const cachedChapter = chapterCache.chapters.get(chapterId);
+    if (cachedChapter) {
       setError(null);
-      return chapterCache.chapters.get(chapterId)!;
+      return cachedChapter;
     }
 
     let promise = chapterCache.pending.get(chapterId);

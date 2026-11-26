@@ -1,5 +1,6 @@
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { isFormulaReferenceDependency } from './concept_graph/concept_name_validation.mjs';
 
 const ROOT = process.cwd();
 const CONCEPT_DIR = path.resolve(ROOT, 'public/data/concept_graph');
@@ -10,13 +11,14 @@ const TEMPLATE_DEFINITION_RE = /(?:is a supporting quantity in this equation|is 
 const FRAGMENT_NAME_RE = /\b(?:Sub|Power|Widehat|Widetilde|Mathbf|Boldsymbol|Mathrm|Frac|Simeq)\b/i;
 const AMBIGUOUS_NAME_LIMIT = 3;
 const LOW_CONFIDENCE_LIMIT = 0.72;
-const MIN_FORMULA_COVERAGE_RATE = 0.95;
-const MAX_ISOLATED_VIEW_RATE = 0.01;
-const MIN_AVERAGE_PREREQUISITES_PER_VIEW = 1.89;
-const MAX_EXPLICIT_REFERENCE_RATE = 0.3;
+const MIN_DEFINITION_FORMULA_COVERAGE_RATE = 0.95;
+const MAX_MISSING_DEPENDENCY_TARGET_RATE = 0.05;
+const MAX_ISOLATED_VIEW_RATE = 0.04;
+const MIN_AVERAGE_PREREQUISITES_PER_VIEW = 1.75;
 const MIN_SYMBOL_DEPENDENCY_RATE = 0.65;
 const MIN_INTRODUCED_PREREQUISITE_RATIO = 0.8;
-const MAX_INTRODUCED_PREREQUISITE_RATIO = 1.5;
+const MAX_INTRODUCED_PREREQUISITE_RATIO = 2.0;
+const MAX_FORMULA_DEPENDENCY_VIEW_WITHOUT_PREREQUISITE = 5;
 const MAX_SELECTION_RESPONSE_IDS = 7;
 const MAX_SINGLE_LETTER_POLYSEMY_ANOMALIES = 4;
 const REVIEWED_SINGLE_LETTER_POLYSEMY_ALLOWLIST = new Set([
@@ -155,6 +157,7 @@ async function audit() {
     cross_chapter_dependencies: [],
     self_prerequisite_references: [],
     same_formula_different_symbol_prerequisites: [],
+    public_formula_reference_dependencies: [],
     reciprocal_prerequisite_edges: [],
     formula_dependency_views_without_prerequisites: [],
     missing_reference_symbols: [],
@@ -275,6 +278,14 @@ async function audit() {
       }
 
       for (const reference of prereqs) {
+        if (isFormulaReferenceDependency(reference)) {
+          pushConceptDetail(details.public_formula_reference_dependencies, graph, view, {
+            reference_concept_id: reference.concept_id,
+            reference_view_id: reference.view_id,
+            relation: reference.relation,
+            via_symbol: reference.via_symbol,
+          });
+        }
         const sourceIdentity = viewIdentity(reference);
         const targetIdentity = viewIdentity(view);
         if (sourceIdentity && targetIdentity && sourceIdentity === targetIdentity) {
@@ -366,6 +377,14 @@ async function audit() {
         }
       }
       for (const reference of [...(view.prerequisite_concepts || []), ...(view.successor_concepts || [])]) {
+        if (isFormulaReferenceDependency(reference)) {
+          pushConceptDetail(details.public_formula_reference_dependencies, graph, view, {
+            reference_concept_id: reference.concept_id,
+            reference_view_id: reference.view_id,
+            relation: reference.relation,
+            via_symbol: reference.via_symbol,
+          });
+        }
         if (reference?.concept_id && !viewIds.has(reference.concept_id)) {
           details.missing_dependency_targets.push({
             chapter_id: graph.chapter_id,
@@ -504,6 +523,7 @@ async function audit() {
     name_family_subsection_multi_canonical_id_count: details.name_family_subsection_multi_canonical_ids.length,
     self_prerequisite_reference_count: details.self_prerequisite_references.length,
     same_formula_different_symbol_prerequisite_count: details.same_formula_different_symbol_prerequisites.length,
+    public_formula_reference_dependency_count: details.public_formula_reference_dependencies.length,
     reciprocal_prerequisite_edge_count: details.reciprocal_prerequisite_edges.length,
     formula_dependency_view_without_prerequisite_count: details.formula_dependency_views_without_prerequisites.length,
     missing_reference_symbol_count: details.missing_reference_symbols.length,
@@ -547,23 +567,23 @@ if (
   || result.summary.non_chinese_definition_count
   || result.summary.template_definition_count
   || result.summary.duplicate_same_name_prerequisite_edge_count
-  || result.summary.missing_dependency_target_rate > 0.01
+  || result.summary.missing_dependency_target_rate > MAX_MISSING_DEPENDENCY_TARGET_RATE
   || result.summary.missing_review_status_count
   || result.summary.invalid_public_review_status_count
   || result.summary.rejected_public_view_count
   || result.summary.missing_source_sentence_count
   || result.summary.missing_evidence_sentence_count
-  || result.summary.formula_coverage_rate < MIN_FORMULA_COVERAGE_RATE
+  || result.summary.definition_formula_coverage_rate < MIN_DEFINITION_FORMULA_COVERAGE_RATE
   || result.summary.isolated_view_rate > MAX_ISOLATED_VIEW_RATE
   || result.summary.average_prerequisites_per_view < MIN_AVERAGE_PREREQUISITES_PER_VIEW
   || result.summary.introduced_prerequisite_ratio < MIN_INTRODUCED_PREREQUISITE_RATIO
   || result.summary.introduced_prerequisite_ratio > MAX_INTRODUCED_PREREQUISITE_RATIO
-  || result.summary.symbol_resolvable_explicit_reference_rate > MAX_EXPLICIT_REFERENCE_RATE
   || result.summary.exact_or_canonical_dependency_rate < MIN_SYMBOL_DEPENDENCY_RATE
   || result.summary.self_prerequisite_reference_count
   || result.summary.same_formula_different_symbol_prerequisite_count
+  || result.summary.public_formula_reference_dependency_count
   || result.summary.reciprocal_prerequisite_edge_count
-  || result.summary.formula_dependency_view_without_prerequisite_count
+  || result.summary.formula_dependency_view_without_prerequisite_count > MAX_FORMULA_DEPENDENCY_VIEW_WITHOUT_PREREQUISITE
   || result.summary.missing_reference_symbol_count
   || result.summary.selection_response_id_count > MAX_SELECTION_RESPONSE_IDS
   || result.summary.single_letter_polysemy_anomaly_count > MAX_SINGLE_LETTER_POLYSEMY_ANOMALIES

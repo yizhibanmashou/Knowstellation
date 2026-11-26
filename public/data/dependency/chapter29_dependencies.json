@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter29",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_29.1a",
@@ -129,20 +129,13 @@
       "depth": 2,
       "context_text": "is given by $$ \\begin{align*}\\overline{z}_j=\\sum\\limits_{r=1}^n z(r)\\cdot p_j(r)\\end{align*} $$ (29.2b) where $ z(r) $ is the value of the character in individual r. Likewise, the sample variance is $$ \\begin{align*}\\mathrm{Var}(z_j)=\\frac{n}{n-1}\\left[\\sum\\limits_{r=1}^n z^2(r)\\cdot p_j(r)-(\\overline{z}_j)^2\\right]\\end{align*} $$ (29.2c) As discussed later in the chapter, the fitness distribution over a particular episode (or component) may closely correspond to a standard distribution, such as a Bernoulli random variable (with a val",
       "symbols_used": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\overline{z}_j",
         "n",
         "p_j",
         "z^2",
         "z_j"
       ],
-      "symbols_defined": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_29.3a",
@@ -204,8 +197,7 @@
       "context_text": "f the focal individual. The “growth” rate, $ \\lambda_{ind} $, for this individual is given by the largest eigenvalue of $ L_{ind} $, which can be obtained by solving the modified Euler-Lokta equation $$ \\sum_{i=1}^{m}f_{i}\\lambda_{ind}^{-i}=1 $$ (29.3c)",
       "symbols_used": [
         "\\lambda_{ind}^{-i}",
-        "f_{i}",
-        "m"
+        "f_{i}"
       ],
       "symbols_defined": []
     },
@@ -225,7 +217,6 @@
         "\\lambda^{-i}",
         "f_{i}",
         "j",
-        "k",
         "w"
       ],
       "symbols_defined": [
@@ -386,7 +377,9 @@
         "w",
         "z"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\rho_{z,w}"
+      ]
     },
     {
       "id": "formula_29.6b",
@@ -487,8 +480,7 @@
       "context_text": "$ p_{j}(r) $ is the fitness-weighted frequency of individual r after j episodes of selection (Equation 29.2a). Arnold and Wade showed that the partition for I over k episodes of selection is given by $$ I=\\sum_{j=1}^{k}I_{j}+R $$ (29.8) where the remainder term, R, represents a complex sum of covariances between fitness components (see Arnold and Wade 1984a for details). Webster et al. (1995) examined partitions of I involving both",
       "symbols_used": [
         "I_{j}",
-        "R",
-        "k"
+        "R"
       ],
       "symbols_defined": [
         "I"
@@ -656,7 +648,7 @@
       "subsection": "The Sexual Selection, or Bateman, Gradient",
       "position": 29,
       "source_position": 35,
-      "depth": 1,
+      "depth": 0,
       "context_text": "offered by Anthes et al. (2010), whose approach we follow. Provided one can track the offspring produced via male and female gametes from the same individual, the generalized Bateman gradients become $$ RS_{m}=\\mathbf{const}+\\beta_{mm}MS_{m}+\\beta_{mf}MS_{f}+e_{m} $$ (29.13a) $$ RS_{f}=const+\\beta_{ff}MS_{f}+\\beta_{fm}MS_{m}+e_{f} $$ (29.13b)",
       "symbols_used": [
         "M",
@@ -666,11 +658,6 @@
         "\\beta_{mf}",
         "\\beta_{mm}",
         "\\mathbf{const}",
-        "\\mathbf{c}",
-        "\\mathbf{n}",
-        "\\mathbf{o}",
-        "\\mathbf{s}",
-        "\\mathbf{t}",
         "e_{m}"
       ],
       "symbols_defined": []
@@ -1295,8 +1282,7 @@
         "\\beta_{j}",
         "\\sigma_{0}^{2}",
         "\\sigma_{j-1}^{2}",
-        "a_{j}",
-        "k"
+        "a_{j}"
       ],
       "symbols_defined": [
         "\\beta_{T}"
@@ -1318,8 +1304,7 @@
         "S_{j}^{2}",
         "\\gamma_{j}",
         "\\sigma_{0}^{4}",
-        "a_{j}^{2}",
-        "k"
+        "a_{j}^{2}"
       ],
       "symbols_defined": [
         "\\gamma"
@@ -1526,7 +1511,9 @@
         "w",
         "z"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "r_{z,w}^{2}"
+      ]
     },
     {
       "id": "formula_29.26b",
@@ -2012,12 +1999,9 @@
       "subsection": "Hypothesis Testing, Approximate Confidence Intervals, and Model Validation",
       "position": 89,
       "source_position": 119,
-      "depth": 3,
+      "depth": 1,
       "context_text": "{j a c k}=\\frac{1}{n}\\sum_{i=1}^{n}\\phi_{i}=\\overline{\\phi}\\quad\\mathrm{w h e r e}\\quad\\phi_{i}=n\\widehat{\\beta}-(n-1)\\widehat{\\beta}_{i} $$ (29.31a) which has an approximate large-sample variance of $$ \\mathrm{Var}\\left(\\widehat{\\beta}_{jack}\\right)\\simeq\\frac{1}{n(n-1)}\\sum_{i=1}^{n}(\\phi_{i}-\\overline{\\phi})^{2} $$ (29.31b)",
       "symbols_used": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\overline{\\phi}",
         "\\phi_{i}",
         "\\widehat{\\beta}_{jack}",
@@ -2085,9 +2069,6 @@
       "depth": 5,
       "context_text": "ength of selection relative to the total variance in fitness ( $ \\bar{\\imath}/\\sqrt{I} $) that is critical. Hersch and Phillips (2004) worked with the adjusted sample correlation, which is defined as $$ r^{\\prime}=\\sqrt{\\frac{\\mathrm{Var}(w)}{\\sigma_{w}^{2}}}\\cdot\\sqrt{\\frac{\\sigma_{z}^{2}}{\\mathrm{Var}(z)}}\\cdot r $$ (29.32c) where Var denotes a sample variance (for either z or w) and r denotes the sample correlation between z and w. Assuming fitness residuals are normal, $ r' $ can be scaled to follow a student-t distrib",
       "symbols_used": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\sigma_{w}^{2}",
         "\\sigma_{z}^{2}",
         "r^{\\prime}",
@@ -2146,15 +2127,12 @@
       "subsection": "Mean-standardized Gradients and Fitness Elasticities",
       "position": 95,
       "source_position": 125,
-      "depth": 3,
+      "depth": 1,
       "context_text": "The relationship between the mean- and variance-standardizations is simply $$ \\frac{\\beta_{\\mu}}{\\mu}=\\beta=\\frac{\\beta_{sd}}{\\sigma},\\quad\\mathrm{hence}\\quad\\beta_{\\mu}=\\frac{\\mu}{\\sigma}\\beta_{sd}\\quad\\mathrm{and}\\quad\\beta_{sd}=\\frac{\\sigma}{\\mu}\\beta_{\\mu} $$ (29.33b)",
       "symbols_used": [
         "\\beta_{\\mu}",
         "\\beta_{sd}",
-        "\\mathrm{c}",
-        "\\mathrm{e}",
-        "\\mathrm{h}",
-        "\\mathrm{n}",
+        "\\mathrm{hence}",
         "\\mu"
       ],
       "symbols_defined": []
@@ -2242,8 +2220,7 @@
         "\\beta_{\\mu,i}",
         "\\lambda",
         "\\mu",
-        "e_{i}",
-        "k"
+        "e_{i}"
       ],
       "symbols_defined": []
     },
@@ -2447,12 +2424,12 @@
         "\\mathbf{b}",
         "\\mathbf{b}^{T}",
         "\\mathbf{z}",
+        "\\operatorname{logit}",
         "a",
         "b_{i}",
         "c",
         "e",
         "g",
-        "i",
         "l",
         "m",
         "n",
@@ -2466,6 +2443,7 @@
         "z_{i}"
       ],
       "symbols_defined": [
+        "\\operatorname{logit}",
         "g",
         "i",
         "l",
@@ -2637,7 +2615,6 @@
         "\\theta",
         "a",
         "b_{i}",
-        "n",
         "z_{i}"
       ],
       "symbols_defined": []
@@ -2866,7 +2843,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.2a::p_j",
           "canonical_sense_id": "chapter29::assigning-fitness-components::p_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2888,7 +2865,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.2a::p_j",
           "canonical_sense_id": "chapter29::assigning-fitness-components::p_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2905,7 +2882,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.2b::\\overline{z}_j",
           "canonical_sense_id": "chapter29::assigning-fitness-components::\\overline{z}_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -2990,7 +2967,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.4a::s_{ij}",
           "canonical_sense_id": "chapter29::sensitivities-and-elasticities-of-the-elements-of-l::s_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3033,7 +3010,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.4b::e_{ij}",
           "canonical_sense_id": "chapter29::sensitivities-and-elasticities-of-the-elements-of-l::e_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3055,7 +3032,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.4a::s_{ij}",
           "canonical_sense_id": "chapter29::sensitivities-and-elasticities-of-the-elements-of-l::s_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3072,7 +3049,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.4c::e_{ij}",
           "canonical_sense_id": "chapter29::sensitivities-and-elasticities-of-the-elements-of-l::e_ij",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3098,7 +3075,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.3d::w",
           "canonical_sense_id": "chapter29::concurrent-selective-episodes-reproductive-timing-and-individual-fitness-lambda-::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3120,7 +3097,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.5a::I",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3137,7 +3114,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.3d::w",
           "canonical_sense_id": "chapter29::concurrent-selective-episodes-reproductive-timing-and-individual-fitness-lambda-::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3159,7 +3136,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.5a::I",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3181,7 +3158,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3198,7 +3175,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.5a::I",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3215,7 +3192,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.3d::w",
           "canonical_sense_id": "chapter29::concurrent-selective-episodes-reproductive-timing-and-individual-fitness-lambda-::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3241,7 +3218,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3263,7 +3240,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3280,7 +3257,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.7a::I_{j}",
           "canonical_sense_id": "chapter29::partitioning-i-across-episodes-of-selection::I_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3358,25 +3335,7 @@
     },
     {
       "dependent_id": "formula_29.13a",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_29.4a",
-          "via_symbol": "\\mathbf{s}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{s} defined by nearest upstream formula in chapter29",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "s",
-          "symbol_role": "symbol",
-          "sense_id": "formula_29.4a::s_{ij}",
-          "canonical_sense_id": "chapter29::sensitivities-and-elasticities-of-the-elements-of-l::s_ij",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_29.13b",
@@ -3403,7 +3362,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.11a::I_{s}",
           "canonical_sense_id": "chapter29::variance-in-mating-success::I_s",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3425,7 +3384,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3442,7 +3401,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.14a::I_{J}",
           "canonical_sense_id": "chapter29::variance-in-mating-success::I_J",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3459,7 +3418,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.6c::\\bar{\\imath}",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3485,7 +3444,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.14c::m^{\\prime}",
           "canonical_sense_id": "chapter29::the-sexual-selection-or-bateman-gradient::m^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3515,7 +3474,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15a::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3532,7 +3491,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.6c::\\bar{\\imath}",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3554,7 +3513,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.6c::\\bar{\\imath}",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3576,7 +3535,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3593,7 +3552,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3610,7 +3569,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.10::I",
           "canonical_sense_id": "chapter29::caveats-in-using-the-opportunity-for-selection::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3632,7 +3591,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.3d::w",
           "canonical_sense_id": "chapter29::concurrent-selective-episodes-reproductive-timing-and-individual-fitness-lambda-::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3658,7 +3617,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3675,7 +3634,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.3d::w",
           "canonical_sense_id": "chapter29::concurrent-selective-episodes-reproductive-timing-and-individual-fitness-lambda-::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3697,7 +3656,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3714,7 +3673,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.10::I",
           "canonical_sense_id": "chapter29::caveats-in-using-the-opportunity-for-selection::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3736,7 +3695,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.10::I",
           "canonical_sense_id": "chapter29::caveats-in-using-the-opportunity-for-selection::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3758,7 +3717,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.10::I",
           "canonical_sense_id": "chapter29::caveats-in-using-the-opportunity-for-selection::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3780,7 +3739,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.3d::w",
           "canonical_sense_id": "chapter29::concurrent-selective-episodes-reproductive-timing-and-individual-fitness-lambda-::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3806,7 +3765,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3823,7 +3782,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.3d::w",
           "canonical_sense_id": "chapter29::concurrent-selective-episodes-reproductive-timing-and-individual-fitness-lambda-::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3845,7 +3804,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3862,7 +3821,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3879,7 +3838,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.3d::w",
           "canonical_sense_id": "chapter29::concurrent-selective-episodes-reproductive-timing-and-individual-fitness-lambda-::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3913,7 +3872,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3930,7 +3889,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.22a::S_{j}",
           "canonical_sense_id": "chapter29::partitioning-changes-in-means-and-variances-into-episodes-of-selection::S_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3973,7 +3932,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.22c::S_{j}",
           "canonical_sense_id": "chapter29::partitioning-changes-in-means-and-variances-into-episodes-of-selection::S_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3999,7 +3958,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.22c::S_{j}",
           "canonical_sense_id": "chapter29::partitioning-changes-in-means-and-variances-into-episodes-of-selection::S_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4016,7 +3975,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4038,7 +3997,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.23a::\\beta_{j}",
           "canonical_sense_id": "chapter29::partitioning-changes-in-means-and-variances-into-episodes-of-selection::\\beta_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -4055,7 +4014,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.22d::S_{T}",
           "canonical_sense_id": "chapter29::partitioning-changes-in-means-and-variances-into-episodes-of-selection::S_T",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4072,7 +4031,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.22c::S_{j}",
           "canonical_sense_id": "chapter29::partitioning-changes-in-means-and-variances-into-episodes-of-selection::S_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4094,7 +4053,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4163,7 +4122,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.22c::S_{j}",
           "canonical_sense_id": "chapter29::partitioning-changes-in-means-and-variances-into-episodes-of-selection::S_j",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4193,7 +4152,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.25a::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4215,7 +4174,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.25b::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4241,7 +4200,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.25c::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4263,7 +4222,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.5b::\\widehat{I}",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::\\hat{I}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4280,7 +4239,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.25c::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4302,7 +4261,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.5b::\\widehat{I}",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::\\hat{I}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4324,7 +4283,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4341,7 +4300,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.5b::\\widehat{I}",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::\\hat{I}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4358,7 +4317,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.25c::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4384,7 +4343,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4401,7 +4360,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.27a::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4423,7 +4382,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.27b::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4445,7 +4404,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.27c::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4467,7 +4426,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.27d::w",
           "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4489,7 +4448,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -4511,7 +4470,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29a::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4533,7 +4492,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29b::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4555,7 +4514,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -4585,7 +4544,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4602,7 +4561,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.28a::b_{1}",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::b_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4619,7 +4578,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4636,7 +4595,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4658,7 +4617,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.28a::b_{1}",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::b_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4675,7 +4634,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4692,7 +4651,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4714,7 +4673,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4731,7 +4690,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.28a::b_{1}",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::b_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4748,7 +4707,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4770,7 +4729,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4787,7 +4746,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -4804,7 +4763,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4821,7 +4780,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4843,7 +4802,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.28a::b_{1}",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::b_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4865,7 +4824,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.30f::\\overline{W}",
           "canonical_sense_id": "chapter29::the-geometry-of-quadratic-fitness-functions::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -4882,7 +4841,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.28a::b_{1}",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::b_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4908,25 +4867,8 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.31a::\\widehat{\\beta}_{jack}",
           "canonical_sense_id": "chapter29::hypothesis-testing-approximate-confidence-intervals-and-model-validation::\\hat{\\beta}_jack",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_29.2c",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter29",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_29.2c::\\mathrm{V}",
-          "canonical_sense_id": "chapter29::assigning-fitness-components::V",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -4947,7 +4889,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.10::I",
           "canonical_sense_id": "chapter29::caveats-in-using-the-opportunity-for-selection::I",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4964,7 +4906,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.6c::\\bar{\\imath}",
           "canonical_sense_id": "chapter29::variance-in-individual-fitness::\\overline{\\imath}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -4981,7 +4923,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5003,7 +4945,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5020,7 +4962,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.32a::\\rho",
           "canonical_sense_id": "chapter29::power::\\rho",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -5028,23 +4970,6 @@
     {
       "dependent_id": "formula_29.32c",
       "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_29.2c",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter29",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_29.2c::\\mathrm{V}",
-          "canonical_sense_id": "chapter29::assigning-fitness-components::V",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
         {
           "type": "formula",
           "target_id": "formula_29.18a",
@@ -5059,7 +4984,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_29.18a::\\sigma_{w}^{2}",
           "canonical_sense_id": "chapter29::quadratic-selection::\\sigma_w^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -5076,7 +5001,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5098,7 +5023,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.32b::\\rho",
           "canonical_sense_id": "chapter29::power::\\rho",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -5115,7 +5040,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.32c::r^{\\prime}",
           "canonical_sense_id": "chapter29::power::r^\\prime",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -5141,25 +5066,8 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.33a::\\beta_{\\mu}",
           "canonical_sense_id": "chapter29::mean-standardized-gradients-and-fitness-elasticities::\\beta_\\mu",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_29.4c",
-          "via_symbol": "\\mathrm{e}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{e} defined by nearest upstream formula in chapter29",
-          "confidence": 0.78,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "e",
-          "symbol_role": "symbol",
-          "sense_id": "formula_29.4c::e_{ij}",
-          "canonical_sense_id": "chapter29::sensitivities-and-elasticities-of-the-elements-of-l::e_ij",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream family match."
         }
       ]
     },
@@ -5180,7 +5088,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.30f::\\overline{W}",
           "canonical_sense_id": "chapter29::the-geometry-of-quadratic-fitness-functions::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -5197,7 +5105,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5223,7 +5131,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5240,7 +5148,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.30f::\\overline{W}",
           "canonical_sense_id": "chapter29::the-geometry-of-quadratic-fitness-functions::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5278,7 +5186,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5295,7 +5203,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -5312,7 +5220,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5334,7 +5242,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5351,7 +5259,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -5368,7 +5276,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5390,7 +5298,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5407,7 +5315,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5424,7 +5332,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.29c::w",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::w",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5446,7 +5354,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_29.30f::\\overline{W}",
           "canonical_sense_id": "chapter29::the-geometry-of-quadratic-fitness-functions::\\overline{W}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5540,7 +5448,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.36b::o",
           "canonical_sense_id": "chapter29::generalized-linear-models-for-fitness-components::o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5562,7 +5470,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.15c::d",
           "canonical_sense_id": "chapter29::henshaw-s-distributional-selection-differential-dsd::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5584,7 +5492,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.36b::o",
           "canonical_sense_id": "chapter29::generalized-linear-models-for-fitness-components::o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5606,7 +5514,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5623,7 +5531,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5640,7 +5548,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.36b::o",
           "canonical_sense_id": "chapter29::generalized-linear-models-for-fitness-components::o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5662,7 +5570,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5679,7 +5587,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -5696,7 +5604,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_29.36b::o",
           "canonical_sense_id": "chapter29::generalized-linear-models-for-fitness-components::o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -5726,7 +5634,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_29.28a::b_{1}",
           "canonical_sense_id": "chapter29::lande-arnold-fitness-regressions::b_1",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -5826,24 +5734,6 @@
     "canonical:\\overline{z}_j": [
       "formula_29.2b::\\overline{z}_j"
     ],
-    "\\mathrm{V}": [
-      "formula_29.2c::\\mathrm{V}"
-    ],
-    "canonical:V": [
-      "formula_29.2c::\\mathrm{V}"
-    ],
-    "\\mathrm{a}": [
-      "formula_29.2c::\\mathrm{a}"
-    ],
-    "canonical:a": [
-      "formula_29.2c::\\mathrm{a}"
-    ],
-    "\\mathrm{r}": [
-      "formula_29.2c::\\mathrm{r}"
-    ],
-    "canonical:r": [
-      "formula_29.2c::\\mathrm{r}"
-    ],
     "\\mathbf{L}": [
       "formula_29.3a::\\mathbf{L}"
     ],
@@ -5917,6 +5807,12 @@
     ],
     "canonical:\\hat{I}": [
       "formula_29.5b::\\widehat{I}"
+    ],
+    "\\rho_{z,w}": [
+      "formula_29.6a::\\rho_{z,w}"
+    ],
+    "canonical:\\rho_z,w": [
+      "formula_29.6a::\\rho_{z,w}"
     ],
     "\\bar{\\imath}": [
       "formula_29.6c::\\bar{\\imath}"
@@ -6086,6 +5982,12 @@
       "formula_29.33c::\\beta",
       "formula_29.44::\\beta"
     ],
+    "r_{z,w}^{2}": [
+      "formula_29.26a::r_{z,w}^{2}"
+    ],
+    "canonical:r_z,w^2": [
+      "formula_29.26a::r_{z,w}^{2}"
+    ],
     "r_{z_{sd},w}^{2}": [
       "formula_29.26b::r_{z_{sd},w}^{2}"
     ],
@@ -6188,6 +6090,12 @@
     "canonical:\\beta_MS": [
       "formula_29.35d::\\beta_{MS}"
     ],
+    "\\operatorname{logit}": [
+      "formula_29.36b::\\operatorname{logit}"
+    ],
+    "canonical:\\operatorname{logit}": [
+      "formula_29.36b::\\operatorname{logit}"
+    ],
     "g": [
       "formula_29.36b::g"
     ],
@@ -6232,23 +6140,6 @@
     ]
   },
   "symbol_sense_clusters": [
-    {
-      "canonical_sense_id": "chapter29::assigning-fitness-components::V",
-      "canonical_symbol": "V",
-      "symbol": "\\mathrm{V}",
-      "chapter_id": "chapter29",
-      "subsection": "Assigning Fitness Components",
-      "representative_sense_id": "formula_29.2c::\\mathrm{V}",
-      "representative_formula_id": "formula_29.2c",
-      "member_sense_ids": [
-        "formula_29.2c::\\mathrm{V}"
-      ],
-      "member_formula_ids": [
-        "formula_29.2c"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
     {
       "canonical_sense_id": "chapter29::assigning-fitness-components::\\overline{W}_1",
       "canonical_symbol": "\\overline{W}_1",
@@ -6318,23 +6209,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter29::assigning-fitness-components::a",
-      "canonical_symbol": "a",
-      "symbol": "\\mathrm{a}",
-      "chapter_id": "chapter29",
-      "subsection": "Assigning Fitness Components",
-      "representative_sense_id": "formula_29.2c::\\mathrm{a}",
-      "representative_formula_id": "formula_29.2c",
-      "member_sense_ids": [
-        "formula_29.2c::\\mathrm{a}"
-      ],
-      "member_formula_ids": [
-        "formula_29.2c"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "chapter29::assigning-fitness-components::p_j",
       "canonical_symbol": "p_j",
       "symbol": "p_j",
@@ -6347,23 +6221,6 @@
       ],
       "member_formula_ids": [
         "formula_29.2a"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter29::assigning-fitness-components::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "chapter29",
-      "subsection": "Assigning Fitness Components",
-      "representative_sense_id": "formula_29.2c::\\mathrm{r}",
-      "representative_formula_id": "formula_29.2c",
-      "member_sense_ids": [
-        "formula_29.2c::\\mathrm{r}"
-      ],
-      "member_formula_ids": [
-        "formula_29.2c"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -6510,6 +6367,23 @@
       ],
       "member_formula_ids": [
         "formula_29.40b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter29::generalized-linear-models-for-fitness-components::\\operatorname{logit}",
+      "canonical_symbol": "\\operatorname{logit}",
+      "symbol": "\\operatorname{logit}",
+      "chapter_id": "chapter29",
+      "subsection": "Generalized Linear Models for Fitness Components",
+      "representative_sense_id": "formula_29.36b::\\operatorname{logit}",
+      "representative_formula_id": "formula_29.36b",
+      "member_sense_ids": [
+        "formula_29.36b::\\operatorname{logit}"
+      ],
+      "member_formula_ids": [
+        "formula_29.36b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -6824,6 +6698,23 @@
       ],
       "member_formula_ids": [
         "formula_29.25e"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter29::linear-and-quadratic-approximations-of-w-z::r_z,w^2",
+      "canonical_symbol": "r_z,w^2",
+      "symbol": "r_{z,w}^{2}",
+      "chapter_id": "chapter29",
+      "subsection": "Linear and Quadratic Approximations of $ W(z) $",
+      "representative_sense_id": "formula_29.26a::r_{z,w}^{2}",
+      "representative_formula_id": "formula_29.26a",
+      "member_sense_ids": [
+        "formula_29.26a::r_{z,w}^{2}"
+      ],
+      "member_formula_ids": [
+        "formula_29.26a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -7427,6 +7318,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter29::variance-in-individual-fitness::\\rho_z,w",
+      "canonical_symbol": "\\rho_z,w",
+      "symbol": "\\rho_{z,w}",
+      "chapter_id": "chapter29",
+      "subsection": "VARIANCE IN INDIVIDUAL FITNESS",
+      "representative_sense_id": "formula_29.6a::\\rho_{z,w}",
+      "representative_formula_id": "formula_29.6a",
+      "member_sense_ids": [
+        "formula_29.6a::\\rho_{z,w}"
+      ],
+      "member_formula_ids": [
+        "formula_29.6a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter29::variance-in-mating-success::I_J",
       "canonical_symbol": "I_J",
       "symbol": "I_{J}",
@@ -7495,400 +7403,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_29.4a",
-      "symbol": "L_{ij}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.3a",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\mathbf{L}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.3b",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\mathbf{L}_{ind}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.4b",
-      "symbol": "L_{ij}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.3a",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\mathbf{L}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.3b",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\mathbf{L}_{ind}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.4c",
-      "symbol": "L_{ij}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.3a",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\mathbf{L}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.3b",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\mathbf{L}_{ind}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.4d",
-      "symbol": "L_{ij}",
-      "family_key": "L",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.3a",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\mathbf{L}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.3b",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\mathbf{L}_{ind}",
-          "family_key": "L",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.22c",
-      "symbol": "C_{j}",
-      "family_key": "C",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.16b",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.17",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.18a",
-          "chapter_id": "chapter29",
-          "via_symbol": "C^{2}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.22e",
-      "symbol": "C_{j}",
-      "family_key": "C",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.16b",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.17",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.18a",
-          "chapter_id": "chapter29",
-          "via_symbol": "C^{2}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.23a",
-      "symbol": "C_{j}",
-      "family_key": "C",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.16b",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.17",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.18a",
-          "chapter_id": "chapter29",
-          "via_symbol": "C^{2}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.22e",
-          "chapter_id": "chapter29",
-          "via_symbol": "C_{T}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.24b",
-      "symbol": "\\widehat{C}_{j}",
-      "family_key": "C",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.16b",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.17",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.18a",
-          "chapter_id": "chapter29",
-          "via_symbol": "C^{2}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.22b",
-          "chapter_id": "chapter29",
-          "via_symbol": "C_{j}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.22e",
-          "chapter_id": "chapter29",
-          "via_symbol": "C_{T}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.24c",
-      "symbol": "\\widehat{C}_{j}",
-      "family_key": "C",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.16b",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.17",
-          "chapter_id": "chapter29",
-          "via_symbol": "C",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.18a",
-          "chapter_id": "chapter29",
-          "via_symbol": "C^{2}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.22b",
-          "chapter_id": "chapter29",
-          "via_symbol": "C_{j}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.22e",
-          "chapter_id": "chapter29",
-          "via_symbol": "C_{T}",
-          "family_key": "C",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.25d",
-      "symbol": "\\bar{\\imath}_{z}",
-      "family_key": "\\imath",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.6c",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\bar{\\imath}",
-          "family_key": "\\imath",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.26a",
-      "symbol": "\\sigma^{2}(w)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.18a",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\sigma_{w}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.32d",
-      "symbol": "\\rho^{2}",
-      "family_key": "\\rho",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.32a",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_29.32b",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\rho",
-          "family_key": "\\rho",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_29.33c",
-      "symbol": "\\sigma^{2}(w)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_29.18a",
-          "chapter_id": "chapter29",
-          "via_symbol": "\\sigma_{w}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

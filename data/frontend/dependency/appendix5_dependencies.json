@@ -1,7 +1,7 @@
 {
   "chapter_id": "appendix5",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_A5.1",
@@ -37,7 +37,6 @@
       "depth": 1,
       "context_text": "For any scalar $ a, ||a\\mathbf{x}|| = |a|||\\mathbf{x}| $. Similarly, the squared Euclidean distance between the vectors x and y is",
       "symbols_used": [
-        "T",
         "\\mathbf{x}",
         "\\mathbf{y}",
         "\\vert^{2}",
@@ -107,19 +106,10 @@
         "\\mathbf{x}^{T}",
         "\\mathbf{y}",
         "\\mathbf{y}^{T}",
-        "\\mathrm{P}",
-        "\\mathrm{j}",
-        "\\mathrm{n}",
-        "\\mathrm{o}",
-        "\\mathrm{r}",
+        "\\mathrm{on}",
         "\\theta"
       ],
-      "symbols_defined": [
-        "\\mathrm{P}",
-        "\\mathrm{j}",
-        "\\mathrm{o}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_A5.6",
@@ -133,25 +123,13 @@
       "depth": 1,
       "context_text": "The term in the parentheses (which follows from Equation A5.2a) is a scalar, representing the length that x projects in the direction of y, which means that Proj(x on y) is a scaled version of the vector y onto which we are projecting. If $ \\|y\\| = 1 $, then",
       "symbols_used": [
-        "\\mathbf{Proj}",
-        "\\mathbf{P}",
-        "\\mathbf{j}",
-        "\\mathbf{n}",
         "\\mathbf{on}",
-        "\\mathbf{o}",
-        "\\mathbf{r}",
         "\\mathbf{x}",
         "\\mathbf{x}^{T}",
         "\\mathbf{y}",
         "\\theta"
       ],
-      "symbols_defined": [
-        "\\mathbf{Proj}",
-        "\\mathbf{P}",
-        "\\mathbf{j}",
-        "\\mathbf{o}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_A5.7",
@@ -162,14 +140,9 @@
       "subsection": "Comparing Vectors: Lengths and Angles",
       "position": 6,
       "source_position": 6,
-      "depth": 2,
+      "depth": 1,
       "context_text": "The vector resulting from the projection of x on y is in the same direction as y unless $ 90^\\circ < \\theta < 270^\\circ $, in which case $ \\cos(\\theta) < 0 $ and the projection vector is in exactly the opposite direction (the reflection of y about the origin). The length of the projection vector is",
       "symbols_used": [
-        "\\mathbf{Proj}",
-        "\\mathbf{P}",
-        "\\mathbf{j}",
-        "\\mathbf{o}",
-        "\\mathbf{r}",
         "\\mathbf{x}",
         "\\mathbf{y}",
         "\\theta",
@@ -186,13 +159,12 @@
       "subsection": "Comparing Vectors: Lengths and Angles",
       "position": 7,
       "source_position": 7,
-      "depth": 2,
+      "depth": 0,
       "context_text": "An important property of projection vectors is that if $ \\mathbf{y}_1, \\mathbf{y}_2, \\cdots, \\mathbf{y}_n $ is any set of mutually orthogonal $ n $-dimensional vectors, then any $ n $-dimensional vector $ x $ can be represented as the sum of projections of $ x $ onto the members of this set, namely,",
       "symbols_used": [
         "\\mathbf{x}",
         "\\mathbf{y}_{i}",
         "j",
-        "n",
         "o",
         "r"
       ],
@@ -334,8 +306,7 @@
         "S_{n}",
         "\\lambda",
         "\\mathbf{A}",
-        "\\mathbf{I}",
-        "n"
+        "\\mathbf{I}"
       ],
       "symbols_defined": []
     },
@@ -353,15 +324,10 @@
       "symbols_used": [
         "A_{ii}",
         "\\mathbf{A}",
-        "\\mathbf{r}",
-        "\\mathbf{tr}",
-        "\\mathbf{t}",
-        "n"
+        "\\mathbf{tr}"
       ],
       "symbols_defined": [
-        "\\mathbf{r}",
-        "\\mathbf{tr}",
-        "\\mathbf{t}"
+        "\\mathbf{tr}"
       ]
     },
     {
@@ -378,17 +344,12 @@
       "symbols_used": [
         "\\lambda_{i}",
         "\\mathbf{A}",
-        "\\mathbf{r}",
         "\\mathbf{tr}",
-        "\\mathbf{t}",
         "a",
-        "d",
-        "n"
+        "d"
       ],
       "symbols_defined": [
-        "\\mathbf{r}",
-        "\\mathbf{tr}",
-        "\\mathbf{t}"
+        "\\mathbf{tr}"
       ]
     },
     {
@@ -427,7 +388,7 @@
       "subsection": "Eigenvalues and Eigenvectors",
       "position": 18,
       "source_position": 18,
-      "depth": 3,
+      "depth": 1,
       "context_text": "This is called the spectral decomposition of A, and it is derived below in Equation A5.10d. Because $ \\|\\mathbf{e}_i\\| = 1 $, Equation A5.3b gives the projection of $ \\mathbf{x} $ on $ \\mathbf{e}_i $ as $ (\\mathbf{x}^T \\mathbf{e}_i) \\mathbf{e}_i $. Note that $ \\mathbf{e}_i(\\mathbf{e}_i^T \\mathbf{x}) = (\\mathbf{e}_i^T \\mathbf{x}) \\mathbf{e}_i = (\\mathbf{x}^T \\mathbf{e}_i) \\mathbf{e}_i $, as $ \\mathbf{e}_i^T \\mathbf{x} $ is a scalar, which implies that $ \\mathbf{e}_i^T \\mathbf{x} = (\\mathbf{e}_i^T \\mathbf{x})^T = \\mathbf{x}^T \\mathbf{e}_i $. Hence, from Equation A5.3b, we have",
       "symbols_used": [
         "\\lambda_{1}",
@@ -456,15 +417,14 @@
       "subsection": "Eigenvalues and Eigenvectors",
       "position": 19,
       "source_position": 19,
-      "depth": 3,
+      "depth": 1,
       "context_text": "If we again apply Equation A5.3b, we can express this decomposition as where $ \\theta|\\mathbf{x}, \\mathbf{e}_i $ denotes the angle between the vectors $ \\mathbf{x} $ and $ \\mathbf{e}_i $. Thus, one can view a matrix as a series of vectors that form the projection space (the eigenvectors), so when a vector is multiplied by this matrix, the resulting vector is the weighted (by the eigenvalues) sum of projections over all of the vectors (the $ \\mathbf{e}_i $) that span the space defined by the matrix.",
       "symbols_used": [
         "\\lambda_{i}",
         "\\mathbf{A}",
         "\\mathbf{e}_{i}",
         "\\mathbf{x}",
-        "\\theta",
-        "n"
+        "\\theta"
       ],
       "symbols_defined": []
     },
@@ -572,8 +532,7 @@
         "\\mathbf{U}",
         "\\mathbf{U}^{T}",
         "\\mathbf{e}_{i}",
-        "\\mathbf{e}_{i}^{T}",
-        "n"
+        "\\mathbf{e}_{i}^{T}"
       ],
       "symbols_defined": [
         "\\mathbf{A}"
@@ -778,7 +737,7 @@
       "subsection": "Correlations Can Be Removed by a Matrix Transformation",
       "position": 34,
       "source_position": 34,
-      "depth": 3,
+      "depth": 1,
       "context_text": "A powerful use of diagonalization is that it allows one to extract a set of $n$ uncorrelated variables for any $n \\times n$ nonsingular covariance matrix, $\\mathbf{V}_{\\mathbf{x}}$. Consider the transformation where $ \\mathbf{U} = (\\mathbf{e}_1, \\mathbf{e}_2, \\cdots, \\mathbf{e}_n) $ contains the normalized eigenvectors of $ \\mathbf{V}_x $. Because $ \\mathbf{U} $ is an orthonormal matrix, this transformation is a rigid rotation of the axes of the original $ (x_1, \\cdots, x_n) $ coordinate system to a new system given by $ (e_1, \\cdots, e_n) $. Applying LW Equation 8.21b and Equation A5.12, respectively, the covariance matrix for $ \\mathbf{y} $ is where A is a diagonal matrix whose elements are the eigenvalues of $ V_{x} $,",
       "symbols_used": [
         "\\mathbf{U}",
@@ -842,7 +801,7 @@
       "subsection": "Correlations Can Be Removed by a Matrix Transformation",
       "position": 37,
       "source_position": 37,
-      "depth": 3,
+      "depth": 1,
       "context_text": "The rigid rotation introduced by U creates a set of n uncorrelated variables, the ith of which is Because the $ e_i $ are of unit length, from Equation A5.3b we have that $ y_i = e_i^T x $ is the length of the projection of $ x $ onto the $ i $th eigenvector of $ V_x $, which implies that the axes of the new coordinate system are given by the orthogonal set of eigenvectors of $ V_x $.",
       "symbols_used": [
         "\\mathbf{e}_{i}^{T}",
@@ -882,7 +841,7 @@
       "subsection": "Correlations Can Be Removed by a Matrix Transformation",
       "position": 39,
       "source_position": 39,
-      "depth": 4,
+      "depth": 2,
       "context_text": "Defining the matrix B as the vector $ \\mathbf{y} = \\mathbf{B}^T \\mathbf{x} $ has a covariance matrix of $ \\mathbf{V}_{\\mathbf{y}} = \\mathbf{I} $, which means that this transformation creates a set of uncorrelated variables, each with unit variance. To see this, note that",
       "symbols_used": [
         "\\boldsymbol{\\Lambda}",
@@ -907,7 +866,7 @@
       "subsection": "Simultaneous Diagonalization",
       "position": 40,
       "source_position": 40,
-      "depth": 2,
+      "depth": 0,
       "context_text": "An extension of the notion of diagonalization is the simultaneous diagonalization of two symmetric matrices, P and G, of the same dimension. There exists a matrix T such that where D is a diagonal matrix, whose elements are the eigenvalues of $ \\mathbf{P}^{-1}\\mathbf{G} $. Hence, the same transformation simultaneously diagonalizes both P and G. If one has a series of traits with both genetic (G) and phenotypic (P) covariances, they can be transformed to a scale where the new traits (based on linear combinations of the original traits) are genetically and phenotypically uncorrelated, where the elements of D correspond to the heritabilities of these new traits.",
       "symbols_used": [
         "\\mathbf{D}",
@@ -931,7 +890,7 @@
       "subsection": "CANONICAL AXES OF QUADRATIC FORMS",
       "position": 41,
       "source_position": 41,
-      "depth": 4,
+      "depth": 2,
       "context_text": "The transformation $ \\mathbf{y} = \\mathbf{U}^T \\mathbf{x} $ given by Equation A5.15a applies to any symmetric matrix, and is referred to as its canonical transformation. This simplifies the interpretation of the quadratic form $ \\mathbf{x}^T \\mathbf{A} \\mathbf{x} $, as rotation of the original axes to align them with the eigenvectors of $ \\mathbf{A} $ removes all cross-product terms ($ x_i x_j $ for $ i \\neq j $) on this new coordinate system. Recall (Equation A5.5b) that $ \\mathbf{U} $ is a unitary matrix and hence $ \\mathbf{U}^T = \\mathbf{U}^{-1} $. Thus,",
       "symbols_used": [
         "\\mathbf{U}",
@@ -950,7 +909,7 @@
       "subsection": "CANONICAL AXES OF QUADRATIC FORMS",
       "position": 42,
       "source_position": 42,
-      "depth": 4,
+      "depth": 2,
       "context_text": "Applying Equations A5.15a and A5.12 transforms a quadratic form to one in which the square matrix is diagonal, which greatly simplifies the resulting quadratic product, as where $ \\lambda_i $ and $ e_i $ are the eigenvalues and associated (normalized, i.e., $ \\|\\mathbf{e}_i\\| = 1 $) eigenvectors of A. The new axes defined by the $ e_i $ vectors are the canonical (or principal) axes of A. Because $ y_i^2 \\geq 0 $, Equation A5.17a immediately shows the connection between the signs of the eigenvalues of a matrix and whether that matrix is positive definite, negative definite, or indefinite.",
       "symbols_used": [
         "\\lambda_{i}",
@@ -963,7 +922,6 @@
         "\\mathbf{y}",
         "\\mathbf{y}^{T}",
         "h",
-        "n",
         "t",
         "w",
         "y_{i}",
@@ -980,7 +938,7 @@
       "subsection": "CANONICAL AXES OF QUADRATIC FORMS",
       "position": 43,
       "source_position": 43,
-      "depth": 3,
+      "depth": 2,
       "context_text": "Equations of the form arise fairly frequently in quantitative genetics. For example, they describe surfaces of constant variance ([[SEE_FIGURE:A5.5]]) or constant fitnesses in quadratic fitness regressions (Chapter 30). Solutions to Equation A5.17b describe quadratic surfaces—for two dimensions, these are the familiar conic sections (ellipses, parabolas, or hyperbolas). Equation A5.17a greatly simplifies the interpretation of these surfaces by removing all cross product terms, yielding Because $ (y_i)^2 $ and $ (-y_i)^2 $ have the same value, the canonical axes of A are also the axes of symmetry for the quadratic surface generated by quadratic forms involving A. When all eigenvalues of A are positive (as occurs with nonsingular covariance and other positive-definite matrices), Equation A5.17c describes an ellipsoid whose axes of symmetry are given by the eigenvectors of A. The distance from the origin to the surface along the $ e_i $ axis is $ \\lambda_i y_i^2 = c^2 $ or $ y_i = c \\lambda_i^{-1/2} $, as can been seen by setting all the $ y_k $ equal to zero except for $ y_i $, which yields",
       "symbols_used": [
         "A_{ij}",
@@ -1003,7 +961,7 @@
       "subsection": "CANONICAL AXES OF QUADRATIC FORMS",
       "position": 44,
       "source_position": 44,
-      "depth": 3,
+      "depth": 2,
       "context_text": "Equations of the form arise fairly frequently in quantitative genetics. For example, they describe surfaces of constant variance ([[SEE_FIGURE:A5.5]]) or constant fitnesses in quadratic fitness regressions (Chapter 30). Solutions to Equation A5.17b describe quadratic surfaces—for two dimensions, these are the familiar conic sections (ellipses, parabolas, or hyperbolas). Equation A5.17a greatly simplifies the interpretation of these surfaces by removing all cross product terms, yielding Because $ (y_i)^2 $ and $ (-y_i)^2 $ have the same value, the canonical axes of A are also the axes of symmetry for the quadratic surface generated by quadratic forms involving A. When all eigenvalues of A are positive (as occurs with nonsingular covariance and other positive-definite matrices), Equation A5.17c describes an ellipsoid whose axes of symmetry are given by the eigenvectors of A. The distance from the origin to the surface along the $ e_i $ axis is $ \\lambda_i y_i^2 = c^2 $ or $ y_i = c \\lambda_i^{-1/2} $, as can been seen by setting all the $ y_k $ equal to zero except for $ y_i $, which yields",
       "symbols_used": [
         "\\lambda_i",
@@ -1025,7 +983,7 @@
       "subsection": "CANONICAL AXES OF QUADRATIC FORMS",
       "position": 45,
       "source_position": 45,
-      "depth": 3,
+      "depth": 2,
       "context_text": "Equations of the form arise fairly frequently in quantitative genetics. For example, they describe surfaces of constant variance ([[SEE_FIGURE:A5.5]]) or constant fitnesses in quadratic fitness regressions (Chapter 30). Solutions to Equation A5.17b describe quadratic surfaces—for two dimensions, these are the familiar conic sections (ellipses, parabolas, or hyperbolas). Equation A5.17a greatly simplifies the interpretation of these surfaces by removing all cross product terms, yielding Because $ (y_i)^2 $ and $ (-y_i)^2 $ have the same value, the canonical axes of A are also the axes of symmetry for the quadratic surface generated by quadratic forms involving A. When all eigenvalues of A are positive (as occurs with nonsingular covariance and other positive-definite matrices), Equation A5.17c describes an ellipsoid whose axes of symmetry are given by the eigenvectors of A. The distance from the origin to the surface along the $ e_i $ axis is $ \\lambda_i y_i^2 = c^2 $ or $ y_i = c \\lambda_i^{-1/2} $, as can been seen by setting all the $ y_k $ equal to zero except for $ y_i $, which yields",
       "symbols_used": [
         "\\lambda_i",
@@ -1075,16 +1033,14 @@
       "subsection": "Implications for the Multivariate Normal Distribution",
       "position": 47,
       "source_position": 47,
-      "depth": 3,
+      "depth": 2,
       "context_text": "Recall the probability density function for the multivariate normal distribution (LW Chapter 8) Because only the quadratic product in the exponential varies with x, surfaces of equal probability for MVN distributed vectors satisfy From the discussion following Equation A5.17c, these surfaces are $n$-dimensional ellipsoids centered at $\\mu$ whose axes of symmetry are given by the principal components (the eigenvectors) of the covariance matrix, $\\mathbf{V}_{\\mathbf{x}}$. The length of the ellipsoid along the $i$th axis is $c\\sqrt{\\lambda_{i}}$ where $\\lambda_{i}$ is the eigenvalue associated with the eigenvector $\\mathbf{e}_{i}$ ([[SEE_FIGURE:A5.6]]).",
       "symbols_used": [
-        "T",
         "\\boldsymbol{\\mu}",
         "\\mathbf{V}",
         "\\mathbf{x}",
         "\\phi",
-        "\\pi",
-        "n"
+        "\\pi"
       ],
       "symbols_defined": [
         "\\phi"
@@ -1099,10 +1055,9 @@
       "subsection": "Implications for the Multivariate Normal Distribution",
       "position": 48,
       "source_position": 48,
-      "depth": 3,
+      "depth": 2,
       "context_text": "Recall the probability density function for the multivariate normal distribution (LW Chapter 8) Because only the quadratic product in the exponential varies with x, surfaces of equal probability for MVN distributed vectors satisfy From the discussion following Equation A5.17c, these surfaces are $n$-dimensional ellipsoids centered at $\\mu$ whose axes of symmetry are given by the principal components (the eigenvectors) of the covariance matrix, $\\mathbf{V}_{\\mathbf{x}}$. The length of the ellipsoid along the $i$th axis is $c\\sqrt{\\lambda_{i}}$ where $\\lambda_{i}$ is the eigenvalue associated with the eigenvector $\\mathbf{e}_{i}$ ([[SEE_FIGURE:A5.6]]).",
       "symbols_used": [
-        "T",
         "\\boldsymbol{\\mu}",
         "\\mathbf{V}",
         "\\mathbf{X}",
@@ -1120,11 +1075,10 @@
       "subsection": "Implications for the Multivariate Normal Distribution",
       "position": 49,
       "source_position": 49,
-      "depth": 3,
+      "depth": 2,
       "context_text": "Equation A5.18b motivates the Mahalanobis distance which measures the distance of a point from its mean $ \\mu $, correcting for its covariance structure, $ V_X $ (Mahalanobis 1938). As we detail shortly, $ D $ provides one metric for tests of multivariate normality.",
       "symbols_used": [
         "D",
-        "T",
         "\\boldsymbol{\\mu}",
         "\\mathbf{V}",
         "\\mathbf{X}",
@@ -1143,7 +1097,7 @@
       "subsection": "Implications for the Multivariate Normal Distribution",
       "position": 50,
       "source_position": 50,
-      "depth": 4,
+      "depth": 2,
       "context_text": "Applying the canonical transformation (Equation A5.15a), we can change coordinate systems by a rigid rotation to remove any correlations between the variables in x. If $ x \\sim \\text{MVN}(\\mu, \\mathbf{V}_x) $, then for $ y = \\mathbf{U}^T(\\mathbf{x} - \\boldsymbol{\\mu}) $, it follows that where A and U are the matrices defined by Equations A5.10b and A5.10bc for the diagonalization of $ V_x $. In particular,",
       "symbols_used": [
         "M",
@@ -1164,7 +1118,7 @@
       "subsection": "Implications for the Multivariate Normal Distribution",
       "position": 51,
       "source_position": 51,
-      "depth": 3,
+      "depth": 1,
       "context_text": "Applying the canonical transformation (Equation A5.15a), we can change coordinate systems by a rigid rotation to remove any correlations between the variables in x. If $ x \\sim \\text{MVN}(\\mu, \\mathbf{V}_x) $, then for $ y = \\mathbf{U}^T(\\mathbf{x} - \\boldsymbol{\\mu}) $, it follows that where A and U are the matrices defined by Equations A5.10b and A5.10bc for the diagonalization of $ V_x $. In particular,",
       "symbols_used": [
         "\\boldsymbol{\\mu}",
@@ -1187,7 +1141,7 @@
       "subsection": "Implications for the Multivariate Normal Distribution",
       "position": 52,
       "source_position": 52,
-      "depth": 3,
+      "depth": 1,
       "context_text": "Note from Equation A5.20a that because the $ y_{i} $ are uncorrelated, they are also independent as the joint probability density is the product of n individual univariate normal densities. We can further transform the original vector by taking",
       "symbols_used": [
         "\\boldsymbol{\\mu}",
@@ -1195,10 +1149,7 @@
         "\\mathbf{e}_{i}^{T}",
         "\\mathbf{x}",
         "\\mathrm{N}",
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{n}",
-        "\\mathrm{v}",
+        "\\mathrm{giving}",
         "z_{i}"
       ],
       "symbols_defined": [
@@ -1214,7 +1165,7 @@
       "subsection": "Implications for the Multivariate Normal Distribution",
       "position": 53,
       "source_position": 53,
-      "depth": 3,
+      "depth": 1,
       "context_text": "Applying the transformation results in $ \\mathbf{z} \\sim \\text{MVN}(\\mathbf{0}, \\mathbf{I}) $, namely that the $ n $ elements of the vector $ \\mathbf{y} $ are each independent unit normal random variables.",
       "symbols_used": [
         "A^{-1/2}",
@@ -1237,7 +1188,7 @@
       "subsection": "Principal Components of the Variance-Covariance Matrix",
       "position": 54,
       "source_position": 54,
-      "depth": 3,
+      "depth": 2,
       "context_text": "In general, suppose we have an $n$-dimensional covariance matrix, $\\mathbf{V}_{\\mathbf{x}}$. If we order the eigenvalues of $\\mathbf{V}_{\\mathbf{x}}$ as $\\lambda_{1} \\geq \\lambda_{2} \\geq \\cdots \\geq \\lambda_{n}$, then Equation A5.13b gives the maximum variance for any linear combination of the elements of $\\mathbf{x}$ ($y = \\mathbf{c}_{1}^{T} \\mathbf{x}$, subject to the constraint that $|\\mathbf{c}_{1}| = 1$), as which occurs when $ \\mathbf{c}_1 = \\mathbf{e}_1 $ (the normalized eigenvector associated with the leading eigenvalue $ \\lambda_1 $). This vector is the first principal component (often abbreviated as $ \\mathbf{PC1} $), and accounts for the fraction $ \\lambda_1/\\text{tr}(\\mathbf{V}_\\mathbf{x}) $ of the total variation in $ \\mathbf{x} $. We can partition the remaining variance in $ \\mathbf{x} $ after the removal of PC1 in a similar fashion. For example, the vector $ \\mathbf{c}_2 $, that is orthogonal to PC1 ($ \\mathbf{c}_2^T \\mathbf{c}_1 = 0 $) and maximizes the remaining variance can be shown to be $ \\mathbf{e}_2 $, which accounts for a fraction $ \\lambda_2/\\text{tr}(\\mathbf{V}_\\mathbf{x}) $ of the total variation in $ \\mathbf{x} $ (e.g., Morrison 1976; Johnson and Wichern 1988). By proceeding in this fashion, we can see that the $ i $th PC is given by $ \\mathbf{e}_i $, and that the amount of variation it accounts for is Hence $ \\sum \\lambda_i = \\text{tr}(\\mathbf{V}_\\mathbf{x}) $ is the total variance of the vector $ \\mathbf{x} $, while $ \\lambda_i/\\text{tr}(\\mathbf{V}_\\mathbf{x}) $ is the fraction of that total variance explained by the linear combination $ \\mathbf{e}_i^T \\mathbf{x} $.",
       "symbols_used": [
         "\\lambda_{1}",
@@ -1263,15 +1214,13 @@
       "subsection": "Principal Components of the Variance-Covariance Matrix",
       "position": 55,
       "source_position": 55,
-      "depth": 2,
+      "depth": 0,
       "context_text": "In general, suppose we have an $n$-dimensional covariance matrix, $\\mathbf{V}_{\\mathbf{x}}$. If we order the eigenvalues of $\\mathbf{V}_{\\mathbf{x}}$ as $\\lambda_{1} \\geq \\lambda_{2} \\geq \\cdots \\geq \\lambda_{n}$, then Equation A5.13b gives the maximum variance for any linear combination of the elements of $\\mathbf{x}$ ($y = \\mathbf{c}_{1}^{T} \\mathbf{x}$, subject to the constraint that $|\\mathbf{c}_{1}| = 1$), as which occurs when $ \\mathbf{c}_1 = \\mathbf{e}_1 $ (the normalized eigenvector associated with the leading eigenvalue $ \\lambda_1 $). This vector is the first principal component (often abbreviated as $ \\mathbf{PC1} $), and accounts for the fraction $ \\lambda_1/\\text{tr}(\\mathbf{V}_\\mathbf{x}) $ of the total variation in $ \\mathbf{x} $. We can partition the remaining variance in $ \\mathbf{x} $ after the removal of PC1 in a similar fashion. For example, the vector $ \\mathbf{c}_2 $, that is orthogonal to PC1 ($ \\mathbf{c}_2^T \\mathbf{c}_1 = 0 $) and maximizes the remaining variance can be shown to be $ \\mathbf{e}_2 $, which accounts for a fraction $ \\lambda_2/\\text{tr}(\\mathbf{V}_\\mathbf{x}) $ of the total variation in $ \\mathbf{x} $ (e.g., Morrison 1976; Johnson and Wichern 1988). By proceeding in this fashion, we can see that the $ i $th PC is given by $ \\mathbf{e}_i $, and that the amount of variation it accounts for is Hence $ \\sum \\lambda_i = \\text{tr}(\\mathbf{V}_\\mathbf{x}) $ is the total variance of the vector $ \\mathbf{x} $, while $ \\lambda_i/\\text{tr}(\\mathbf{V}_\\mathbf{x}) $ is the fraction of that total variance explained by the linear combination $ \\mathbf{e}_i^T \\mathbf{x} $.",
       "symbols_used": [
         "\\lambda_{i}",
         "\\lambda_{k}",
         "\\mathbf{V_{x}}",
-        "\\mathrm{r}",
-        "\\mathrm{t}",
-        "n"
+        "\\mathrm{tr}"
       ],
       "symbols_defined": []
     },
@@ -1284,7 +1233,7 @@
       "subsection": "Graphical Tests: Chi-square Plots",
       "position": 56,
       "source_position": 56,
-      "depth": 4,
+      "depth": 2,
       "context_text": "A fairly simple graphical test can be developed by extending the notion of the normal probability plot that is used to check univariate normality (LW Chapter 11), where observations were ranked and then plotted against their ranked expected values under normality. Departures from linearity signify departures from normality, and we can apply this same approach to check for multivariate normality. From Equation A5.20d, if $ z \\sim \\mathrm{MVN}(\\mu, V_z) $, then each element of the vector is an independent unit normal, so that $ \\mathbf{y} \\sim \\text{MVN}(\\mathbf{0}, \\mathbf{I}) $. Recalling that $ \\mathbf{U}^{-1} = \\mathbf{U}^T $, we can rearrange this expression to yield",
       "symbols_used": [
         "\\boldsymbol{A}^{-1/2}",
@@ -1307,7 +1256,7 @@
       "subsection": "Graphical Tests: Chi-square Plots",
       "position": 57,
       "source_position": 57,
-      "depth": 5,
+      "depth": 3,
       "context_text": "A fairly simple graphical test can be developed by extending the notion of the normal probability plot that is used to check univariate normality (LW Chapter 11), where observations were ranked and then plotted against their ranked expected values under normality. Departures from linearity signify departures from normality, and we can apply this same approach to check for multivariate normality. From Equation A5.20d, if $ z \\sim \\mathrm{MVN}(\\mu, V_z) $, then each element of the vector is an independent unit normal, so that $ \\mathbf{y} \\sim \\text{MVN}(\\mathbf{0}, \\mathbf{I}) $. Recalling that $ \\mathbf{U}^{-1} = \\mathbf{U}^T $, we can rearrange this expression to yield",
       "symbols_used": [
         "\\boldsymbol{\\Lambda}^{1/2}",
@@ -1327,7 +1276,7 @@
       "subsection": "Graphical Tests: Chi-square Plots",
       "position": 58,
       "source_position": 58,
-      "depth": 5,
+      "depth": 3,
       "context_text": "Using this result and recalling Equation A5.11a, we have that Thus if $ z \\sim MVN $, the quadratic form given by Equation A5.22 is the sum of $ n $ independent squared unit normal random variables. By definition, this sum is a $ \\chi^2 $ random variable with $ n $ degrees of freedom (LW Appendix 5), suggesting that one test for multivariate normality is to compare the goodness of fit of the scaled distances to those generated by $n$ (rank-ordered) draws from a $\\chi_n^2$. Here $z_i$ is the vector of observations from the $i$th individual, $\\overline{z}$ the vector of sample means, and $\\mathbf{S}_{\\overline{z}}^-1$ the inverse of the sample covariance matrix. Note that the $d_i$ are simply the squared Mahalanobis distances (Equation A5.19). We use the term distance because when $z$ is transformed to $\\mathbf{y}$, $\\mathbf{V}_{\\mathbf{y}} = \\mathbf{I}$, giving the variance of the linear combination $\\mathbf{c}^T \\mathbf{y}$ as $\\mathbf{c}^T \\mathbf{V}_{\\mathbf{y}} \\mathbf{c} = \\mathbf{c}^T \\mathbf{I} \\mathbf{c} = \\left\\| \\mathbf{c} \\right\\|^2$. Thus, regardless of orientation, any two $\\mathbf{y}$ vectors having the same length also have the same variance, which equals their squared Euclidean distance.",
       "symbols_used": [
         "T",
@@ -1355,7 +1304,7 @@
       "subsection": "Graphical Tests: Chi-square Plots",
       "position": 59,
       "source_position": 59,
-      "depth": 4,
+      "depth": 2,
       "context_text": "Using this result and recalling Equation A5.11a, we have that Thus if $ z \\sim MVN $, the quadratic form given by Equation A5.22 is the sum of $ n $ independent squared unit normal random variables. By definition, this sum is a $ \\chi^2 $ random variable with $ n $ degrees of freedom (LW Appendix 5), suggesting that one test for multivariate normality is to compare the goodness of fit of the scaled distances to those generated by $n$ (rank-ordered) draws from a $\\chi_n^2$. Here $z_i$ is the vector of observations from the $i$th individual, $\\overline{z}$ the vector of sample means, and $\\mathbf{S}_{\\overline{z}}^-1$ the inverse of the sample covariance matrix. Note that the $d_i$ are simply the squared Mahalanobis distances (Equation A5.19). We use the term distance because when $z$ is transformed to $\\mathbf{y}$, $\\mathbf{V}_{\\mathbf{y}} = \\mathbf{I}$, giving the variance of the linear combination $\\mathbf{c}^T \\mathbf{y}$ as $\\mathbf{c}^T \\mathbf{V}_{\\mathbf{y}} \\mathbf{c} = \\mathbf{c}^T \\mathbf{I} \\mathbf{c} = \\left\\| \\mathbf{c} \\right\\|^2$. Thus, regardless of orientation, any two $\\mathbf{y}$ vectors having the same length also have the same variance, which equals their squared Euclidean distance.",
       "symbols_used": [
         "S",
@@ -1384,8 +1333,7 @@
       "symbols_used": [
         "d_{(1)}^{2}",
         "d_{(2)}^{2}",
-        "d_{(m)}^{2}",
-        "m"
+        "d_{(m)}^{2}"
       ],
       "symbols_defined": []
     },
@@ -1420,17 +1368,17 @@
       "depth": 0,
       "context_text": "As was the case for univariate normality, we can test for multivariate normality by examining the sample skewness and kurtosis. Mardia (1970, 1974) proposed multivariate extensions of skewness and kurtosis measures and suggested a large-sample test based on the asymptotic distribution of these statistics. If there are m vectors of observations (with each vector measuring n characters), then the multivariate skewness is estimated by while the multivariate kurtosis is estimated by",
       "symbols_used": [
-        "T",
         "\\mathbf{S}",
         "\\mathbf{Z}",
         "\\mathbf{z}_{i}",
         "\\mathbf{z}_{j}",
         "\\overline{\\mathbf{z}}",
         "b_{1,n}",
-        "m^{2}",
-        "n"
+        "m^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "b_{1,n}"
+      ]
     },
     {
       "id": "formula_A5.64",
@@ -1444,16 +1392,16 @@
       "depth": 0,
       "context_text": "As was the case for univariate normality, we can test for multivariate normality by examining the sample skewness and kurtosis. Mardia (1970, 1974) proposed multivariate extensions of skewness and kurtosis measures and suggested a large-sample test based on the asymptotic distribution of these statistics. If there are m vectors of observations (with each vector measuring n characters), then the multivariate skewness is estimated by while the multivariate kurtosis is estimated by",
       "symbols_used": [
-        "T",
         "\\mathbf{S}",
         "\\mathbf{Z}",
         "\\mathbf{z}_{i}",
         "\\overline{\\mathbf{z}}",
         "b_{2,n}",
-        "m",
-        "n"
+        "m"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "b_{2,n}"
+      ]
     },
     {
       "id": "formula_A5.65",
@@ -1464,7 +1412,7 @@
       "subsection": "Mardia's Test: Multivariate Skewness and Kurtosis",
       "position": 64,
       "source_position": 64,
-      "depth": 0,
+      "depth": 1,
       "context_text": "If $ z \\sim MVN $, then $ b_{1,n} $ and $ b_{2,n} $ have expected values 0 and $ n(n+2) $. For large values of m, Mardia showed that the (scaled) multivariate skewness is asymptotically distributed as a chi-square random variable with f degrees of freedom, with",
       "symbols_used": [
         "\\chi_{f}^{2}",
@@ -1484,7 +1432,7 @@
       "subsection": "Mardia's Test: Multivariate Skewness and Kurtosis",
       "position": 65,
       "source_position": 65,
-      "depth": 0,
+      "depth": 1,
       "context_text": "Likewise for large values of m, the multivariate kurtosis (following appropriate scaling) is distributed as a unit-normal, with",
       "symbols_used": [
         "N",
@@ -1631,23 +1579,6 @@
       "prerequisites": [
         {
           "type": "formula",
-          "target_id": "formula_A5.6",
-          "via_symbol": "\\mathbf{Proj}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{Proj} defined by nearest upstream formula in appendix5",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "Proj",
-          "symbol_role": "symbol",
-          "sense_id": "formula_A5.6::\\mathbf{Proj}",
-          "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::Proj",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
           "target_id": "formula_A5.1",
           "via_symbol": "\\mathbf{x}",
           "relation": "defines_symbol",
@@ -1684,25 +1615,7 @@
     },
     {
       "dependent_id": "formula_A5.8",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_A5.6",
-          "via_symbol": "o",
-          "relation": "defines_symbol",
-          "reason": "o defined by nearest upstream formula in appendix5",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "o",
-          "symbol_role": "variable",
-          "sense_id": "formula_A5.6::\\mathbf{o}",
-          "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::o",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_A5.9",
@@ -1926,23 +1839,6 @@
           "sense_id": "formula_A5.8::\\mathbf{x}",
           "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::x",
           "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_A5.6",
-          "via_symbol": "o",
-          "relation": "defines_symbol",
-          "reason": "o defined by nearest upstream formula in appendix5",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "o",
-          "symbol_role": "variable",
-          "sense_id": "formula_A5.6::\\mathbf{o}",
-          "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::o",
-          "edge_weight": 0.82,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2339,23 +2235,6 @@
           "canonical_sense_id": "appendix5::4-a-symmetric-matrix-a-can-be-diagonalized-as::U",
           "edge_weight": 1.0,
           "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_A5.6",
-          "via_symbol": "o",
-          "relation": "defines_symbol",
-          "reason": "o defined by nearest upstream formula in appendix5",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "o",
-          "symbol_role": "variable",
-          "sense_id": "formula_A5.6::\\mathbf{o}",
-          "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::o",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -2711,23 +2590,6 @@
           "meaning": "a diagonal matrix, whose elements are the eigenvalues of $ \\mathbf{P}^{-1}\\mathbf{G} $",
           "source_excerpt": "a diagonal matrix, whose elements are the eigenvalues of $ \\mathbf{P}^{-1}\\mathbf{G} $",
           "source_chunk_id": "appendix5_010"
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_A5.6",
-          "via_symbol": "\\mathbf{P}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{P} defined by nearest upstream formula in appendix5",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "P",
-          "symbol_role": "symbol",
-          "sense_id": "formula_A5.6::\\mathbf{P}",
-          "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::P",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         },
         {
           "type": "variable_definition",
@@ -3303,25 +3165,7 @@
     },
     {
       "dependent_id": "formula_A5.56",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_A5.5",
-          "via_symbol": "\\mathrm{r}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{r} defined by nearest upstream formula in appendix5",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "r",
-          "symbol_role": "symbol",
-          "sense_id": "formula_A5.5::\\mathrm{r}",
-          "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::r",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_A5.57",
@@ -3531,11 +3375,47 @@
     },
     {
       "dependent_id": "formula_A5.65",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_A5.63",
+          "via_symbol": "b_{1,n}",
+          "relation": "defines_symbol",
+          "reason": "b_{1,n} defined by nearest upstream formula in appendix5",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "b_1,n",
+          "symbol_role": "symbol",
+          "sense_id": "formula_A5.63::b_{1,n}",
+          "canonical_sense_id": "appendix5::mardia-s-test-multivariate-skewness-and-kurtosis::b_1,n",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_A5.66",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_A5.64",
+          "via_symbol": "b_{2,n}",
+          "relation": "defines_symbol",
+          "reason": "b_{2,n} defined by nearest upstream formula in appendix5",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "b_2,n",
+          "symbol_role": "symbol",
+          "sense_id": "formula_A5.64::b_{2,n}",
+          "canonical_sense_id": "appendix5::mardia-s-test-multivariate-skewness-and-kurtosis::b_2,n",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
+        }
+      ]
     }
   ],
   "symbol_index": {
@@ -3555,56 +3435,6 @@
       "formula_A5.3::\\theta",
       "formula_A5.4::\\theta"
     ],
-    "\\mathrm{P}": [
-      "formula_A5.5::\\mathrm{P}"
-    ],
-    "canonical:P": [
-      "formula_A5.5::\\mathrm{P}",
-      "formula_A5.6::\\mathbf{P}"
-    ],
-    "\\mathrm{j}": [
-      "formula_A5.5::\\mathrm{j}"
-    ],
-    "canonical:j": [
-      "formula_A5.5::\\mathrm{j}",
-      "formula_A5.6::\\mathbf{j}"
-    ],
-    "\\mathrm{o}": [
-      "formula_A5.5::\\mathrm{o}"
-    ],
-    "canonical:o": [
-      "formula_A5.5::\\mathrm{o}",
-      "formula_A5.6::\\mathbf{o}"
-    ],
-    "\\mathrm{r}": [
-      "formula_A5.5::\\mathrm{r}"
-    ],
-    "canonical:r": [
-      "formula_A5.5::\\mathrm{r}",
-      "formula_A5.6::\\mathbf{r}",
-      "formula_A5.16::\\mathbf{r}",
-      "formula_A5.17::\\mathbf{r}"
-    ],
-    "\\mathbf{Proj}": [
-      "formula_A5.6::\\mathbf{Proj}"
-    ],
-    "canonical:Proj": [
-      "formula_A5.6::\\mathbf{Proj}"
-    ],
-    "\\mathbf{P}": [
-      "formula_A5.6::\\mathbf{P}"
-    ],
-    "\\mathbf{j}": [
-      "formula_A5.6::\\mathbf{j}"
-    ],
-    "\\mathbf{o}": [
-      "formula_A5.6::\\mathbf{o}"
-    ],
-    "\\mathbf{r}": [
-      "formula_A5.6::\\mathbf{r}",
-      "formula_A5.16::\\mathbf{r}",
-      "formula_A5.17::\\mathbf{r}"
-    ],
     "\\mathbf{tr}": [
       "formula_A5.16::\\mathbf{tr}",
       "formula_A5.17::\\mathbf{tr}"
@@ -3612,14 +3442,6 @@
     "canonical:tr": [
       "formula_A5.16::\\mathbf{tr}",
       "formula_A5.17::\\mathbf{tr}"
-    ],
-    "\\mathbf{t}": [
-      "formula_A5.16::\\mathbf{t}",
-      "formula_A5.17::\\mathbf{t}"
-    ],
-    "canonical:t": [
-      "formula_A5.16::\\mathbf{t}",
-      "formula_A5.17::\\mathbf{t}"
     ],
     "\\mathbf{A}": [
       "formula_A5.18::\\mathbf{A}",
@@ -3706,6 +3528,18 @@
     ],
     "canonical:d_i^2": [
       "formula_A5.60::d_i^2"
+    ],
+    "b_{1,n}": [
+      "formula_A5.63::b_{1,n}"
+    ],
+    "canonical:b_1,n": [
+      "formula_A5.63::b_{1,n}"
+    ],
+    "b_{2,n}": [
+      "formula_A5.64::b_{2,n}"
+    ],
+    "canonical:b_2,n": [
+      "formula_A5.64::b_{2,n}"
     ]
   },
   "symbol_sense_clusters": [
@@ -3765,42 +3599,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::P",
-      "canonical_symbol": "P",
-      "symbol": "\\mathrm{P}",
-      "chapter_id": "appendix5",
-      "subsection": "Comparing Vectors: Lengths and Angles",
-      "representative_sense_id": "formula_A5.5::\\mathrm{P}",
-      "representative_formula_id": "formula_A5.5",
-      "member_sense_ids": [
-        "formula_A5.5::\\mathrm{P}",
-        "formula_A5.6::\\mathbf{P}"
-      ],
-      "member_formula_ids": [
-        "formula_A5.5",
-        "formula_A5.6"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::Proj",
-      "canonical_symbol": "Proj",
-      "symbol": "\\mathbf{Proj}",
-      "chapter_id": "appendix5",
-      "subsection": "Comparing Vectors: Lengths and Angles",
-      "representative_sense_id": "formula_A5.6::\\mathbf{Proj}",
-      "representative_formula_id": "formula_A5.6",
-      "member_sense_ids": [
-        "formula_A5.6::\\mathbf{Proj}"
-      ],
-      "member_formula_ids": [
-        "formula_A5.6"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::\\theta",
       "canonical_symbol": "\\theta",
       "symbol": "\\theta",
@@ -3815,63 +3613,6 @@
       "member_formula_ids": [
         "formula_A5.3",
         "formula_A5.4"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::j",
-      "canonical_symbol": "j",
-      "symbol": "\\mathrm{j}",
-      "chapter_id": "appendix5",
-      "subsection": "Comparing Vectors: Lengths and Angles",
-      "representative_sense_id": "formula_A5.5::\\mathrm{j}",
-      "representative_formula_id": "formula_A5.5",
-      "member_sense_ids": [
-        "formula_A5.5::\\mathrm{j}",
-        "formula_A5.6::\\mathbf{j}"
-      ],
-      "member_formula_ids": [
-        "formula_A5.5",
-        "formula_A5.6"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::o",
-      "canonical_symbol": "o",
-      "symbol": "\\mathrm{o}",
-      "chapter_id": "appendix5",
-      "subsection": "Comparing Vectors: Lengths and Angles",
-      "representative_sense_id": "formula_A5.5::\\mathrm{o}",
-      "representative_formula_id": "formula_A5.5",
-      "member_sense_ids": [
-        "formula_A5.5::\\mathrm{o}",
-        "formula_A5.6::\\mathbf{o}"
-      ],
-      "member_formula_ids": [
-        "formula_A5.5",
-        "formula_A5.6"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "appendix5::comparing-vectors-lengths-and-angles::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "appendix5",
-      "subsection": "Comparing Vectors: Lengths and Angles",
-      "representative_sense_id": "formula_A5.5::\\mathrm{r}",
-      "representative_formula_id": "formula_A5.5",
-      "member_sense_ids": [
-        "formula_A5.5::\\mathrm{r}",
-        "formula_A5.6::\\mathbf{r}"
-      ],
-      "member_formula_ids": [
-        "formula_A5.5",
-        "formula_A5.6"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
@@ -3979,44 +3720,6 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "appendix5::eigenvalues-and-eigenvectors::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathbf{r}",
-      "chapter_id": "appendix5",
-      "subsection": "Eigenvalues and Eigenvectors",
-      "representative_sense_id": "formula_A5.16::\\mathbf{r}",
-      "representative_formula_id": "formula_A5.16",
-      "member_sense_ids": [
-        "formula_A5.16::\\mathbf{r}",
-        "formula_A5.17::\\mathbf{r}"
-      ],
-      "member_formula_ids": [
-        "formula_A5.16",
-        "formula_A5.17"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "appendix5::eigenvalues-and-eigenvectors::t",
-      "canonical_symbol": "t",
-      "symbol": "\\mathbf{t}",
-      "chapter_id": "appendix5",
-      "subsection": "Eigenvalues and Eigenvectors",
-      "representative_sense_id": "formula_A5.16::\\mathbf{t}",
-      "representative_formula_id": "formula_A5.16",
-      "member_sense_ids": [
-        "formula_A5.16::\\mathbf{t}",
-        "formula_A5.17::\\mathbf{t}"
-      ],
-      "member_formula_ids": [
-        "formula_A5.16",
-        "formula_A5.17"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
     },
     {
       "canonical_sense_id": "appendix5::eigenvalues-and-eigenvectors::tr",
@@ -4157,6 +3860,40 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "appendix5::mardia-s-test-multivariate-skewness-and-kurtosis::b_1,n",
+      "canonical_symbol": "b_1,n",
+      "symbol": "b_{1,n}",
+      "chapter_id": "appendix5",
+      "subsection": "Mardia's Test: Multivariate Skewness and Kurtosis",
+      "representative_sense_id": "formula_A5.63::b_{1,n}",
+      "representative_formula_id": "formula_A5.63",
+      "member_sense_ids": [
+        "formula_A5.63::b_{1,n}"
+      ],
+      "member_formula_ids": [
+        "formula_A5.63"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "appendix5::mardia-s-test-multivariate-skewness-and-kurtosis::b_2,n",
+      "canonical_symbol": "b_2,n",
+      "symbol": "b_{2,n}",
+      "chapter_id": "appendix5",
+      "subsection": "Mardia's Test: Multivariate Skewness and Kurtosis",
+      "representative_sense_id": "formula_A5.64::b_{2,n}",
+      "representative_formula_id": "formula_A5.64",
+      "member_sense_ids": [
+        "formula_A5.64::b_{2,n}"
+      ],
+      "member_formula_ids": [
+        "formula_A5.64"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "appendix5::principal-components-of-the-variance-covariance-matrix::\\sigma^2",
       "canonical_symbol": "\\sigma^2",
       "symbol": "\\sigma^{2}",
@@ -4182,6 +3919,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4200,6 +3941,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4218,6 +3963,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4236,6 +3985,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4254,6 +4007,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4272,6 +4029,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4290,6 +4051,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4308,6 +4073,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4326,6 +4095,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4344,6 +4117,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.39",
@@ -4362,6 +4139,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4380,6 +4161,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4398,6 +4183,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4416,6 +4205,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4434,6 +4227,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",
@@ -4452,6 +4249,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_A5.24",

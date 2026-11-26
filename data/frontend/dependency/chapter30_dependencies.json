@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter30",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_30.1a",
@@ -125,7 +125,9 @@
         "z_i",
         "z_{sd,i}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "z_{sd,i}"
+      ]
     },
     {
       "id": "formula_30.4b",
@@ -319,7 +321,6 @@
       "depth": 3,
       "context_text": "igma[w(\\mathbf{z}), (\\mathbf{z} - \\boldsymbol{\\mu})(\\mathbf{z} - \\boldsymbol{\\mu})^T] - \\mathbf{S} \\mathbf{S}^T $, which implies Equation 30.7b. From the definition of the variance-covariance matrix, $$ \\mathbf{P}=E\\left[\\left(\\mathbf{z}-\\boldsymbol{\\mu}\\right)\\left(\\mathbf{z}-\\boldsymbol{\\mu}\\right)^{T}\\right]=\\int\\left(\\mathbf{z}-\\boldsymbol{\\mu}\\right)\\left(\\mathbf{z}-\\boldsymbol{\\mu}\\right)^{T}p(\\mathbf{z})\\mathrm{d}\\mathbf{z} $$ (30.8a) $$ \\mathbf{P}^{*}=E\\left[\\left(\\mathbf{z}^{*}-\\boldsymbol{\\mu}^{*}\\right)\\left(\\mathbf{z}^{*}-\\boldsymbol{\\mu}^{*}\\right)^{T}\\right]=\\int\\left(\\mathbf{z}-\\boldsymbol{\\mu}^{*}\\right)\\left(\\mathbf{z}-\\",
       "symbols_used": [
-        "T",
         "\\boldsymbol{\\mu}",
         "\\mathbf{P}",
         "\\mathbf{z}",
@@ -342,7 +343,6 @@
       "depth": 4,
       "context_text": "bol{\\mu}\\right)\\left(\\mathbf{z}-\\boldsymbol{\\mu}\\right)^{T}\\right]=\\int\\left(\\mathbf{z}-\\boldsymbol{\\mu}\\right)\\left(\\mathbf{z}-\\boldsymbol{\\mu}\\right)^{T}p(\\mathbf{z})\\mathrm{d}\\mathbf{z} $$ (30.8a) $$ \\mathbf{P}^{*}=E\\left[\\left(\\mathbf{z}^{*}-\\boldsymbol{\\mu}^{*}\\right)\\left(\\mathbf{z}^{*}-\\boldsymbol{\\mu}^{*}\\right)^{T}\\right]=\\int\\left(\\mathbf{z}-\\boldsymbol{\\mu}^{*}\\right)\\left(\\mathbf{z}-\\boldsymbol{\\mu}^{*}\\right)^{T}\\boldsymbol{p}^{*}\\left(\\mathbf{z}\\right)\\mathrm{d}\\mathbf{z} $$ (30.8b) where $ p^{*}(\\mathbf{z}) = w(\\mathbf{z}) p(\\mathbf{z}) $ is the distribution of $ \\mathbf{z} $ after selection (but before reproduction). If we note that $ \\mu^* = \\mu + \\mathbf{S} $, the integrated",
       "symbols_used": [
-        "T",
         "\\boldsymbol{\\mu}^{*}",
         "\\boldsymbol{p}^{*}",
         "\\mathbf{P}",
@@ -487,7 +487,6 @@
         "\\mu_{k}",
         "a",
         "b_{j}",
-        "n",
         "w",
         "z_{j}",
         "z_{k}"
@@ -529,7 +528,6 @@
       "depth": 4,
       "context_text": "Using multiple regression theory, Lande and Arnold (1983) showed that when $ z \\sim MVN $, the matrix, $ \\gamma $, of quadratic partial regression coefficients is given by $$ \\gamma=\\mathbf{P}^{-1}\\boldsymbol{\\sigma}[w,(\\mathbf{z}-\\boldsymbol{\\mu})(\\mathbf{z}-\\boldsymbol{\\mu})^{T}]\\mathbf{P}^{-1}=\\mathbf{P}^{-1}\\mathbf{C}\\mathbf{P}^{-1} $$ (30.12)",
       "symbols_used": [
-        "T",
         "\\boldsymbol{\\mu}",
         "\\boldsymbol{\\sigma}",
         "\\gamma",
@@ -555,7 +553,6 @@
       "depth": 1,
       "context_text": "on of S. When phenotypes are multivariate normal, the skew is zero, and $ \\mathbf{b} = \\beta $ (Lande and Arnold 1983), which recovers the multivariate version of the Pearson-Lande-Arnold regression, $$ w(\\mathbf{z})=a+\\beta^{T}\\mathbf{z}+\\frac{1}{2}(\\mathbf{z}-\\boldsymbol{\\mu})^{T}\\boldsymbol{\\gamma}\\left(\\mathbf{z}-\\boldsymbol{\\mu}\\right) $$ (30.13a) As with linear regression, one typically standardizes the trait values (Equation 30.4b), in which case Equation 30.13a can be written more compactly as $$ w(\\mathbf{z})=a+\\beta_{sd}^{T}\\mathbf{z}_{sd",
       "symbols_used": [
-        "T",
         "\\beta",
         "\\beta^{T}",
         "\\boldsymbol{\\gamma}",
@@ -839,7 +836,6 @@
         "\\mathbf{z}^{T}",
         "a",
         "b_{1}",
-        "n",
         "w",
         "z_{i}",
         "z_{j}"
@@ -1061,7 +1057,6 @@
         "\\mathbf{z}",
         "\\theta_{i}",
         "a",
-        "n",
         "w",
         "y_{i}",
         "y_{i}^{2}"
@@ -1087,7 +1082,6 @@
         "\\mathbf{y}",
         "\\mathbf{y}^{T}",
         "\\mathbf{z}",
-        "n",
         "w_{0}",
         "y_{i}^{2}"
       ],
@@ -1108,7 +1102,6 @@
       "context_text": "for fitness data, this assumption is usually problematic). Box and Hunter (1954) showed that a $ 100(1 - \\alpha)% $ confidence volume is given by those vectors z that satisfy the quadratic inequality $$ \\mathbf{d}_{\\mathbf{z}}^{T}\\mathbf{V}^{-1}\\mathbf{d}_{\\mathbf{z}}=\\left(\\mathbf{b}+\\gamma\\mathbf{z}\\right)^{T}\\mathbf{V}^{-1}\\left(\\mathbf{b}+\\gamma\\mathbf{z}\\right)\\leq k F_{1-\\alpha,k,n-p} $$ (30.28) where $F$ is the $(1-\\alpha)$ value for an $F$ distribution with $k$ and $n-p$ degrees of freedom $(p=k(k+3)/2)$ is the total number of estimated regression coefficients) and $\\mathbf{V}$ is an estim",
       "symbols_used": [
         "F_{1-\\alpha,k,n-p}",
-        "T",
         "\\gamma",
         "\\mathbf{V}",
         "\\mathbf{V}^{-1}",
@@ -1159,8 +1152,6 @@
       "depth": 0,
       "context_text": "s is multivariate normal ([[SEE_TABLE:30.1]]) and also in the more general Barton-Turelli expression (Equation 24.26) for when normality is not assumed. The Morrissey-Sakrejda gradient for trait i is $$ \\beta_{M S,i}=\\frac{1}{\\overline{W}}\\frac{\\partial\\overline{W}}{\\partial\\overline{z}_{i}},\\quad\\mathrm{w h e r e}\\quad\\overline{W}=\\frac{1}{n}\\sum_{j=1}^{n}W(\\mathbf{z}_{j}) $$ (30.30b) where, as above, there are n data vectors, with $ W(\\mathbf{z}_j) $ denoting the fitness associated with data vector $ \\mathbf{z}_j $. As in Chapter 29, these expressions apply to general fitness fun",
       "symbols_used": [
-        "M",
-        "S",
         "W",
         "\\beta_{MS,i}",
         "\\mathbf{z}_{j}",
@@ -1168,7 +1159,9 @@
         "\\overline{z}_{i}",
         "n"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\beta_{MS,i}"
+      ]
     },
     {
       "id": "formula_30.31",
@@ -1532,14 +1525,11 @@
         "b_{o}",
         "e",
         "l",
-        "m",
-        "t",
         "w_{(t)}",
         "z_{m(t-1)}",
         "z_{o(t)}"
       ],
       "symbols_defined": [
-        "t",
         "w_{(t)}"
       ]
     },
@@ -1557,15 +1547,10 @@
       "symbols_used": [
         "\\alpha_{(t)}",
         "\\epsilon_{(t)}",
-        "\\mathsf{a}",
-        "\\mathsf{e}",
-        "\\mathsf{f}",
-        "\\mathsf{l}",
-        "\\mathsf{m}",
+        "\\mathsf{female}",
         "b_{d}",
         "b_{m}",
         "b_{o}",
-        "t",
         "w_{(t)}",
         "z_{m(t)}",
         "z_{m(t-1)}",
@@ -1587,12 +1572,10 @@
       "symbols_used": [
         "S_{m}",
         "\\delta_{f}",
-        "\\mathrm{f}",
-        "\\mathrm{o}",
+        "\\mathrm{off}",
         "b_{d}",
         "b_{m}",
         "b_{o}",
-        "t",
         "w_{(t)}",
         "z_{m(t)}",
         "z_{m(t-1)}",
@@ -1617,14 +1600,12 @@
         "A_{m}",
         "A_{o}",
         "S_{m}",
-        "\\mathrm{f}",
-        "\\mathrm{o}",
+        "\\mathrm{off}",
         "\\sigma^{2}(A_{m})",
         "\\sigma^{2}(z_{m})",
         "b_{d}",
         "b_{m}",
         "b_{o}",
-        "t",
         "z_{m(t)}",
         "z_{m(t-1)}",
         "z_{m}",
@@ -1650,12 +1631,13 @@
         "\\epsilon_{(t)}",
         "b_{m}",
         "b_{o}",
-        "t",
         "w_{o(t)}",
         "z_{m(t-1)}",
         "z_{o(t)}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "w_{o(t)}"
+      ]
     },
     {
       "id": "formula_30.41b",
@@ -1672,11 +1654,12 @@
         "\\alpha_{m(t-1)}",
         "\\epsilon_{(t-1)}",
         "b_{d}",
-        "t",
         "w_{m(t-1)}",
         "z_{m(t-1)}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "w_{m(t-1)}"
+      ]
     },
     {
       "id": "formula_30.41d",
@@ -1693,12 +1676,7 @@
         "A_{m}",
         "A_{o}",
         "S_{m}",
-        "\\mathrm{e}",
-        "\\mathrm{h}",
-        "\\mathrm{m}",
-        "\\mathrm{o}",
-        "\\mathrm{r}",
-        "\\mathrm{t}",
+        "\\mathrm{mother}",
         "\\sigma^{2}(z_{m})",
         "b_{d}",
         "b_{m}",
@@ -1728,13 +1706,8 @@
         "A_{m}",
         "A_{o}",
         "S_{m}",
-        "\\mathrm{e}",
-        "\\mathrm{f}",
-        "\\mathrm{h}",
-        "\\mathrm{m}",
-        "\\mathrm{o}",
-        "\\mathrm{r}",
-        "\\mathrm{t}",
+        "\\mathrm{mother}",
+        "\\mathrm{off}",
         "\\sigma^{2}(A_{m})",
         "\\sigma^{2}(z_{m})",
         "b_{m}",
@@ -3506,6 +3479,40 @@
           "canonical_sense_id": "chapter30::early-survival-offspring-or-maternal-fitness-component::S_m",
           "edge_weight": 1.0,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_30.41a",
+          "via_symbol": "w_{o(t)}",
+          "relation": "defines_symbol",
+          "reason": "w_{o(t)} defined by nearest upstream formula in chapter30; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "w_o(t)",
+          "symbol_role": "symbol",
+          "sense_id": "formula_30.41a::w_{o(t)}",
+          "canonical_sense_id": "chapter30::early-survival-offspring-or-maternal-fitness-component::w_o(t)",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_30.41b",
+          "via_symbol": "w_{m(t-1)}",
+          "relation": "defines_symbol",
+          "reason": "w_{m(t-1)} defined by nearest upstream formula in chapter30; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "w_m(t-1)",
+          "symbol_role": "symbol",
+          "sense_id": "formula_30.41b::w_{m(t-1)}",
+          "canonical_sense_id": "chapter30::early-survival-offspring-or-maternal-fitness-component::w_m(t-1)",
+          "edge_weight": 1.0,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
     },
@@ -3573,6 +3580,12 @@
     ],
     "canonical:S_i": [
       "formula_30.3::S_i"
+    ],
+    "z_{sd,i}": [
+      "formula_30.4a::z_{sd,i}"
+    ],
+    "canonical:z_sd,i": [
+      "formula_30.4a::z_{sd,i}"
     ],
     "\\mathbf{z}_{sd}": [
       "formula_30.4b::\\mathbf{z}_{sd}"
@@ -3700,6 +3713,12 @@
     "canonical:f": [
       "formula_30.29::f"
     ],
+    "\\beta_{MS,i}": [
+      "formula_30.30b::\\beta_{MS,i}"
+    ],
+    "canonical:\\beta_MS,i": [
+      "formula_30.30b::\\beta_{MS,i}"
+    ],
     "\\eta_{i}": [
       "formula_30.33a::\\eta_{i}"
     ],
@@ -3746,12 +3765,6 @@
       "formula_30.39a::w_{ij}",
       "formula_30.39b::w_{ij}"
     ],
-    "t": [
-      "formula_30.40a::t"
-    ],
-    "canonical:t": [
-      "formula_30.40a::t"
-    ],
     "w_{(t)}": [
       "formula_30.40a::w_{(t)}"
     ],
@@ -3769,6 +3782,18 @@
       "formula_30.40d::S_{m}",
       "formula_30.41d::S_{m}",
       "formula_30.42::S_{m}"
+    ],
+    "w_{o(t)}": [
+      "formula_30.41a::w_{o(t)}"
+    ],
+    "canonical:w_o(t)": [
+      "formula_30.41a::w_{o(t)}"
+    ],
+    "w_{m(t-1)}": [
+      "formula_30.41b::w_{m(t-1)}"
+    ],
+    "canonical:w_m(t-1)": [
+      "formula_30.41b::w_{m(t-1)}"
     ]
   },
   "symbol_sense_clusters": [
@@ -3978,23 +4003,6 @@
       "confidence": 0.9
     },
     {
-      "canonical_sense_id": "chapter30::early-survival-offspring-or-maternal-fitness-component::t",
-      "canonical_symbol": "t",
-      "symbol": "t",
-      "chapter_id": "chapter30",
-      "subsection": "Early Survival: Offspring or Maternal Fitness Component?",
-      "representative_sense_id": "formula_30.40a::t",
-      "representative_formula_id": "formula_30.40a",
-      "member_sense_ids": [
-        "formula_30.40a::t"
-      ],
-      "member_formula_ids": [
-        "formula_30.40a"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "chapter30::early-survival-offspring-or-maternal-fitness-component::w_(t)",
       "canonical_symbol": "w_(t)",
       "symbol": "w_{(t)}",
@@ -4007,6 +4015,40 @@
       ],
       "member_formula_ids": [
         "formula_30.40a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter30::early-survival-offspring-or-maternal-fitness-component::w_m(t-1)",
+      "canonical_symbol": "w_m(t-1)",
+      "symbol": "w_{m(t-1)}",
+      "chapter_id": "chapter30",
+      "subsection": "Early Survival: Offspring or Maternal Fitness Component?",
+      "representative_sense_id": "formula_30.41b::w_{m(t-1)}",
+      "representative_formula_id": "formula_30.41b",
+      "member_sense_ids": [
+        "formula_30.41b::w_{m(t-1)}"
+      ],
+      "member_formula_ids": [
+        "formula_30.41b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter30::early-survival-offspring-or-maternal-fitness-component::w_o(t)",
+      "canonical_symbol": "w_o(t)",
+      "symbol": "w_{o(t)}",
+      "chapter_id": "chapter30",
+      "subsection": "Early Survival: Offspring or Maternal Fitness Component?",
+      "representative_sense_id": "formula_30.41a::w_{o(t)}",
+      "representative_formula_id": "formula_30.41a",
+      "member_sense_ids": [
+        "formula_30.41a::w_{o(t)}"
+      ],
+      "member_formula_ids": [
+        "formula_30.41a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4075,6 +4117,23 @@
       ],
       "member_formula_ids": [
         "formula_30.21a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter30::gradients-for-general-fitness-surfaces::\\beta_MS,i",
+      "canonical_symbol": "\\beta_MS,i",
+      "symbol": "\\beta_{MS,i}",
+      "chapter_id": "chapter30",
+      "subsection": "Gradients for General Fitness Surfaces",
+      "representative_sense_id": "formula_30.30b::\\beta_{MS,i}",
+      "representative_formula_id": "formula_30.30b",
+      "member_sense_ids": [
+        "formula_30.30b::\\beta_{MS,i}"
+      ],
+      "member_formula_ids": [
+        "formula_30.30b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4360,6 +4419,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter30::the-directional-selection-gradient-vector-beta::z_sd,i",
+      "canonical_symbol": "z_sd,i",
+      "symbol": "z_{sd,i}",
+      "chapter_id": "chapter30",
+      "subsection": "The Directional Selection Gradient Vector, $ \\beta $",
+      "representative_sense_id": "formula_30.4a::z_{sd,i}",
+      "representative_formula_id": "formula_30.4a",
+      "member_sense_ids": [
+        "formula_30.4a::z_{sd,i}"
+      ],
+      "member_formula_ids": [
+        "formula_30.4a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter30::the-quadratic-selection-gradient-matrix-gamma::C_ij",
       "canonical_symbol": "C_ij",
       "symbol": "C_{ij}",
@@ -4423,6 +4499,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_30.24b",
@@ -4441,12 +4521,60 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_30.24b",
           "chapter_id": "chapter30",
           "via_symbol": "\\mathbf{U}",
           "family_key": "U",
+          "match_type": "family_candidate",
+          "confidence": 0.45
+        }
+      ]
+    },
+    {
+      "dependent_id": "formula_30.33a",
+      "symbol": "\\beta_{pa,i}",
+      "family_key": "\\beta,i",
+      "reason": "family-only symbol match; requires semantic review before entering the main graph",
+      "edge_status": "ambiguous",
+      "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
+      "candidates": [
+        {
+          "target_id": "formula_30.30b",
+          "chapter_id": "chapter30",
+          "via_symbol": "\\beta_{MS,i}",
+          "family_key": "\\beta,i",
+          "match_type": "family_candidate",
+          "confidence": 0.45
+        }
+      ]
+    },
+    {
+      "dependent_id": "formula_30.34",
+      "symbol": "\\beta_{\\mu,i}",
+      "family_key": "\\beta,i",
+      "reason": "family-only symbol match; requires semantic review before entering the main graph",
+      "edge_status": "ambiguous",
+      "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
+      "candidates": [
+        {
+          "target_id": "formula_30.30b",
+          "chapter_id": "chapter30",
+          "via_symbol": "\\beta_{MS,i}",
+          "family_key": "\\beta,i",
           "match_type": "family_candidate",
           "confidence": 0.45
         }

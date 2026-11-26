@@ -12,6 +12,7 @@ import {
   REVIEW_STATUSES,
   SUBSCRIPT_SYMBOL_NAMES,
 } from './concept_graph/calibrations.mjs';
+import { strictConceptNameValidation } from './concept_graph/concept_name_validation.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DEFAULT_INPUT_DIR = path.join(ROOT, 'tmp', 'concept-review');
@@ -304,7 +305,10 @@ async function autoFixChapter(chapterId, inputDir, outputDir, options) {
   const mapPath = path.join(inputDir, `${chapterId}_symbol_concept_map.json`);
   const mapPayload = await readJson(mapPath);
   const generatedAt = utcNow();
-  const decisions = (mapPayload.symbol_concepts || []).map((concept) => decideConcept(concept, generatedAt));
+  const candidates = options.openOnly
+    ? (mapPayload.symbol_concepts || []).filter((concept) => REVIEWABLE_STATUSES.has(concept.review_status || 'unreviewed'))
+    : (mapPayload.symbol_concepts || []);
+  const decisions = candidates.map((concept) => decideConcept(concept, generatedAt));
   const entries = decisions.filter((decision) => decision.patch).map((decision) => decision.patch);
   const llmQueue = decisions.filter((decision) => decision.llmRecord).map((decision) => decision.llmRecord);
   const humanQueue = decisions.filter((decision) => decision.humanItem).map((decision) => decision.humanItem);
@@ -997,6 +1001,7 @@ function validateLlmResult(raw, conceptByKey, generatedAt) {
   if (isWeakDefinition(definition) || isWeakDefinition(definitionZh)) issues.push('template_or_weak_definition');
   if (isFormulaArtifactConceptName(conceptName) || isFormulaExpressionText(definition)) issues.push('formula_or_symbol_artifact');
   if (looksLikeRawSymbolName(conceptName, raw.symbol || original.symbol)) issues.push('raw_symbol_concept_name');
+  issues.push(...strictConceptNameValidation({ concept_name: conceptName, symbol: raw.symbol || original.symbol }).reasons);
   if (hasEnglishEncodingArtifact(conceptName) || hasEnglishEncodingArtifact(definition)) issues.push('encoding_artifact');
   if (reviewStatus === 'approved') issues.push('llm_cannot_auto_approve');
 
@@ -1446,6 +1451,7 @@ function parseArgs(args) {
     else if (arg === '--all') options.all = true;
     else if (arg === '--apply') options.apply = true;
     else if (arg === '--summary') options.summary = true;
+    else if (arg === '--open-only') options.openOnly = true;
     else if (arg === '--chapter') options.chapter = args[++index];
     else if (arg === '--input-dir') options.inputDir = args[++index];
     else if (arg === '--output-dir') options.outputDir = args[++index];
@@ -1483,6 +1489,7 @@ function printHelp() {
 Usage:
   node scripts/auto-fix-concept-review.mjs scan --chapter chapter2
   node scripts/auto-fix-concept-review.mjs scan --all [--apply]
+  node scripts/auto-fix-concept-review.mjs scan --all --open-only [--apply]
   node scripts/auto-fix-concept-review.mjs import-llm-results --chapter chapter2 --input tmp/results.jsonl [--apply]
 
 Outputs:

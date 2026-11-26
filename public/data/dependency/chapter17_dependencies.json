@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter17",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_17.1a",
@@ -36,7 +36,6 @@
       "depth": 0,
       "context_text": "tation (to avoid confusion, in this chapter we will use roman E for expectation and italic E for environmental values), the population environmental variance is the average of the $ \\sigma_{i}^{2} $, $$ \\sigma_{E}^{2}=\\mathrm{E}[\\sigma_{i}^{2}] $$ (17.1b)",
       "symbols_used": [
-        "\\mathrm{E}",
         "\\sigma_{E}^{2}",
         "\\sigma_{i}^{2}"
       ],
@@ -269,7 +268,6 @@
       "context_text": "ease $ A_v $ can eventually result in this constraint being violated, which generates a negative variance. Under the additive model, the mean population value for the environmental variance is simply $$ \\sigma_{E}^{2}=\\mathrm{E}\\left(\\sigma_{e}^{2}+A_{v}\\right)=\\sigma_{e}^{2}+\\mu_{A_{v}} $$ (17.4c)",
       "symbols_used": [
         "A_{v}",
-        "\\mathrm{E}",
         "\\mu_{A_{v}}",
         "\\sigma_{E}^{2}",
         "\\sigma_{e}^{2}"
@@ -549,7 +547,6 @@
         "A_{m}",
         "A_{v}",
         "W",
-        "\\mathrm{E}",
         "e",
         "s"
       ],
@@ -616,7 +613,6 @@
         "\\bar{\\imath}",
         "\\sigma_{z}^{2}",
         "h_{v}^{2}",
-        "p",
         "x_{[1-p]}"
       ],
       "symbols_defined": [
@@ -695,7 +691,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -721,7 +717,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_17.2c::\\sigma_{E}^{2}",
           "canonical_sense_id": "chapter17::the-multiplicative-model::\\sigma_E^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -751,7 +747,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -773,7 +769,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -837,7 +833,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_17.5b::h_{v}^{2}",
           "canonical_sense_id": "chapter17::the-heritability-of-the-environmental-variance-h-v-2::h_v^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -863,7 +859,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_17.6a::\\Delta",
           "canonical_sense_id": "chapter17::translating-the-response-in-a-v-into-response-in-sigma-e-2::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -885,7 +881,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -902,7 +898,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_17.6b::\\Delta",
           "canonical_sense_id": "chapter17::translating-the-response-in-a-v-into-response-in-sigma-e-2::\\Delta",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -978,7 +974,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -995,7 +991,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1012,7 +1008,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1029,7 +1025,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_17.5c::h_{v}^{2}",
           "canonical_sense_id": "chapter17::the-heritability-of-the-environmental-variance-h-v-2::h_v^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1098,7 +1094,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1115,7 +1111,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_17.10c::R_{A_{v}}",
           "canonical_sense_id": "chapter17::response-from-directional-selection-on-z::R_{A_v}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1501,180 +1497,5 @@
       "confidence": 0.9
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_17.6a",
-      "symbol": "\\sigma_{E}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_17.1b",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.2c",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.2d",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.3d",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.4c",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_17.6b",
-      "symbol": "\\sigma_{E}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_17.1b",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.2c",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.2d",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.3d",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.4c",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.6a",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_17.6c",
-      "symbol": "\\sigma_{E}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_17.1b",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.2c",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.2d",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.3d",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.4c",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.6a",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_17.6b",
-          "chapter_id": "chapter17",
-          "via_symbol": "\\sigma_{E}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

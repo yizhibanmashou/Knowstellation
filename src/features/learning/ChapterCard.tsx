@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import type { SearchFormula } from '../../shared/types/formula';
 import type { ChapterLearningEntry } from '../../shared/types/learning';
@@ -13,6 +13,7 @@ interface ChapterCardProps {
 
 export function ChapterCard({ chapter, searchIndex }: ChapterCardProps) {
   const [open, setOpen] = useState(false);
+  const previewId = useId();
   const navigate = useNavigate();
   const copy = getUiCopy(DEFAULT_LANGUAGE).navigator;
   const first = resolveRecommendedChapterFormulaId(chapter, searchIndex);
@@ -33,13 +34,13 @@ export function ChapterCard({ chapter, searchIndex }: ChapterCardProps) {
 
   return (
     <article className={`learning-card ${open ? 'learning-card--open' : ''}`}>
-      <button type="button" className="learning-card__summary" onClick={() => setOpen((value) => !value)}>
+      <button type="button" className="learning-card__summary" onClick={() => setOpen((value) => !value)} aria-expanded={open} aria-controls={previewId}>
         <span className="learning-card__eyebrow">{formatChapterLabel(chapter.chapter_id, chapter.chapter)}</span>
         <strong>{chapterTitle}</strong>
         <span>{chapter.backbone_formula_ids.length} {copy.roots} · {chapter.full_formula_ids.length} {copy.formulas}</span>
       </button>
       {open ? (
-        <div className="learning-card__preview">
+        <div id={previewId} className="learning-card__preview">
           <p>{chapterDescription}</p>
           <div className="learning-card__sequence">
             {chapter.representative_formula_ids.map((id) => (

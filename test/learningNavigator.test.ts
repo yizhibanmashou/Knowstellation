@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
+  buildStudyFormulaHref,
   getChapterByNumber,
   getStudyFormulaIds,
   getText,
@@ -83,6 +84,25 @@ test('resolveNextStudyFormulaId returns the next formula in the active study seq
   assert.equal(resolveNextStudyFormulaId(['formula_2.1', 'formula_2.2a', 'formula_2.2b'], 'formula_2.1'), 'formula_2.2a');
   assert.equal(resolveNextStudyFormulaId(['formula_2.1', 'formula_2.2a'], 'formula_2.2a'), null);
   assert.equal(resolveNextStudyFormulaId(['formula_2.1'], 'formula_missing'), null);
+});
+
+test('buildStudyFormulaHref opens chapter timeline steps on the requested formula and clears stale concepts', () => {
+  const href = buildStudyFormulaHref({
+    formulaId: 'formula_2.2a',
+    params: new URLSearchParams('layer=full&selected=formula_2.1&conceptId=concept_old'),
+    routeChapterId: 'chapter2',
+  });
+
+  assert.equal(href, '/graph/formula_2.2a?layer=full&selected=formula_2.2a&chapterId=chapter2&mode=formula');
+});
+
+test('buildStudyFormulaHref keeps in-graph formula steps on the selected formula', () => {
+  const href = buildStudyFormulaHref({
+    formulaId: 'formula_2.2a',
+    params: new URLSearchParams('mode=formula&chapterId=chapter2&conceptId=concept_alpha&selected=formula_2.1'),
+  });
+
+  assert.equal(href, '/graph/formula_2.2a?mode=formula&chapterId=chapter2&selected=formula_2.2a');
 });
 
 test('isChapterStudyFormulaLocked unlocks current, learned, next learned-adjacent, and full sequence formulas', () => {
@@ -176,6 +196,8 @@ function concept(overrides: Partial<ConceptSearchResult>): ConceptSearchResult {
     resultType: 'concept',
     id: overrides.id || `concept:${overrides.concept_id || 'concept_alpha'}`,
     concept_id: overrides.concept_id || 'concept_alpha',
+    canonical_concept_id: overrides.canonical_concept_id,
+    canonical_concept_name: overrides.canonical_concept_name,
     chapter_id: overrides.chapter_id || 'chapter2',
     formula_id: overrides.formula_id || 'formula_2.1',
     title: overrides.title || 'polymorphism-divergence ratio',
@@ -481,7 +503,7 @@ test('buildConceptLearningNav falls back to the chapter sequence without a conce
   assert.equal(nav?.nextFromCurrent?.source, 'chapter_sequence');
 });
 
-test('buildConceptLearningNav skips locked sequence fallback in the recommended concept path', () => {
+test('buildConceptLearningNav gates backbone concepts by the previous sequence step', () => {
   const chapter = getChapterByNumber(chapterPayload, 2)!;
   const nodes = buildChapterConceptLearningNodes({
     chapter,
@@ -489,6 +511,7 @@ test('buildConceptLearningNav skips locked sequence fallback in the recommended 
     conceptIndex: [
       concept({ concept_id: 'concept_current', formula_id: 'formula_2.1', title: 'Current', symbol: 'C' }),
       concept({ concept_id: 'concept_sequence', formula_id: 'formula_2.2a', title: 'Sequence', symbol: 'S' }),
+      concept({ concept_id: 'concept_third', formula_id: 'formula_2.2b', title: 'Third', symbol: 'T' }),
     ],
   });
   const conceptNavigation: ConceptNavigationEntry[] = [
@@ -497,7 +520,7 @@ test('buildConceptLearningNav skips locked sequence fallback in the recommended 
       formula_id: 'formula_2.1',
       title: 'Current',
       symbol: 'C',
-      prerequisite_concept_ids: [],
+      prerequisite_concept_ids: ['concept_outside_path'],
       depth: 0,
       order: 0,
     },
@@ -510,8 +533,17 @@ test('buildConceptLearningNav skips locked sequence fallback in the recommended 
       depth: 1,
       order: 1,
     },
+    {
+      concept_id: 'concept_third',
+      formula_id: 'formula_2.2b',
+      title: 'Third',
+      symbol: 'T',
+      prerequisite_concept_ids: ['concept_sequence'],
+      depth: 2,
+      order: 2,
+    },
   ];
-  const nav = buildConceptLearningNav({
+  const lockedNav = buildConceptLearningNav({
     chapterId: 'chapter2',
     nodes,
     routeConceptId: 'concept_current',
@@ -520,12 +552,140 @@ test('buildConceptLearningNav skips locked sequence fallback in the recommended 
     learnedConceptIds: new Set(),
     layer: 'backbone',
   });
+  const unlockedNav = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    routeConceptId: 'concept_current',
+    currentView: conceptView({ concept_id: 'concept_current', prerequisite_concepts: [], introduced_concepts: [] }),
+    conceptNavigation,
+    learnedConceptIds: new Set(['concept_current']),
+    layer: 'backbone',
+  });
 
-  assert.equal(nav?.steps.find((step) => step.conceptId === 'concept_sequence')?.locked, true);
-  assert.equal(nav?.nextFromCurrent, null);
+  assert.equal(lockedNav?.steps.find((step) => step.conceptId === 'concept_current')?.locked, false);
+  assert.deepEqual(lockedNav?.steps.find((step) => step.conceptId === 'concept_current')?.prerequisiteConceptIds, ['concept_outside_path']);
+  assert.equal(lockedNav?.steps.find((step) => step.conceptId === 'concept_sequence')?.locked, true);
+  assert.equal(lockedNav?.steps.find((step) => step.conceptId === 'concept_third')?.locked, true);
+  assert.equal(lockedNav?.nextFromCurrent, null);
+  assert.equal(unlockedNav?.steps.find((step) => step.conceptId === 'concept_sequence')?.locked, false);
+  assert.equal(unlockedNav?.nextFromCurrent?.conceptId, 'concept_sequence');
 });
 
-test('buildConceptLearningNav locks only the recommended concept path', () => {
+test('buildConceptLearningNav makes the first chapter2 backbone concept clickable without a root prerequisite', () => {
+  const chapter = getChapterByNumber(chapterPayload, 2)!;
+  const nodes = buildChapterConceptLearningNodes({
+    chapter,
+    maxConcepts: 3,
+    conceptIndex: [
+      concept({ concept_id: 'concept_first', formula_id: 'formula_2.1', title: 'First', symbol: 'F' }),
+      concept({ concept_id: 'concept_second', formula_id: 'formula_2.2a', title: 'Second', symbol: 'S' }),
+    ],
+    conceptNavigation: [
+      {
+        concept_id: 'concept_first',
+        formula_id: 'formula_2.1',
+        title: 'First',
+        symbol: 'F',
+        prerequisite_concept_ids: ['concept_cycle_second'],
+        depth: 3,
+        order: 10,
+      },
+      {
+        concept_id: 'concept_second',
+        formula_id: 'formula_2.2a',
+        title: 'Second',
+        symbol: 'S',
+        prerequisite_concept_ids: ['concept_first'],
+        depth: 4,
+        order: 11,
+      },
+    ],
+  });
+  const nav = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    conceptNavigation: [
+      {
+        concept_id: 'concept_first',
+        formula_id: 'formula_2.1',
+        title: 'First',
+        symbol: 'F',
+        prerequisite_concept_ids: ['concept_cycle_second'],
+        depth: 3,
+        order: 10,
+      },
+      {
+        concept_id: 'concept_second',
+        formula_id: 'formula_2.2a',
+        title: 'Second',
+        symbol: 'S',
+        prerequisite_concept_ids: ['concept_first'],
+        depth: 4,
+        order: 11,
+      },
+    ],
+    learnedConceptIds: new Set(),
+    layer: 'backbone',
+  });
+
+  assert.equal(nav?.steps[0].conceptId, 'concept_first');
+  assert.equal(nav?.steps[0].locked, false);
+  assert.equal(nav?.steps[1].locked, true);
+});
+
+test('buildConceptLearningNav ignores prerequisite cycles as hard click gates', () => {
+  const chapter = getChapterByNumber(chapterPayload, 2)!;
+  const conceptNavigation: ConceptNavigationEntry[] = [
+    {
+      concept_id: 'concept_first',
+      formula_id: 'formula_2.1',
+      title: 'First',
+      symbol: 'F',
+      prerequisite_concept_ids: ['concept_second'],
+      depth: 1,
+      order: 0,
+    },
+    {
+      concept_id: 'concept_second',
+      formula_id: 'formula_2.2a',
+      title: 'Second',
+      symbol: 'S',
+      prerequisite_concept_ids: ['concept_first'],
+      depth: 1,
+      order: 1,
+    },
+  ];
+  const nodes = buildChapterConceptLearningNodes({
+    chapter,
+    maxConcepts: 2,
+    conceptIndex: [
+      concept({ concept_id: 'concept_first', formula_id: 'formula_2.1', title: 'First', symbol: 'F' }),
+      concept({ concept_id: 'concept_second', formula_id: 'formula_2.2a', title: 'Second', symbol: 'S' }),
+    ],
+    conceptNavigation,
+  });
+  const beforeLearning = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    conceptNavigation,
+    learnedConceptIds: new Set(),
+    layer: 'backbone',
+  });
+  const afterFirst = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    conceptNavigation,
+    learnedConceptIds: new Set(['concept_first']),
+    layer: 'backbone',
+  });
+
+  assert.equal(beforeLearning?.steps[0].locked, false);
+  assert.equal(beforeLearning?.steps[1].locked, true);
+  assert.deepEqual(beforeLearning?.steps[0].prerequisiteConceptIds, ['concept_second']);
+  assert.equal(afterFirst?.steps[1].locked, false);
+});
+
+test('buildConceptLearningNav falls back to selected formula when route concept id is grouped elsewhere', () => {
   const chapter = getChapterByNumber(chapterPayload, 2)!;
   const nodes = buildChapterConceptLearningNodes({
     chapter,
@@ -535,6 +695,31 @@ test('buildConceptLearningNav locks only the recommended concept path', () => {
       concept({ concept_id: 'concept_sequence', formula_id: 'formula_2.2a', title: 'Sequence', symbol: 'S' }),
     ],
   });
+  const nav = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    routeConceptId: 'canonical_grouped_current',
+    selectedFormulaId: 'formula_2.1',
+    currentView: conceptView({ concept_id: 'canonical_grouped_current' }),
+    learnedConceptIds: new Set(),
+    layer: 'backbone',
+  });
+
+  assert.equal(nav?.current?.conceptId, 'concept_current');
+  assert.equal(nav?.steps.find((step) => step.conceptId === 'concept_sequence')?.locked, true);
+  assert.equal(nav?.nextFromCurrent, null);
+});
+
+test('buildConceptLearningNav unlocks full layer and honors related concept learning state', () => {
+  const chapter = getChapterByNumber(chapterPayload, 2)!;
+  const nodes = buildChapterConceptLearningNodes({
+    chapter,
+    maxConcepts: 3,
+    conceptIndex: [
+      concept({ concept_id: 'concept_current', formula_id: 'formula_2.1', title: 'Current', symbol: 'C' }),
+      concept({ concept_id: 'concept_sequence', formula_id: 'formula_2.2a', title: 'Sequence', symbol: 'S' }),
+    ],
+  }).map((node) => node.conceptId === 'concept_current' ? { ...node, relatedConceptIds: ['concept_current_alias'] } : node);
   const conceptNavigation: ConceptNavigationEntry[] = [
     {
       concept_id: 'concept_current',
@@ -570,16 +755,22 @@ test('buildConceptLearningNav locks only the recommended concept path', () => {
   const backbone = buildConceptLearningNav({
     chapterId: 'chapter2',
     nodes,
-    routeConceptId: 'concept_current',
     currentView,
     conceptNavigation,
     learnedConceptIds: new Set(),
     layer: 'backbone',
   });
+  const relatedLearned = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    currentView,
+    conceptNavigation,
+    learnedConceptIds: new Set(['concept_current_alias']),
+    layer: 'backbone',
+  });
   const full = buildConceptLearningNav({
     chapterId: 'chapter2',
     nodes,
-    routeConceptId: 'concept_current',
     currentView,
     conceptNavigation,
     learnedConceptIds: new Set(),
@@ -588,8 +779,118 @@ test('buildConceptLearningNav locks only the recommended concept path', () => {
 
   assert.equal(backbone?.steps.find((step) => step.conceptId === 'concept_sequence')?.locked, true);
   assert.equal(backbone?.nextFromCurrent, null);
+  assert.equal(relatedLearned?.steps.find((step) => step.conceptId === 'concept_sequence')?.locked, false);
+  assert.equal(relatedLearned?.nextFromCurrent?.conceptId, 'concept_sequence');
   assert.equal(full?.steps.find((step) => step.conceptId === 'concept_sequence')?.locked, false);
   assert.equal(full?.nextFromCurrent?.conceptId, 'concept_sequence');
+});
+
+test('buildConceptLearningNav shares canonical learning state across grouped concept ids', () => {
+  const chapter = getChapterByNumber(chapterPayload, 2)!;
+  const conceptNavigation: ConceptNavigationEntry[] = [
+    {
+      concept_id: 'concept_current',
+      canonical_concept_id: 'canonical_current',
+      canonical_concept_name: 'Current',
+      formula_id: 'formula_2.1',
+      title: 'Current',
+      symbol: 'C',
+      prerequisite_concept_ids: [],
+      depth: 0,
+      order: 0,
+    },
+    {
+      concept_id: 'concept_current_alias',
+      canonical_concept_id: 'canonical_current',
+      canonical_concept_name: 'Current',
+      formula_id: 'formula_2.1',
+      title: 'Current',
+      symbol: 'C',
+      prerequisite_concept_ids: [],
+      depth: 0,
+      order: 1,
+    },
+    {
+      concept_id: 'concept_sequence',
+      formula_id: 'formula_2.2a',
+      title: 'Sequence',
+      symbol: 'S',
+      prerequisite_concept_ids: ['concept_current'],
+      depth: 1,
+      order: 2,
+    },
+  ];
+  const nodes = buildChapterConceptLearningNodes({
+    chapter,
+    maxConcepts: 3,
+    conceptIndex: [
+      concept({ concept_id: 'concept_current', formula_id: 'formula_2.1', title: 'Current', symbol: 'C', canonical_concept_id: 'canonical_current' }),
+      concept({ concept_id: 'concept_current_alias', formula_id: 'formula_2.1', title: 'Current', symbol: 'C', canonical_concept_id: 'canonical_current' }),
+      concept({ concept_id: 'concept_sequence', formula_id: 'formula_2.2a', title: 'Sequence', symbol: 'S' }),
+    ],
+    conceptNavigation,
+  });
+  const nav = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    conceptNavigation,
+    learnedConceptIds: new Set(['canonical_current']),
+    layer: 'backbone',
+  });
+
+  assert.equal(nav?.steps[0].relatedConceptIds.includes('canonical_current'), true);
+  assert.equal(nav?.steps.find((step) => step.conceptId === 'concept_sequence')?.locked, false);
+});
+
+test('buildConceptLearningNav has no permanently locked nodes after learning along the first sequence', () => {
+  const chapter = getChapterByNumber(chapterPayload, 2)!;
+  const nodes = buildChapterConceptLearningNodes({
+    chapter,
+    maxConcepts: 3,
+    conceptIndex: [
+      concept({ concept_id: 'concept_first', formula_id: 'formula_2.1', title: 'First', symbol: 'F' }),
+      concept({ concept_id: 'concept_second', formula_id: 'formula_2.2a', title: 'Second', symbol: 'S' }),
+      concept({ concept_id: 'concept_third', formula_id: 'formula_2.2b', title: 'Third', symbol: 'T' }),
+    ],
+  });
+  const afterFirst = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    learnedConceptIds: new Set(['concept_first']),
+    layer: 'backbone',
+  });
+  const afterSecond = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    learnedConceptIds: new Set(['concept_first', 'concept_second']),
+    layer: 'backbone',
+  });
+
+  assert.equal(afterFirst?.steps.find((step) => step.conceptId === 'concept_second')?.locked, false);
+  assert.equal(afterFirst?.steps.find((step) => step.conceptId === 'concept_third')?.locked, true);
+  assert.equal(afterSecond?.steps.find((step) => step.conceptId === 'concept_third')?.locked, false);
+});
+
+test('buildConceptLearningNav keeps learned concepts clickable even when earlier sequence concepts are incomplete', () => {
+  const chapter = getChapterByNumber(chapterPayload, 2)!;
+  const nodes = buildChapterConceptLearningNodes({
+    chapter,
+    maxConcepts: 3,
+    conceptIndex: [
+      concept({ concept_id: 'concept_first', formula_id: 'formula_2.1', title: 'First', symbol: 'F' }),
+      concept({ concept_id: 'concept_second', formula_id: 'formula_2.2a', title: 'Second', symbol: 'S' }),
+      concept({ concept_id: 'concept_third', formula_id: 'formula_2.2b', title: 'Third', symbol: 'T' }),
+    ],
+  });
+  const nav = buildConceptLearningNav({
+    chapterId: 'chapter2',
+    nodes,
+    learnedConceptIds: new Set(['concept_third']),
+    layer: 'backbone',
+  });
+
+  assert.equal(nav?.steps.find((step) => step.conceptId === 'concept_second')?.locked, true);
+  assert.equal(nav?.steps.find((step) => step.conceptId === 'concept_third')?.locked, false);
 });
 
 test('resolveNextConceptFromCurrent loops to the first unlocked chapter concept after the last step', () => {

@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter20",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_20.1a",
@@ -920,8 +920,7 @@
         "\\mathbf{a}",
         "\\mathbf{e}",
         "\\mathbf{u}_{i}",
-        "\\mathbf{y}",
-        "k"
+        "\\mathbf{y}"
       ],
       "symbols_defined": [
         "\\mathbf{y}"
@@ -1043,7 +1042,6 @@
       "depth": 1,
       "context_text": "Alternatively, one can base a kinship estimator on the total number of shared AIS alleles over L loci (Day-Williams et al. 2011). First, we define $$ S_{xy}=\\sum_{\\ell=1}^{L}S_{xy,\\ell} $$ (20.23e)",
       "symbols_used": [
-        "L",
         "S_{xy,\\ell}",
         "S_{xy}"
       ],
@@ -1085,14 +1083,14 @@
       "depth": 3,
       "context_text": "Rearranging yields the Day-Williams estimator $$ \\widehat{\\theta}_{x y,D W}=\\frac{S_{x y}-\\sum_{\\ell=1}^{L}s_{\\ell}}{L-\\sum_{\\ell=1}^{L}s_{\\ell}} $$ (20.23g)",
       "symbols_used": [
-        "D",
         "L",
         "S_{xy}",
-        "W",
         "\\widehat{\\theta}_{xy,DW}",
         "s_{\\ell}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\widehat{\\theta}_{xy,DW}"
+      ]
     },
     {
       "id": "formula_20.23h",
@@ -1126,9 +1124,6 @@
       "depth": 0,
       "context_text": "n 20.23c, the probability that a randomly drawn allele from $x$ and $y$ are both 1 is $$ \\Pr(b_{x,\\ell}=b_{y,\\ell}=1)=\\theta_{x y}p_{\\ell}+(1-\\theta_{x y})p_{\\ell}^{2} $$ (20.23h) which rearranges to $$ \\theta_{xy}=\\frac{\\Pr(b_{x,\\ell}=b_{y,\\ell}=1)-p_{\\ell}^{2}}{p_{\\ell}(1-p_{\\ell})}=\\frac{E[b_{x,\\ell}b_{y,\\ell}]-(E[b_{\\ell}])^{2}}{p_{\\ell}(1-p_{\\ell})}=\\frac{\\sigma(b_{x,\\ell},b_{y,\\ell})}{\\sigma(b_{x,\\ell})\\sigma(b_{y,\\ell})}=\\mathrm{corr}(b_{x,\\ell},b_{y,\\ell}) $$ (20.23i) namely, the correlation between a random allele in x and a random allele in y.",
       "symbols_used": [
-        "\\mathrm{c}",
-        "\\mathrm{o}",
-        "\\mathrm{r}",
         "\\theta_{xy}",
         "b_{\\ell}",
         "b_{x,\\ell}",
@@ -1154,16 +1149,9 @@
       "symbols_used": [
         "T_{x,\\ell}",
         "T_{y,\\ell}",
-        "\\mathrm{c}",
-        "\\mathrm{o}",
-        "\\mathrm{r}",
         "p_{\\ell}"
       ],
-      "symbols_defined": [
-        "\\mathrm{c}",
-        "\\mathrm{o}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_20.23k",
@@ -1179,19 +1167,12 @@
       "symbols_used": [
         "T_{x,\\ell}",
         "T_{y,\\ell}",
-        "\\mathrm{c}",
-        "\\mathrm{o}",
-        "\\mathrm{r}",
         "\\theta_{xy}",
         "b_{x,\\ell}",
         "b_{y,\\ell}",
         "p_{\\ell}"
       ],
-      "symbols_defined": [
-        "\\mathrm{c}",
-        "\\mathrm{o}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_20.23m",
@@ -1705,7 +1686,7 @@
       "subsection": "Bivariate Animal Models: REML Estimates of $ \\sigma(A_{z}, A_{w}), S_{A} $, and $ S_{z} $",
       "position": 73,
       "source_position": 89,
-      "depth": 2,
+      "depth": 0,
       "context_text": "}_{z}\\\\ \\mathbf{a}_{w}\\\\ \\mathbf{e}_{z}\\\\ \\mathbf{e}_{w}\\end{pmatrix}=\\begin{pmatrix}\\mathbf{G}\\otimes\\mathbf{A}&\\mathbf{C}\\\\ \\mathbf{C}^{T}&\\mathbf{E}\\otimes\\mathbf{I}\\end{pmatrix} $$ (20.29a) where $$ \\mathbf{C}=\\begin{pmatrix}\\boldsymbol{\\sigma}(\\mathbf{a}_{z},\\mathbf{e}_{z})&\\boldsymbol{\\sigma}(\\mathbf{a}_{z},\\mathbf{e}_{w})\\\\\\boldsymbol{\\sigma}(\\mathbf{a}_{w},\\mathbf{e}_{z})&\\boldsymbol{\\sigma}(\\mathbf{a}_{w},\\mathbf{e}_{w})\\end{pmatrix}=\\begin{pmatrix}\\mathbf{0}&\\boldsymbol{\\sigma}(A_{z},e_{w})\\mathbf{A}\\\\\\boldsymbol{\\sigma}(A_{w},e_{z})\\mathbf{A}&\\mathbf{0}\\end{pmatrix} $$ (20.29b)",
       "symbols_used": [
         "A_{w}",
@@ -3326,19 +3307,19 @@
         {
           "type": "formula",
           "target_id": "formula_20.23j",
-          "via_symbol": "\\mathrm{c}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{c} defined by nearest upstream formula in chapter20; nearby text also cites the formula.",
+          "via_symbol": "Equation 20.23j",
+          "relation": "explicit_reference",
+          "reason": "Context explicitly references Equation 20.23j",
           "confidence": 0.98,
           "cross_chapter": false,
           "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "c",
-          "symbol_role": "symbol",
-          "sense_id": "formula_20.23j::\\mathrm{c}",
-          "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::c",
+          "edge_evidence": "explicit_reference",
+          "canonical_symbol": "20.23j",
+          "symbol_role": "reference",
+          "sense_id": null,
+          "canonical_sense_id": null,
           "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+          "review_note": "Explicit source citation from nearby text."
         }
       ]
     },
@@ -3446,23 +3427,6 @@
           "canonical_sense_id": "chapter20::consistency-tests-accuracy-reliability-and-caveats-when-using-pbvs::\\rho",
           "edge_weight": 1.0,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_20.23k",
-          "via_symbol": "o",
-          "relation": "defines_symbol",
-          "reason": "o defined by nearest upstream formula in chapter20",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "o",
-          "symbol_role": "variable",
-          "sense_id": "formula_20.23k::\\mathrm{o}",
-          "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::o",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -4034,25 +3998,7 @@
     },
     {
       "dependent_id": "formula_20.29b",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_20.23k",
-          "via_symbol": "o",
-          "relation": "defines_symbol",
-          "reason": "o defined by nearest upstream formula in chapter20",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "o",
-          "symbol_role": "variable",
-          "sense_id": "formula_20.23k::\\mathrm{o}",
-          "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::o",
-          "edge_weight": 0.82,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_20.29c",
@@ -4133,23 +4079,6 @@
           "sense_id": "formula_20.23d::\\widehat{\\theta}_{xy}",
           "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::\\hat{\\theta}_xy",
           "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_20.23k",
-          "via_symbol": "o",
-          "relation": "defines_symbol",
-          "reason": "o defined by nearest upstream formula in chapter20",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "canonical_match",
-          "canonical_symbol": "o",
-          "symbol_role": "variable",
-          "sense_id": "formula_20.23k::\\mathrm{o}",
-          "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::o",
-          "edge_weight": 0.82,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4290,35 +4219,17 @@
       "formula_20.23e::S_{xy}",
       "formula_20.23f::S_{xy}"
     ],
+    "\\widehat{\\theta}_{xy,DW}": [
+      "formula_20.23g::\\widehat{\\theta}_{xy,DW}"
+    ],
+    "canonical:\\hat{\\theta}_xy,DW": [
+      "formula_20.23g::\\widehat{\\theta}_{xy,DW}"
+    ],
     "\\theta_{xy}": [
       "formula_20.23i::\\theta_{xy}"
     ],
     "canonical:\\theta_xy": [
       "formula_20.23i::\\theta_{xy}"
-    ],
-    "\\mathrm{c}": [
-      "formula_20.23j::\\mathrm{c}",
-      "formula_20.23k::\\mathrm{c}"
-    ],
-    "canonical:c": [
-      "formula_20.23j::\\mathrm{c}",
-      "formula_20.23k::\\mathrm{c}"
-    ],
-    "\\mathrm{o}": [
-      "formula_20.23j::\\mathrm{o}",
-      "formula_20.23k::\\mathrm{o}"
-    ],
-    "canonical:o": [
-      "formula_20.23j::\\mathrm{o}",
-      "formula_20.23k::\\mathrm{o}"
-    ],
-    "\\mathrm{r}": [
-      "formula_20.23j::\\mathrm{r}",
-      "formula_20.23k::\\mathrm{r}"
-    ],
-    "canonical:r": [
-      "formula_20.23j::\\mathrm{r}",
-      "formula_20.23k::\\mathrm{r}"
     ],
     "\\widehat{A}_{xx}": [
       "formula_20.23m::\\widehat{A}_{xx}"
@@ -4780,6 +4691,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::\\hat{\\theta}_xy,DW",
+      "canonical_symbol": "\\hat{\\theta}_xy,DW",
+      "symbol": "\\widehat{\\theta}_{xy,DW}",
+      "chapter_id": "chapter20",
+      "subsection": "Obtaining the Relationship Matrix: Marker Data",
+      "representative_sense_id": "formula_20.23g::\\widehat{\\theta}_{xy,DW}",
+      "representative_formula_id": "formula_20.23g",
+      "member_sense_ids": [
+        "formula_20.23g::\\widehat{\\theta}_{xy,DW}"
+      ],
+      "member_formula_ids": [
+        "formula_20.23g"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::\\theta_xy",
       "canonical_symbol": "\\theta_xy",
       "symbol": "\\theta_{xy}",
@@ -4795,63 +4723,6 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::c",
-      "canonical_symbol": "c",
-      "symbol": "\\mathrm{c}",
-      "chapter_id": "chapter20",
-      "subsection": "Obtaining the Relationship Matrix: Marker Data",
-      "representative_sense_id": "formula_20.23j::\\mathrm{c}",
-      "representative_formula_id": "formula_20.23j",
-      "member_sense_ids": [
-        "formula_20.23j::\\mathrm{c}",
-        "formula_20.23k::\\mathrm{c}"
-      ],
-      "member_formula_ids": [
-        "formula_20.23j",
-        "formula_20.23k"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::o",
-      "canonical_symbol": "o",
-      "symbol": "\\mathrm{o}",
-      "chapter_id": "chapter20",
-      "subsection": "Obtaining the Relationship Matrix: Marker Data",
-      "representative_sense_id": "formula_20.23j::\\mathrm{o}",
-      "representative_formula_id": "formula_20.23j",
-      "member_sense_ids": [
-        "formula_20.23j::\\mathrm{o}",
-        "formula_20.23k::\\mathrm{o}"
-      ],
-      "member_formula_ids": [
-        "formula_20.23j",
-        "formula_20.23k"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter20::obtaining-the-relationship-matrix-marker-data::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "chapter20",
-      "subsection": "Obtaining the Relationship Matrix: Marker Data",
-      "representative_sense_id": "formula_20.23j::\\mathrm{r}",
-      "representative_formula_id": "formula_20.23j",
-      "member_sense_ids": [
-        "formula_20.23j::\\mathrm{r}",
-        "formula_20.23k::\\mathrm{r}"
-      ],
-      "member_formula_ids": [
-        "formula_20.23j",
-        "formula_20.23k"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
     },
     {
       "canonical_sense_id": "chapter20::rausher-s-consistency-criteria::R",
@@ -5038,6 +4909,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_20.23d",
@@ -5056,6 +4931,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_20.23d",
@@ -5074,6 +4953,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_20.24b",
@@ -5092,6 +4975,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_20.24b",
@@ -5110,6 +4997,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_20.24b",
@@ -5128,6 +5019,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_20.24b",
@@ -5146,6 +5041,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_20.24b",

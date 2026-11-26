@@ -60,6 +60,22 @@ export function resolveNextStudyFormulaId(formulaIds: string[], currentFormulaId
   return formulaIds[currentIndex + 1] || null;
 }
 
+export function buildStudyFormulaHref(input: {
+  formulaId: string;
+  params: URLSearchParams;
+  routeChapterId?: string | null;
+}): string {
+  const nextParams = new URLSearchParams(input.params);
+  if (input.routeChapterId) {
+    nextParams.set('chapterId', input.routeChapterId);
+    nextParams.set('mode', 'formula');
+  }
+  nextParams.set('selected', input.formulaId);
+  nextParams.delete('conceptId');
+  const query = nextParams.toString();
+  return `/graph/${input.formulaId}${query ? `?${query}` : ''}`;
+}
+
 export function isChapterStudyFormulaLocked(input: {
   formulaIds: string[];
   formulaId: string;

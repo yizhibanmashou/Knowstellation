@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter12",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_12.1a",
@@ -21,7 +21,6 @@
         "\\sigma_{B}^{2}(t)",
         "a_{i}^{2}",
         "f_{t}",
-        "n",
         "p_{i}",
         "t"
       ],
@@ -45,7 +44,6 @@
         "\\sigma_{A}^{2}(0)",
         "\\sigma_{B}",
         "f_{t}",
-        "o",
         "t",
         "t^{\\prime}"
       ],
@@ -117,9 +115,6 @@
       "symbols_used": [
         "\\chi",
         "\\chi^{2}_{n-1}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\sigma^{2}",
         "n"
       ],
@@ -180,9 +175,6 @@
         "X_{1-\\alpha/2,n-1}",
         "X_{\\alpha/2,n-1}",
         "\\alpha",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\sigma^{2}",
         "n"
       ],
@@ -811,12 +803,12 @@
       "symbols_used": [
         "N_{e,u}",
         "d_{*}^{2}",
-        "e",
         "h^{2}",
-        "t",
-        "u"
+        "t"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "N_{e,u}"
+      ]
     },
     {
       "id": "formula_12.19a",
@@ -827,15 +819,13 @@
       "subsection": "Tests Based on the Brownian-motion Model",
       "position": 37,
       "source_position": 42,
-      "depth": 0,
+      "depth": 1,
       "context_text": "ence. Because $ \\Pr(|U| \\geq 2.24) = 0.025 $ for a unit-normal random variable $ U $, the critical upper bound, $ N_{e,u} $, on population size in a test that evolution has been too fast for drift is $$ \\begin{align*}N_{e,u}\\le{t\\cdot h^2\\cdot2.24^2\\over d_*\\over=5.02\\cdot{t\\over d_*\\over=}\\end{align*} $$ (12.19a) Because populations with smaller $ N_e $ should show more drift (and divergence), Equation 12.19a gives the largest value of $ N_e $ that is consistent with drift generating the observed amount of di",
       "symbols_used": [
         "N_{e,u}",
         "d",
-        "e",
         "h^2",
-        "t",
-        "u"
+        "t"
       ],
       "symbols_defined": []
     },
@@ -853,9 +843,7 @@
       "symbols_used": [
         "N_{e,l}",
         "d_{*}^{2}",
-        "e",
         "h^{2}",
-        "l",
         "t"
       ],
       "symbols_defined": []
@@ -960,8 +948,6 @@
       "context_text": "\\Delta\\right]=1-\\alpha $$ (12.20d) yielding the upper and lower bounds on the mutational heritability $ h_{m}^{2} $ consistent with drift. For $ \\alpha = 0.05 $ and $ L = 2 $, Equation 12.20b becomes $$ \\mathrm{P r}\\left(0.10\\cdot\\Delta\\leq h_{m}^{2}\\leq509\\cdot\\Delta\\right)=0.95 $$ (12.20e)",
       "symbols_used": [
         "\\Delta",
-        "\\mathrm{P}",
-        "\\mathrm{r}",
         "h_{m}^{2}"
       ],
       "symbols_defined": []
@@ -1253,7 +1239,6 @@
       "symbols_used": [
         "\\Delta",
         "e^{-(\\Delta_i/2)}",
-        "j",
         "m",
         "w_i"
       ],
@@ -1277,7 +1262,6 @@
         "\\pi_{i}",
         "\\pi_{j}",
         "e^{-(\\Delta_{i}/2)}",
-        "m",
         "w_{i}"
       ],
       "symbols_defined": [
@@ -1360,14 +1344,15 @@
       "depth": 0,
       "context_text": "c difference in means may be genetic (Merilä 1997; Leinonen et al. 2006; Sæther et al. 2007; Brommer 2011). Substitution into Equation 12.26 yields the $ P_{ST} $ statistic of Leinonen et al. (2006), $$ \\widehat{P}_{ST,L}=\\frac{\\widehat{\\sigma}_{PB}^{2}}{2(h^{2}/c)\\widehat{\\sigma}_{PW}^{2}+\\widehat{\\sigma}_{PB}^{2}} $$ (12.27b)",
       "symbols_used": [
-        "L",
         "\\widehat{P}_{ST,L}",
         "\\widehat{\\sigma}_{PB}^{2}",
         "\\widehat{\\sigma}_{PW}^{2}",
         "c",
         "h^{2}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\widehat{P}_{ST,L}"
+      ]
     },
     {
       "id": "formula_12.28a",
@@ -1384,13 +1369,7 @@
         "Q_{ST}",
         "\\chi",
         "\\chi^{2}_{n_{d}-1}",
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{m}",
-        "\\mathrm{n}",
-        "\\mathrm{p}",
-        "\\mathrm{y}",
+        "\\mathrm{implying}",
         "\\overline{F}_{ST}",
         "n_{d}"
       ],
@@ -1597,10 +1576,7 @@
         "\\Omega",
         "\\mathbf{1}",
         "\\mathbf{p}_{i}",
-        "\\mathrm{M}",
-        "\\mathrm{N}",
-        "\\mathrm{V}",
-        "m",
+        "\\mathrm{MVN}_{m}",
         "p_{i,0}"
       ],
       "symbols_defined": []
@@ -1619,7 +1595,6 @@
       "symbols_used": [
         "a_{j}",
         "g_{i}",
-        "m",
         "p_{ij}"
       ],
       "symbols_defined": [
@@ -1743,8 +1718,7 @@
         "F_{\\alpha/2,1,k-1}",
         "N_{e}",
         "V_{A}",
-        "\\mathrm{o}",
-        "\\mathrm{r}",
+        "\\mathrm{or}",
         "d^{2}",
         "t"
       ],
@@ -2417,7 +2391,25 @@
     },
     {
       "dependent_id": "formula_12.19a",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_12.18b",
+          "via_symbol": "N_{e,u}",
+          "relation": "defines_symbol",
+          "reason": "N_{e,u} defined by nearest upstream formula in chapter12",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "N_e,u",
+          "symbol_role": "symbol",
+          "sense_id": "formula_12.18b::N_{e,u}",
+          "canonical_sense_id": "chapter12::tests-based-on-the-brownian-motion-model::N_e,u",
+          "edge_weight": 1.0,
+          "review_note": "Nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_12.19b",
@@ -3426,6 +3418,12 @@
       "formula_12.16b::\\sigma_{t}^{2}",
       "formula_12.22c::\\sigma_{t}^{2}"
     ],
+    "N_{e,u}": [
+      "formula_12.18b::N_{e,u}"
+    ],
+    "canonical:N_e,u": [
+      "formula_12.18b::N_{e,u}"
+    ],
     "F_{MDE}": [
       "formula_12.20a::F_{MDE}"
     ],
@@ -3494,6 +3492,12 @@
     "canonical:\\hat{\\sigma}_GB^2": [
       "formula_12.27a::\\widehat{\\sigma}_{GB}^{2}"
     ],
+    "\\widehat{P}_{ST,L}": [
+      "formula_12.27b::\\widehat{P}_{ST,L}"
+    ],
+    "canonical:\\hat{P}_ST,L": [
+      "formula_12.27b::\\widehat{P}_{ST,L}"
+    ],
     "\\sigma_{GB}^{2}": [
       "formula_12.29::\\sigma_{GB}^{2}"
     ],
@@ -3538,6 +3542,23 @@
     ]
   },
   "symbol_sense_clusters": [
+    {
+      "canonical_sense_id": "chapter12::p-st-approximating-q-st-with-phenotypic-data::\\hat{P}_ST,L",
+      "canonical_symbol": "\\hat{P}_ST,L",
+      "symbol": "\\widehat{P}_{ST,L}",
+      "chapter_id": "chapter12",
+      "subsection": "$ P_{ST} $: Approximating $ Q_{ST} $ with Phenotypic Data",
+      "representative_sense_id": "formula_12.27b::\\widehat{P}_{ST,L}",
+      "representative_formula_id": "formula_12.27b",
+      "member_sense_ids": [
+        "formula_12.27b::\\widehat{P}_{ST,L}"
+      ],
+      "member_formula_ids": [
+        "formula_12.27b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
     {
       "canonical_sense_id": "chapter12::p-st-approximating-q-st-with-phenotypic-data::\\hat{\\sigma}_GB^2",
       "canonical_symbol": "\\hat{\\sigma}_GB^2",
@@ -4001,6 +4022,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter12::tests-based-on-the-brownian-motion-model::N_e,u",
+      "canonical_symbol": "N_e,u",
+      "symbol": "N_{e,u}",
+      "chapter_id": "chapter12",
+      "subsection": "Tests Based on the Brownian-motion Model",
+      "representative_sense_id": "formula_12.18b::N_{e,u}",
+      "representative_formula_id": "formula_12.18b",
+      "member_sense_ids": [
+        "formula_12.18b::N_{e,u}"
+      ],
+      "member_formula_ids": [
+        "formula_12.18b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter12::tests-based-on-the-brownian-motion-model::\\Delta",
       "canonical_symbol": "\\Delta",
       "symbol": "\\Delta",
@@ -4094,6 +4132,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.2",
@@ -4112,6 +4154,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.2",
@@ -4130,6 +4176,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.1a",
@@ -4148,6 +4198,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.1a",
@@ -4166,6 +4220,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.1a",
@@ -4192,6 +4250,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.10",
@@ -4226,6 +4288,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.11",
@@ -4260,6 +4326,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.11",
@@ -4294,6 +4364,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.11",
@@ -4328,6 +4402,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.11",
@@ -4362,6 +4440,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.11",
@@ -4404,6 +4486,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.20a",
@@ -4430,6 +4516,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.20a",
@@ -4456,6 +4546,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.20a",
@@ -4482,6 +4576,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.20a",
@@ -4508,6 +4606,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.11",
@@ -4550,6 +4652,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.20a",
@@ -4576,6 +4682,10 @@
       "reason": "family-only symbol match; requires semantic review before entering the main graph",
       "edge_status": "ambiguous",
       "edge_evidence": "family_candidate",
+      "review_status": "reviewed_unresolved",
+      "resolution": "quarantined",
+      "reviewed_by": "conservative_family_evidence_policy",
+      "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
       "candidates": [
         {
           "target_id": "formula_12.20a",
@@ -4590,48 +4700,6 @@
           "chapter_id": "chapter12",
           "via_symbol": "F_{CV}",
           "family_key": "F",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_12.33a",
-      "symbol": "\\mathrm{V}",
-      "family_key": "V",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_12.8a",
-          "chapter_id": "chapter12",
-          "via_symbol": "V_{B}",
-          "family_key": "V",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_12.8c",
-          "chapter_id": "chapter12",
-          "via_symbol": "V_{B}",
-          "family_key": "V",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_12.8e",
-          "chapter_id": "chapter12",
-          "via_symbol": "V_{B}",
-          "family_key": "V",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_12.9b",
-          "chapter_id": "chapter12",
-          "via_symbol": "V_{B}",
-          "family_key": "V",
           "match_type": "family_candidate",
           "confidence": 0.45
         }

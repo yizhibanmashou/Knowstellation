@@ -164,6 +164,18 @@ function firstNonEmpty(values: Array<string | undefined>): string {
   return uniqueStrings(values)[0] || '';
 }
 
+function relatedConceptIdsFromNavigationMembers(members: ConceptNavigationEntry[], concept?: ConceptSearchResult): string[] {
+  return uniqueStrings([
+    ...members.flatMap((item) => [item.concept_id, item.canonical_concept_id]),
+    concept?.concept_id,
+    concept?.canonical_concept_id,
+  ]);
+}
+
+function relatedConceptIdsFromSearchGroup(items: ConceptSearchResult[]): string[] {
+  return uniqueStrings(items.flatMap((item) => [item.concept_id, item.canonical_concept_id]));
+}
+
 function conceptFromNavigationEntry(entry: ConceptNavigationEntry, chapterId: string): ConceptSearchResult {
   return {
     resultType: 'concept',
@@ -307,7 +319,7 @@ export function buildConceptStarNodes(input: {
           formulaId: concept?.primaryFormulaId || entry.formula_id || concept?.formula_id,
           formulaLabel: formatFormulaReferenceLabel(entry.formula_label || concept?.formula_label),
           conceptId: entry.concept_id,
-          relatedConceptIds: uniqueStrings(members.map((item) => item.concept_id)),
+          relatedConceptIds: relatedConceptIdsFromNavigationMembers(members, concept),
           conceptType: 'chapter_concept',
           symbol: firstNonEmpty([entry.symbol, concept?.symbol]),
           context: concept?.context,
@@ -348,7 +360,9 @@ export function buildConceptStarNodes(input: {
   const nonGeneric = ranked.filter((item) => !isGenericConcept(item.concept));
   const selected = nonGeneric.slice(0, input.maxConcepts ?? Math.min(10, Math.max(5, Math.ceil(input.chapter.backbone_formula_ids.length * 0.75))));
 
-  return selected.map(({ concept, score, occurrences }) => ({
+  return selected.map(({ concept, score, occurrences }) => {
+    const members = groups.get(conceptGroupKey(concept)) || [concept];
+    return ({
     id: `concept:${concept.concept_id}`,
     kind: 'concept',
     label: conceptDisplayLabel(concept),
@@ -361,6 +375,7 @@ export function buildConceptStarNodes(input: {
     formulaId: concept.primaryFormulaId || concept.formula_id,
     formulaLabel: formatFormulaReferenceLabel(concept.formula_label),
     conceptId: concept.concept_id,
+    relatedConceptIds: relatedConceptIdsFromSearchGroup(members),
     conceptType: 'chapter_concept',
     symbol: normalizeConceptText(concept.symbol),
     context: concept.context,
@@ -368,7 +383,8 @@ export function buildConceptStarNodes(input: {
     section: concept.formula_section,
     isBackbone: false,
     importance: Math.max(1, Math.min(2.4, score / 55 + occurrences * 0.06)),
-  }));
+    });
+  });
 }
 
 export function buildChapterConceptLearningNodes(input: {

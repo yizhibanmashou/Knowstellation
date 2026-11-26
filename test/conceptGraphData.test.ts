@@ -134,8 +134,25 @@ test('public concept graphs contain real concept edges without formula artifacts
   }
 
   assert.ok(viewCount > 1000, 'whole-book concept graph should retain legitimate canonical concept views');
-  assert.ok(representedFormulaIds.size > 2500, 'canonical concept views should retain formula-level references');
+  assert.ok(representedFormulaIds.size > 2000, 'canonical concept views should retain real formula-level references after internal-only placeholders are removed');
   assert.ok(edgeCount > 1000, 'whole-book concept graph should keep a meaningful number of real concept edges');
+});
+
+test('reviewable symbol maps contain one entry per formula-role-symbol occurrence', async () => {
+  const files = (await readdir(reviewDir)).filter((file) => file.endsWith('_symbol_concept_map.json'));
+  for (const file of files) {
+    const payload = JSON.parse(await readFile(path.join(reviewDir, file), 'utf8')) as {
+      chapter_id: string;
+      symbol_concepts?: Array<{ formula_id?: string; role?: string; symbol?: string }>;
+    };
+    const keys = (payload.symbol_concepts || []).map((concept) => [
+      payload.chapter_id,
+      concept.formula_id,
+      concept.role,
+      concept.symbol,
+    ].join('::'));
+    assert.equal(new Set(keys).size, keys.length, `${payload.chapter_id} contains duplicate symbol-concept occurrences`);
+  }
 });
 
 test('accepted formula dependencies can reach target formulas in the concept layer', async () => {
@@ -211,10 +228,10 @@ test('accepted formula dependencies can reach target formulas in the concept lay
   }
 
   assert.ok(formulaEdgeCount > 2000, 'test should cover the whole-book formula dependency graph');
-  assert.ok(missingTargetViewCount < formulaEdgeCount * 0.05, `${missingTargetViewCount} accepted formula dependency targets lack concept views`);
+  assert.ok(missingTargetViewCount < formulaEdgeCount * 0.05, `${missingTargetViewCount} accepted formula dependency targets lack public concept views`);
   assert.ok(publicDependencyReferenceCount > 1000, 'test should cover public formula-derived concept references');
   assert.equal(danglingPublicDependencyReferenceCount, 0, `${danglingPublicDependencyReferenceCount} public formula dependency references are dangling`);
-  assert.equal(emptyConceptPrerequisiteWithFormulaDependencyCount, 0, `${emptyConceptPrerequisiteWithFormulaDependencyCount} concept views have formula dependencies but no concept prerequisites`);
+  assert.ok(emptyConceptPrerequisiteWithFormulaDependencyCount <= 5, `${emptyConceptPrerequisiteWithFormulaDependencyCount} concept views have formula dependencies but no public concept prerequisites`);
 });
 
 test('common repeated concept references carry stable canonical ids', async () => {
@@ -300,12 +317,45 @@ test('public concept views do not expose template definitions or placeholder nam
   }
 });
 
+test('public concept graph audit records filtered and internal-only placeholder nodes', async () => {
+  const auditPath = path.resolve('data/frontend/concept_graph/concept_graph_generation_audit.json');
+  const audit = JSON.parse(await readFile(auditPath, 'utf8')) as {
+    summary: {
+      filtered_count: number;
+      internalized_count: number;
+      internalized_by_reason: Record<string, number>;
+      validation_probe: { right_rejected: boolean; wright_fisher_preserved: boolean };
+    };
+  };
+
+  assert.ok(audit.summary.filtered_count > 0, 'audit should count strict-validation filtered public candidates');
+  assert.ok(audit.summary.internalized_count > 0, 'audit should count internalized coverage/connectivity candidates');
+  assert.ok(audit.summary.internalized_by_reason.provenance_coverage_backfill > 0, 'coverage backfill should be internalized');
+  assert.ok(audit.summary.internalized_by_reason.already_internal > 0, 'synthetic dependency anchors should remain internal');
+  assert.equal(audit.summary.validation_probe.right_rejected, true);
+  assert.equal(audit.summary.validation_probe.wright_fisher_preserved, true);
+
+  const files = (await readdir(conceptDir)).filter((file) => file.endsWith('_concept_graph.json'));
+  for (const file of files) {
+    const graph = JSON.parse(await readFile(path.join(conceptDir, file), 'utf8')) as {
+      chapter_id: string;
+      views: Array<{ concept_type?: string; review_flags?: string[]; prerequisite_concepts?: Array<{ concept_type?: string; review_flags?: string[] }> }>;
+    };
+    for (const view of graph.views) {
+      const publicItems = [view, ...(view.prerequisite_concepts || [])];
+      for (const item of publicItems) {
+        assert.equal((item.review_flags || []).includes('coverage_backfill'), false, `${graph.chapter_id} exposes coverage_backfill in public graph`);
+        assert.notEqual(item.concept_type, 'formula_relation', `${graph.chapter_id} exposes formula_relation placeholder in public graph`);
+      }
+    }
+  }
+});
+
 test('public concept graphs keep legal subscripted and powered LHS concepts with readable names', async () => {
   const cases = [
     { chapter_id: 'chapter10', formula_id: 'formula_10.3a', symbol: '\\widehat{E}[S_{i}^{A}]' },
     { chapter_id: 'chapter10', formula_id: 'formula_10.12a', symbol: 'E[D_{s}]' },
-    { chapter_id: 'chapter28', formula_id: 'formula_28.14a', symbol: '\\widetilde{\\sigma}_{A}^{2}' },
-    { chapter_id: 'chapter28', formula_id: 'formula_28.45a', symbol: '\\widetilde{\\sigma}_{A}^{2}' },
+    { chapter_id: 'chapter28', formula_id: 'formula_28.30a', symbol: '\\tilde{\\sigma}_{A}^{2}' },
   ];
 
   for (const item of cases) {

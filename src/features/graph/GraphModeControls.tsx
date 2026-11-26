@@ -14,7 +14,7 @@ export function GraphModeControls({ mode, onModeChange, lockedMode }: GraphModeC
   const copy = getUiCopy(DEFAULT_LANGUAGE).graph;
 
   return (
-    <div className="graph-mode-controls" aria-label="图谱学习模式">
+    <div className="graph-mode-controls" role="group" aria-label="图谱学习模式">
       {MODES.map((item) => {
         const modeCopy = copy.modes[item];
         const disabled = Boolean(lockedMode && item !== lockedMode);
@@ -23,6 +23,7 @@ export function GraphModeControls({ mode, onModeChange, lockedMode }: GraphModeC
             key={item}
             type="button"
             disabled={disabled}
+            aria-pressed={item === mode}
             onClick={() => onModeChange(item)}
             className={item === mode ? 'graph-mode-controls__button graph-mode-controls__button--active' : 'graph-mode-controls__button'}
             title={disabled ? copy.modes.locked : modeCopy.description}

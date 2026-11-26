@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter16",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_16.1a",
@@ -22,8 +22,7 @@
         "a^{(j)}",
         "a^{(k)}",
         "a_{1}^{(k)}",
-        "a_{2}^{(k)}",
-        "n"
+        "a_{2}^{(k)}"
       ],
       "symbols_defined": []
     },
@@ -729,8 +728,7 @@
         "\\rho^2_{x,z}",
         "\\sigma^2(x)",
         "\\sigma^2(x^*)",
-        "x",
-        "z"
+        "x"
       ],
       "symbols_defined": [
         "\\sigma^2"
@@ -753,8 +751,7 @@
         "\\rho",
         "\\rho^2_{x,z}",
         "\\sigma^2(x)",
-        "x",
-        "z"
+        "x"
       ],
       "symbols_defined": []
     },
@@ -816,7 +813,6 @@
         "\\bar{\\imath}",
         "\\sigma_{z^{*}}^{2}",
         "\\sigma_{z}^{2}",
-        "p",
         "x_{[1-p]}"
       ],
       "symbols_defined": [
@@ -837,7 +833,6 @@
       "symbols_used": [
         "\\kappa",
         "\\overline{\\imath}",
-        "p",
         "x_{[1-p]}"
       ],
       "symbols_defined": [
@@ -1258,7 +1253,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.3::d",
           "canonical_sense_id": "chapter16::changes-in-variance-due-to-gametic-phase-disequilibrium::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1280,7 +1275,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.3::d",
           "canonical_sense_id": "chapter16::changes-in-variance-due-to-gametic-phase-disequilibrium::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1302,7 +1297,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1324,7 +1319,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1346,7 +1341,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1368,7 +1363,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_16.5a::z_{o}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::z_o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1385,7 +1380,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.5b::\\sigma_{e}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_e^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -1402,7 +1397,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1424,7 +1419,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.3::d",
           "canonical_sense_id": "chapter16::changes-in-variance-due-to-gametic-phase-disequilibrium::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1441,7 +1436,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1463,7 +1458,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.7a::d",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1485,7 +1480,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1502,7 +1497,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1528,7 +1523,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.5b::\\sigma_{e}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_e^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1554,7 +1549,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1623,7 +1618,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.8b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter16::within-and-among-family-variance-under-the-infinitesimal-model::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1666,7 +1661,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1688,7 +1683,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.10a::\\sigma_{z^{*}}^{2}",
           "canonical_sense_id": "chapter16::accounting-for-inbreeding-and-drift::\\sigma_{z^*}^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1726,7 +1721,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1752,7 +1747,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.11a::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1774,7 +1769,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.11b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1796,7 +1791,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.11c::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1822,7 +1817,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1839,7 +1834,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1856,7 +1851,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1878,7 +1873,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1895,7 +1890,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1912,7 +1907,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1929,7 +1924,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.9a::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter16::accounting-for-inbreeding-and-drift::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -1946,7 +1941,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -1963,7 +1958,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1985,7 +1980,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2002,7 +1997,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.9a::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter16::accounting-for-inbreeding-and-drift::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2019,7 +2014,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2041,7 +2036,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2058,7 +2053,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2075,7 +2070,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2158,7 +2153,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2197,7 +2192,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2214,7 +2209,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2257,7 +2252,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2300,7 +2295,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2317,7 +2312,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2339,7 +2334,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12b::\\kappa",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2356,7 +2351,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2378,7 +2373,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2404,7 +2399,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2421,7 +2416,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2438,7 +2433,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.4c::R",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::R",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2455,7 +2450,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.15b::\\kappa",
           "canonical_sense_id": "chapter16::directional-truncation-selection-theory::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2472,7 +2467,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2498,7 +2493,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.15a::\\sigma_{z^{*}}^{2}",
           "canonical_sense_id": "chapter16::directional-truncation-selection-theory::\\sigma_{z^*}^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2515,7 +2510,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12d::d",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2537,7 +2532,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2554,7 +2549,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.15a::\\sigma_{z^{*}}^{2}",
           "canonical_sense_id": "chapter16::directional-truncation-selection-theory::\\sigma_{z^*}^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2571,7 +2566,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2588,7 +2583,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.12d::d",
           "canonical_sense_id": "chapter16::changes-in-variance-under-truncation-selection::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2610,7 +2605,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.18b::S",
           "canonical_sense_id": "chapter16::response-under-normalizing-selection::S",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2627,7 +2622,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2649,7 +2644,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2666,7 +2661,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2683,7 +2678,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.9a::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter16::accounting-for-inbreeding-and-drift::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2705,7 +2700,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.9a::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter16::accounting-for-inbreeding-and-drift::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2722,7 +2717,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2744,7 +2739,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.20b::\\widetilde{d}",
           "canonical_sense_id": "chapter16::response-under-normalizing-selection::\\tilde{d}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2761,7 +2756,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.9a::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter16::accounting-for-inbreeding-and-drift::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2778,7 +2773,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2800,7 +2795,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.20b::\\widetilde{d}",
           "canonical_sense_id": "chapter16::response-under-normalizing-selection::\\tilde{d}",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2817,7 +2812,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.9a::\\sigma_{a}^{2}",
           "canonical_sense_id": "chapter16::accounting-for-inbreeding-and-drift::\\sigma_a^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2834,7 +2829,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2856,7 +2851,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_16.5a::z_{o}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::z_o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2873,7 +2868,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.5b::\\sigma_{e}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_e^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2895,7 +2890,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.21a::\\sigma^{2}",
           "canonical_sense_id": "chapter16::results-using-the-infinitesimal-model::\\sigma^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2912,7 +2907,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.5b::\\sigma_{e}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_e^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2929,7 +2924,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_16.5a::z_{o}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::z_o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2951,7 +2946,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.21b::\\sigma^{2}",
           "canonical_sense_id": "chapter16::within-and-among-family-variance-under-the-infinitesimal-model::\\sigma^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2968,7 +2963,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.5b::\\sigma_{e}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_e^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2985,7 +2980,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_16.4a::\\sigma_{z}^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::\\sigma_z^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3002,7 +2997,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_16.5a::z_{o}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::z_o",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3024,7 +3019,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3041,7 +3036,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -3063,7 +3058,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3080,7 +3075,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.21d::\\kappa",
           "canonical_sense_id": "chapter16::results-using-the-infinitesimal-model::\\kappa",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3097,7 +3092,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3119,7 +3114,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3136,7 +3131,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.22::d",
           "canonical_sense_id": "chapter16::results-using-the-infinitesimal-model::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3153,7 +3148,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3175,7 +3170,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_16.23a::d",
           "canonical_sense_id": "chapter16::assortative-mating-and-enhanced-response::d",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3192,7 +3187,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_16.4b::h^{2}",
           "canonical_sense_id": "chapter16::changes-in-variance-under-the-infinitesimal-model::h^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -4003,798 +3998,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_16.4a",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.4b",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.7b",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.8b",
-      "symbol": "\\sigma_{A}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.9b",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.8b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.9c",
-      "symbol": "\\sigma_{a}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.9a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{a}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.9d",
-      "symbol": "\\sigma_{A}^{2}(t+1)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.8b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.12a",
-      "symbol": "\\sigma_{z^{*}(t)}^{2}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.12a",
-      "symbol": "\\sigma_{z}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.4a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.12b",
-      "symbol": "\\kappa_{f}",
-      "family_key": "\\kappa",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.11a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.11b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.11c",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.12c",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.8b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.9d",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.12d",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.8b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.9d",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.13b",
-      "symbol": "\\sigma^2_A",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.13a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\widetilde{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.13c",
-      "symbol": "\\widetilde{\\sigma}_z^2",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.13a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\widetilde{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.16",
-      "symbol": "\\sigma_{A}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.13a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\widetilde{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.15a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.18a",
-      "symbol": "\\sigma_{z}^{2}(1-\\frac{\\sigma_{z}^{2}}{\\sigma_{z}^{2}+\\omega^{2}})",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.4a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.18b",
-      "symbol": "\\sigma_{z}^{4}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.13a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\widetilde{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.15a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.19",
-      "symbol": "\\sigma_{z}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.4a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.20a",
-      "symbol": "\\sigma_{z}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.4a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.20a",
-      "symbol": "\\sigma_{z}^{4}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.13a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\widetilde{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.15a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.20c",
-      "symbol": "\\sigma_{a}^{4}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.13a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\widetilde{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.15a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.20d",
-      "symbol": "\\sigma_{a}^{4}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.13a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\widetilde{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.15a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.21c",
-      "symbol": "\\kappa_{f}",
-      "family_key": "\\kappa",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.11a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.11b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.11c",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.12b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.15b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.21d",
-      "symbol": "\\kappa_{f}",
-      "family_key": "\\kappa",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.11a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.11b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.11c",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.12b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.15b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\kappa",
-          "family_key": "\\kappa",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.22",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.8b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.9d",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.23a",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.8b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.9d",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.23b",
-      "symbol": "\\sigma_{A}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.2",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.8b",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.9d",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_16.23b",
-      "symbol": "\\sigma_{z}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_16.10a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.13a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\widetilde{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_16.15a",
-          "chapter_id": "chapter16",
-          "via_symbol": "\\sigma_{z^{*}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

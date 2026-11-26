@@ -1,10 +1,10 @@
-import { useMemo, useState } from 'react';
+import { useId, useMemo, useState } from 'react';
 import { Lock } from 'lucide-react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import type { SearchFormula } from '../../shared/types/formula';
 import type { ChapterLayer, StudyContext } from '../../shared/types/learning';
 import { rawFormulaNumber } from '../../shared/utils/constants';
-import { getStudyFormulaIds, isChapterStudyFormulaLocked } from '../learning/learningNavigator';
+import { buildStudyFormulaHref, getStudyFormulaIds, isChapterStudyFormulaLocked } from '../learning/learningNavigator';
 import { DEFAULT_LANGUAGE, formatChapterTitle, getUiCopy } from '../../shared/utils/uiCopy';
 import { useGraphStore } from './graphStore';
 
@@ -16,6 +16,7 @@ interface StudyTimelineProps {
 export function StudyTimeline({ studyContext, searchIndex }: StudyTimelineProps) {
   const navigate = useNavigate();
   const [expanded, setExpanded] = useState(false);
+  const trackId = useId();
   const copy = getUiCopy(DEFAULT_LANGUAGE).graph.timeline;
   const { focusFormulaId = '', chapterId: routeChapterId = '' } = useParams();
   const [params] = useSearchParams();
@@ -51,20 +52,20 @@ export function StudyTimeline({ studyContext, searchIndex }: StudyTimelineProps)
           <strong>{title}</strong>
         </div>
         {expanded && studyContext.type === 'chapter' ? (
-          <div className="study-timeline__layers">
-            <button type="button" className={studyContext.layer === 'backbone' ? 'active' : ''} onClick={() => setLayer('backbone')}>
+          <div className="study-timeline__layers" role="group" aria-label="公式学习序列">
+            <button type="button" className={studyContext.layer === 'backbone' ? 'active' : ''} aria-pressed={studyContext.layer === 'backbone'} onClick={() => setLayer('backbone')}>
               {copy.backbone}
             </button>
-            <button type="button" className={studyContext.layer === 'full' ? 'active' : ''} onClick={() => setLayer('full')}>
+            <button type="button" className={studyContext.layer === 'full' ? 'active' : ''} aria-pressed={studyContext.layer === 'full'} onClick={() => setLayer('full')}>
               {copy.full}
             </button>
           </div>
         ) : null}
-        <button type="button" className="study-timeline__toggle" onClick={() => setExpanded((current) => !current)}>
+        <button type="button" className="study-timeline__toggle" onClick={() => setExpanded((current) => !current)} aria-expanded={expanded} aria-controls={trackId}>
           {expanded ? copy.collapse : copy.expand}
         </button>
       </div>
-      {expanded ? <div className="study-timeline__track">
+      {expanded ? <div id={trackId} className="study-timeline__track">
         {formulaIds.map((formulaId, index) => {
           const active = formulaId === focusFormulaId;
           const label = lookup.get(formulaId)?.label || rawFormulaNumber(formulaId);
@@ -77,12 +78,7 @@ export function StudyTimeline({ studyContext, searchIndex }: StudyTimelineProps)
             learnedFormulaIds: learned,
             layer: studyContext.layer,
           });
-          const nextParams = new URLSearchParams(params);
-          if (!routeChapterId) {
-            nextParams.set('selected', formulaId);
-            nextParams.delete('conceptId');
-          }
-          const href = `/graph/${formulaId}?${nextParams.toString()}`;
+          const href = buildStudyFormulaHref({ formulaId, params, routeChapterId });
           return (
             <button
               key={formulaId}
@@ -92,6 +88,7 @@ export function StudyTimeline({ studyContext, searchIndex }: StudyTimelineProps)
                 if (!locked) navigate(href);
               }}
               disabled={locked}
+              aria-current={active ? 'step' : undefined}
               aria-label={`第 ${index + 1} 步：${label}${locked ? '，前置未完成' : ''}`}
               title={locked ? '先完成前一个推荐步骤' : label}
             >

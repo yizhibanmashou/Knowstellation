@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Knowstellation"
+message: "If you use Knowstellation in research or teaching, please cite this repository."
+type: software
+abstract: "Navigable knowledge constellations for textbooks and academic papers, developed as a research project at the School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)."
+url: "https://knowstellation.13260051624.workers.dev/"
+repository-code: "https://github.com/yizhibanmashou/Knowstellation"
+license: MIT
+authors:
+  - family-names: Yang
+    given-names: Yixian
+    alias: yizhibanmashou
+    affiliation: "School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)"
+  - family-names: Cheng
+    given-names: Shichang
+    affiliation: "School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)"
+  - family-names: Wang
+    given-names: Jiarui
+    affiliation: "School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)"
+keywords:
+  - knowledge-graph
+  - mathematical-formulas
+  - population-genetics
+  - education
+  - scientific-visualization
+  - static-web-app

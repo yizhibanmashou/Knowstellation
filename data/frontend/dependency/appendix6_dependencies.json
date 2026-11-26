@@ -1,7 +1,7 @@
 {
   "chapter_id": "appendix6",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_A6.1",
@@ -135,6 +135,7 @@
         "\\mathbf{u}^{T}",
         "\\mathbf{y}",
         "\\mathbf{y}^{T}",
+        "\\mathrm{A6.4d}",
         "\\mathrm{A}",
         "\\mathrm{d}"
       ],

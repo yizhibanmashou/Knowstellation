@@ -3,6 +3,7 @@ import { test } from 'node:test';
 import {
   buildFormulaBrief,
   buildFormulaLearningCopy,
+  buildReadableFormulaCopy,
   buildFormulaSymbolPrerequisites,
   conciseVariablePrerequisite,
   compactContext,
@@ -468,4 +469,28 @@ test('describeFormulaSymbol respects context for multi-use symbols', () => {
 
 test('standaloneGraphCopy describes zero-prerequisite formulas without bare counts', () => {
   assert.equal(standaloneGraphCopy(), '这个公式目前在本地图谱中没有已确认的前置或后续关系。');
+});
+
+test('buildReadableFormulaCopy keeps English copy instead of Chinese takeawayCache', () => {
+  const readable = buildReadableFormulaCopy({
+    formulaId: 'formula_2.1',
+    language: 'en',
+    cache: {
+      'formula_2.1': {
+        en: {
+          plainMeaning: 'This formula gives the one-generation Wright-Fisher transition probability.',
+          inThisChapter: 'It establishes the transition probabilities used throughout Chapter 2.',
+        },
+      },
+    },
+    takeawayCache: {
+      'formula_2.1': '计算 Wright-Fisher 模型的一步转移概率。',
+    },
+    chapterTitle: 'Chapter 2',
+    formulaLabel: 'Formula 2.1',
+    formulaNumber: '2.1',
+  });
+
+  assert.equal(readable.plainMeaning, 'This formula gives the one-generation Wright-Fisher transition probability.');
+  assert.equal(readable.inThisChapter, 'It establishes the transition probabilities used throughout Chapter 2.');
 });

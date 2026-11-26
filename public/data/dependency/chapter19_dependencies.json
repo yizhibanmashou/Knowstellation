@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter19",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_19.1",
@@ -313,19 +313,10 @@
       "context_text": "are, respectively, $q \\times q$, $q \\times p$, and $p \\times p$ submatrices. Henderson (1975) showed that the $q \\times q$ covariance matrix for the BLUE vector of fixed effects, $\\beta$, is given by $$ \\mathbf{V a r}(\\widehat{\\beta})=\\sigma_{e}^{2}\\mathbf{C}_{11} $$ (19.5b)",
       "symbols_used": [
         "\\mathbf{C}_{11}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}",
         "\\sigma_{e}^{2}",
         "\\widehat{\\beta}"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.5c",
@@ -336,23 +327,15 @@
       "subsection": "BASICS OF MIXED-MODEL ANALYSIS",
       "position": 13,
       "source_position": 13,
-      "depth": 1,
+      "depth": 0,
       "context_text": "PEVs), $ \\text{Var}(\\hat{a} - \\mathbf{a}) $. These are the variances and covariances among the vector of prediction errors ( $ \\hat{a} - \\mathbf{a} $), and they are given by the $ p \\times p $ matrix $$ \\mathbf{V a r}(\\widehat{\\mathbf{a}}-\\mathbf{a})=\\sigma_{e}^{2}\\mathbf{C}_{22} $$ (19.5c)",
       "symbols_used": [
         "\\mathbf{C}_{22}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}",
-        "\\mathbf{r}",
         "\\sigma_{e}^{2}",
         "\\widehat{\\mathbf{a}}"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.5d",
@@ -363,25 +346,17 @@
       "subsection": "BASICS OF MIXED-MODEL ANALYSIS",
       "position": 14,
       "source_position": 14,
-      "depth": 2,
+      "depth": 0,
       "context_text": "Note that $$ \\mathbf{V a r}(\\widehat{\\mathbf{a}})=\\mathbf{V a r}(\\widehat{\\mathbf{a}}-\\mathbf{a})+\\mathbf{V a r}(\\mathbf{a})=\\sigma_{e}^{2}\\mathbf{C}_{22}+\\sigma_{A}^{2}\\mathbf{A} $$ (19.5d)",
       "symbols_used": [
         "\\mathbf{A}",
         "\\mathbf{C}_{22}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}",
-        "\\mathbf{r}",
         "\\sigma_{A}^{2}",
         "\\sigma_{e}^{2}",
         "\\widehat{\\mathbf{a}}"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.5e",
@@ -392,28 +367,20 @@
       "subsection": "BASICS OF MIXED-MODEL ANALYSIS",
       "position": 15,
       "source_position": 15,
-      "depth": 3,
+      "depth": 2,
       "context_text": "Following Equation 19.3c, Kennedy and Trus (1993) showed that we can also express Equation 19.5c as $$ \\mathbf{V a r}(\\widehat{\\mathbf{a}}-\\mathbf{a})=\\sigma_{e}^{2}\\left(\\mathbf{Z}^{T}\\mathbf{M}\\mathbf{Z}+\\lambda\\mathbf{A}^{-1}\\right)^{-1} $$ (19.5e)",
       "symbols_used": [
         "\\lambda",
         "\\mathbf{A}",
         "\\mathbf{A}^{-1}",
         "\\mathbf{M}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{Z}",
         "\\mathbf{Z}^{T}",
         "\\mathbf{a}",
-        "\\mathbf{r}",
         "\\sigma_{e}^{2}(\\mathbf{Z}^{T}\\mathbf{M}\\mathbf{Z}+\\lambda\\mathbf{A}^{-1})",
         "\\widehat{\\mathbf{a}}"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.5f",
@@ -424,7 +391,7 @@
       "subsection": "BASICS OF MIXED-MODEL ANALYSIS",
       "position": 16,
       "source_position": 16,
-      "depth": 4,
+      "depth": 0,
       "context_text": "Finally, the covariances between estimated fixed effects and prediction errors are $$ \\boldsymbol{\\sigma}(\\widehat{\\boldsymbol{\\beta}},\\widehat{\\mathbf{a}}-\\mathbf{a})=\\sigma_{e}^{2}\\mathbf{C}_{12} $$ (19.5f)",
       "symbols_used": [
         "\\boldsymbol{\\beta}",
@@ -448,7 +415,7 @@
       "subsection": "REML Estimation of Unknown Variance Components",
       "position": 17,
       "source_position": 17,
-      "depth": 5,
+      "depth": 1,
       "context_text": "2 $ in the models thus far considered), we compute the restricted likelihood, $ L(\\sigma) $, for a grid of values close to the REML solution and then fit the best quadratic surface to the data, using $$ L(\\boldsymbol{\\sigma})=\\mathbf{b}_{0}+\\boldsymbol{\\sigma}^{T}\\mathbf{b}_{1}+\\boldsymbol{\\sigma}^{T}\\mathbf{Q}\\boldsymbol{\\sigma} $$ (19.6a) With $v$ variance components, $b_0$ and $b_1$ are $v \\times 1$ vectors, and $\\mathbf{Q}$ is an $v \\times v$ symmetric matrix of quadratic regression terms (in Chapter 30 we discuss the fitting of suc",
       "symbols_used": [
         "L",
@@ -471,15 +438,11 @@
       "subsection": "REML Estimation of Unknown Variance Components",
       "position": 18,
       "source_position": 18,
-      "depth": 5,
+      "depth": 1,
       "context_text": "ter 30 we discuss the fitting of such quadratic surfaces in the context of fitness surface estimation). The approximate covariance matrix for the vector of REMLs, $\\widehat{\\sigma}$, is calculated by $$ \\mathbf{V a r}(\\widehat{\\boldsymbol{\\sigma}})\\simeq(-2\\mathbf{Q})^{-1} $$ (19.6b)",
       "symbols_used": [
         "\\boldsymbol{\\sigma}",
         "\\mathbf{Q}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}",
         "\\widehat{\\boldsymbol{\\sigma}}"
       ],
       "symbols_defined": []
@@ -514,7 +477,7 @@
       "subsection": "The Basic Animal Model",
       "position": 20,
       "source_position": 22,
-      "depth": 4,
+      "depth": 1,
       "context_text": "al, $ \\mathbf{Z} = \\mathbf{I} $. In this simple model, the only fixed effect is the mean, returning $ \\beta = (\\mu) $ and $ \\mathbf{X} = \\mathbf{1} $ (a vector of ones) thus reducing Equation 19.1 to $$ \\mathbf{y}=\\boldsymbol{\\mu}\\cdot\\mathbf{1}+\\mathbf{a}+\\mathbf{e} $$ (19.7b) where a is the vector of breeding values for all individuals measured during the course of the experiment, with $ \\mathbf{Var}(\\mathbf{a}) = \\sigma_A^2 \\mathbf{A} $.",
       "symbols_used": [
         "\\boldsymbol{\\mu}",
@@ -536,7 +499,7 @@
       "subsection": "The Basic Animal Model",
       "position": 21,
       "source_position": 23,
-      "depth": 4,
+      "depth": 2,
       "context_text": "is no genetic covariance between residuals. In this case, it is generally assumed that $ \\mathbf{Var}(\\mathbf{e}) = \\sigma_e^2 \\mathbf{I} $, and the mixed-model equations (Equation 19.4) simplify to $$ \\begin{pmatrix}\\widehat{\\mu}\\\\\\widehat{\\mathbf{a}}\\end{pmatrix}=\\begin{pmatrix}n&\\mathbf{1}^{T}\\\\\\mathbf{1}&\\mathbf{I}+\\lambda\\mathbf{A}^{-1}\\end{pmatrix}^{-1}\\begin{pmatrix}n\\overline{y}\\\\\\mathbf{y}\\end{pmatrix} $$ (19.7c) where $n$ is the total number of individuals in the experiment, $\\lambda = \\sigma_e^2 / \\sigma_A^2 = (1 - h^2) / h^2$, $\\hat{\\mathbf{a}}$ is the $n$-dimensional vector of the predicted breeding value",
       "symbols_used": [
         "\\lambda",
@@ -621,7 +584,7 @@
       "subsection": "Response Is Measured by Change in Mean Breeding Values",
       "position": 24,
       "source_position": 26,
-      "depth": 4,
+      "depth": 0,
       "context_text": "( $ \\bar{a}_{0}=0 $), the total (cumulative) response at generation k is $ \\bar{a}_{k}-\\bar{a}_{0}=\\bar{a}_{k} $. In matrix notation, the vector, $ \\bar{a} $, of mean breeding values is estimated by $$ \\widehat{\\overline{\\mathbf{a}}}=\\begin{pmatrix}\\widehat{\\overline{a}}_{0}\\\\ \\vdots\\\\ \\widehat{\\overline{a}}_{t-1}\\end{pmatrix}=\\mathbf{K}^{T}\\widehat{\\mathbf{a}} $$ (19.8b) where elements in the $k$th row of $\\mathbf{K}$ are $1/n_k$ when the column corresponds to an individual from generation $k$ and otherwise are zero (see Example 19.1). Thus, for $t$ generations of da",
       "symbols_used": [
         "\\mathbf{K}",
@@ -630,8 +593,7 @@
         "\\overline{a}",
         "\\widehat{\\mathbf{a}}",
         "\\widehat{\\overline{\\mathbf{a}}}",
-        "\\widehat{\\overline{a}}",
-        "t"
+        "\\widehat{\\overline{a}}"
       ],
       "symbols_defined": []
     },
@@ -644,16 +606,13 @@
       "subsection": "Response Is Measured by Change in Mean Breeding Values",
       "position": 25,
       "source_position": 27,
-      "depth": 4,
+      "depth": 3,
       "context_text": "that $ \\mathbf{Var}(\\mathbf{B}\\mathbf{x}) = \\mathbf{B}\\mathbf{Var}(\\mathbf{x})\\mathbf{B}^{T} $ (LW Equation 8.21b), the sampling covariance matrix for the vector of estimated genotypic means becomes $$ \\mathbf{V a r}\\left(\\widehat{\\mathbf{a}}\\right)=\\sigma_{e}^{2}\\mathbf{K}^{T}\\mathbf{C}_{22}\\mathbf{K} $$ (19.8c) where the $ n \\times n $ matrix, $ C_{22} $, is the solution to Equation 19.7d (under the simple animal model), or more generally, Equation 19.5a. Again, these expressions assume that the residual va",
       "symbols_used": [
         "\\mathbf{C}_{22}",
         "\\mathbf{K}",
         "\\mathbf{K}^{T}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}",
-        "\\mathbf{r}",
         "\\sigma_{e}^{2}",
         "\\widehat{\\mathbf{a}}"
       ],
@@ -675,12 +634,11 @@
         "a_{j,tk}",
         "b_{j,t}",
         "e_{j,tk}",
-        "j",
-        "k",
-        "t",
         "y_{j,tk}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "y_{j,tk}"
+      ]
     },
     {
       "id": "formula_19.10",
@@ -698,11 +656,8 @@
         "\\overline{a}_{s,t}",
         "\\overline{y}_{c,t}",
         "\\overline{y}_{s,t}",
-        "c",
         "e_{c,t}",
-        "e_{s,t}",
-        "s",
-        "t"
+        "e_{s,t}"
       ],
       "symbols_defined": []
     },
@@ -744,10 +699,11 @@
         "a_{k,ti}",
         "b_{t}",
         "e_{k,ti}",
-        "k",
         "y_{k,ti}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "y_{k,ti}"
+      ]
     },
     {
       "id": "formula_19.12b",
@@ -758,17 +714,18 @@
       "subsection": "Replicate Lines",
       "position": 30,
       "source_position": 33,
-      "depth": 0,
+      "depth": 1,
       "context_text": "Alternatively, if the environmental effects are potentially different in each line $$ y_{k,ti}=\\mu+b_{k,t}+a_{k,ti}+e_{k,ti} $$ (19.12b)",
       "symbols_used": [
         "\\mu",
         "a_{k,ti}",
         "b_{k,t}",
         "e_{k,ti}",
-        "k",
         "y_{k,ti}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "y_{k,ti}"
+      ]
     },
     {
       "id": "formula_19.13",
@@ -779,7 +736,7 @@
       "subsection": "Estimating the Additive Variance at Generation t",
       "position": 31,
       "source_position": 34,
-      "depth": 4,
+      "depth": 0,
       "context_text": "generation t onward (say, to generation T), and the relationship matrix is adjusted to assume that generation t is the base population. The resulting covariance matrix for the breeding values becomes $$ \\mathbf{V a r}\\begin{pmatrix}\\mathbf{a}_{t}\\\\ \\mathbf{a}_{t+1}\\\\ \\vdots\\\\ \\mathbf{a}_{T}\\end{pmatrix}=\\sigma_{A}^{2}(t)\\begin{pmatrix}\\mathbf{I}&\\mathbf{A}_{t,t+1}&\\cdots&\\mathbf{A}_{t,T}\\\\ \\mathbf{A}_{t,t+1}&\\mathbf{A}_{t+1,t+1}&\\cdots&\\mathbf{A}_{t+1,T}\\\\ \\vdots&\\ddots&\\vdots&\\vdots\\\\ \\mathbf{A}_{t,T}&\\mathbf{A}_{t+1,T}&\\cdots&\\mathbf{A}_{T,T}\\end{pmatrix} $$ (19.13) where $ a_k $ is the vector of breeding values in generation $ k $, and $ A_{j,k} $ is the relationship matrix of associations between individuals in generations $ j $ and $ k $. By taking $ \\mathbf{",
       "symbols_used": [
         "\\mathbf{A}_{T,T}",
@@ -788,12 +745,9 @@
         "\\mathbf{A}_{t,T}",
         "\\mathbf{A}_{t,t+1}",
         "\\mathbf{I}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}_{T}",
         "\\mathbf{a}_{t+1}",
         "\\mathbf{a}_{t}",
-        "\\mathbf{r}",
         "\\sigma_{A}^{2}(t)"
       ],
       "symbols_defined": []
@@ -811,19 +765,12 @@
       "context_text": "Another potential approach to estimating the additive variance in generation t would be to use the variance among the predicted breeding values within a generation $$ \\mathrm{Var}(A_{t})=\\frac{1}{n-1}\\sum_{i=1}^{n_{t}}\\left(\\widehat{a}_{ti}-\\widehat{\\overline{a}}_{t}\\right)^{2} $$ (19.14)",
       "symbols_used": [
         "A_{t}",
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}",
         "\\overline{a}",
         "\\widehat{\\overline{a}}",
         "\\widehat{a}_{ti}",
         "n_{t}"
       ],
-      "symbols_defined": [
-        "\\mathrm{V}",
-        "\\mathrm{a}",
-        "\\mathrm{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.15a",
@@ -925,14 +872,14 @@
         "T_{f,j}",
         "T_{i,j}",
         "T_{m,j}",
-        "f",
         "i",
         "j",
-        "m",
         "o",
         "r"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "T_{i,j}"
+      ]
     },
     {
       "id": "formula_19.18a",
@@ -948,18 +895,10 @@
       "symbols_used": [
         "\\mathbf{T}",
         "\\mathbf{T}^{T}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}",
-        "\\mathbf{r}",
         "\\mathbf{w}"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.18b",
@@ -970,27 +909,19 @@
       "subsection": "THE RELATIONSHIP MATRIX, A, ACCOUNTS FOR DRIFT AND DISEQUILIBRIUM",
       "position": 39,
       "source_position": 43,
-      "depth": 3,
+      "depth": 1,
       "context_text": "bf{a}_b) = \\sigma_a^2 \\mathbf{I} $, while $ \\mathbf{Var}(\\mathbf{s}) = (\\sigma_a^2 / 2) \\mathbf{F} $. Under multivariate normality, $ a_b $ and $ s $ are independent, and hence uncorrelated, yielding $$ \\mathbf{V a r}(\\mathbf{w})=\\mathbf{V a r}\\begin{pmatrix}\\mathbf{a}_{b}\\\\ \\mathbf{s}\\end{pmatrix}=\\sigma_{a}^{2}\\begin{pmatrix}\\mathbf{I}&\\mathbf{0}\\\\ \\mathbf{0}&\\mathbf{F}/2\\end{pmatrix}=\\sigma_{a}^{2}\\boldsymbol{A} $$ (19.18b) where $ \\Lambda $ is a diagonal matrix with elements of one when both parents are unknown (base population) and $ 0.5(1 - \\overline{f}) $ when both parents are known. If, due to missing data, only a",
       "symbols_used": [
         "\\boldsymbol{A}",
         "\\mathbf{0}",
         "\\mathbf{F}",
         "\\mathbf{I}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}_{b}",
-        "\\mathbf{r}",
         "\\mathbf{s}",
         "\\mathbf{w}",
         "\\sigma_{a}^{2}"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.18c",
@@ -1030,20 +961,12 @@
         "\\mathbf{0}",
         "\\mathbf{T}",
         "\\mathbf{T}^{T}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{a}_{1}",
         "\\mathbf{a}_{2}",
-        "\\mathbf{r}",
         "\\sigma_{a}^{2}(1)",
         "\\sigma_{a}^{2}(2)"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.20a",
@@ -1109,25 +1032,17 @@
       "symbols_used": [
         "\\mathbf{A}",
         "\\mathbf{I}",
-        "\\mathbf{Var}",
         "\\mathbf{V}",
         "\\mathbf{W}",
         "\\mathbf{W}^{T}",
         "\\mathbf{Z}",
         "\\mathbf{Z}^{T}",
-        "\\mathbf{a}",
-        "\\mathbf{r}",
         "\\mathbf{y}",
         "\\sigma_{A}^{2}",
         "\\sigma_{e}^{2}",
         "\\sigma_{u}^{2}"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.21a",
@@ -1138,7 +1053,7 @@
       "subsection": "Models with Additional Random Effects",
       "position": 45,
       "source_position": 51,
-      "depth": 3,
+      "depth": 2,
       "context_text": "The resulting set of Henderson’s mixed-model equations (Equation 19.4) for the model specified by Equations 19.20a and 19.20b becomes $$ \\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{X}&\\mathbf{X}^{T}\\mathbf{Z}&\\mathbf{X}^{T}\\mathbf{W}\\\\\\mathbf{Z}^{T}\\mathbf{X}&\\mathbf{Z}^{T}\\mathbf{Z}+\\lambda_{A}\\mathbf{A}^{-1}&\\mathbf{Z}^{T}\\mathbf{W}\\\\\\mathbf{W}^{T}\\mathbf{X}&\\mathbf{W}^{T}\\mathbf{Z}&\\mathbf{W}^{T}\\mathbf{W}+\\lambda_{u}\\mathbf{I}\\end{pmatrix}\\begin{pmatrix}\\widehat{\\boldsymbol{\\beta}}\\\\\\widehat{\\mathbf{a}}\\\\\\widehat{\\mathbf{u}}\\end{pmatrix}=\\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{y}\\\\\\mathbf{Z}^{T}\\mathbf{y}\\\\\\mathbf{W}^{T}\\mathbf{y}\\end{pmatrix} $$ (19.21a) where $$ \\lambda_{A}=\\frac{\\sigma_{e}^{2}}{\\sigma_{A}^{2}}\\quad and\\quad\\lambda_{u}=\\frac{\\sigma_{e}^{2}}{\\sigma_{u}^{2}} $$ (19.21b)",
       "symbols_used": [
         "\\boldsymbol{\\beta}",
@@ -1203,7 +1118,7 @@
       "subsection": "Treating Certain Breeding Values as Fixed Effects",
       "position": 47,
       "source_position": 53,
-      "depth": 3,
+      "depth": 1,
       "context_text": "e remaining individuals that descend from the base population. Following Graser et al. (1987), we can express the dependence of $ a_{r} $ on the base population breeding values, $ a_{b} $, as follows $$ \\begin{pmatrix}\\mathbf{a}_{\\mathbf{b}}\\\\\\mathbf{a}_{\\mathbf{r}}\\end{pmatrix}=\\begin{pmatrix}\\mathbf{I}&\\mathbf{0}\\\\\\mathbf{P}_{1}&\\mathbf{P}_{2}\\end{pmatrix}\\begin{pmatrix}\\mathbf{a}_{\\mathbf{b}}\\\\\\mathbf{a}_{\\mathbf{r}}\\end{pmatrix}+\\begin{pmatrix}\\mathbf{0}\\\\\\mathbf{s}\\end{pmatrix} $$ (19.22) where s is the vector of segregational residuals (Equation 19.15a) and $ P_1 $ and $ P_2 $ are matrices with values of 1/2 in the parent's column in each row. Here, $ a_r $ is treated as a random eff",
       "symbols_used": [
         "\\mathbf{0}",
@@ -1229,7 +1144,7 @@
       "subsection": "Treating Certain Breeding Values as Fixed Effects",
       "position": 48,
       "source_position": 54,
-      "depth": 3,
+      "depth": 1,
       "context_text": "lues of 1/2 in the parent's column in each row. Here, $ a_r $ is treated as a random effect because it is a function of a fixed effect ( $ a_b $) and a random effect (s). The resulting mixed-model is $$ \\mathbf{y}=\\mathbf{X}\\boldsymbol{\\beta}+\\mathbf{Z}_{1}\\mathbf{a}_{\\mathbf{b}}+\\mathbf{Z}_{2}\\mathbf{a}_{\\mathbf{r}}+\\mathbf{e} $$ (19.23)",
       "symbols_used": [
         "\\boldsymbol{\\beta}",
@@ -1255,7 +1170,7 @@
       "subsection": "Treating Certain Breeding Values as Fixed Effects",
       "position": 49,
       "source_position": 55,
-      "depth": 4,
+      "depth": 2,
       "context_text": "Graser et al. showed that the associated mixed-model equations are $$ \\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{X}&\\mathbf{X}^{T}\\mathbf{Z}_{1}&\\mathbf{X}^{T}\\mathbf{Z}_{2}\\\\\\mathbf{Z}_{1}^{T}\\mathbf{X}&\\mathbf{Z}_{1}^{T}\\mathbf{Z}_{1}+\\lambda\\mathbf{Q}^{T}\\mathbf{G}^{-1}\\mathbf{Q}&-\\lambda\\mathbf{Q}^{T}\\mathbf{G}^{-1}\\\\\\mathbf{Z}_{2}^{T}\\mathbf{X}&-\\lambda\\mathbf{G}^{-1}\\mathbf{Q}&\\mathbf{Z}_{2}^{T}\\mathbf{Z}_{2}+\\lambda\\mathbf{G}^{-1}\\end{pmatrix}\\begin{pmatrix}\\widehat{\\boldsymbol{\\beta}}\\\\\\widehat{\\mathbf{a}}_{\\mathbf{b}}\\\\\\widehat{\\mathbf{a}}_{\\mathbf{r}}\\end{pmatrix}=\\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{y}\\\\\\mathbf{Z}_{1}^{T}\\mathbf{y}\\\\\\mathbf{Z}_{2}^{T}\\mathbf{y}\\end{pmatrix} $$ (19.24a) where $ \\lambda = (2\\sigma_{e}^{2}/\\sigma_{A}^{2}) $, and $$ \\mathbf{Q}=(\\mathbf{I}-\\mathbf{P}_{2})^{-1}\\mathbf{P}_{1}\\quad and\\quad\\mathbf{G}=(\\mathbf{I}-\\mathbf{P}_{2})^{-1}\\mathbf{F}\\left[(\\mathbf",
       "symbols_used": [
         "\\boldsymbol{\\beta}",
@@ -1298,7 +1213,6 @@
       "depth": 1,
       "context_text": "r}}\\end{pmatrix}=\\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{y}\\\\\\mathbf{Z}_{1}^{T}\\mathbf{y}\\\\\\mathbf{Z}_{2}^{T}\\mathbf{y}\\end{pmatrix} $$ (19.24a) where $ \\lambda = (2\\sigma_{e}^{2}/\\sigma_{A}^{2}) $, and $$ \\mathbf{Q}=(\\mathbf{I}-\\mathbf{P}_{2})^{-1}\\mathbf{P}_{1}\\quad and\\quad\\mathbf{G}=(\\mathbf{I}-\\mathbf{P}_{2})^{-1}\\mathbf{F}\\left[(\\mathbf{I}-\\mathbf{P}_{2})^{-1}\\right]^{T} $$ (19.24b) with the elements of the diagonal matrix, $ \\mathbf{F} $, given by Equation 19.16. Note that the information used to estimate the additive-genetic variance comes from the vector, s, of segregation va",
       "symbols_used": [
-        "T",
         "\\mathbf{F}",
         "\\mathbf{G}",
         "\\mathbf{I}",
@@ -1322,7 +1236,7 @@
       "subsection": "Dominance",
       "position": 51,
       "source_position": 57,
-      "depth": 3,
+      "depth": 1,
       "context_text": "uming no common-family environmental effects (which is a major assumption), we can attempt to estimate dominance as follows. Letting the vector d denote the dominance effects, the mixed model becomes $$ \\mathbf{y}=\\mathbf{X}\\boldsymbol{\\beta}+\\mathbf{Z}\\mathbf{a}+\\mathbf{Z}\\mathbf{d}+\\mathbf{e} $$ (19.25a)",
       "symbols_used": [
         "\\boldsymbol{\\beta}",
@@ -1346,7 +1260,7 @@
       "subsection": "Dominance",
       "position": 52,
       "source_position": 58,
-      "depth": 4,
+      "depth": 2,
       "context_text": "= \\sigma_A^2 \\mathbf{A} $ and $ \\mathbf{Var}(\\mathbf{e}) = \\sigma_E^2 \\mathbf{I} $, while the covariance matrix for dominance effects is $ \\mathbf{Var}(\\mathbf{d}) = \\sigma_D^2 \\mathbf{D} $, yielding $$ \\mathbf{V}\\mathbf{a}\\mathbf{r}(\\mathbf{y})=\\mathbf{V}=\\sigma_{A}^{2}\\mathbf{Z}\\mathbf{A}\\mathbf{Z}^{T}+\\sigma_{D}^{2}\\mathbf{Z}\\mathbf{D}\\mathbf{Z}^{T}+\\sigma_{e}^{2}\\mathbf{I} $$ (19.25b) where D is the dominance genetic relationship matrix, which will be detailed shortly. Equation 19.25b shows that if we assumed the validity of the model $$ \\mathbf{y}=\\mathbf{X}\\boldsymbol{\\beta}+\\ma",
       "symbols_used": [
         "\\mathbf{A}",
@@ -1377,7 +1291,7 @@
       "subsection": "Dominance",
       "position": 53,
       "source_position": 59,
-      "depth": 5,
+      "depth": 3,
       "context_text": "bf{Z}^{T}+\\sigma_{e}^{2}\\mathbf{I} $$ (19.25b) where D is the dominance genetic relationship matrix, which will be detailed shortly. Equation 19.25b shows that if we assumed the validity of the model $$ \\mathbf{y}=\\mathbf{X}\\boldsymbol{\\beta}+\\mathbf{Z}\\mathbf{a}+\\mathbf{e}^{*} $$ (19.25c) then the covariance structure is given by $$ \\mathbf{V a r}(\\mathbf{e}^{*})=\\sigma_{D}^{2}\\mathbf{Z D}\\mathbf{Z}^{T}+\\sigma_{e}^{2}\\mathbf{I} $$ (19.25d)",
       "symbols_used": [
         "\\boldsymbol{\\beta}",
@@ -1401,29 +1315,19 @@
       "subsection": "Dominance",
       "position": 54,
       "source_position": 60,
-      "depth": 5,
+      "depth": 3,
       "context_text": "Equation 19.25b shows that if we assumed the validity of the model $$ \\mathbf{y}=\\mathbf{X}\\boldsymbol{\\beta}+\\mathbf{Z}\\mathbf{a}+\\mathbf{e}^{*} $$ (19.25c) then the covariance structure is given by $$ \\mathbf{V a r}(\\mathbf{e}^{*})=\\sigma_{D}^{2}\\mathbf{Z D}\\mathbf{Z}^{T}+\\sigma_{e}^{2}\\mathbf{I} $$ (19.25d)",
       "symbols_used": [
-        "\\mathbf{D}",
         "\\mathbf{I}",
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
         "\\mathbf{ZD}",
         "\\mathbf{Z}",
         "\\mathbf{Z}^{T}",
-        "\\mathbf{a}",
         "\\mathbf{e}",
         "\\mathbf{e}^{*}",
-        "\\mathbf{r}",
         "\\sigma_{D}^{2}",
         "\\sigma_{e}^{2}"
       ],
-      "symbols_defined": [
-        "\\mathbf{Var}",
-        "\\mathbf{V}",
-        "\\mathbf{a}",
-        "\\mathbf{r}"
-      ]
+      "symbols_defined": []
     },
     {
       "id": "formula_19.26a",
@@ -1478,7 +1382,7 @@
       "subsection": "Dominance",
       "position": 57,
       "source_position": 63,
-      "depth": 6,
+      "depth": 4,
       "context_text": "$ \\Theta_{ij} $) determining $ \\Delta_{ij} $ be independent. This is usually not a serious problem unless the pedigree is highly inbred. The resulting mixed-model equations for Equation 19.25a become $$ \\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{X}&\\mathbf{X}^{T}\\mathbf{Z}&\\mathbf{X}^{T}\\mathbf{Z}\\\\\\mathbf{Z}^{T}\\mathbf{X}&\\mathbf{Z}^{T}\\mathbf{Z}+\\lambda_{A}\\mathbf{A}^{-1}&\\mathbf{Z}^{T}\\mathbf{Z}\\\\\\mathbf{Z}^{T}\\mathbf{X}&\\mathbf{Z}^{T}\\mathbf{Z}&\\mathbf{Z}^{T}\\mathbf{Z}+\\lambda_{D}\\mathbf{D}^{-1}\\end{pmatrix}\\begin{pmatrix}\\widehat{\\boldsymbol{\\beta}}\\\\\\widehat{\\mathbf{a}}\\\\\\widehat{\\mathbf{d}}\\end{pmatrix}=\\begin{pmatrix}\\mathbf{X}^{T}\\mathbf{y}\\\\\\mathbf{Z}^{T}\\mathbf{y}\\\\\\mathbf{Z}^{T}\\mathbf{y}\\end{pmatrix} $$ (19.27) where $ \\lambda_A = \\sigma_e^2 / \\sigma_A^2 $ and $ \\lambda_D = \\sigma_e^2 / \\sigma_D^2 $. Hoeschele and Van Raden (1991) presented a rapid method for computing $ \\mathbf{D}^{-1} $ for a noninbred po",
       "symbols_used": [
         "\\boldsymbol{\\beta}",
@@ -1665,9 +1569,7 @@
         "\\theta^{(n)}",
         "\\theta^{(n)}_{i}",
         "f",
-        "i",
-        "m",
-        "n"
+        "m"
       ],
       "symbols_defined": []
     },
@@ -1680,7 +1582,7 @@
       "subsection": "Bayesian Analysis of the Animal Model",
       "position": 66,
       "source_position": 77,
-      "depth": 6,
+      "depth": 3,
       "context_text": "ensions. As before, the conditional distribution of the data, given the vectors of fixed effects, $ \\beta $, breeding values, a, and the environmental variance, $ \\sigma_e^2 $, is multivariate normal $$ \\mathbf{y}\\mid\\boldsymbol{\\beta},\\mathbf{a},\\sigma_{e}^{2}\\sim\\mathrm{MVN}(\\mathbf{X}\\boldsymbol{\\beta}+\\mathbf{Z}\\mathbf{a},\\sigma_{e}^{2}\\mathbf{I}) $$ (19.33a)",
       "symbols_used": [
         "\\boldsymbol{\\beta}",
@@ -1689,9 +1591,7 @@
         "\\mathbf{Z}",
         "\\mathbf{a}",
         "\\mathbf{y}",
-        "\\mathrm{M}",
-        "\\mathrm{N}",
-        "\\mathrm{V}",
+        "\\mathrm{MVN}",
         "\\sigma_{e}^{2}"
       ],
       "symbols_defined": []
@@ -1705,15 +1605,13 @@
       "subsection": "Bayesian Analysis of the Animal Model",
       "position": 67,
       "source_position": 78,
-      "depth": 6,
+      "depth": 3,
       "context_text": "The infinitesimal model is assumed, with the distribution of breeding values, given the relationship matrix, A, and additive genetic variance, $ \\sigma_{A}^{2} $, being multivariate normal $$ \\mathbf{a}\\mid\\mathbf{A},\\sigma_{A}^{2}\\sim\\mathrm{MVN}(\\mathbf{0},\\sigma_{A}^{2}\\mathbf{A}) $$ (19.33b)",
       "symbols_used": [
         "\\mathbf{0}",
         "\\mathbf{A}",
         "\\mathbf{a}",
-        "\\mathrm{M}",
-        "\\mathrm{N}",
-        "\\mathrm{V}",
+        "\\mathrm{MVN}",
         "\\sigma_{A}^{2}"
       ],
       "symbols_defined": []
@@ -1767,7 +1665,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.2a::\\mathbf{V}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1789,7 +1687,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.2b::\\mathbf{V}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -1806,7 +1704,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.1::\\mathbf{y}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1828,7 +1726,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.2b::\\mathbf{V}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -1845,7 +1743,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.1::\\mathbf{y}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1867,7 +1765,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.1::\\mathbf{y}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1889,7 +1787,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1911,7 +1809,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1933,7 +1831,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.3e::\\mathbf{H}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1950,7 +1848,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.1::\\mathbf{y}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1972,7 +1870,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.3d::\\mathbf{M}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::M",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1989,7 +1887,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.3e::\\mathbf{H}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::H",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2006,7 +1904,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.1::\\mathbf{y}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2028,7 +1926,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.1::\\mathbf{y}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2050,7 +1948,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2061,47 +1959,11 @@
     },
     {
       "dependent_id": "formula_19.5c",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_19.5b",
-          "via_symbol": "\\mathbf{Var}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{Var} defined by nearest upstream formula in chapter19; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "Var",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5b::\\mathbf{Var}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::Var",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_19.5d",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_19.5c",
-          "via_symbol": "\\mathbf{Var}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{Var} defined by nearest upstream formula in chapter19; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "Var",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5c::\\mathbf{Var}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::Var",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_19.5e",
@@ -2120,7 +1982,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2137,25 +1999,8 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_19.5d",
-          "via_symbol": "\\mathbf{Var}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{Var} defined by nearest upstream formula in chapter19; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "Var",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5d::\\mathbf{Var}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::Var",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
           "type": "formula",
@@ -2171,32 +2016,14 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.3d::\\mathbf{M}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::M",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
     },
     {
       "dependent_id": "formula_19.5f",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_19.5e",
-          "via_symbol": "\\mathbf{a}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "a",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5e::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::a",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_19.6a",
@@ -2215,7 +2042,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.5f::\\boldsymbol{\\sigma}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::\\sigma",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -2258,24 +2085,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.5f::\\boldsymbol{\\sigma}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::\\sigma",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_19.5e",
-          "via_symbol": "\\mathbf{Var}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{Var} defined by nearest upstream formula in chapter19",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "Var",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5e::\\mathbf{Var}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::Var",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2323,25 +2133,29 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.1::\\mathbf{y}",
           "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
-          "type": "formula",
-          "target_id": "formula_19.5e",
+          "type": "variable_definition",
+          "target_id": null,
           "via_symbol": "\\mathbf{a}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
-          "confidence": 0.84,
+          "relation": "text_definition",
+          "reason": "\\mathbf{a} is explained in nearby text",
+          "confidence": 0.55,
           "cross_chapter": false,
           "edge_status": "accepted",
-          "edge_evidence": "exact_match",
+          "edge_evidence": "text_definition",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.5e::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::a",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
+          "sense_id": null,
+          "canonical_sense_id": null,
+          "edge_weight": 0.65,
+          "review_note": "nearby_text:where_definition",
+          "definition": "the vector of breeding values",
+          "meaning": "the vector of breeding values",
+          "source_excerpt": "the vector of breeding values",
+          "source_chunk_id": "chapter19_009"
         }
       ]
     },
@@ -2362,25 +2176,8 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_19.5e",
-          "via_symbol": "\\mathbf{a}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "a",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5e::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::a",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -2394,25 +2191,7 @@
     },
     {
       "dependent_id": "formula_19.8b",
-      "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_19.5e",
-          "via_symbol": "\\mathbf{a}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "a",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5e::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::a",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        }
-      ]
+      "prerequisites": []
     },
     {
       "dependent_id": "formula_19.8c",
@@ -2431,7 +2210,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2448,25 +2227,8 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_19.5e",
-          "via_symbol": "\\mathbf{Var}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{Var} defined by nearest upstream formula in chapter19",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "Var",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5e::\\mathbf{Var}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::Var",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
         }
       ]
     },
@@ -2510,28 +2272,29 @@
     },
     {
       "dependent_id": "formula_19.12b",
-      "prerequisites": []
+      "prerequisites": [
+        {
+          "type": "formula",
+          "target_id": "formula_19.12a",
+          "via_symbol": "y_{k,ti}",
+          "relation": "defines_symbol",
+          "reason": "y_{k,ti} defined by nearest upstream formula in chapter19; nearby text also cites the formula.",
+          "confidence": 0.86,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "y_k,ti",
+          "symbol_role": "symbol",
+          "sense_id": "formula_19.12a::y_{k,ti}",
+          "canonical_sense_id": "chapter19::replicate-lines::y_k,ti",
+          "edge_weight": 1,
+          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+        }
+      ]
     },
     {
       "dependent_id": "formula_19.13",
       "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_19.5e",
-          "via_symbol": "\\mathbf{Var}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{Var} defined by nearest upstream formula in chapter19",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "Var",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.5e::\\mathbf{Var}",
-          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::Var",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
         {
           "type": "variable_definition",
           "target_id": null,
@@ -2635,7 +2398,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2657,7 +2420,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.17a::\\mathbf{a}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::a",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2674,7 +2437,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -2682,23 +2445,6 @@
     {
       "dependent_id": "formula_19.18b",
       "prerequisites": [
-        {
-          "type": "formula",
-          "target_id": "formula_19.18a",
-          "via_symbol": "\\mathbf{Var}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{Var} defined by nearest upstream formula in chapter19; nearby text also cites the formula.",
-          "confidence": 0.86,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "Var",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.18a::\\mathbf{Var}",
-          "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::Var",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
-        },
         {
           "type": "formula",
           "target_id": "formula_19.15a",
@@ -2760,12 +2506,12 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
           "type": "formula",
-          "target_id": "formula_19.19",
+          "target_id": "formula_19.17a",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -2775,9 +2521,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.19::\\mathbf{a}",
+          "sense_id": "formula_19.17a::\\mathbf{a}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::a",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2799,12 +2545,12 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.18c::\\mathbf{A}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
           "type": "formula",
-          "target_id": "formula_19.19",
+          "target_id": "formula_19.17a",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -2814,9 +2560,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.19::\\mathbf{a}",
+          "sense_id": "formula_19.17a::\\mathbf{a}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::a",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2838,7 +2584,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.20a::\\mathbf{y}",
           "canonical_sense_id": "chapter19::models-with-additional-random-effects::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2855,7 +2601,24 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.18c::\\mathbf{A}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
+          "review_note": "Nearest upstream formula match."
+        },
+        {
+          "type": "formula",
+          "target_id": "formula_19.2b",
+          "via_symbol": "\\mathbf{V}",
+          "relation": "defines_symbol",
+          "reason": "\\mathbf{V} defined by nearest upstream formula in chapter19",
+          "confidence": 0.84,
+          "cross_chapter": false,
+          "edge_status": "accepted",
+          "edge_evidence": "exact_match",
+          "canonical_symbol": "V",
+          "symbol_role": "symbol",
+          "sense_id": "formula_19.2b::\\mathbf{V}",
+          "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::V",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2877,7 +2640,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2894,7 +2657,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.20a::\\mathbf{y}",
           "canonical_sense_id": "chapter19::models-with-additional-random-effects::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -2911,7 +2674,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -2928,12 +2691,12 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.18c::\\mathbf{A}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
           "type": "formula",
-          "target_id": "formula_19.20c",
+          "target_id": "formula_19.17a",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -2943,9 +2706,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.20c::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::models-with-additional-random-effects::a",
-          "edge_weight": 1.0,
+          "sense_id": "formula_19.17a::\\mathbf{a}",
+          "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::a",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2971,12 +2734,12 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
           "type": "formula",
-          "target_id": "formula_19.20c",
+          "target_id": "formula_19.17a",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -2986,9 +2749,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.20c::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::models-with-additional-random-effects::a",
-          "edge_weight": 1.0,
+          "sense_id": "formula_19.17a::\\mathbf{a}",
+          "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::a",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -2998,7 +2761,7 @@
       "prerequisites": [
         {
           "type": "formula",
-          "target_id": "formula_19.20c",
+          "target_id": "formula_19.17a",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -3008,9 +2771,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.20c::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::models-with-additional-random-effects::a",
-          "edge_weight": 1.0,
+          "sense_id": "formula_19.17a::\\mathbf{a}",
+          "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::a",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3020,7 +2783,7 @@
       "prerequisites": [
         {
           "type": "formula",
-          "target_id": "formula_19.20c",
+          "target_id": "formula_19.17a",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -3030,9 +2793,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.20c::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::models-with-additional-random-effects::a",
-          "edge_weight": 1.0,
+          "sense_id": "formula_19.17a::\\mathbf{a}",
+          "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::a",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3049,7 +2812,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.23::\\mathbf{y}",
           "canonical_sense_id": "chapter19::treating-certain-breeding-values-as-fixed-effects::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3081,7 +2844,7 @@
       "prerequisites": [
         {
           "type": "formula",
-          "target_id": "formula_19.20c",
+          "target_id": "formula_19.17a",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -3091,9 +2854,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.20c::\\mathbf{a}",
-          "canonical_sense_id": "chapter19::models-with-additional-random-effects::a",
-          "edge_weight": 1.0,
+          "sense_id": "formula_19.17a::\\mathbf{a}",
+          "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::a",
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3136,7 +2899,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.25a::\\mathbf{y}",
           "canonical_sense_id": "chapter19::dominance::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3153,7 +2916,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.18c::\\mathbf{A}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3196,7 +2959,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.25b::\\mathbf{a}",
           "canonical_sense_id": "chapter19::dominance::a",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -3213,7 +2976,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.25a::\\mathbf{y}",
           "canonical_sense_id": "chapter19::dominance::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3224,19 +2987,19 @@
         {
           "type": "formula",
           "target_id": "formula_19.25b",
-          "via_symbol": "\\mathbf{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathbf{V} defined by nearest upstream formula in chapter19; nearby text also cites the formula.",
+          "via_symbol": "Equation 19.25b",
+          "relation": "explicit_reference",
+          "reason": "Context explicitly references Equation 19.25b",
           "confidence": 0.98,
           "cross_chapter": false,
           "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.25b::\\mathbf{V}",
-          "canonical_sense_id": "chapter19::dominance::V",
-          "edge_weight": 1.0,
-          "review_note": "Explicit source citation upgraded by nearest upstream formula match."
+          "edge_evidence": "explicit_reference",
+          "canonical_symbol": "19.25b",
+          "symbol_role": "reference",
+          "sense_id": null,
+          "canonical_sense_id": null,
+          "edge_weight": 1,
+          "review_note": "Explicit source citation from nearby text."
         }
       ]
     },
@@ -3329,7 +3092,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -3346,7 +3109,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.21b::\\lambda_{A}",
           "canonical_sense_id": "chapter19::models-with-additional-random-effects::\\lambda_A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3363,7 +3126,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.18c::\\mathbf{A}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3385,7 +3148,7 @@
         },
         {
           "type": "formula",
-          "target_id": "formula_19.25d",
+          "target_id": "formula_19.25b",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -3395,9 +3158,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.25d::\\mathbf{a}",
+          "sense_id": "formula_19.25b::\\mathbf{a}",
           "canonical_sense_id": "chapter19::dominance::a",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -3414,7 +3177,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.25c::\\mathbf{y}",
           "canonical_sense_id": "chapter19::dominance::y",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3466,7 +3229,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_19.29a::p",
           "canonical_sense_id": "chapter19::introduction-to-bayesian-statistics::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -3492,7 +3255,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_19.30::p",
           "canonical_sense_id": "chapter19::introduction-to-bayesian-statistics::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3514,7 +3277,7 @@
           "symbol_role": "variable",
           "sense_id": "formula_19.30::p",
           "canonical_sense_id": "chapter19::introduction-to-bayesian-statistics::p",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3532,7 +3295,7 @@
       "prerequisites": [
         {
           "type": "formula",
-          "target_id": "formula_19.25d",
+          "target_id": "formula_19.25b",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -3542,26 +3305,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.25d::\\mathbf{a}",
+          "sense_id": "formula_19.25b::\\mathbf{a}",
           "canonical_sense_id": "chapter19::dominance::a",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_19.14",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter19",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.14::\\mathrm{V}",
-          "canonical_sense_id": "chapter19::estimating-the-additive-variance-at-generation-t::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3583,12 +3329,12 @@
           "symbol_role": "symbol",
           "sense_id": "formula_19.18c::\\mathbf{A}",
           "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::A",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
           "type": "formula",
-          "target_id": "formula_19.25d",
+          "target_id": "formula_19.25b",
           "via_symbol": "\\mathbf{a}",
           "relation": "defines_symbol",
           "reason": "\\mathbf{a} defined by nearest upstream formula in chapter19",
@@ -3598,26 +3344,9 @@
           "edge_evidence": "exact_match",
           "canonical_symbol": "a",
           "symbol_role": "symbol",
-          "sense_id": "formula_19.25d::\\mathbf{a}",
+          "sense_id": "formula_19.25b::\\mathbf{a}",
           "canonical_sense_id": "chapter19::dominance::a",
-          "edge_weight": 1.0,
-          "review_note": "Nearest upstream formula match."
-        },
-        {
-          "type": "formula",
-          "target_id": "formula_19.14",
-          "via_symbol": "\\mathrm{V}",
-          "relation": "defines_symbol",
-          "reason": "\\mathrm{V} defined by nearest upstream formula in chapter19",
-          "confidence": 0.84,
-          "cross_chapter": false,
-          "edge_status": "accepted",
-          "edge_evidence": "exact_match",
-          "canonical_symbol": "V",
-          "symbol_role": "symbol",
-          "sense_id": "formula_19.14::\\mathrm{V}",
-          "canonical_sense_id": "chapter19::estimating-the-additive-variance-at-generation-t::V",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -3643,31 +3372,12 @@
     "\\mathbf{V}": [
       "formula_19.2a::\\mathbf{V}",
       "formula_19.2b::\\mathbf{V}",
-      "formula_19.5b::\\mathbf{V}",
-      "formula_19.5c::\\mathbf{V}",
-      "formula_19.5d::\\mathbf{V}",
-      "formula_19.5e::\\mathbf{V}",
-      "formula_19.18a::\\mathbf{V}",
-      "formula_19.18b::\\mathbf{V}",
-      "formula_19.19::\\mathbf{V}",
-      "formula_19.20c::\\mathbf{V}",
-      "formula_19.25b::\\mathbf{V}",
-      "formula_19.25d::\\mathbf{V}"
+      "formula_19.25b::\\mathbf{V}"
     ],
     "canonical:V": [
       "formula_19.2a::\\mathbf{V}",
       "formula_19.2b::\\mathbf{V}",
-      "formula_19.5b::\\mathbf{V}",
-      "formula_19.5c::\\mathbf{V}",
-      "formula_19.5d::\\mathbf{V}",
-      "formula_19.5e::\\mathbf{V}",
-      "formula_19.14::\\mathrm{V}",
-      "formula_19.18a::\\mathbf{V}",
-      "formula_19.18b::\\mathbf{V}",
-      "formula_19.19::\\mathbf{V}",
-      "formula_19.20c::\\mathbf{V}",
-      "formula_19.25b::\\mathbf{V}",
-      "formula_19.25d::\\mathbf{V}"
+      "formula_19.25b::\\mathbf{V}"
     ],
     "\\mathbf{M}": [
       "formula_19.3d::\\mathbf{M}"
@@ -3680,80 +3390,6 @@
     ],
     "canonical:H": [
       "formula_19.3e::\\mathbf{H}"
-    ],
-    "\\mathbf{Var}": [
-      "formula_19.5b::\\mathbf{Var}",
-      "formula_19.5c::\\mathbf{Var}",
-      "formula_19.5d::\\mathbf{Var}",
-      "formula_19.5e::\\mathbf{Var}",
-      "formula_19.18a::\\mathbf{Var}",
-      "formula_19.18b::\\mathbf{Var}",
-      "formula_19.19::\\mathbf{Var}",
-      "formula_19.20c::\\mathbf{Var}",
-      "formula_19.25d::\\mathbf{Var}"
-    ],
-    "canonical:Var": [
-      "formula_19.5b::\\mathbf{Var}",
-      "formula_19.5c::\\mathbf{Var}",
-      "formula_19.5d::\\mathbf{Var}",
-      "formula_19.5e::\\mathbf{Var}",
-      "formula_19.18a::\\mathbf{Var}",
-      "formula_19.18b::\\mathbf{Var}",
-      "formula_19.19::\\mathbf{Var}",
-      "formula_19.20c::\\mathbf{Var}",
-      "formula_19.25d::\\mathbf{Var}"
-    ],
-    "\\mathbf{a}": [
-      "formula_19.5b::\\mathbf{a}",
-      "formula_19.5c::\\mathbf{a}",
-      "formula_19.5d::\\mathbf{a}",
-      "formula_19.5e::\\mathbf{a}",
-      "formula_19.17a::\\mathbf{a}",
-      "formula_19.18a::\\mathbf{a}",
-      "formula_19.18b::\\mathbf{a}",
-      "formula_19.19::\\mathbf{a}",
-      "formula_19.20c::\\mathbf{a}",
-      "formula_19.25b::\\mathbf{a}",
-      "formula_19.25d::\\mathbf{a}"
-    ],
-    "canonical:a": [
-      "formula_19.5b::\\mathbf{a}",
-      "formula_19.5c::\\mathbf{a}",
-      "formula_19.5d::\\mathbf{a}",
-      "formula_19.5e::\\mathbf{a}",
-      "formula_19.14::\\mathrm{a}",
-      "formula_19.17a::\\mathbf{a}",
-      "formula_19.18a::\\mathbf{a}",
-      "formula_19.18b::\\mathbf{a}",
-      "formula_19.19::\\mathbf{a}",
-      "formula_19.20c::\\mathbf{a}",
-      "formula_19.25b::\\mathbf{a}",
-      "formula_19.25d::\\mathbf{a}"
-    ],
-    "\\mathbf{r}": [
-      "formula_19.5b::\\mathbf{r}",
-      "formula_19.5c::\\mathbf{r}",
-      "formula_19.5d::\\mathbf{r}",
-      "formula_19.5e::\\mathbf{r}",
-      "formula_19.18a::\\mathbf{r}",
-      "formula_19.18b::\\mathbf{r}",
-      "formula_19.19::\\mathbf{r}",
-      "formula_19.20c::\\mathbf{r}",
-      "formula_19.25b::\\mathbf{r}",
-      "formula_19.25d::\\mathbf{r}"
-    ],
-    "canonical:r": [
-      "formula_19.5b::\\mathbf{r}",
-      "formula_19.5c::\\mathbf{r}",
-      "formula_19.5d::\\mathbf{r}",
-      "formula_19.5e::\\mathbf{r}",
-      "formula_19.14::\\mathrm{r}",
-      "formula_19.18a::\\mathbf{r}",
-      "formula_19.18b::\\mathbf{r}",
-      "formula_19.19::\\mathbf{r}",
-      "formula_19.20c::\\mathbf{r}",
-      "formula_19.25b::\\mathbf{r}",
-      "formula_19.25d::\\mathbf{r}"
     ],
     "\\boldsymbol{\\sigma}": [
       "formula_19.5f::\\boldsymbol{\\sigma}"
@@ -3773,20 +3409,25 @@
     "canonical:y_ij": [
       "formula_19.7a::y_{ij}"
     ],
+    "y_{j,tk}": [
+      "formula_19.9::y_{j,tk}"
+    ],
+    "canonical:y_j,tk": [
+      "formula_19.9::y_{j,tk}"
+    ],
     "y_{tk}": [
       "formula_19.11::y_{tk}"
     ],
     "canonical:y_tk": [
       "formula_19.11::y_{tk}"
     ],
-    "\\mathrm{V}": [
-      "formula_19.14::\\mathrm{V}"
+    "y_{k,ti}": [
+      "formula_19.12a::y_{k,ti}",
+      "formula_19.12b::y_{k,ti}"
     ],
-    "\\mathrm{a}": [
-      "formula_19.14::\\mathrm{a}"
-    ],
-    "\\mathrm{r}": [
-      "formula_19.14::\\mathrm{r}"
+    "canonical:y_k,ti": [
+      "formula_19.12a::y_{k,ti}",
+      "formula_19.12b::y_{k,ti}"
     ],
     "A_{i}": [
       "formula_19.15a::A_{i}"
@@ -3806,6 +3447,20 @@
     "canonical:F_ii": [
       "formula_19.16::F_{ii}"
     ],
+    "\\mathbf{a}": [
+      "formula_19.17a::\\mathbf{a}",
+      "formula_19.25b::\\mathbf{a}"
+    ],
+    "canonical:a": [
+      "formula_19.17a::\\mathbf{a}",
+      "formula_19.25b::\\mathbf{a}"
+    ],
+    "T_{i,j}": [
+      "formula_19.17b::T_{i,j}"
+    ],
+    "canonical:T_i,j": [
+      "formula_19.17b::T_{i,j}"
+    ],
     "\\mathbf{A}": [
       "formula_19.18c::\\mathbf{A}"
     ],
@@ -3823,6 +3478,12 @@
     ],
     "canonical:Q": [
       "formula_19.24b::\\mathbf{Q}"
+    ],
+    "\\mathbf{r}": [
+      "formula_19.25b::\\mathbf{r}"
+    ],
+    "canonical:r": [
+      "formula_19.25b::\\mathbf{r}"
     ],
     "\\Delta_{ij}": [
       "formula_19.26a::\\Delta_{ij}"
@@ -3896,42 +3557,11 @@
       "representative_formula_id": "formula_19.2a",
       "member_sense_ids": [
         "formula_19.2a::\\mathbf{V}",
-        "formula_19.2b::\\mathbf{V}",
-        "formula_19.5b::\\mathbf{V}",
-        "formula_19.5c::\\mathbf{V}",
-        "formula_19.5d::\\mathbf{V}",
-        "formula_19.5e::\\mathbf{V}"
+        "formula_19.2b::\\mathbf{V}"
       ],
       "member_formula_ids": [
         "formula_19.2a",
-        "formula_19.2b",
-        "formula_19.5b",
-        "formula_19.5c",
-        "formula_19.5d",
-        "formula_19.5e"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::Var",
-      "canonical_symbol": "Var",
-      "symbol": "\\mathbf{Var}",
-      "chapter_id": "chapter19",
-      "subsection": "BASICS OF MIXED-MODEL ANALYSIS",
-      "representative_sense_id": "formula_19.5b::\\mathbf{Var}",
-      "representative_formula_id": "formula_19.5b",
-      "member_sense_ids": [
-        "formula_19.5b::\\mathbf{Var}",
-        "formula_19.5c::\\mathbf{Var}",
-        "formula_19.5d::\\mathbf{Var}",
-        "formula_19.5e::\\mathbf{Var}"
-      ],
-      "member_formula_ids": [
-        "formula_19.5b",
-        "formula_19.5c",
-        "formula_19.5d",
-        "formula_19.5e"
+        "formula_19.2b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.9
@@ -3952,52 +3582,6 @@
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::a",
-      "canonical_symbol": "a",
-      "symbol": "\\mathbf{a}",
-      "chapter_id": "chapter19",
-      "subsection": "BASICS OF MIXED-MODEL ANALYSIS",
-      "representative_sense_id": "formula_19.5b::\\mathbf{a}",
-      "representative_formula_id": "formula_19.5b",
-      "member_sense_ids": [
-        "formula_19.5b::\\mathbf{a}",
-        "formula_19.5c::\\mathbf{a}",
-        "formula_19.5d::\\mathbf{a}",
-        "formula_19.5e::\\mathbf{a}"
-      ],
-      "member_formula_ids": [
-        "formula_19.5b",
-        "formula_19.5c",
-        "formula_19.5d",
-        "formula_19.5e"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathbf{r}",
-      "chapter_id": "chapter19",
-      "subsection": "BASICS OF MIXED-MODEL ANALYSIS",
-      "representative_sense_id": "formula_19.5b::\\mathbf{r}",
-      "representative_formula_id": "formula_19.5b",
-      "member_sense_ids": [
-        "formula_19.5b::\\mathbf{r}",
-        "formula_19.5c::\\mathbf{r}",
-        "formula_19.5d::\\mathbf{r}",
-        "formula_19.5e::\\mathbf{r}"
-      ],
-      "member_formula_ids": [
-        "formula_19.5b",
-        "formula_19.5c",
-        "formula_19.5d",
-        "formula_19.5e"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
     },
     {
       "canonical_sense_id": "chapter19::basics-of-mixed-model-analysis::y",
@@ -4042,29 +3626,10 @@
       "representative_sense_id": "formula_19.25b::\\mathbf{V}",
       "representative_formula_id": "formula_19.25b",
       "member_sense_ids": [
-        "formula_19.25b::\\mathbf{V}",
-        "formula_19.25d::\\mathbf{V}"
+        "formula_19.25b::\\mathbf{V}"
       ],
       "member_formula_ids": [
-        "formula_19.25b",
-        "formula_19.25d"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter19::dominance::Var",
-      "canonical_symbol": "Var",
-      "symbol": "\\mathbf{Var}",
-      "chapter_id": "chapter19",
-      "subsection": "Dominance",
-      "representative_sense_id": "formula_19.25d::\\mathbf{Var}",
-      "representative_formula_id": "formula_19.25d",
-      "member_sense_ids": [
-        "formula_19.25d::\\mathbf{Var}"
-      ],
-      "member_formula_ids": [
-        "formula_19.25d"
+        "formula_19.25b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4095,15 +3660,13 @@
       "representative_sense_id": "formula_19.25b::\\mathbf{a}",
       "representative_formula_id": "formula_19.25b",
       "member_sense_ids": [
-        "formula_19.25b::\\mathbf{a}",
-        "formula_19.25d::\\mathbf{a}"
+        "formula_19.25b::\\mathbf{a}"
       ],
       "member_formula_ids": [
-        "formula_19.25b",
-        "formula_19.25d"
+        "formula_19.25b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter19::dominance::r",
@@ -4114,15 +3677,13 @@
       "representative_sense_id": "formula_19.25b::\\mathbf{r}",
       "representative_formula_id": "formula_19.25b",
       "member_sense_ids": [
-        "formula_19.25b::\\mathbf{r}",
-        "formula_19.25d::\\mathbf{r}"
+        "formula_19.25b::\\mathbf{r}"
       ],
       "member_formula_ids": [
-        "formula_19.25b",
-        "formula_19.25d"
+        "formula_19.25b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter19::dominance::y",
@@ -4161,57 +3722,6 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter19::estimating-the-additive-variance-at-generation-t::V",
-      "canonical_symbol": "V",
-      "symbol": "\\mathrm{V}",
-      "chapter_id": "chapter19",
-      "subsection": "Estimating the Additive Variance at Generation t",
-      "representative_sense_id": "formula_19.14::\\mathrm{V}",
-      "representative_formula_id": "formula_19.14",
-      "member_sense_ids": [
-        "formula_19.14::\\mathrm{V}"
-      ],
-      "member_formula_ids": [
-        "formula_19.14"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter19::estimating-the-additive-variance-at-generation-t::a",
-      "canonical_symbol": "a",
-      "symbol": "\\mathrm{a}",
-      "chapter_id": "chapter19",
-      "subsection": "Estimating the Additive Variance at Generation t",
-      "representative_sense_id": "formula_19.14::\\mathrm{a}",
-      "representative_formula_id": "formula_19.14",
-      "member_sense_ids": [
-        "formula_19.14::\\mathrm{a}"
-      ],
-      "member_formula_ids": [
-        "formula_19.14"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter19::estimating-the-additive-variance-at-generation-t::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathrm{r}",
-      "chapter_id": "chapter19",
-      "subsection": "Estimating the Additive Variance at Generation t",
-      "representative_sense_id": "formula_19.14::\\mathrm{r}",
-      "representative_formula_id": "formula_19.14",
-      "member_sense_ids": [
-        "formula_19.14::\\mathrm{r}"
-      ],
-      "member_formula_ids": [
-        "formula_19.14"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "chapter19::introduction-to-bayesian-statistics::p",
       "canonical_symbol": "p",
       "symbol": "p",
@@ -4231,40 +3741,6 @@
       "confidence": 0.9
     },
     {
-      "canonical_sense_id": "chapter19::models-with-additional-random-effects::V",
-      "canonical_symbol": "V",
-      "symbol": "\\mathbf{V}",
-      "chapter_id": "chapter19",
-      "subsection": "Models with Additional Random Effects",
-      "representative_sense_id": "formula_19.20c::\\mathbf{V}",
-      "representative_formula_id": "formula_19.20c",
-      "member_sense_ids": [
-        "formula_19.20c::\\mathbf{V}"
-      ],
-      "member_formula_ids": [
-        "formula_19.20c"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter19::models-with-additional-random-effects::Var",
-      "canonical_symbol": "Var",
-      "symbol": "\\mathbf{Var}",
-      "chapter_id": "chapter19",
-      "subsection": "Models with Additional Random Effects",
-      "representative_sense_id": "formula_19.20c::\\mathbf{Var}",
-      "representative_formula_id": "formula_19.20c",
-      "member_sense_ids": [
-        "formula_19.20c::\\mathbf{Var}"
-      ],
-      "member_formula_ids": [
-        "formula_19.20c"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
       "canonical_sense_id": "chapter19::models-with-additional-random-effects::\\lambda_A",
       "canonical_symbol": "\\lambda_A",
       "symbol": "\\lambda_{A}",
@@ -4277,40 +3753,6 @@
       ],
       "member_formula_ids": [
         "formula_19.21b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter19::models-with-additional-random-effects::a",
-      "canonical_symbol": "a",
-      "symbol": "\\mathbf{a}",
-      "chapter_id": "chapter19",
-      "subsection": "Models with Additional Random Effects",
-      "representative_sense_id": "formula_19.20c::\\mathbf{a}",
-      "representative_formula_id": "formula_19.20c",
-      "member_sense_ids": [
-        "formula_19.20c::\\mathbf{a}"
-      ],
-      "member_formula_ids": [
-        "formula_19.20c"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.82
-    },
-    {
-      "canonical_sense_id": "chapter19::models-with-additional-random-effects::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathbf{r}",
-      "chapter_id": "chapter19",
-      "subsection": "Models with Additional Random Effects",
-      "representative_sense_id": "formula_19.20c::\\mathbf{r}",
-      "representative_formula_id": "formula_19.20c",
-      "member_sense_ids": [
-        "formula_19.20c::\\mathbf{r}"
-      ],
-      "member_formula_ids": [
-        "formula_19.20c"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4345,6 +3787,42 @@
       ],
       "member_formula_ids": [
         "formula_19.6a"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter19::replicate-lines::y_k,ti",
+      "canonical_symbol": "y_k,ti",
+      "symbol": "y_{k,ti}",
+      "chapter_id": "chapter19",
+      "subsection": "Replicate Lines",
+      "representative_sense_id": "formula_19.12a::y_{k,ti}",
+      "representative_formula_id": "formula_19.12a",
+      "member_sense_ids": [
+        "formula_19.12a::y_{k,ti}",
+        "formula_19.12b::y_{k,ti}"
+      ],
+      "member_formula_ids": [
+        "formula_19.12a",
+        "formula_19.12b"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.9
+    },
+    {
+      "canonical_sense_id": "chapter19::separating-genetic-and-environmental-trends::y_j,tk",
+      "canonical_symbol": "y_j,tk",
+      "symbol": "y_{j,tk}",
+      "chapter_id": "chapter19",
+      "subsection": "Separating Genetic and Environmental Trends",
+      "representative_sense_id": "formula_19.9::y_{j,tk}",
+      "representative_formula_id": "formula_19.9",
+      "member_sense_ids": [
+        "formula_19.9::y_{j,tk}"
+      ],
+      "member_formula_ids": [
+        "formula_19.9"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82
@@ -4418,46 +3896,21 @@
       "confidence": 0.82
     },
     {
-      "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::V",
-      "canonical_symbol": "V",
-      "symbol": "\\mathbf{V}",
+      "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::T_i,j",
+      "canonical_symbol": "T_i,j",
+      "symbol": "T_{i,j}",
       "chapter_id": "chapter19",
       "subsection": "THE RELATIONSHIP MATRIX, A, ACCOUNTS FOR DRIFT AND DISEQUILIBRIUM",
-      "representative_sense_id": "formula_19.18a::\\mathbf{V}",
-      "representative_formula_id": "formula_19.18a",
+      "representative_sense_id": "formula_19.17b::T_{i,j}",
+      "representative_formula_id": "formula_19.17b",
       "member_sense_ids": [
-        "formula_19.18a::\\mathbf{V}",
-        "formula_19.18b::\\mathbf{V}",
-        "formula_19.19::\\mathbf{V}"
+        "formula_19.17b::T_{i,j}"
       ],
       "member_formula_ids": [
-        "formula_19.18a",
-        "formula_19.18b",
-        "formula_19.19"
+        "formula_19.17b"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::Var",
-      "canonical_symbol": "Var",
-      "symbol": "\\mathbf{Var}",
-      "chapter_id": "chapter19",
-      "subsection": "THE RELATIONSHIP MATRIX, A, ACCOUNTS FOR DRIFT AND DISEQUILIBRIUM",
-      "representative_sense_id": "formula_19.18a::\\mathbf{Var}",
-      "representative_formula_id": "formula_19.18a",
-      "member_sense_ids": [
-        "formula_19.18a::\\mathbf{Var}",
-        "formula_19.18b::\\mathbf{Var}",
-        "formula_19.19::\\mathbf{Var}"
-      ],
-      "member_formula_ids": [
-        "formula_19.18a",
-        "formula_19.18b",
-        "formula_19.19"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::\\sigma_{s_i}^2",
@@ -4485,40 +3938,13 @@
       "representative_sense_id": "formula_19.17a::\\mathbf{a}",
       "representative_formula_id": "formula_19.17a",
       "member_sense_ids": [
-        "formula_19.17a::\\mathbf{a}",
-        "formula_19.18a::\\mathbf{a}",
-        "formula_19.18b::\\mathbf{a}",
-        "formula_19.19::\\mathbf{a}"
+        "formula_19.17a::\\mathbf{a}"
       ],
       "member_formula_ids": [
-        "formula_19.17a",
-        "formula_19.18a",
-        "formula_19.18b",
-        "formula_19.19"
+        "formula_19.17a"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter19::the-relationship-matrix-a-accounts-for-drift-and-disequilibrium::r",
-      "canonical_symbol": "r",
-      "symbol": "\\mathbf{r}",
-      "chapter_id": "chapter19",
-      "subsection": "THE RELATIONSHIP MATRIX, A, ACCOUNTS FOR DRIFT AND DISEQUILIBRIUM",
-      "representative_sense_id": "formula_19.18a::\\mathbf{r}",
-      "representative_formula_id": "formula_19.18a",
-      "member_sense_ids": [
-        "formula_19.18a::\\mathbf{r}",
-        "formula_19.18b::\\mathbf{r}",
-        "formula_19.19::\\mathbf{r}"
-      ],
-      "member_formula_ids": [
-        "formula_19.18a",
-        "formula_19.18b",
-        "formula_19.19"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
+      "confidence": 0.82
     },
     {
       "canonical_sense_id": "chapter19::the-basic-animal-model::y",
@@ -4589,178 +4015,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_19.6a",
-      "symbol": "\\boldsymbol{\\sigma}^{T}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_19.5f",
-          "chapter_id": "chapter19",
-          "via_symbol": "\\boldsymbol{\\sigma}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_19.6b",
-      "symbol": "\\widehat{\\boldsymbol{\\sigma}}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_19.5f",
-          "chapter_id": "chapter19",
-          "via_symbol": "\\boldsymbol{\\sigma}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_19.29a",
-      "symbol": "\\mathbf{y}",
-      "family_key": "y",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_19.11",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{tk}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_19.28",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{ti}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_19.7a",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{ij}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_19.29b",
-      "symbol": "\\mathbf{y}",
-      "family_key": "y",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_19.11",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{tk}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_19.28",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{ti}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_19.7a",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{ij}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_19.30",
-      "symbol": "\\mathbf{y}",
-      "family_key": "y",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_19.11",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{tk}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_19.28",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{ti}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_19.7a",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{ij}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_19.33a",
-      "symbol": "\\mathbf{y}",
-      "family_key": "y",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_19.11",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{tk}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_19.28",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{ti}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_19.7a",
-          "chapter_id": "chapter19",
-          "via_symbol": "y_{ij}",
-          "family_key": "y",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

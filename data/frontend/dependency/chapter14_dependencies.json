@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter14",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_14.1",
@@ -173,7 +173,6 @@
       "context_text": "e, all have essentially the same value, and hence $ n \\sim 1 $. If a total of M individuals is sampled, with n individuals per family, then Burrows's correction (Equation 14.4b) is modified to become $$ \\begin{align*}E\\left[\\bar\\imath_{(N,M)}\\right]\\simeq\\bar\\imath-\\left[{1-p\\over2p(M+1)(1-\\tau+\\tau/n)}\\right]{1\\over\\bar\\imath}\\end{align*} $$ (14.5) where $ \\tau $ is the intraclass correlation of family members. This important result for certain types of family selection is revisited in more detail in Chapter 21.",
       "symbols_used": [
         "M",
-        "N",
         "\\bar{\\imath}_{(N,M)}",
         "\\tau",
         "n",
@@ -220,7 +219,9 @@
         "q_{t+1}",
         "x_{[1-q_{t}]}"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "q_{t+1}"
+      ]
     },
     {
       "id": "formula_14.8a",
@@ -548,19 +549,11 @@
       "depth": 2,
       "context_text": "e simple logistic function, $ \\ell(z) $ (Equation 14.10a). The corresponding link function (Equation 14.14c), which is the inverse of the logistic function, is given by the logit function, defined as $$ \\mathrm{logit}(p)=\\ln\\left(\\frac{p}{1-p}\\right) $$ (14.15a) namely, the log of the odds ratio (probability of the trait being present divided by probability that the trait is absent). If $ \\ell(z) = p $, then $ \\logit(p) = z $, so that a logit-transformed p v",
       "symbols_used": [
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{o}",
-        "\\mathrm{t}",
+        "\\mathrm{logit}",
         "p"
       ],
       "symbols_defined": [
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{o}",
-        "\\mathrm{t}"
+        "\\mathrm{logit}"
       ]
     },
     {
@@ -578,22 +571,14 @@
         "A_{i}",
         "E_{i}",
         "\\beta_{k}",
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{o}",
-        "\\mathrm{t}",
+        "\\mathrm{logit}",
         "\\mu",
         "p",
         "x_{k,i}",
         "z_{i}"
       ],
       "symbols_defined": [
-        "\\mathrm{g}",
-        "\\mathrm{i}",
-        "\\mathrm{l}",
-        "\\mathrm{o}",
-        "\\mathrm{t}"
+        "\\mathrm{logit}"
       ]
     },
     {
@@ -1379,17 +1364,17 @@
         {
           "type": "formula",
           "target_id": "formula_14.15a",
-          "via_symbol": "\\mathrm{g}",
+          "via_symbol": "\\mathrm{logit}",
           "relation": "defines_symbol",
-          "reason": "\\mathrm{g} defined by nearest upstream formula in chapter14; nearby text also cites the formula.",
+          "reason": "\\mathrm{logit} defined by nearest upstream formula in chapter14; nearby text also cites the formula.",
           "confidence": 0.86,
           "cross_chapter": false,
           "edge_status": "accepted",
           "edge_evidence": "exact_match",
-          "canonical_symbol": "g",
+          "canonical_symbol": "logit",
           "symbol_role": "symbol",
-          "sense_id": "formula_14.15a::\\mathrm{g}",
-          "canonical_sense_id": "chapter14::blup-selection-with-binary-data-generalized-linear-mixed-models::g",
+          "sense_id": "formula_14.15a::\\mathrm{logit}",
+          "canonical_sense_id": "chapter14::blup-selection-with-binary-data-generalized-linear-mixed-models::logit",
           "edge_weight": 1.0,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
@@ -1736,6 +1721,12 @@
     "canonical:\\mu_t": [
       "formula_14.6::\\mu_{t}"
     ],
+    "q_{t+1}": [
+      "formula_14.7::q_{t+1}"
+    ],
+    "canonical:q_t+1": [
+      "formula_14.7::q_{t+1}"
+    ],
     "S_t": [
       "formula_14.9::S_t"
     ],
@@ -1776,45 +1767,13 @@
     "canonical:z_i": [
       "formula_14.14a::z_{i}"
     ],
-    "\\mathrm{g}": [
-      "formula_14.15a::\\mathrm{g}",
-      "formula_14.15b::\\mathrm{g}"
+    "\\mathrm{logit}": [
+      "formula_14.15a::\\mathrm{logit}",
+      "formula_14.15b::\\mathrm{logit}"
     ],
-    "canonical:g": [
-      "formula_14.15a::\\mathrm{g}",
-      "formula_14.15b::\\mathrm{g}"
-    ],
-    "\\mathrm{i}": [
-      "formula_14.15a::\\mathrm{i}",
-      "formula_14.15b::\\mathrm{i}"
-    ],
-    "canonical:i": [
-      "formula_14.15a::\\mathrm{i}",
-      "formula_14.15b::\\mathrm{i}"
-    ],
-    "\\mathrm{l}": [
-      "formula_14.15a::\\mathrm{l}",
-      "formula_14.15b::\\mathrm{l}"
-    ],
-    "canonical:l": [
-      "formula_14.15a::\\mathrm{l}",
-      "formula_14.15b::\\mathrm{l}"
-    ],
-    "\\mathrm{o}": [
-      "formula_14.15a::\\mathrm{o}",
-      "formula_14.15b::\\mathrm{o}"
-    ],
-    "canonical:o": [
-      "formula_14.15a::\\mathrm{o}",
-      "formula_14.15b::\\mathrm{o}"
-    ],
-    "\\mathrm{t}": [
-      "formula_14.15a::\\mathrm{t}",
-      "formula_14.15b::\\mathrm{t}"
-    ],
-    "canonical:t": [
-      "formula_14.15a::\\mathrm{t}",
-      "formula_14.15b::\\mathrm{t}"
+    "canonical:logit": [
+      "formula_14.15a::\\mathrm{logit}",
+      "formula_14.15b::\\mathrm{logit}"
     ],
     "\\lambda": [
       "formula_14.17a::\\lambda"
@@ -1839,92 +1798,16 @@
   },
   "symbol_sense_clusters": [
     {
-      "canonical_sense_id": "chapter14::blup-selection-with-binary-data-generalized-linear-mixed-models::g",
-      "canonical_symbol": "g",
-      "symbol": "\\mathrm{g}",
+      "canonical_sense_id": "chapter14::blup-selection-with-binary-data-generalized-linear-mixed-models::logit",
+      "canonical_symbol": "logit",
+      "symbol": "\\mathrm{logit}",
       "chapter_id": "chapter14",
       "subsection": "BLUP Selection With Binary Data: Generalized Linear Mixed Models",
-      "representative_sense_id": "formula_14.15a::\\mathrm{g}",
+      "representative_sense_id": "formula_14.15a::\\mathrm{logit}",
       "representative_formula_id": "formula_14.15a",
       "member_sense_ids": [
-        "formula_14.15a::\\mathrm{g}",
-        "formula_14.15b::\\mathrm{g}"
-      ],
-      "member_formula_ids": [
-        "formula_14.15a",
-        "formula_14.15b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter14::blup-selection-with-binary-data-generalized-linear-mixed-models::i",
-      "canonical_symbol": "i",
-      "symbol": "\\mathrm{i}",
-      "chapter_id": "chapter14",
-      "subsection": "BLUP Selection With Binary Data: Generalized Linear Mixed Models",
-      "representative_sense_id": "formula_14.15a::\\mathrm{i}",
-      "representative_formula_id": "formula_14.15a",
-      "member_sense_ids": [
-        "formula_14.15a::\\mathrm{i}",
-        "formula_14.15b::\\mathrm{i}"
-      ],
-      "member_formula_ids": [
-        "formula_14.15a",
-        "formula_14.15b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter14::blup-selection-with-binary-data-generalized-linear-mixed-models::l",
-      "canonical_symbol": "l",
-      "symbol": "\\mathrm{l}",
-      "chapter_id": "chapter14",
-      "subsection": "BLUP Selection With Binary Data: Generalized Linear Mixed Models",
-      "representative_sense_id": "formula_14.15a::\\mathrm{l}",
-      "representative_formula_id": "formula_14.15a",
-      "member_sense_ids": [
-        "formula_14.15a::\\mathrm{l}",
-        "formula_14.15b::\\mathrm{l}"
-      ],
-      "member_formula_ids": [
-        "formula_14.15a",
-        "formula_14.15b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter14::blup-selection-with-binary-data-generalized-linear-mixed-models::o",
-      "canonical_symbol": "o",
-      "symbol": "\\mathrm{o}",
-      "chapter_id": "chapter14",
-      "subsection": "BLUP Selection With Binary Data: Generalized Linear Mixed Models",
-      "representative_sense_id": "formula_14.15a::\\mathrm{o}",
-      "representative_formula_id": "formula_14.15a",
-      "member_sense_ids": [
-        "formula_14.15a::\\mathrm{o}",
-        "formula_14.15b::\\mathrm{o}"
-      ],
-      "member_formula_ids": [
-        "formula_14.15a",
-        "formula_14.15b"
-      ],
-      "merge_basis": "same_chapter_subsection_canonical_symbol",
-      "confidence": 0.9
-    },
-    {
-      "canonical_sense_id": "chapter14::blup-selection-with-binary-data-generalized-linear-mixed-models::t",
-      "canonical_symbol": "t",
-      "symbol": "\\mathrm{t}",
-      "chapter_id": "chapter14",
-      "subsection": "BLUP Selection With Binary Data: Generalized Linear Mixed Models",
-      "representative_sense_id": "formula_14.15a::\\mathrm{t}",
-      "representative_formula_id": "formula_14.15a",
-      "member_sense_ids": [
-        "formula_14.15a::\\mathrm{t}",
-        "formula_14.15b::\\mathrm{t}"
+        "formula_14.15a::\\mathrm{logit}",
+        "formula_14.15b::\\mathrm{logit}"
       ],
       "member_formula_ids": [
         "formula_14.15a",
@@ -2156,6 +2039,23 @@
       ],
       "member_formula_ids": [
         "formula_14.6"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
+      "canonical_sense_id": "chapter14::the-threshold-liability-model::q_t+1",
+      "canonical_symbol": "q_t+1",
+      "symbol": "q_{t+1}",
+      "chapter_id": "chapter14",
+      "subsection": "The Threshold/Liability Model",
+      "representative_sense_id": "formula_14.7::q_{t+1}",
+      "representative_formula_id": "formula_14.7",
+      "member_sense_ids": [
+        "formula_14.7::q_{t+1}"
+      ],
+      "member_formula_ids": [
+        "formula_14.7"
       ],
       "merge_basis": "same_chapter_subsection_canonical_symbol",
       "confidence": 0.82

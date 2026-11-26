@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { FeaturedFormula, FormulaLearningCopyPayload, SearchFormula, StorylineEntry, StorylinePayload } from '../../shared/types/formula';
 import type { ChapterNavigatorPayload, ThemeRoutesPayload } from '../../shared/types/learning';
 import type { ConceptChapterNavigation, ConceptNavigationEntry, ConceptSearchIndexPayload, ConceptSearchResult } from '../../shared/types/search';
@@ -166,11 +166,19 @@ export interface FormulaDataState {
   themeRoutes: ThemeRoutesPayload['paths'];
   loading: boolean;
   supplementalLoading: boolean;
+  searchLoading: boolean;
+  searchReady: boolean;
+  graphDataLoading: boolean;
   error: string | null;
+  warning: string | null;
+  ensureSearchData: () => Promise<void>;
+  ensureGraphData: () => Promise<void>;
 }
 
+type FormulaDataValues = Omit<FormulaDataState, 'ensureSearchData' | 'ensureGraphData'>;
+
 export function useFormulaData(): FormulaDataState {
-  const [state, setState] = useState<FormulaDataState>({
+  const [state, setState] = useState<FormulaDataValues>({
     featured: [],
     searchIndex: [],
     conceptIndex: [],
@@ -182,29 +190,25 @@ export function useFormulaData(): FormulaDataState {
     themeRoutes: [],
     loading: true,
     supplementalLoading: true,
+    searchLoading: false,
+    searchReady: false,
+    graphDataLoading: false,
     error: null,
+    warning: null,
   });
+  const searchPromiseRef = useRef<Promise<void> | null>(null);
+  const graphDataPromiseRef = useRef<Promise<void> | null>(null);
 
   useEffect(() => {
     const controller = new AbortController();
-    const conceptIndexRequest = loadJSON<ConceptSearchIndexPayload>('/data/concept_graph/concept_search_index.json', controller.signal).catch((error: Error) => {
-      if (error.name === 'AbortError') throw error;
-      return { items: [], chapters: [] };
-    });
     Promise.all([
       loadJSON<{ featured: FeaturedFormula[] }>('/data/featured_formulas.json', controller.signal),
-      loadJSON<SearchFormula[]>('/data/formula_search_index.json', controller.signal),
       loadJSON<ChapterNavigatorPayload>('/data/chapter_navigator.json', controller.signal),
-      conceptIndexRequest,
     ])
-      .then(([featuredPayload, searchIndex, chapterNavigator, conceptSearchIndex]) => {
-        const sanitizedConceptSearchIndex = sanitizeConceptSearchIndex(conceptSearchIndex);
+      .then(([featuredPayload, chapterNavigator]) => {
         setState((current) => ({
           ...current,
           featured: featuredPayload.featured,
-          searchIndex,
-          conceptIndex: sanitizedConceptSearchIndex.items,
-          conceptChapters: sanitizedConceptSearchIndex.chapters || [],
           chapterNavigator,
           loading: false,
           error: null,
@@ -220,16 +224,12 @@ export function useFormulaData(): FormulaDataState {
   useEffect(() => {
     const controller = new AbortController();
     Promise.all([
-      loadJSON<FormulaLearningCopyPayload>('/data/formula_learning_copy.json', controller.signal),
       loadJSON<ThemeRoutesPayload>('/data/learning_paths.json', controller.signal),
       loadJSON<StorylinePayload>('/data/storylines.json', controller.signal),
-      loadJSON<Record<string, string>>('/data/takeaway_cache.json', controller.signal).catch(() => ({})),
     ])
-      .then(([learningCopyPayload, themeRoutesPayload, storylinePayload, takeawayCache]) => {
+      .then(([themeRoutesPayload, storylinePayload]) => {
         setState((current) => ({
           ...current,
-          formulaLearningCopy: learningCopyPayload.items,
-          takeawayCache,
           themeRoutes: themeRoutesPayload.paths,
           storylines: storylinePayload.items,
           supplementalLoading: false,
@@ -246,5 +246,74 @@ export function useFormulaData(): FormulaDataState {
     return () => controller.abort();
   }, []);
 
-  return state;
+  const ensureSearchData = useCallback((): Promise<void> => {
+    if (searchPromiseRef.current) return searchPromiseRef.current;
+    setState((current) => ({ ...current, searchLoading: true }));
+    let complete = false;
+    const promise = Promise.allSettled([
+      loadJSON<SearchFormula[]>('/data/formula_search_index.json'),
+      loadJSON<ConceptSearchIndexPayload>('/data/concept_graph/concept_search_index.json'),
+    ])
+      .then(([formulaResult, conceptResult]) => {
+        complete = formulaResult.status === 'fulfilled' && conceptResult.status === 'fulfilled';
+        setState((current) => {
+          const next = { ...current };
+          if (formulaResult.status === 'fulfilled') {
+            next.searchIndex = formulaResult.value;
+          } else {
+            next.error = formulaResult.reason instanceof Error
+              ? formulaResult.reason.message
+              : '公式搜索索引加载失败。';
+          }
+          if (conceptResult.status === 'fulfilled') {
+            const sanitized = sanitizeConceptSearchIndex(conceptResult.value);
+            next.conceptIndex = sanitized.items;
+            next.conceptChapters = sanitized.chapters || [];
+            next.warning = null;
+          } else {
+            next.warning = '概念索引暂时不可用，公式和章节导航仍可继续使用。';
+          }
+          return next;
+        });
+      })
+      .finally(() => {
+        setState((current) => ({ ...current, searchLoading: false, searchReady: true }));
+        if (!complete) searchPromiseRef.current = null;
+      });
+    searchPromiseRef.current = promise;
+    return promise;
+  }, []);
+
+  const ensureGraphData = useCallback((): Promise<void> => {
+    if (graphDataPromiseRef.current) return graphDataPromiseRef.current;
+    setState((current) => ({ ...current, graphDataLoading: true }));
+    let complete = false;
+    const promise = Promise.allSettled([
+      loadJSON<FormulaLearningCopyPayload>('/data/formula_learning_copy.json'),
+      loadJSON<Record<string, string>>('/data/takeaway_cache.json'),
+    ])
+      .then(([copyResult, takeawayResult]) => {
+        complete = copyResult.status === 'fulfilled' && takeawayResult.status === 'fulfilled';
+        setState((current) => ({
+          ...current,
+          formulaLearningCopy: copyResult.status === 'fulfilled'
+            ? copyResult.value.items
+            : current.formulaLearningCopy,
+          takeawayCache: takeawayResult.status === 'fulfilled'
+            ? takeawayResult.value
+            : current.takeawayCache,
+          warning: copyResult.status === 'rejected' || takeawayResult.status === 'rejected'
+            ? '部分扩展讲解暂时不可用，当前页面将使用教材原文回退。'
+            : current.warning,
+        }));
+      })
+      .finally(() => {
+        setState((current) => ({ ...current, graphDataLoading: false }));
+        if (!complete) graphDataPromiseRef.current = null;
+      });
+    graphDataPromiseRef.current = promise;
+    return promise;
+  }, []);
+
+  return { ...state, ensureSearchData, ensureGraphData };
 }

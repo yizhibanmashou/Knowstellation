@@ -44,10 +44,11 @@ test('guided formula hover shows a symbol explanation callout', async ({ page })
   await expect(annotation).toBeVisible();
   const note = await annotation.getAttribute('data-note');
 
-  await annotation.hover();
-
   const callout = page.locator('.formula-node__callout');
-  await expect(callout).toBeVisible();
+  await expect(async () => {
+    await annotation.hover();
+    await expect(callout).toBeVisible({ timeout: 1_500 });
+  }).toPass({ timeout: 8_000 });
   await expect(callout).toContainText(note || '');
 });
 
@@ -56,8 +57,11 @@ test('formula symbol callout does not cover the original formula', async ({ page
 
   const annotation = page.locator('[data-note][data-symbol]').first();
   await expect(annotation).toBeVisible();
-  await annotation.hover();
-  await expect(page.locator('.formula-node__callout')).toBeVisible();
+  const callout = page.locator('.formula-node__callout');
+  await expect(async () => {
+    await annotation.hover();
+    await expect(callout).toBeVisible({ timeout: 1_500 });
+  }).toPass({ timeout: 8_000 });
 
   const overlapArea = await page.evaluate(() => {
     const callout = document.querySelector('.formula-node__callout')?.getBoundingClientRect();
@@ -161,6 +165,18 @@ test('formula toolbar navigates previous and next study formulas', async ({ page
   await page.getByRole('button', { name: /上一个公式/ }).click();
   await expect(page).toHaveURL(/\/graph\/formula_18\.3\?/);
   await expect(page).toHaveURL(/selected=formula_18\.3/);
+});
+
+test('chapter timeline replaces stale formula and concept selection', async ({ page }) => {
+  await page.goto('/graph/formula_18.3?study=chapter&layer=full&mode=formula&chapterId=chapter18&selected=formula_18.3&conceptId=concept_old', { waitUntil: 'domcontentloaded' });
+
+  await page.locator('.study-timeline__toggle').click();
+  await page.locator('.study-timeline__step').nth(1).click();
+
+  await expect(page).toHaveURL(/\/graph\/formula_18\.1b\?/);
+  await expect(page).toHaveURL(/mode=formula/);
+  await expect(page).toHaveURL(/selected=formula_18\.1b/);
+  await expect(page).not.toHaveURL(/conceptId=/);
 });
 
 test('storyline open graph enters formula mode for the selected formula', async ({ page }) => {
@@ -286,6 +302,42 @@ test('home starfield hover and click open a chapter card without stacking canvas
   expect(consoleErrors.filter((text) => /webgl|three|react/i.test(text))).toEqual([]);
 });
 
+test('home starfield exposes every chapter through keyboard navigation', async ({ page }) => {
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+
+  const navigation = page.getByRole('navigation', { name: 'Star map navigation' });
+  const firstChapter = navigation.getByRole('button').first();
+  await firstChapter.focus();
+  await expect(navigation).toBeVisible();
+  await firstChapter.press('Enter');
+
+  await expect(page).toHaveURL(/\/chapter\/(?:chapter|appendix)\d+/);
+});
+
+test('home defers large search indexes until search is activated', async ({ page }) => {
+  const requestedData = new Set<string>();
+  page.on('request', (request) => {
+    if (request.url().includes('/data/')) requestedData.add(new URL(request.url()).pathname);
+  });
+  await page.goto('/', { waitUntil: 'networkidle' });
+
+  expect(requestedData.has('/data/formula_search_index.json')).toBe(false);
+  expect(requestedData.has('/data/concept_graph/concept_search_index.json')).toBe(false);
+
+  const formulaIndex = page.waitForResponse((response) => response.url().endsWith('/data/formula_search_index.json'));
+  const conceptIndex = page.waitForResponse((response) => response.url().endsWith('/data/concept_graph/concept_search_index.json'));
+  await page.getByRole('combobox').focus();
+  await Promise.all([formulaIndex, conceptIndex]);
+});
+
+test('unknown routes render a recoverable not-found page', async ({ page }) => {
+  await page.goto('/this-route-does-not-exist', { waitUntil: 'domcontentloaded' });
+
+  await expect(page.getByRole('heading', { name: '页面不存在' })).toBeVisible();
+  await page.getByRole('link', { name: '返回首页' }).click();
+  await expect(page).toHaveURL('/');
+});
+
 test('chapter concept entry cards hide formula chips and render symbol chips', async ({ page }) => {
   await page.goto('/chapter/chapter10', { waitUntil: 'domcontentloaded' });
 
@@ -293,9 +345,9 @@ test('chapter concept entry cards hide formula chips and render symbol chips', a
   await expect(conceptEntries.first()).toBeVisible();
   await expect(page.locator('.chapter-entry-panel--desktop .chapter-entry-panel__item--concept .chapter-entry-panel__source-chip')).toHaveCount(0);
 
-  const tauHatEntry = conceptEntries.filter({ hasText: 'Tau-hat' });
-  await expect(tauHatEntry).toHaveCount(1);
-  await expect(tauHatEntry.locator('.chapter-entry-panel__symbol-chip .katex')).toBeVisible();
+  const divergenceTimeEntry = conceptEntries.filter({ hasText: 'McDonald-Kreitman Divergence Time Estimate' });
+  await expect(divergenceTimeEntry).toHaveCount(1);
+  await expect(divergenceTimeEntry.locator('.chapter-entry-panel__symbol-chip .katex')).toBeVisible();
 });
 
 test('chapter concept entry cards supplement sparse root lists', async ({ page }) => {
@@ -338,4 +390,33 @@ test('chapter starfield remains clickable after drag inertia', async ({ page }) 
   await page.mouse.click(point.x, point.y);
   await expect(page.locator('.star-node-card')).toBeVisible();
   await expect(page.locator('.starfield-root canvas')).toHaveCount(1);
+});
+
+test('home project background dialog displays BIMSA advisors and team', async ({ page }) => {
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+
+  await page.getByRole('button', { name: '项目背景' }).click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+  await expect(dialog).toContainText('北京雁栖湖应用数学研究院');
+  await expect(dialog).toContainText('孙明明');
+  await expect(dialog).toContainText('杨逸贤');
+
+  await page.getByRole('button', { name: '关闭项目背景窗口' }).click();
+  await expect(dialog).toHaveCount(0);
+});
+
+test('formula language toggle uses English cache and concept switch avoids empty canvas or /api/llm calls', async ({ page }) => {
+  const llmRequests: string[] = [];
+  page.on('request', (request) => {
+    if (request.url().includes('/api/llm')) llmRequests.push(request.url());
+  });
+
+  await page.goto('/graph/formula_2.1?study=chapter&chapterId=chapter2&layer=full&mode=formula', { waitUntil: 'domcontentloaded' });
+  await page.getByRole('button', { name: 'English' }).click();
+  await expect(page.locator('.graph-info-panel__copy-block--takeaway p')).toContainText(/probability that allele B|copies in the next generation/i);
+
+  await page.getByRole('button', { name: 'Concept', exact: true }).click();
+  await expect(page.locator('[data-testid="concept-node"][data-concept-role="focus"]').first()).toBeVisible();
+  expect(llmRequests).toEqual([]);
 });

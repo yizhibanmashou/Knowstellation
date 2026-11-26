@@ -1,7 +1,7 @@
 {
   "chapter_id": "chapter11",
   "version": 1,
-  "generated_at": "2026-06-19T10:05:23Z",
+  "generated_at": "2026-07-28T02:15:24Z",
   "formulas": [
     {
       "id": "formula_11.1",
@@ -17,7 +17,6 @@
       "symbols_used": [
         "\\sigma_{A}^{2}(t)",
         "a_{i}^{2}",
-        "n",
         "p_{i}",
         "t"
       ],
@@ -41,7 +40,6 @@
         "\\sigma_{A}^{2}(0)",
         "\\sigma_{A}^{2}(t)",
         "a_{i}^{2}",
-        "n",
         "p_{i}",
         "t"
       ],
@@ -198,8 +196,7 @@
         "\\alpha_{kj}",
         "\\delta_{kii}",
         "\\delta_{kij}",
-        "\\phi_{kij}",
-        "n"
+        "\\phi_{kij}"
       ],
       "symbols_defined": [
         "G"
@@ -226,8 +223,7 @@
         "\\iota^{*}",
         "\\iota^{2}",
         "\\widetilde{f}",
-        "f",
-        "n"
+        "f"
       ],
       "symbols_defined": [
         "G^{2}"
@@ -256,8 +252,7 @@
         "\\sigma_{G}^{2}",
         "\\widetilde{f}",
         "f",
-        "f^{2}",
-        "n"
+        "f^{2}"
       ],
       "symbols_defined": [
         "\\sigma_{G}^{2}"
@@ -367,8 +362,7 @@
         "\\sigma_{A^{n}}^{2}",
         "f",
         "i",
-        "n",
-        "x"
+        "n"
       ],
       "symbols_defined": [
         "\\sigma_{A^{n}}^{2}"
@@ -502,7 +496,6 @@
         "\\sigma_{H_{i}}^{2}",
         "\\sigma_{a}^{2}(t)",
         "a_{i}^{4}",
-        "n",
         "t"
       ],
       "symbols_defined": []
@@ -641,8 +634,6 @@
         "\\sigma_D^2",
         "\\sigma_G",
         "\\sigma_{AA}^2",
-        "i",
-        "j",
         "t",
         "x_i",
         "y_j"
@@ -668,8 +659,7 @@
         "\\Delta_{3}",
         "\\Delta_{7}",
         "\\Theta",
-        "f",
-        "t"
+        "f"
       ],
       "symbols_defined": []
     },
@@ -694,9 +684,6 @@
         "\\mathbf{M}_{3}",
         "\\mathbf{V}_{e}",
         "\\mathbf{y}",
-        "\\mathrm{C}",
-        "\\mathrm{o}",
-        "\\mathrm{v}",
         "\\sigma_{ADI}",
         "\\sigma_{A}^{2}",
         "\\sigma_{DI}^{2}",
@@ -941,8 +928,7 @@
         "L",
         "N_{e}",
         "U",
-        "\\mathrm{C}",
-        "\\mathrm{V}",
+        "\\mathrm{CV}",
         "\\widetilde{\\sigma}_{A}^{2}",
         "a^{2}",
         "a^{4}",
@@ -985,15 +971,15 @@
       "depth": 0,
       "context_text": "e average coalescence time, and that there are $ 2n $ genes involved, each with respective contributions to the variance of $ E(a^2)/2 $, the total additive genetic variance for the metapopulation is $$ \\sigma_{A,T}^{2}=\\left(2N d+\\frac{(d-1)^{2}}{2d m}\\right)\\sigma_{m}^{2} $$ (11.27)",
       "symbols_used": [
-        "A",
         "N",
-        "T",
         "\\sigma_{A,T}^{2}",
         "\\sigma_{m}^{2}",
         "d",
         "m"
       ],
-      "symbols_defined": []
+      "symbols_defined": [
+        "\\sigma_{A,T}^{2}"
+      ]
     }
   ],
   "dependencies": [
@@ -1038,7 +1024,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1098,7 +1084,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_11.6b::\\sigma_{G}^{2}",
           "canonical_sense_id": "chapter11::impact-of-drift-under-nonadditive-variance::\\sigma_G^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         },
         {
@@ -1115,7 +1101,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_11.2::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter11::complete-additivity::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1137,7 +1123,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_11.3a::f_{t}",
           "canonical_sense_id": "chapter11::one-and-two-locus-identity-coefficients::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1159,7 +1145,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1176,7 +1162,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_11.3a::f_{t}",
           "canonical_sense_id": "chapter11::one-and-two-locus-identity-coefficients::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1198,7 +1184,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_11.3a::f_{t}",
           "canonical_sense_id": "chapter11::one-and-two-locus-identity-coefficients::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1220,7 +1206,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1242,7 +1228,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1259,7 +1245,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1276,7 +1262,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_11.3a::f_{t}",
           "canonical_sense_id": "chapter11::one-and-two-locus-identity-coefficients::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1298,7 +1284,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1315,7 +1301,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1332,7 +1318,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_11.3a::f_{t}",
           "canonical_sense_id": "chapter11::one-and-two-locus-identity-coefficients::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1354,7 +1340,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_11.3a::f_{t}",
           "canonical_sense_id": "chapter11::one-and-two-locus-identity-coefficients::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1380,7 +1366,7 @@
           "symbol_role": "symbol",
           "sense_id": "formula_11.10::\\widehat{\\sigma}_{A}^{2}",
           "canonical_sense_id": "chapter11::sampling-error::\\hat{\\sigma}_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1406,7 +1392,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_11.9a::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter11::the-effects-of-epistasis::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1432,7 +1418,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_11.9b::\\sigma_{AA}^{2}",
           "canonical_sense_id": "chapter11::the-effects-of-epistasis::\\sigma_AA^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -1449,7 +1435,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_11.9a::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter11::the-effects-of-epistasis::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         },
         {
@@ -1466,7 +1452,7 @@
           "symbol_role": "parameter",
           "sense_id": "formula_11.3a::f_{t}",
           "canonical_sense_id": "chapter11::one-and-two-locus-identity-coefficients::f_t",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1587,7 +1573,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1604,7 +1590,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_11.9a::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter11::the-effects-of-epistasis::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Nearest upstream formula match."
         }
       ]
@@ -1634,7 +1620,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_11.20a::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter11::drift-mutation-equilibrium::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1656,7 +1642,7 @@
           "symbol_role": "statistic_variance",
           "sense_id": "formula_11.20b::\\sigma_{A}^{2}",
           "canonical_sense_id": "chapter11::drift-mutation-equilibrium::\\sigma_A^2",
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation upgraded by nearest upstream formula match."
         }
       ]
@@ -1678,7 +1664,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         }
       ]
@@ -1700,7 +1686,7 @@
           "symbol_role": "reference",
           "sense_id": null,
           "canonical_sense_id": null,
-          "edge_weight": 1.0,
+          "edge_weight": 1,
           "review_note": "Explicit source citation from nearby text."
         },
         {
@@ -1919,6 +1905,12 @@
     ],
     "canonical:\\tilde{\\sigma}_A^2": [
       "formula_11.24::\\widetilde{\\sigma}_{A}^{2}"
+    ],
+    "\\sigma_{A,T}^{2}": [
+      "formula_11.27::\\sigma_{A,T}^{2}"
+    ],
+    "canonical:\\sigma_A,T^2": [
+      "formula_11.27::\\sigma_{A,T}^{2}"
     ]
   },
   "symbol_sense_clusters": [
@@ -2243,6 +2235,23 @@
       "confidence": 0.82
     },
     {
+      "canonical_sense_id": "chapter11::subdivided-populations::\\sigma_A,T^2",
+      "canonical_symbol": "\\sigma_A,T^2",
+      "symbol": "\\sigma_{A,T}^{2}",
+      "chapter_id": "chapter11",
+      "subsection": "Subdivided Populations",
+      "representative_sense_id": "formula_11.27::\\sigma_{A,T}^{2}",
+      "representative_formula_id": "formula_11.27",
+      "member_sense_ids": [
+        "formula_11.27::\\sigma_{A,T}^{2}"
+      ],
+      "member_formula_ids": [
+        "formula_11.27"
+      ],
+      "merge_basis": "same_chapter_subsection_canonical_symbol",
+      "confidence": 0.82
+    },
+    {
       "canonical_sense_id": "chapter11::subdivided-populations::\\sigma_A^2",
       "canonical_symbol": "\\sigma_A^2",
       "symbol": "\\sigma_{A}^{2}",
@@ -2328,802 +2337,5 @@
       "confidence": 0.82
     }
   ],
-  "ambiguous": [
-    {
-      "dependent_id": "formula_11.2",
-      "symbol": "\\sigma_{A}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.1",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.7a",
-      "symbol": "\\sigma_{A}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.1",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.2",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.7c",
-      "symbol": "\\sigma_{A}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.1",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.2",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.9a",
-      "symbol": "\\sigma_{A}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.1",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.2",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.10",
-      "symbol": "\\widehat{\\sigma}_{HW}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.11",
-      "symbol": "\\widehat{\\sigma}_{HW}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.12",
-      "symbol": "\\sigma_{H_{i}}^{2}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.13",
-      "symbol": "\\sigma_{ADI}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.15",
-      "symbol": "\\sigma_{ADI}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.13",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.16",
-      "symbol": "\\sigma_{ADI}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.13",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.15",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.18",
-      "symbol": "\\Theta",
-      "family_key": "\\Theta",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.14",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\Theta_{xy}",
-          "family_key": "\\Theta",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.19a",
-      "symbol": "\\mathbf{M}_{1}",
-      "family_key": "M",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.4b",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\mathbf{M}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.19a",
-      "symbol": "\\sigma_{ADI}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.13",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.15",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.16",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.17",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.19b",
-      "symbol": "\\mathbf{M}_{2ij}",
-      "family_key": "M",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.4b",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\mathbf{M}",
-          "family_key": "M",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.20a",
-      "symbol": "\\sigma_{A}^{2}(t)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.1",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.2",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.9a",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.20b",
-      "symbol": "\\sigma_{A}^{2}(0)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.1",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.2",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.20a",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.9a",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.20c",
-      "symbol": "\\sigma_{A}^{2}(\\infty)",
-      "family_key": "\\sigma_var",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.1",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.2",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.20a",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.20b",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.9a",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A}^{2}",
-          "family_key": "\\sigma_var",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.20c",
-      "symbol": "\\widetilde{\\sigma}_{A}^{2}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.13",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.15",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.16",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.17",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.21a",
-      "symbol": "\\sigma_{m}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.13",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.15",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.16",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.17",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.22a",
-      "symbol": "\\widetilde{\\sigma}_{A}^{2}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.13",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.15",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.16",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.17",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.22b",
-      "symbol": "\\widetilde{\\sigma}_{D}^{2}",
-      "family_key": "\\sigma",
-      "reason": "family-only symbol match; requires semantic review before entering the main graph",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.13",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.15",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.16",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.17",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    },
-    {
-      "dependent_id": "formula_11.25",
-      "symbol": "\\widetilde{\\sigma}_{A}^{2}",
-      "family_key": "\\sigma",
-      "reason": "3+ same-chapter candidates for the same symbol family",
-      "edge_status": "ambiguous",
-      "edge_evidence": "family_candidate",
-      "candidates": [
-        {
-          "target_id": "formula_11.10",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\widehat{\\sigma}_{A}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.13",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.15",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{G}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.16",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.17",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_G",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        },
-        {
-          "target_id": "formula_11.8",
-          "chapter_id": "chapter11",
-          "via_symbol": "\\sigma_{A^{n}}^{2}",
-          "family_key": "\\sigma",
-          "match_type": "family_candidate",
-          "confidence": 0.45
-        }
-      ]
-    }
-  ]
+  "ambiguous": []
 }

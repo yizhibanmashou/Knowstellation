@@ -3,6 +3,7 @@
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { strictConceptNameValidation } from './concept_graph/concept_name_validation.mjs';
 
 const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const DEFAULT_INPUT_DIR = path.resolve(ROOT, 'tmp/concept-review');
@@ -24,6 +25,13 @@ const RETRYABLE_REASONS = new Set([
   'missing_member_decisions',
   'low_confidence',
   'invalid_member_action',
+  'parser_artifact_token',
+  'latex_parser_artifact',
+  'latex_residue',
+  'generic_placeholder_concept_name',
+  'formula_placeholder_concept_name',
+  'bare_symbol_concept_name',
+  'name_equals_symbol',
 ]);
 const MERGE_DECISION_SCHEMA = {
   type: 'object',
@@ -196,6 +204,13 @@ function validateMergeDecision(raw, customId, groupById, conceptByKey, generated
   const candidateKeys = new Set(group.member_keys || []);
   const canonicalId = clean(raw.canonical_concept_id);
   const canonicalName = clean(raw.canonical_concept_name);
+  const canonicalNameValidation = strictConceptNameValidation({ concept_name: canonicalName });
+  if (!canonicalNameValidation.valid) {
+    const item = rejectedItem(groupId, group, canonicalNameValidation.reasons, raw, null, retryAttempt);
+    rejected.push(item);
+    routeRejectedItem(item, group, conceptByKey, retryQueue, humanQueue);
+    return { entries, rejected, retryQueue, humanQueue };
+  }
   const decision = clean(raw.decision);
   if (decision === 'reject_merge' || decision === 'split') {
     return { entries, rejected, retryQueue, humanQueue };

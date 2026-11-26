@@ -1,363 +1,1869 @@
 {
   "version": 1,
-  "generated_at": "2026-06-20T05:36:11.249Z",
+  "generated_at": "2026-11-26T02:47:14.086Z",
   "chapters": [
     {
       "chapter_id": "appendix1",
       "file": "appendix1_concept_graph.json",
       "formulas_processed": 54,
-      "unique_concepts": 367,
-      "concept_views": 23,
-      "prerequisite_edges": 30,
-      "introduced_edges": 33,
-      "formula_edges_used": 30
+      "unique_concepts": 364,
+      "concept_views": 16,
+      "prerequisite_edges": 20,
+      "introduced_edges": 40,
+      "formula_edges_used": 20
     },
     {
       "chapter_id": "appendix2",
       "file": "appendix2_concept_graph.json",
       "formulas_processed": 92,
-      "unique_concepts": 649,
-      "concept_views": 35,
-      "prerequisite_edges": 66,
-      "introduced_edges": 120,
-      "formula_edges_used": 66
+      "unique_concepts": 642,
+      "concept_views": 27,
+      "prerequisite_edges": 51,
+      "introduced_edges": 83,
+      "formula_edges_used": 51
     },
     {
       "chapter_id": "appendix3",
       "file": "appendix3_concept_graph.json",
       "formulas_processed": 59,
-      "unique_concepts": 335,
-      "concept_views": 34,
-      "prerequisite_edges": 44,
+      "unique_concepts": 314,
+      "concept_views": 26,
+      "prerequisite_edges": 37,
       "introduced_edges": 57,
-      "formula_edges_used": 44
+      "formula_edges_used": 37
     },
     {
       "chapter_id": "appendix4",
       "file": "appendix4_concept_graph.json",
       "formulas_processed": 66,
-      "unique_concepts": 484,
-      "concept_views": 40,
-      "prerequisite_edges": 69,
-      "introduced_edges": 86,
-      "formula_edges_used": 69
+      "unique_concepts": 448,
+      "concept_views": 33,
+      "prerequisite_edges": 49,
+      "introduced_edges": 96,
+      "formula_edges_used": 49
     },
     {
       "chapter_id": "appendix5",
       "file": "appendix5_concept_graph.json",
       "formulas_processed": 66,
-      "unique_concepts": 426,
-      "concept_views": 28,
-      "prerequisite_edges": 69,
-      "introduced_edges": 87,
-      "formula_edges_used": 69
+      "unique_concepts": 398,
+      "concept_views": 32,
+      "prerequisite_edges": 106,
+      "introduced_edges": 95,
+      "formula_edges_used": 106
     },
     {
       "chapter_id": "appendix6",
       "file": "appendix6_concept_graph.json",
       "formulas_processed": 16,
-      "unique_concepts": 161,
+      "unique_concepts": 162,
       "concept_views": 9,
-      "prerequisite_edges": 9,
-      "introduced_edges": 16,
-      "formula_edges_used": 9
+      "prerequisite_edges": 8,
+      "introduced_edges": 26,
+      "formula_edges_used": 8
     },
     {
       "chapter_id": "chapter10",
       "file": "chapter10_concept_graph.json",
       "formulas_processed": 67,
-      "unique_concepts": 480,
-      "concept_views": 42,
-      "prerequisite_edges": 53,
-      "introduced_edges": 120,
-      "formula_edges_used": 53
+      "unique_concepts": 468,
+      "concept_views": 39,
+      "prerequisite_edges": 50,
+      "introduced_edges": 123,
+      "formula_edges_used": 50
     },
     {
       "chapter_id": "chapter11",
       "file": "chapter11_concept_graph.json",
       "formulas_processed": 42,
-      "unique_concepts": 315,
-      "concept_views": 23,
-      "prerequisite_edges": 27,
-      "introduced_edges": 66,
-      "formula_edges_used": 27
+      "unique_concepts": 304,
+      "concept_views": 21,
+      "prerequisite_edges": 25,
+      "introduced_edges": 68,
+      "formula_edges_used": 25
     },
     {
       "chapter_id": "chapter12",
       "file": "chapter12_concept_graph.json",
       "formulas_processed": 80,
-      "unique_concepts": 462,
-      "concept_views": 50,
-      "prerequisite_edges": 80,
-      "introduced_edges": 103,
-      "formula_edges_used": 80
+      "unique_concepts": 453,
+      "concept_views": 31,
+      "prerequisite_edges": 49,
+      "introduced_edges": 80,
+      "formula_edges_used": 49
     },
     {
       "chapter_id": "chapter13",
       "file": "chapter13_concept_graph.json",
       "formulas_processed": 63,
-      "unique_concepts": 417,
-      "concept_views": 33,
-      "prerequisite_edges": 82,
-      "introduced_edges": 117,
-      "formula_edges_used": 82
+      "unique_concepts": 418,
+      "concept_views": 28,
+      "prerequisite_edges": 77,
+      "introduced_edges": 111,
+      "formula_edges_used": 77
     },
     {
       "chapter_id": "chapter14",
       "file": "chapter14_concept_graph.json",
       "formulas_processed": 37,
-      "unique_concepts": 179,
-      "concept_views": 26,
-      "prerequisite_edges": 45,
-      "introduced_edges": 46,
-      "formula_edges_used": 45
+      "unique_concepts": 178,
+      "concept_views": 22,
+      "prerequisite_edges": 35,
+      "introduced_edges": 39,
+      "formula_edges_used": 35
     },
     {
       "chapter_id": "chapter15",
       "file": "chapter15_concept_graph.json",
       "formulas_processed": 76,
-      "unique_concepts": 469,
-      "concept_views": 36,
-      "prerequisite_edges": 53,
-      "introduced_edges": 103,
-      "formula_edges_used": 53
+      "unique_concepts": 455,
+      "concept_views": 31,
+      "prerequisite_edges": 49,
+      "introduced_edges": 90,
+      "formula_edges_used": 49
     },
     {
       "chapter_id": "chapter16",
       "file": "chapter16_concept_graph.json",
       "formulas_processed": 54,
-      "unique_concepts": 357,
-      "concept_views": 31,
-      "prerequisite_edges": 65,
-      "introduced_edges": 87,
-      "formula_edges_used": 65
+      "unique_concepts": 354,
+      "concept_views": 26,
+      "prerequisite_edges": 62,
+      "introduced_edges": 75,
+      "formula_edges_used": 62
     },
     {
       "chapter_id": "chapter17",
       "file": "chapter17_concept_graph.json",
       "formulas_processed": 30,
-      "unique_concepts": 172,
-      "concept_views": 15,
+      "unique_concepts": 171,
+      "concept_views": 14,
       "prerequisite_edges": 23,
-      "introduced_edges": 43,
+      "introduced_edges": 55,
       "formula_edges_used": 23
     },
     {
       "chapter_id": "chapter18",
       "file": "chapter18_concept_graph.json",
       "formulas_processed": 76,
-      "unique_concepts": 534,
-      "concept_views": 43,
-      "prerequisite_edges": 75,
-      "introduced_edges": 115,
-      "formula_edges_used": 75
+      "unique_concepts": 514,
+      "concept_views": 36,
+      "prerequisite_edges": 77,
+      "introduced_edges": 87,
+      "formula_edges_used": 77
     },
     {
       "chapter_id": "chapter19",
       "file": "chapter19_concept_graph.json",
       "formulas_processed": 68,
-      "unique_concepts": 595,
-      "concept_views": 25,
-      "prerequisite_edges": 60,
-      "introduced_edges": 108,
-      "formula_edges_used": 60
+      "unique_concepts": 553,
+      "concept_views": 27,
+      "prerequisite_edges": 62,
+      "introduced_edges": 114,
+      "formula_edges_used": 62
     },
     {
       "chapter_id": "chapter20",
       "file": "chapter20_concept_graph.json",
       "formulas_processed": 77,
-      "unique_concepts": 556,
-      "concept_views": 39,
-      "prerequisite_edges": 87,
-      "introduced_edges": 134,
-      "formula_edges_used": 87
+      "unique_concepts": 552,
+      "concept_views": 32,
+      "prerequisite_edges": 74,
+      "introduced_edges": 117,
+      "formula_edges_used": 74
     },
     {
       "chapter_id": "chapter21",
       "file": "chapter21_concept_graph.json",
       "formulas_processed": 115,
-      "unique_concepts": 992,
-      "concept_views": 50,
-      "prerequisite_edges": 126,
-      "introduced_edges": 202,
-      "formula_edges_used": 126
+      "unique_concepts": 967,
+      "concept_views": 40,
+      "prerequisite_edges": 130,
+      "introduced_edges": 199,
+      "formula_edges_used": 130
     },
     {
       "chapter_id": "chapter22",
       "file": "chapter22_concept_graph.json",
       "formulas_processed": 184,
-      "unique_concepts": 1403,
-      "concept_views": 59,
-      "prerequisite_edges": 209,
-      "introduced_edges": 281,
-      "formula_edges_used": 209
+      "unique_concepts": 1349,
+      "concept_views": 46,
+      "prerequisite_edges": 169,
+      "introduced_edges": 246,
+      "formula_edges_used": 169
     },
     {
       "chapter_id": "chapter23",
       "file": "chapter23_concept_graph.json",
       "formulas_processed": 129,
-      "unique_concepts": 933,
-      "concept_views": 50,
-      "prerequisite_edges": 114,
-      "introduced_edges": 175,
-      "formula_edges_used": 114
+      "unique_concepts": 885,
+      "concept_views": 41,
+      "prerequisite_edges": 84,
+      "introduced_edges": 147,
+      "formula_edges_used": 84
     },
     {
       "chapter_id": "chapter24",
       "file": "chapter24_concept_graph.json",
       "formulas_processed": 79,
-      "unique_concepts": 599,
-      "concept_views": 48,
-      "prerequisite_edges": 83,
-      "introduced_edges": 101,
-      "formula_edges_used": 83
+      "unique_concepts": 552,
+      "concept_views": 40,
+      "prerequisite_edges": 76,
+      "introduced_edges": 92,
+      "formula_edges_used": 76
     },
     {
       "chapter_id": "chapter25",
       "file": "chapter25_concept_graph.json",
       "formulas_processed": 47,
       "unique_concepts": 298,
-      "concept_views": 28,
-      "prerequisite_edges": 42,
-      "introduced_edges": 78,
-      "formula_edges_used": 42
+      "concept_views": 25,
+      "prerequisite_edges": 35,
+      "introduced_edges": 77,
+      "formula_edges_used": 35
     },
     {
       "chapter_id": "chapter26",
       "file": "chapter26_concept_graph.json",
       "formulas_processed": 75,
-      "unique_concepts": 437,
-      "concept_views": 33,
-      "prerequisite_edges": 64,
-      "introduced_edges": 104,
-      "formula_edges_used": 64
+      "unique_concepts": 428,
+      "concept_views": 24,
+      "prerequisite_edges": 51,
+      "introduced_edges": 85,
+      "formula_edges_used": 51
     },
     {
       "chapter_id": "chapter27",
       "file": "chapter27_concept_graph.json",
       "formulas_processed": 23,
-      "unique_concepts": 143,
-      "concept_views": 18,
-      "prerequisite_edges": 19,
-      "introduced_edges": 25,
-      "formula_edges_used": 19
+      "unique_concepts": 140,
+      "concept_views": 11,
+      "prerequisite_edges": 9,
+      "introduced_edges": 21,
+      "formula_edges_used": 9
     },
     {
       "chapter_id": "chapter28",
       "file": "chapter28_concept_graph.json",
       "formulas_processed": 163,
-      "unique_concepts": 1106,
-      "concept_views": 60,
-      "prerequisite_edges": 174,
-      "introduced_edges": 213,
-      "formula_edges_used": 174
+      "unique_concepts": 1069,
+      "concept_views": 48,
+      "prerequisite_edges": 139,
+      "introduced_edges": 184,
+      "formula_edges_used": 139
     },
     {
       "chapter_id": "chapter29",
       "file": "chapter29_concept_graph.json",
       "formulas_processed": 124,
-      "unique_concepts": 802,
-      "concept_views": 59,
-      "prerequisite_edges": 111,
-      "introduced_edges": 173,
-      "formula_edges_used": 111
+      "unique_concepts": 792,
+      "concept_views": 49,
+      "prerequisite_edges": 91,
+      "introduced_edges": 166,
+      "formula_edges_used": 91
     },
     {
       "chapter_id": "chapter2",
       "file": "chapter2_concept_graph.json",
       "formulas_processed": 74,
-      "unique_concepts": 386,
-      "concept_views": 37,
-      "prerequisite_edges": 54,
-      "introduced_edges": 77,
-      "formula_edges_used": 54
+      "unique_concepts": 375,
+      "concept_views": 40,
+      "prerequisite_edges": 44,
+      "introduced_edges": 84,
+      "formula_edges_used": 44
     },
     {
       "chapter_id": "chapter30",
       "file": "chapter30_concept_graph.json",
       "formulas_processed": 75,
-      "unique_concepts": 513,
-      "concept_views": 34,
-      "prerequisite_edges": 73,
+      "unique_concepts": 493,
+      "concept_views": 28,
+      "prerequisite_edges": 69,
       "introduced_edges": 114,
-      "formula_edges_used": 73
+      "formula_edges_used": 69
     },
     {
       "chapter_id": "chapter3",
       "file": "chapter3_concept_graph.json",
       "formulas_processed": 42,
-      "unique_concepts": 168,
-      "concept_views": 7,
-      "prerequisite_edges": 7,
-      "introduced_edges": 24,
-      "formula_edges_used": 7
+      "unique_concepts": 146,
+      "concept_views": 5,
+      "prerequisite_edges": 5,
+      "introduced_edges": 20,
+      "formula_edges_used": 5
     },
     {
       "chapter_id": "chapter4",
       "file": "chapter4_concept_graph.json",
       "formulas_processed": 42,
-      "unique_concepts": 191,
-      "concept_views": 22,
-      "prerequisite_edges": 32,
-      "introduced_edges": 37,
-      "formula_edges_used": 32
+      "unique_concepts": 184,
+      "concept_views": 21,
+      "prerequisite_edges": 24,
+      "introduced_edges": 40,
+      "formula_edges_used": 24
     },
     {
       "chapter_id": "chapter5",
       "file": "chapter5_concept_graph.json",
       "formulas_processed": 74,
-      "unique_concepts": 466,
-      "concept_views": 30,
-      "prerequisite_edges": 61,
-      "introduced_edges": 102,
-      "formula_edges_used": 61
+      "unique_concepts": 454,
+      "concept_views": 26,
+      "prerequisite_edges": 54,
+      "introduced_edges": 92,
+      "formula_edges_used": 54
     },
     {
       "chapter_id": "chapter6",
       "file": "chapter6_concept_graph.json",
       "formulas_processed": 82,
-      "unique_concepts": 460,
+      "unique_concepts": 459,
       "concept_views": 33,
-      "prerequisite_edges": 94,
-      "introduced_edges": 115,
-      "formula_edges_used": 94
+      "prerequisite_edges": 87,
+      "introduced_edges": 111,
+      "formula_edges_used": 87
     },
     {
       "chapter_id": "chapter7",
       "file": "chapter7_concept_graph.json",
       "formulas_processed": 75,
-      "unique_concepts": 404,
+      "unique_concepts": 397,
       "concept_views": 30,
-      "prerequisite_edges": 54,
-      "introduced_edges": 87,
-      "formula_edges_used": 54
+      "prerequisite_edges": 52,
+      "introduced_edges": 90,
+      "formula_edges_used": 52
     },
     {
       "chapter_id": "chapter8",
       "file": "chapter8_concept_graph.json",
       "formulas_processed": 73,
-      "unique_concepts": 456,
-      "concept_views": 41,
-      "prerequisite_edges": 80,
-      "introduced_edges": 133,
-      "formula_edges_used": 80
+      "unique_concepts": 424,
+      "concept_views": 39,
+      "prerequisite_edges": 86,
+      "introduced_edges": 114,
+      "formula_edges_used": 86
     },
     {
       "chapter_id": "chapter9",
       "file": "chapter9_concept_graph.json",
       "formulas_processed": 102,
-      "unique_concepts": 622,
-      "concept_views": 61,
-      "prerequisite_edges": 109,
-      "introduced_edges": 134,
-      "formula_edges_used": 109
+      "unique_concepts": 592,
+      "concept_views": 53,
+      "prerequisite_edges": 83,
+      "introduced_edges": 112,
+      "formula_edges_used": 83
     }
   ],
   "summary": {
     "chapters": 35,
     "formulas_processed": 2601,
-    "concept_views": 1232,
-    "prerequisite_edges": 2443,
-    "introduced_edges": 3616
+    "concept_views": 1049,
+    "prerequisite_edges": 2142,
+    "introduced_edges": 3350
+  },
+  "generation_audit": {
+    "chapters": 35,
+    "input_view_count": 1184,
+    "output_view_count": 1049,
+    "filtered_count": 98,
+    "internalized_count": 363,
+    "cleaning_hit_count": 3771,
+    "filtered_by_reason": {
+      "generic_placeholder_concept_name": 44,
+      "latex_residue": 50,
+      "name_equals_symbol": 27
+    },
+    "internalized_by_reason": {
+      "provenance_coverage_backfill": 355,
+      "already_internal": 122,
+      "concept_type_formula_relation": 117,
+      "coverage_formula_relation": 117
+    },
+    "cleaning_hits_by_reason": {
+      "generic_defined_concept_name": 3389,
+      "template_definition": 383,
+      "formula_or_symbol_artifact": 130
+    },
+    "examples_by_reason": {
+      "provenance_coverage_backfill": [
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_appendix1_expected_value_relation",
+          "name": "Expected Value Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_appendix1_variance_relation",
+          "name": "Variance Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_appendix1_integral_identity",
+          "name": "Integral Identity",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_appendix1_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "successor",
+          "concept_id": "canonical_appendix1_integral_identity",
+          "name": "Integral Identity",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "view",
+          "concept_id": "canonical_appendix2_probability_relation",
+          "name": "Probability Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "view",
+          "concept_id": "canonical_appendix2_variance_relation",
+          "name": "Variance Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        }
+      ],
+      "already_internal": [
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_appendix1_expected_value_relation",
+          "name": "Expected Value Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_appendix1_variance_relation",
+          "name": "Variance Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_appendix1_integral_identity",
+          "name": "Integral Identity",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_appendix1_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "view",
+          "concept_id": "canonical_appendix2_probability_relation",
+          "name": "Probability Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "view",
+          "concept_id": "canonical_appendix2_variance_relation",
+          "name": "Variance Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "view",
+          "concept_id": "concept_appendix2_formula_a2_68_coverage",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "view",
+          "concept_id": "canonical_appendix3_integral_identity",
+          "name": "Integral Identity",
+          "concept_type": "math_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "view",
+          "concept_id": "canonical_appendix3_distribution_relation",
+          "name": "Distribution Relation",
+          "concept_type": "quantity_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "already_internal"
+          ]
+        }
+      ],
+      "concept_type_formula_relation": [
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "view",
+          "concept_id": "concept_appendix3_formula_a3_20_coverage",
+          "name": "Mathematical Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "view",
+          "concept_id": "concept_appendix3_formula_a3_38_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "successor",
+          "concept_id": "concept_appendix3_formula_a3_38_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        }
+      ],
+      "coverage_formula_relation": [
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_appendix1_formula_a1_27_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "view",
+          "concept_id": "concept_appendix3_formula_a3_20_coverage",
+          "name": "Mathematical Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "view",
+          "concept_id": "concept_appendix3_formula_a3_38_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation",
+            "already_internal"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "successor",
+          "concept_id": "concept_appendix3_formula_a3_38_coverage",
+          "name": "Ratio Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "provenance_coverage_backfill",
+            "concept_type_formula_relation",
+            "coverage_formula_relation"
+          ]
+        }
+      ],
+      "generic_defined_concept_name": [
+        {
+          "chapter_id": "appendix1",
+          "stage": "view",
+          "concept_id": "canonical_probability",
+          "name": "Probability Operator",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "dependency_anchor",
+            "weak_evidence",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix1_formula_a1_30_used_p",
+          "name": "Probability Operator",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix1_formula_a1_33_used_p",
+          "name": "Probability Operator",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix1_formula_a1_30_used_t",
+          "name": "Process Time",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "introduced",
+          "concept_id": "concept_appendix1_formula_a1_6_used_p",
+          "name": "Probability Operator",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "introduced",
+          "concept_id": "concept_appendix1_formula_a1_6_used_t",
+          "name": "Process Time",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "introduced",
+          "concept_id": "concept_appendix1_formula_a1_7_used_delta_t",
+          "name": "Delta Parameter",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name",
+            "auto_canonical_merge"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix1",
+          "stage": "successor",
+          "concept_id": "canonical_probability",
+          "name": "Probability Operator",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "dependency_anchor",
+            "weak_evidence",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "view",
+          "concept_id": "canonical_appendix2_allele_frequency",
+          "name": "Allele Frequency",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "view",
+          "concept_id": "canonical_variance",
+          "name": "Variance Quantity",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "dependency_anchor",
+            "generic_defined_concept_name"
+          ],
+          "reasons": [
+            "generic_defined_concept_name"
+          ]
+        }
+      ],
+      "template_definition": [
+        {
+          "chapter_id": "appendix1",
+          "stage": "introduced",
+          "concept_id": "concept_appendix1_formula_a1_10_used_x_delta_x",
+          "name": "Indexed Change",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "low_confidence",
+            "weak_evidence",
+            "template_definition",
+            "auto_rejected"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix2_formula_a2_90_used_mathbf_v",
+          "name": "Covariance Matrix",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "template_definition",
+            "auto_rejected"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "introduced",
+          "concept_id": "concept_appendix2_formula_a2_38_used_sigma_0_2",
+          "name": "Indexed Variance",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "template_definition",
+            "latex_residue"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "introduced",
+          "concept_id": "concept_appendix2_formula_a2_87_used_sigma_2_x_i",
+          "name": "Class Variance",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "template_definition",
+            "latex_residue",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix2_formula_a2_87_used_sigma_2_x_i",
+          "name": "Class Variance",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "template_definition",
+            "latex_residue",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix2",
+          "stage": "introduced",
+          "concept_id": "concept_appendix2_formula_a2_90_used_mathbf_v",
+          "name": "Covariance Matrix",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence",
+            "template_definition",
+            "auto_rejected"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix3",
+          "stage": "introduced",
+          "concept_id": "concept_appendix3_formula_a3_47_used_widehat_sigma_2",
+          "name": "Estimated Variance",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "template_definition"
+          ],
+          "reasons": [
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix4_formula_a4_52_used_e_i",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "low_confidence",
+            "weak_evidence",
+            "template_definition",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact",
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "introduced",
+          "concept_id": "concept_appendix4_formula_a4_52_used_e_i",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "low_confidence",
+            "weak_evidence",
+            "template_definition",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact",
+            "template_definition"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix4_formula_a4_52_used_e_i",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "low_confidence",
+            "weak_evidence",
+            "template_definition",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact",
+            "template_definition"
+          ]
+        }
+      ],
+      "generic_placeholder_concept_name": [
+        {
+          "chapter_id": "appendix3",
+          "stage": "view",
+          "concept_id": "concept_appendix3_formula_a3_20_coverage",
+          "name": "Mathematical Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "view",
+          "concept_id": "concept_appendix4_formula_a4_48_dependency_anchor_formula_a4_48",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "successor",
+          "concept_id": "concept_appendix4_formula_a4_48_dependency_anchor_formula_a4_48",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix5",
+          "stage": "view",
+          "concept_id": "concept_appendix5_formula_a5_65_dependency_anchor_formula_a5_65",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "appendix5",
+          "stage": "successor",
+          "concept_id": "concept_appendix5_formula_a5_65_dependency_anchor_formula_a5_65",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "chapter12",
+          "stage": "view",
+          "concept_id": "canonical_chapter12_mathematical_relation",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor",
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "chapter12",
+          "stage": "successor",
+          "concept_id": "canonical_chapter12_mathematical_relation",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor",
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "chapter12",
+          "stage": "successor",
+          "concept_id": "canonical_chapter12_mathematical_relation",
+          "name": "Mathematical Relation",
+          "concept_type": "math_concept",
+          "review_flags": [
+            "dependency_anchor",
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "chapter13",
+          "stage": "view",
+          "concept_id": "concept_chapter13_formula_13_7b_coverage",
+          "name": "Mathematical Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        },
+        {
+          "chapter_id": "chapter13",
+          "stage": "successor",
+          "concept_id": "concept_chapter13_formula_13_7b_coverage",
+          "name": "Mathematical Relation",
+          "concept_type": "formula_relation",
+          "review_flags": [
+            "coverage_backfill"
+          ],
+          "reasons": [
+            "generic_placeholder_concept_name"
+          ]
+        }
+      ],
+      "formula_or_symbol_artifact": [
+        {
+          "chapter_id": "appendix4",
+          "stage": "introduced",
+          "concept_id": "concept_appendix4_formula_a4_37_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix4_formula_a4_37_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix4_formula_a4_37_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix4_formula_a4_37_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix4_formula_a4_37_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix4_formula_a4_37_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_appendix4_formula_a4_37_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "appendix4",
+          "stage": "introduced",
+          "concept_id": "concept_appendix4_formula_a4_23_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "chapter10",
+          "stage": "introduced",
+          "concept_id": "concept_chapter10_formula_10_18_used_e",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name",
+            "name_equals_symbol"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        },
+        {
+          "chapter_id": "chapter12",
+          "stage": "introduced",
+          "concept_id": "concept_chapter12_formula_12_8d_used_e_i",
+          "name": "Expectation Operator",
+          "concept_type": "domain_concept",
+          "review_flags": [
+            "weak_evidence",
+            "formula_or_symbol_artifact",
+            "bare_symbol_concept_name"
+          ],
+          "reasons": [
+            "formula_or_symbol_artifact"
+          ]
+        }
+      ],
+      "latex_residue": [
+        {
+          "chapter_id": "chapter12",
+          "stage": "view",
+          "concept_id": "canonical_chapter12_quantitative_trait_differentiation_q_st",
+          "name": "Quantitative Trait Differentiation Q_ST",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated"
+          ],
+          "reasons": [
+            "latex_residue"
+          ]
+        },
+        {
+          "chapter_id": "chapter12",
+          "stage": "view",
+          "concept_id": "concept_chapter12_formula_12_27b_defined_widehat_p_st_l",
+          "name": "Lower-Bound Phenotypic Divergence P_ST",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated"
+          ],
+          "reasons": [
+            "latex_residue"
+          ]
+        },
+        {
+          "chapter_id": "chapter12",
+          "stage": "successor",
+          "concept_id": "concept_chapter12_formula_12_27b_defined_widehat_p_st_l",
+          "name": "Lower-Bound Phenotypic Divergence P_ST",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated"
+          ],
+          "reasons": [
+            "latex_residue"
+          ]
+        },
+        {
+          "chapter_id": "chapter12",
+          "stage": "successor",
+          "concept_id": "canonical_chapter12_quantitative_trait_differentiation_q_st",
+          "name": "Quantitative Trait Differentiation Q_ST",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated"
+          ],
+          "reasons": [
+            "latex_residue"
+          ]
+        },
+        {
+          "chapter_id": "chapter12",
+          "stage": "successor",
+          "concept_id": "canonical_chapter12_quantitative_trait_differentiation_q_st",
+          "name": "Quantitative Trait Differentiation Q_ST",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "llm_validated"
+          ],
+          "reasons": [
+            "latex_residue"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "view",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "successor",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "prerequisite",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "introduced",
+          "concept_id": "concept_chapter14_formula_14_9_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "prerequisite",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        }
+      ],
+      "name_equals_symbol": [
+        {
+          "chapter_id": "chapter14",
+          "stage": "view",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "successor",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "prerequisite",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "introduced",
+          "concept_id": "concept_chapter14_formula_14_9_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "prerequisite",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "introduced",
+          "concept_id": "concept_chapter14_formula_14_8b_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "prerequisite.nested_prerequisite",
+          "concept_id": "concept_chapter14_formula_14_8a_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter14",
+          "stage": "prerequisite.nested_introduced",
+          "concept_id": "concept_chapter14_formula_14_8b_used_mu_t",
+          "name": "Mu_t",
+          "concept_type": "quantity_concept",
+          "review_flags": [
+            "weak_evidence"
+          ],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter15",
+          "stage": "introduced",
+          "concept_id": "concept_chapter15_formula_15_16c_used_mu_0",
+          "name": "Mu_0",
+          "concept_type": "quantity_concept",
+          "review_flags": [],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        },
+        {
+          "chapter_id": "chapter15",
+          "stage": "introduced",
+          "concept_id": "concept_chapter15_formula_15_16c_used_mu_i",
+          "name": "Mu_i",
+          "concept_type": "quantity_concept",
+          "review_flags": [],
+          "reasons": [
+            "latex_residue",
+            "name_equals_symbol"
+          ]
+        }
+      ]
+    },
+    "validation_probe": {
+      "right_rejected": true,
+      "wright_fisher_preserved": true
+    }
   }
 }

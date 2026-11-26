@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Link, Route, Routes, useLocation } from 'react-router-dom';
 import { lazy, Suspense, useEffect } from 'react';
 import { Search } from 'lucide-react';
 import { SearchBar } from './features/search/SearchBar';
@@ -11,6 +11,7 @@ const HomePage = lazy(() => import('./pages/HomePage').then((module) => ({ defau
 const GraphPage = lazy(() => import('./pages/GraphPage').then((module) => ({ default: module.GraphPage })));
 const ChapterPage = lazy(() => import('./pages/ChapterPage').then((module) => ({ default: module.ChapterPage })));
 const StorylinePage = lazy(() => import('./pages/StorylinePage').then((module) => ({ default: module.StorylinePage })));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage').then((module) => ({ default: module.NotFoundPage })));
 
 function RouteFallback() {
   return (
@@ -27,15 +28,26 @@ function AppShell() {
   const setAsleep = useStarFieldStore((state) => state.setAsleep);
   const isHome = location.pathname === '/' || location.pathname.startsWith('/chapter/') || location.pathname.startsWith('/storyline/');
   const isGraph = location.pathname.startsWith('/graph/');
+  const needsSearchData = location.pathname.startsWith('/chapter/')
+    || location.pathname.startsWith('/storyline/')
+    || isGraph;
+  const needsGraphData = location.pathname.startsWith('/storyline/') || isGraph;
 
   useEffect(() => {
     setAsleep(!isHome);
   }, [isHome, setAsleep]);
 
+  useEffect(() => {
+    if (needsSearchData) void data.ensureSearchData();
+    if (needsGraphData) void data.ensureGraphData();
+  }, [data.ensureGraphData, data.ensureSearchData, needsGraphData, needsSearchData]);
+
+  const routeDataLoading = needsSearchData && !data.searchReady;
+
   return (
     <div className="min-h-screen bg-slate-950 text-white">
       <header className={`app-header ${isGraph ? 'app-header--graph' : ''} fixed left-0 right-0 top-0 z-30 h-20 items-center justify-between px-6 shadow-[0_18px_48px_rgba(2,6,23,0.32)] backdrop-blur-2xl md:px-10 ${isGraph ? 'border-b border-white/[0.07] bg-[#050917]/92 text-slate-100' : 'border-b border-white/[0.06] bg-[#050917]/88 text-slate-100'} ${isHome ? 'hidden' : 'flex'}`}>
-        <a href="/" className="app-brand flex items-center gap-3 text-slate-100">
+        <Link to="/" className="app-brand flex items-center gap-3 text-slate-100">
           <span className={`flex h-10 w-10 items-center justify-center rounded-xl border shadow-[0_0_22px_rgba(59,130,246,0.12)] ${isGraph ? 'border-blue-300/18 bg-blue-500/10 text-blue-200' : 'border-blue-300/18 bg-blue-500/10 text-blue-300'}`}>
             <Search size={18} />
           </span>
@@ -43,12 +55,13 @@ function AppShell() {
             <span className="block text-sm font-semibold tracking-wide">Knowstellation</span>
             <span className={`app-brand__subtitle block text-xs ${isGraph ? 'text-slate-300' : 'text-slate-500'}`}>{copy.app.subtitle}</span>
           </span>
-        </a>
-        {isHome ? null : <SearchBar searchIndex={data.searchIndex} conceptIndex={data.conceptIndex} chapterNavigator={data.chapterNavigator} size="compact" tone="nav" />}
+        </Link>
+        {isHome ? null : <SearchBar searchIndex={data.searchIndex} conceptIndex={data.conceptIndex} chapterNavigator={data.chapterNavigator} size="compact" tone="nav" onActivateSearch={data.ensureSearchData} />}
       </header>
       <main className={`relative z-10 min-h-screen ${isGraph ? 'app-main--graph' : ''}`}>
         <AppErrorBoundary resetKey={`${location.pathname}${location.search}`}>
           <Suspense fallback={<RouteFallback />}>
+            {routeDataLoading ? <RouteFallback /> : (
             <Routes>
               <Route path="/" element={<HomePage data={data} />} />
               <Route path="/chapter/:chapterId" element={<ChapterPage data={data} />} />
@@ -61,7 +74,9 @@ function AppShell() {
                 path="/graph/:focusFormulaId"
                 element={<GraphPage chapterNavigator={data.chapterNavigator} themeRoutes={data.themeRoutes} searchIndex={data.searchIndex} conceptIndex={data.conceptIndex} conceptChapters={data.conceptChapters} formulaLearningCopy={data.formulaLearningCopy} takeawayCache={data.takeawayCache} storylines={data.storylines} />}
               />
+              <Route path="*" element={<NotFoundPage />} />
             </Routes>
+            )}
           </Suspense>
         </AppErrorBoundary>
       </main>
@@ -71,7 +86,7 @@ function AppShell() {
 
 export default function App() {
   return (
-    <BrowserRouter future={{ v7_relativeSplatPath: true }}>
+    <BrowserRouter>
       <AppShell />
     </BrowserRouter>
   );

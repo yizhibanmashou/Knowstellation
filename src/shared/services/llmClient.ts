@@ -5,12 +5,16 @@ import { compressTextToShortLabel } from '../utils/symbolAnnotation.ts';
 const LLM_ENDPOINT = '/api/llm';
 const DEFAULT_MODEL = 'deepseek-chat';
 const DEFAULT_TIMEOUT_MS = 12000;
-const STATIC_CACHE_URL = '/data/llm_cache.json';
-const STATIC_ONLY = (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env?.VITE_LLM_STATIC_ONLY === 'true';
+const STATIC_CACHE_INDEX_URL = '/data/llm_cache/index.json';
+const DEFAULT_STATIC_ONLY = (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env?.VITE_LLM_STATIC_ONLY !== 'false';
+let staticOnly = DEFAULT_STATIC_ONLY;
 const PERSISTED_CACHE_PREFIX = 'litgraph:llm:v1:';
 const PERSISTED_CACHE_TTL_MS = 1000 * 60 * 60 * 24 * 14;
+const PERSISTED_CACHE_MAX_ENTRIES = 200;
 const requestCache = new Map<string, Promise<unknown>>();
 let staticCachePromise: Promise<StaticLlmCache | null> | null = null;
+let staticCacheIndexPromise: Promise<StaticLlmCacheIndex | null> | null = null;
+const staticCacheShardPromises = new Map<string, Promise<StaticLlmCache | null>>();
 
 interface PersistedCacheEnvelope<T> {
   storedAt: number;
@@ -23,6 +27,11 @@ export interface StaticLlmCache {
   source?: string;
   model?: string;
   entries: Record<string, unknown>;
+}
+
+interface StaticLlmCacheIndex {
+  version: number;
+  shards: Record<string, string>;
 }
 
 export interface FormulaNoteRequest {
@@ -501,8 +510,10 @@ async function postChatCompletion<T>(
       signal: controller.signal,
     });
   } catch (error) {
-    if ((error as Error).name === 'AbortError') throw new Error('LLM request timed out.');
-    throw new Error('LLM request could not reach the proxy.');
+    if ((error as Error).name === 'AbortError') {
+      throw new Error('LLM request timed out.', { cause: error });
+    }
+    throw new Error('LLM request could not reach the proxy.', { cause: error });
   } finally {
     globalThis.clearTimeout(timeoutId);
   }
@@ -633,9 +644,37 @@ function readPersistedCache<T>(key: string): T | null {
   }
 }
 
+function prunePersistedCache(storage: Storage, reserveEntries = 0) {
+  const entries: Array<{ key: string; storedAt: number }> = [];
+  const now = Date.now();
+  const keys: string[] = [];
+  for (let index = 0; index < storage.length; index += 1) {
+    const storageKey = storage.key(index);
+    if (storageKey?.startsWith(PERSISTED_CACHE_PREFIX)) keys.push(storageKey);
+  }
+  for (const storageKey of keys) {
+    try {
+      const payload = JSON.parse(storage.getItem(storageKey) || '') as Partial<PersistedCacheEnvelope<unknown>>;
+      if (typeof payload.storedAt !== 'number' || now - payload.storedAt > PERSISTED_CACHE_TTL_MS) {
+        storage.removeItem(storageKey);
+      } else {
+        entries.push({ key: storageKey, storedAt: payload.storedAt });
+      }
+    } catch {
+      storage.removeItem(storageKey);
+    }
+  }
+  const keep = Math.max(0, PERSISTED_CACHE_MAX_ENTRIES - reserveEntries);
+  entries
+    .sort((left, right) => right.storedAt - left.storedAt)
+    .slice(keep)
+    .forEach((entry) => storage.removeItem(entry.key));
+}
+
 function writePersistedCache<T>(key: string, value: T) {
   try {
     if (typeof globalThis.localStorage === 'undefined') return;
+    prunePersistedCache(globalThis.localStorage, 1);
     const payload: PersistedCacheEnvelope<T> = {
       storedAt: Date.now(),
       value,
@@ -651,18 +690,47 @@ function isStaticLlmCache(value: unknown): value is StaticLlmCache {
   return typeof record.version === 'number' && typeof record.entries === 'object' && record.entries !== null;
 }
 
-async function loadStaticCache(fetchImpl: typeof fetch = fetch): Promise<StaticLlmCache | null> {
+function staticCacheShardName(key: string): string {
+  const chapterMatch = key.match(/\b(chapter|appendix)[_-]?(\d+)\b/i);
+  if (chapterMatch) return `${chapterMatch[1].toLowerCase()}${chapterMatch[2]}`;
+  const formulaMatch = key.match(/\bformula_([Aa]?)(\d+)(?:\.|\b)/);
+  if (formulaMatch) return `${formulaMatch[1] ? 'appendix' : 'chapter'}${formulaMatch[2]}`;
+  return key.startsWith('storyline:') ? 'storylines' : 'misc';
+}
+
+function isStaticLlmCacheIndex(value: unknown): value is StaticLlmCacheIndex {
+  const record = value && typeof value === 'object' ? (value as Record<string, unknown>) : {};
+  return typeof record.version === 'number' && typeof record.shards === 'object' && record.shards !== null;
+}
+
+async function loadStaticCache(key: string, fetchImpl: typeof fetch = fetch): Promise<StaticLlmCache | null> {
   if (typeof fetchImpl !== 'function') return null;
-  if (!staticCachePromise) {
-    staticCachePromise = fetchImpl(STATIC_CACHE_URL)
+  if (staticCachePromise) return staticCachePromise;
+  if (!staticCacheIndexPromise) {
+    staticCacheIndexPromise = fetchImpl(STATIC_CACHE_INDEX_URL)
+      .then(async (response) => {
+        if (!response.ok) return null;
+        const payload = await response.json();
+        return isStaticLlmCacheIndex(payload) ? payload : null;
+      })
+      .catch(() => null);
+  }
+  const index = await staticCacheIndexPromise;
+  const shardName = staticCacheShardName(key);
+  const shardFile = index?.shards[shardName];
+  if (!shardFile || /[/\\]/.test(shardFile)) return null;
+  let shardPromise = staticCacheShardPromises.get(shardName);
+  if (!shardPromise) {
+    shardPromise = fetchImpl(`/data/llm_cache/${encodeURIComponent(shardFile)}`)
       .then(async (response) => {
         if (!response.ok) return null;
         const payload = await response.json();
         return isStaticLlmCache(payload) ? payload : null;
       })
       .catch(() => null);
+    staticCacheShardPromises.set(shardName, shardPromise);
   }
-  return staticCachePromise;
+  return shardPromise;
 }
 
 function validateStaticCacheEntry<T>(key: string, value: unknown, validate: (value: unknown) => T): T | null {
@@ -776,12 +844,12 @@ function cachedRequest<T>(key: string, factory: () => Promise<T>, validate: (val
 }
 
 async function cachedStaticFirstRequest<T>(key: string, factory: () => Promise<T>, validate: (value: unknown) => T): Promise<T> {
-  const staticCache = await loadStaticCache();
+  const staticCache = await loadStaticCache(key);
   if (staticCache && Object.prototype.hasOwnProperty.call(staticCache.entries, key)) {
     const staticValue = validateStaticCacheEntry(key, staticCache.entries[key], validate);
     if (staticValue) return staticValue;
   }
-  if (STATIC_ONLY) throw new Error(`Static LLM cache missing entry: ${key}`);
+  if (staticOnly) throw new Error(`Static LLM cache missing entry: ${key}`);
   return cachedRequest(key, factory, validate);
 }
 
@@ -795,12 +863,22 @@ export const __llmClientTestUtils = {
   validateConceptDetails,
   loadStaticCache,
   validateStaticCacheEntry,
+  prunePersistedCache,
   requestCache,
   resetStaticCache: () => {
     staticCachePromise = null;
+    staticCacheIndexPromise = null;
+    staticCacheShardPromises.clear();
   },
   setStaticCacheForTest: (cache: StaticLlmCache | null) => {
     staticCachePromise = Promise.resolve(cache);
   },
+  setStaticOnlyForTest: (value: boolean) => {
+    staticOnly = value;
+  },
+  resetStaticOnly: () => {
+    staticOnly = DEFAULT_STATIC_ONLY;
+  },
+  staticCacheShardName,
   DEFAULT_TIMEOUT_MS,
 };

@@ -52,6 +52,23 @@ EDGE_COMPOUND = "compound_group"
 EDGE_TEXT = "text_definition"
 EDGE_LLM = "llm_reasoned"
 EDGE_FAMILY = "family_candidate"
+FAMILY_REVIEW_STATUS = "reviewed_unresolved"
+FAMILY_REVIEW_POLICY = "conservative_family_evidence_policy"
+
+# Source-level repairs for formulas whose extracted LaTeX contains unwrapped prose.
+# Keeping these here makes a full dependency rebuild deterministic and prevents
+# reviewed production fixes from being overwritten by the raw formula library.
+REPAIRED_FORMULA_LATEX = {
+    "5.7d": r"W_{i}=\overline{W}\quad \text{for all } i \text{ with } 0<\widehat{p}_{i}<1",
+    "9.34a": r"H=1-\sum_{i=1}^{k}p_{i}^{2}",
+    "9.40": r"rEHH_{i}=\frac{EHH_{i}}{\mathrm{ave}_{j\neq i}(EHH_{j})}",
+    "10.18": r"Q_{ij}=\left\{\begin{aligned}&0&\text{if i and j differ at more than one position}\\&\pi_{j}&\text{for a silent transversion}\\&\kappa\pi_{j}&\text{for a silent transition}\\&\omega\pi_{j}&\text{for a replacement transversion}\\&\omega\kappa\pi_{j}&\text{for a replacement transition}\end{aligned}\right.\quad \text{for }1\leq i,j\leq61",
+    "10.22a": r"Q_{ij}^{(k)}=\begin{cases}0&\text{if i and j differ at more than one position}\\\pi_{j}&\text{for a silent transversion}\\\kappa\pi_{j}&\text{for a silent transition}\\\omega^{(k)}\pi_{j}&\text{for a replacement transversion}\\\omega^{(k)}\kappa\pi_{j}&\text{for a replacement transition}\end{cases}",
+    "22.23a": r"\sigma(e_{i},e_{j})=\left\{\begin{array}{ll}\sigma^{2}(e)&i=j\\ \rho\sigma^{2}(e)&i\neq j,\text{ i and j in the same group}\\ 0&i\neq j,\text{ i and j in different groups}\end{array}\right.",
+    "25.9d": r"p_{0}>\begin{cases}2/b&\text{recessive}\\e^{-b/4}&\text{additive}\\e^{-b/2}&\text{dominant}\end{cases}\qquad \text{where }b=\left(1-\frac{s}{\beta\alpha}\right)\frac{\alpha^{2}}{\sigma_{A}^{2}}",
+    "26.12": r"\begin{aligned}\Delta_{i}(\infty)&=2a-m_{i}(p_{0})\quad \text{with probability }u_{i}(p_{0})\\&=0-m_{i}(p_{0})\quad \text{with probability }1-u_{i}(p_{0})\end{aligned}",
+    "28.47a": r"\widetilde{\sigma}_{A}^{2}/\widehat{V}_{s}=\begin{cases}4n\mu&\text{HCA}\\4n\mu/(3\kappa_{4})&\text{deleterious pleiotropy }(\text{with }\overline{k}\ll1)\\s&\text{deleterious pleiotropy }(\text{with }\overline{k}\gg1)\end{cases}",
+}
 EDGE_ACCEPTED = "accepted"
 EDGE_CANDIDATE = "candidate"
 EDGE_AMBIGUOUS = "ambiguous"
@@ -291,7 +308,7 @@ def load_formula_library(structured_dir: Path) -> dict[str, dict[str, Any]]:
         by_id[raw_id] = {
             "id": public_id,
             "raw_id": raw_id,
-            "latex": item.get("latex") or "",
+            "latex": REPAIRED_FORMULA_LATEX.get(raw_id, item.get("latex") or ""),
             "label": item.get("label") or f"Formula {raw_id}",
             "label_format": item.get("label_format"),
             "chapter_id": chapter_id,
@@ -1072,6 +1089,10 @@ def collect_same_chapter_ambiguous(
         "reason": "3+ same-chapter candidates for the same symbol family",
         "edge_status": EDGE_AMBIGUOUS,
         "edge_evidence": EDGE_FAMILY,
+        "review_status": FAMILY_REVIEW_STATUS,
+        "resolution": "quarantined",
+        "reviewed_by": FAMILY_REVIEW_POLICY,
+        "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
         "candidates": candidates,
     }
 
@@ -1118,6 +1139,10 @@ def collect_family_candidates(
         "reason": "family-only symbol match; requires semantic review before entering the main graph",
         "edge_status": EDGE_AMBIGUOUS,
         "edge_evidence": EDGE_FAMILY,
+        "review_status": FAMILY_REVIEW_STATUS,
+        "resolution": "quarantined",
+        "reviewed_by": FAMILY_REVIEW_POLICY,
+        "resolution_reason": "Symbol-family similarity alone does not establish a source-grounded formula dependency.",
         "candidates": sorted(candidates_by_target.values(), key=lambda item: str(item.get("target_id") or "")),
     }
 
