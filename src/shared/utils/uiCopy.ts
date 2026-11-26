@@ -136,6 +136,9 @@ const UI_COPY = {
       info: {
         eyebrow: '公式旁注',
         chapterGraph: '整章图谱',
+        conceptMap: '整章概念图',
+        conceptMapOverview: '概念图谱导读',
+        chapterOverview: '章节导读',
         conceptEyebrow: '概念简介',
         conceptSymbol: '概念符号',
         conceptDefinition: '概念解读',
@@ -299,6 +302,9 @@ const UI_COPY = {
       info: {
         eyebrow: 'Formula margin note',
         chapterGraph: 'Chapter graph',
+        conceptMap: 'Chapter concept map',
+        conceptMapOverview: 'Concept map overview',
+        chapterOverview: 'Chapter overview',
         conceptEyebrow: 'Concept brief',
         conceptSymbol: 'Concept symbol',
         conceptDefinition: 'Concept reading',
@@ -311,7 +317,7 @@ const UI_COPY = {
         context: 'Context',
         selected: 'Selected formula',
         loading: 'Asking the LLM for a formula-specific explanation...',
-        fallback: 'LLM is unavailable, showing the local explanation.',
+        fallback: 'Local textbook guide',
         source: 'LLM refreshed',
         languageEnglish: 'English',
         languageChinese: '中文',

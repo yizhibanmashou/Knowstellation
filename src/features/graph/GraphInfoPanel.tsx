@@ -124,8 +124,12 @@ function conceptReferenceSymbol(reference: ConceptReference): string {
   return cleanPanelText(reference.symbol || reference.via_symbol || '');
 }
 
-function conceptReferenceDefinition(reference: ConceptReference): string {
-  return cleanPanelText(reference.definition_zh || reference.definition || reference.source_sentence || '');
+function conceptReferenceDefinition(reference: ConceptReference, language: LanguageCode): string {
+  return cleanPanelText(
+    language === 'en'
+      ? (reference.definition || reference.definition_zh || reference.source_sentence || '')
+      : (reference.definition_zh || reference.definition || reference.source_sentence || ''),
+  );
 }
 
 function referenceTitle(reference: ConceptReference, language: LanguageCode): string {
@@ -143,7 +147,7 @@ function toConceptDetailReferences(references: ConceptReference[] = [], language
   return references.slice(0, 6).map((reference) => ({
     name: referenceTitle(reference, language),
     symbol: conceptReferenceSymbol(reference),
-    definition: conceptReferenceDefinition(reference),
+    definition: conceptReferenceDefinition(reference, language),
     relation: reference.relation || '',
     formulaLabel: formatFormulaReferenceLabel(reference.formula_label, language),
   }));
@@ -151,7 +155,11 @@ function toConceptDetailReferences(references: ConceptReference[] = [], language
 
 function buildConceptReading(view: ConceptView, language: LanguageCode, llmDetail?: ConceptDetailResponse | null): string {
   if (llmDetail?.explanation) return cleanPanelText(llmDetail.explanation);
-  const definition = cleanPanelText(view.definition_zh || view.definition);
+  const definition = cleanPanelText(
+    language === 'en'
+      ? (view.definition || view.definition_zh)
+      : (view.definition_zh || view.definition),
+  );
   const title = formatConceptTitle(view.name, '', language);
   const symbol = cleanPanelText(view.defined_symbol);
   const formulaLabel = formatFormulaReferenceLabel(view.supporting_formula_label, language);
@@ -485,7 +493,9 @@ export function GraphInfoPanel({
       name: conceptView.name,
       symbol: conceptView.defined_symbol,
       conceptType: conceptView.concept_type,
-      definition: conceptView.definition_zh?.trim() || conceptView.definition,
+      definition: language === 'en'
+        ? (conceptView.definition?.trim() || conceptView.definition_zh?.trim() || '')
+        : (conceptView.definition_zh?.trim() || conceptView.definition),
       sourceSentence: firstEvidenceSentence(conceptView),
       formula: {
         id: conceptView.defined_by_formula_id,
@@ -618,7 +628,7 @@ export function GraphInfoPanel({
   return (
     <div className="graph-info-panel">
       <div className="graph-info-panel__hero graph-info-panel__hero--learning-card">
-        <p className="graph-info-panel__eyebrow">{isConceptMapMode ? '整章概念图' : isChapterGraph ? copy.chapterGraph : conceptView ? copy.conceptEyebrow : copy.eyebrow}</p>
+        <p className="graph-info-panel__eyebrow">{isConceptMapMode ? copy.conceptMap : isChapterGraph ? copy.chapterGraph : conceptView ? copy.conceptEyebrow : copy.eyebrow}</p>
         <h1>
           {conceptView && !isChapterGraph && !isConceptMapMode ? (
             <RichMathText text={formatConceptTitle(conceptView.name, conceptView.defined_symbol, language)} />
@@ -683,7 +693,7 @@ export function GraphInfoPanel({
       {isConceptMapMode && studyContext.type === 'chapter' ? (
         <section className="graph-info-panel__section graph-info-panel__section--chapter-overview graph-info-panel__section--concept-map-overview">
           <div className="graph-info-panel__copy-heading graph-info-panel__copy-heading--overview">
-            <span>概念图谱导读</span>
+            <span>{copy.conceptMapOverview}</span>
             {conceptMapOverviewState.status === 'loading' ? <small>{copy.loading}</small> : null}
             {conceptMapOverviewState.status === 'error' ? <small>{copy.fallback}</small> : null}
           </div>
@@ -694,7 +704,7 @@ export function GraphInfoPanel({
       {isChapterGraph && studyContext.type === 'chapter' ? (
         <section className="graph-info-panel__section graph-info-panel__section--chapter-overview">
           <div className="graph-info-panel__copy-heading graph-info-panel__copy-heading--overview">
-            <span>章节导读</span>
+            <span>{copy.chapterOverview}</span>
             {chapterOverviewState.status === 'loading' ? <small>{copy.loading}</small> : null}
             {chapterOverviewState.status === 'ready' ? <small>{copy.source}</small> : null}
             {chapterOverviewState.status === 'error' ? <small>{copy.fallback}</small> : null}

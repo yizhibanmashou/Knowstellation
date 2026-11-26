@@ -30,7 +30,7 @@
   <a href="https://vite.dev/"><img alt="Vite" src="https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white"></a>
   <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white"></a>
   <a href="#verification"><img alt="Tests" src="https://img.shields.io/badge/tests-node%20%2B%20python%20%2B%20e2e-22c55e"></a>
-  <a href="#llm-configuration"><img alt="LLM proxy" src="https://img.shields.io/badge/LLM-server%20side%20proxy-0ea5e9"></a>
+  <a href="#llm-configuration"><img alt="LLM static-first" src="https://img.shields.io/badge/LLM-static--first%20JSON-0ea5e9"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
 </p>
 
@@ -56,7 +56,7 @@ The project is intentionally strict about graph quality. Exact references, exact
 - **Layered concept graph**: Concept mode starts from the concept defined by the current formula, opens prerequisite context in controlled layers, keeps formula evidence folded by default, and lets learners drag concept cards apart when arranging a dense local view.
 - **Storyline learning paths**: curated narrative routes connect formulas that share a mathematical idea.
 - **Conservative dependency builder**: keeps operator pollution, family-only matches, and fallback definitions out of the accepted graph.
-- **LLM-assisted explanations**: optional server-side proxy enriches chapter summaries and symbol explanations without exposing API keys in the browser.
+- **Static-first explanations (optional proxy)**: ships pre-generated sharded caches and local textbook explanations cleanly in pure static builds (`VITE_LLM_STATIC_ONLY=true`), with optional server-side DeepSeek proxy support when explicitly enabled.
 
 ## Product Tour
 

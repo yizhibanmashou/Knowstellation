@@ -31,7 +31,7 @@ const LEGACY_BRAND_PATTERNS = [
   /Generated Formula Atlas/,
 ];
 const LEGACY_BRAND_ALLOWLIST = [
-  'https://formula-atlas.13260051624.workers.dev/',
+  'https://knowstellation.13260051624.workers.dev/',
   'GraphAtlas',
   'GraphAtlasProps',
   'graph-atlas',

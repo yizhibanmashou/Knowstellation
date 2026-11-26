@@ -418,5 +418,7 @@ test('formula language toggle uses English cache and concept switch avoids empty
 
   await page.getByRole('button', { name: 'Concept', exact: true }).click();
   await expect(page.locator('[data-testid="concept-node"][data-concept-role="focus"]').first()).toBeVisible();
+  await expect(page.locator('.graph-info-panel__copy-block--concept-definition')).toContainText(/Local textbook guide/i);
+  await expect(page.locator('.graph-info-panel__concept-reading-list p')).not.toContainText(/[\u4e00-\u9fff]/);
   expect(llmRequests).toEqual([]);
 });

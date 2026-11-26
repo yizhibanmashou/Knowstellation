@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-26T02:47:45.933Z",
+  "generated_at": "2026-11-26T07:55:23.048Z",
   "release_gate": {
     "passed": true,
     "blockers": [],
@@ -109,7 +109,7 @@
     "product_name": "Knowstellation",
     "legacy_formula_atlas_findings": [],
     "allowed_legacy_references": [
-      "https://formula-atlas.13260051624.workers.dev/",
+      "https://knowstellation.13260051624.workers.dev/",
       "GraphAtlas",
       "GraphAtlasProps",
       "graph-atlas",
