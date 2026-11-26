@@ -13,9 +13,11 @@ authors:
     affiliation: "School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)"
   - family-names: Cheng
     given-names: Shichang
+    alias: mysteriousFourier
     affiliation: "School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)"
   - family-names: Wang
     given-names: Jiarui
+    alias: jerrymoca
     affiliation: "School of Mathematics and Artificial Intelligence, Beijing Institute of Mathematical Sciences and Applications (BIMSA)"
 keywords:
   - knowledge-graph

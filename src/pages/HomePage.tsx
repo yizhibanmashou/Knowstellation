@@ -195,8 +195,26 @@ export function HomePage({ data }: HomePageProps) {
                       杨逸贤 (Yixian Yang)
                     </a>
                   </li>
-                  <li className="font-semibold text-white">程仕畅 (Shichang Cheng)</li>
-                  <li className="font-semibold text-white">王佳睿 (Jiarui Wang)</li>
+                  <li className="font-semibold text-white">
+                    <a
+                      href="https://github.com/mysteriousFourier"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="font-semibold text-cyan-200 underline decoration-cyan-400/40 underline-offset-4 hover:text-white"
+                    >
+                      程仕畅 (Shichang Cheng)
+                    </a>
+                  </li>
+                  <li className="font-semibold text-white">
+                    <a
+                      href="https://github.com/jerrymoca"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="font-semibold text-cyan-200 underline decoration-cyan-400/40 underline-offset-4 hover:text-white"
+                    >
+                      王佳睿 (Jiarui Wang)
+                    </a>
+                  </li>
                 </ul>
               </div>
             </div>

@@ -314,8 +314,8 @@ All advisors are faculty members / researchers at the **Beijing Institute of Mat
 Completed collaboratively by students from the **School of Mathematics and Artificial Intelligence, BIMSA** (北京雁栖湖应用数学研究院 数学与人工智能学院):
 
 - **Yixian Yang (杨逸贤)** — [@yizhibanmashou](https://github.com/yizhibanmashou)
-- **Shichang Cheng (程仕畅)**
-- **Jiarui Wang (王佳睿)**
+- **Shichang Cheng (程仕畅)** — [@mysteriousFourier](https://github.com/mysteriousFourier)
+- **Jiarui Wang (王佳睿)** — [@jerrymoca](https://github.com/jerrymoca)
 
 ### Citation
 
